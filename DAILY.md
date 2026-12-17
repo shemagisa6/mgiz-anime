@@ -44,7 +44,7 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
 - `content` : 1-2 phrases d'accroche + « Abonne-toi pour la partie N ! » + `#shorts #histoire #mystère #animation #danscemonde`
 - `options.youtube` : `title`, `privacyStatus: "private"`, `publishAt` = créneau du jour en heure de Toronto,
   `containsSyntheticMedia: false`, `defaultLanguage: "fr"`, `categoryId: "24"`, `tags`.
-- Créneaux (America/Toronto) : **12 h 15, 17 h 15, 19 h 15** (vidéo 1, 2, 3). Si un créneau est déjà passé, prends le même créneau le lendemain.
+- Créneaux (America/Toronto) : **12 h 15, 17 h 15, 19 h 15** (vidéo 1, 2, 3), sur le **premier jour dont les 3 créneaux sont libres** dans `shorts/posted.md` et dont 12 h 15 n'est pas déjà passé. Jamais plus de 3 vidéos le même jour.
 - Sans `scheduledAt` (l'envoi part tout de suite ; YouTube rend la vidéo publique à `publishAt`).
 - Si la réponse est `youtube_quota_exhausted` : `update_post` avec `scheduledAt` = `resetsAt` + 5 min
   (et renvoie toutes les options youtube, elles sont remplacées en entier). Ne réessaie pas en boucle.
