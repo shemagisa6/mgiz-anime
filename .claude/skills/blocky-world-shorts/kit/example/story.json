@@ -1,0 +1,528 @@
+{
+ "title": "Ici, chaque mensonge fait neiger ❄️",
+ "fps": 30,
+ "end_hold": 1.2,
+ "captions": {
+  "style": "word",
+  "highlight": [
+   "neige",
+   "neige.",
+   "flocon",
+   "Léa",
+   "Papi",
+   "mensonge",
+   "tempête"
+  ]
+ },
+ "music": {
+  "mood": "whimsical",
+  "stop_at_word": 52,
+  "level": 0.5
+ },
+ "cast": {
+  "moi": {
+   "skin": "#f2c79b",
+   "shirt": "#2fa4a8",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "lea": {
+   "skin": "#f7d8b8",
+   "shirt": "#e8508a",
+   "shirt_detail": "collar",
+   "pants": "#2b2b2b",
+   "hair": {
+    "style": "pigtails",
+    "color": "#c8602a"
+   },
+   "kid": true,
+   "freckles": true,
+   "hat": {
+    "type": "bow",
+    "color": "#ffd84a"
+   }
+  },
+  "boulanger": {
+   "skin": "#e0a878",
+   "shirt": "#f4f0e6",
+   "shirt_detail": "apron",
+   "shirt2": "#ffffff",
+   "pants": "#5a5a6a",
+   "hair": {
+    "style": "short",
+    "color": "#2a1a10"
+   },
+   "hat": {
+    "type": "chef"
+   },
+   "mustache": true
+  },
+  "papi": {
+   "skin": "#e0a878",
+   "shirt": "#4a7a3a",
+   "shirt_detail": "vest",
+   "shirt2": "#5a3a22",
+   "pants": "#4a4a4a",
+   "hair": {
+    "style": "bald"
+   },
+   "beard": "#e8e4d8",
+   "glasses": true
+  },
+  "menteur": {
+   "skin": "#c68a5a",
+   "shirt": "#5a3a7a",
+   "shirt_detail": "tie",
+   "shirt2": "#e8c547",
+   "pants": "#2b2b2b",
+   "hair": {
+    "style": "short",
+    "color": "#1a1a1a"
+   },
+   "hat": {
+    "type": "tophat"
+   },
+   "mustache": "#1a1a1a"
+  }
+ },
+ "shots": [
+  {
+   "w": 0,
+   "set": "street",
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "menteur",
+     "at": [
+      0,
+      0
+     ],
+     "do": "shiver",
+     "face": "embarrassed",
+     "events": [
+      {
+       "w": 5,
+       "face": "shocked",
+       "do": "scared"
+      }
+     ]
+    }
+   ],
+   "crowd": {
+    "n": 8,
+    "w": 7,
+    "d": 2,
+    "at": [
+     0,
+     -3
+    ],
+    "face_to": "menteur",
+    "do": [
+     "laugh",
+     "point",
+     "idle"
+    ],
+    "face": [
+     "laugh",
+     "smug",
+     "surprised"
+    ]
+   },
+   "cam": {
+    "size": "medium",
+    "on": "menteur",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "snow",
+     "on": "menteur"
+    }
+   ],
+   "sfx": [
+    {
+     "w": 7,
+     "kind": "magic"
+    }
+   ]
+  },
+  {
+   "w": 8,
+   "set": "street",
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "menteur",
+     "at": [
+      0,
+      0
+     ],
+     "do": "look_around",
+     "face": "worried",
+     "head_yaw": 0
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "menteur",
+    "angle": "low",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "blizzard",
+     "on": "menteur"
+    }
+   ]
+  },
+  {
+   "w": 13,
+   "set": "square",
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      2
+     ],
+     "do": "wave",
+     "face": "happy",
+     "face_to": "camera"
+    }
+   ],
+   "crowd": {
+    "n": 14,
+    "w": 12,
+    "d": 6,
+    "at": [
+     0,
+     -1
+    ],
+    "do": [
+     "idle",
+     "talk",
+     "wave"
+    ],
+    "face": [
+     "smile",
+     "happy"
+    ]
+   },
+   "cam": {
+    "size": "establishing",
+    "on": [
+     0,
+     0
+    ],
+    "move": "crane_up",
+    "yaw": 10
+   }
+  },
+  {
+   "w": 19,
+   "set": {
+    "type": "room",
+    "style": "bakery"
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "boulanger",
+     "at": [
+      0,
+      -1
+     ],
+     "do": "hold",
+     "holds": "bread",
+     "face": "proud",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "boulanger",
+    "move": "orbit_left"
+   },
+   "sfx": [
+    {
+     "w": 20,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "w": 30,
+   "set": {
+    "type": "room",
+    "style": "bakery"
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "boulanger",
+     "at": [
+      0,
+      -1
+     ],
+     "do": "hands_hips",
+     "face": "smug",
+     "head_yaw": 0,
+     "events": [
+      {
+       "w": 32,
+       "face": "wink"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "boulanger",
+    "move": "push_in",
+    "aim_y": 0.25
+   },
+   "sfx": [
+    {
+     "w": 32,
+     "kind": "ding"
+    }
+   ]
+  },
+  {
+   "w": 33,
+   "set": "square",
+   "look": "GOLDEN",
+   "actors": [
+    {
+     "who": "papi",
+     "at": [
+      0,
+      0
+     ],
+     "do": "hold",
+     "holds": "sword",
+     "face": "determined",
+     "talk": true
+    },
+    {
+     "who": "moi",
+     "at": [
+      -0.95,
+      0.9
+     ],
+     "face_to": "papi",
+     "face": "amazed"
+    },
+    {
+     "who": "lea",
+     "at": [
+      0.95,
+      0.85
+     ],
+     "face_to": "papi",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": [
+     "papi",
+     "moi",
+     "lea"
+    ],
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "w": 39,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "w": 40,
+   "set": "square",
+   "look": "GOLDEN",
+   "actors": [
+    {
+     "who": "papi",
+     "at": [
+      0,
+      0
+     ],
+     "do": "cross_arms",
+     "face": "proud",
+     "events": [
+      {
+       "w": 42,
+       "face": "wink"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "papi",
+    "move": "push_in",
+    "aim_y": 0.25
+   },
+   "sfx": [
+    {
+     "w": 42,
+     "kind": "ding"
+    }
+   ]
+  },
+  {
+   "w": 43,
+   "set": {
+    "type": "room",
+    "style": "home"
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "lea",
+     "at": [
+      0.6,
+      -0.6
+     ],
+     "face_to": "moi",
+     "do": "give",
+     "holds": "cake",
+     "face": "happy"
+    },
+    {
+     "who": "moi",
+     "at": [
+      -0.7,
+      0.6
+     ],
+     "face_to": "lea",
+     "do": "talk",
+     "face": "smile",
+     "events": [
+      {
+       "w": 49,
+       "do": "nod"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "lea",
+    "ots": "moi"
+   }
+  },
+  {
+   "w": 52,
+   "set": {
+    "type": "room",
+    "style": "home"
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      -0.7,
+      0.6
+     ],
+     "yaw": 20,
+     "do": "idle",
+     "face": "worried",
+     "events": [
+      {
+       "w": 53,
+       "face": "scared",
+       "look": 1
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "moi",
+    "move": "push_in",
+    "amount": 1.5
+   },
+   "sfx": [
+    {
+     "w": 53,
+     "kind": "heartbeat"
+    }
+   ]
+  },
+  {
+   "w": 54,
+   "set": {
+    "type": "room",
+    "style": "home"
+   },
+   "look": "INDOOR_COOL",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      -0.7,
+      0.6
+     ],
+     "yaw": 20,
+     "do": "shiver",
+     "face": "shocked"
+    },
+    {
+     "who": "lea",
+     "at": [
+      0.6,
+      -0.6
+     ],
+     "face_to": "moi",
+     "do": "cross_arms",
+     "holds": null,
+     "face": "angry"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": [
+     "moi",
+     "lea"
+    ],
+    "move": "pull_out"
+   },
+   "fx": [
+    {
+     "type": "blizzard",
+     "on": "moi"
+    },
+    {
+     "type": "flash",
+     "dur": 0.3
+    },
+    {
+     "type": "shake",
+     "dur": 0.5,
+     "amount": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "w": 54,
+     "kind": "sting"
+    },
+    {
+     "w": 54,
+     "kind": "whoosh"
+    }
+   ]
+  }
+ ]
+}

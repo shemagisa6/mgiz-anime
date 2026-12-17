@@ -1,0 +1,8 @@
+*.mp4
+*.mp3
+*.wav
+**/work/
+**/work_*/
+**/out/
+__pycache__/
+node_modules/

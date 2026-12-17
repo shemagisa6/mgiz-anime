@@ -1,0 +1,57 @@
+# Routine quotidienne : 3 Shorts « Dans ce monde… » par jour
+
+Chaîne : YouTube **Mceee**, via le connecteur Uplika, compte `conn_414b7099261e63ec`.
+L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiquement, sans fin.
+Tout est en français. Voix : Piper `fr_FR-tom-medium` (Tom), jamais une autre sauf demande.
+
+## 0. Préparer la machine
+```bash
+bash .claude/skills/blocky-world-shorts/kit/tools/setup.sh
+```
+Le skill est dans `.claude/skills/blocky-world-shorts/` (lis son SKILL.md et ses références avant d'écrire).
+`K=.claude/skills/blocky-world-shorts/kit`. Chaque épisode vit dans `shorts/<slug>/` et son
+`make_story.py` importe `shorts/lib_story.py` (cast récurrent : moi, lea, boulanger, mamie, papi, maman, maire).
+
+## 1. Choisir les 3 épisodes du jour
+Lis `shorts/series.md` (journal des histoires) et `shorts/posted.md` (ce qui est publié).
+- 2 suites : la Partie suivante des 2 histoires ouvertes les plus anciennes (ce que « Partie N doit » dit dans series.md).
+- 1 nouvelle histoire : nouvelle règle étrange, Partie 1.
+- Une histoire se termine en 3 à 4 parties ; la dernière partie peut finir sans cliffhanger mais garde « Abonne-toi ».
+- Garde au plus 6 histoires ouvertes à la fois.
+
+## 2. Règles de l'utilisateur (toujours)
+- Histoire intrigante, au moins 240 mots, vidéo d'au moins 1 min 30.
+- Couper au moment le plus fou (cliffhanger).
+- Dernière phrase : « Abonne-toi pour la partie deux ! » (pour une Partie N : « …pour la partie <N+1> ! » en lettres).
+- Titre : « Ici, … <1 emoji> (Partie N) ». Une Partie 2+ commence par un rappel d'une phrase.
+- Même cast, mêmes lieux, mêmes looks d'une partie à l'autre.
+
+## 3. Fabriquer chaque vidéo (une à la fois)
+Suis les étapes du skill : script.txt → `python3 $K/tools/tts_local.py script.txt voice.mp3`
+→ `python3 $K/tools/align.py voice.mp3 --script script.txt --lang fr --out work`
+→ make_story.py → story.json → stills (vérifie le storyboard !) →
+`node $K/tools/render.mjs video story.json work/words.json work/video.mp4 --workers 3`
+→ `python3 $K/tools/finish.py story.json work/words.json work/video.mp4 voice.mp3 out/<slug>-partie-<N>.mp4`.
+Contrôle : planche QA (`ffmpeg -i out.mp4 -vf "fps=1/3.5,scale=216:384,tile=7x4" -frames:v 1 qa.jpg`),
+regarde-la, corrige les plans ratés (render.mjs frames "S-E" --clean puis découpe/concat), durée ≥ 90 s,
+`ebur128=peak=true` : I ≈ -14 LUFS, pic ≤ -1 dBFS. Ne publie pas une vidéo ratée.
+Ne commite pas les .mp4/.mp3/work/ (voir .gitignore).
+
+## 4. Publier (Uplika)
+Pour chaque vidéo : `media_presign` (video/mp4, bytes, durée, aiGenerated false) → `curl -X PUT -H "Content-Type: video/mp4" --data-binary @fichier "<uploadUrl>"` → `media_complete`.
+Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
+- `content` : 1-2 phrases d'accroche + « Abonne-toi pour la partie N ! » + `#shorts #histoire #mystère #animation #danscemonde`
+- `options.youtube` : `title`, `privacyStatus: "private"`, `publishAt` = créneau du jour en heure de Toronto,
+  `containsSyntheticMedia: false`, `defaultLanguage: "fr"`, `categoryId: "24"`, `tags`.
+- Créneaux (America/Toronto) : **12 h 15, 17 h 15, 19 h 15** (vidéo 1, 2, 3). Si un créneau est déjà passé, prends le même créneau le lendemain.
+- Sans `scheduledAt` (l'envoi part tout de suite ; YouTube rend la vidéo publique à `publishAt`).
+- Si la réponse est `youtube_quota_exhausted` : `update_post` avec `scheduledAt` = `resetsAt` + 5 min
+  (et renvoie toutes les options youtube, elles sont remplacées en entier). Ne réessaie pas en boucle.
+- Ne supprime jamais un post. Vérifie avec `get_post` à la fin.
+
+## 5. Garder la mémoire de la série
+Mets à jour `shorts/series.md` (règle, mystères, cliffhanger, ce que la partie suivante doit faire) et
+`shorts/posted.md` (date, heure, titre, id du post), puis :
+```bash
+git add -A && git commit -m "Épisodes du <date>" && git push origin HEAD:main
+```

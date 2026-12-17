@@ -1,0 +1,197 @@
+// Blocky characters: build, pose, face. Character height ~2 units (adult), forward = +z.
+import * as THREE from './lib/three.module.min.js';
+import { faceTex, shirtTex, shade, hashStr } from './textures.js';
+import { makeProp } from './props.js';
+
+const geoCache = new Map();
+function boxGeo(w, h, d) { const k = `${w},${h},${d}`; if (!geoCache.has(k)) geoCache.set(k, new THREE.BoxGeometry(w, h, d)); return geoCache.get(k); }
+const matCache = new Map();
+export function mat(color, extra = {}) {
+  const k = color + JSON.stringify(extra);
+  if (!matCache.has(k)) matCache.set(k, new THREE.MeshLambertMaterial({ color, ...extra }));
+  return matCache.get(k);
+}
+function box(w, h, d, material, x = 0, y = 0, z = 0) {
+  const m = new THREE.Mesh(boxGeo(w, h, d), material);
+  m.position.set(x, y, z); m.castShadow = true; m.receiveShadow = true; return m;
+}
+
+export const DEFAULT_LOOK = { skin: '#f2c79b', shirt: '#3d7be0', pants: '#33415c', shoes: '#2b2b2b', hair: { style: 'short', color: '#5a3820' } };
+
+// spec: {skin, shirt, shirt2, shirt_detail, pants, shoes, sleeves:'short'|'long', hair:{style,color}, hat:{type,color}, beard, mustache, glasses, freckles, dress, cape, backpack, kid:true|scale}
+export function makeCharacter(spec = {}, name = 'x') {
+  const s = { ...DEFAULT_LOOK, ...spec };
+  const root = new THREE.Group(); root.name = name;
+  const body = new THREE.Group(); root.add(body);
+  const skinM = mat(s.skin), shirtM = mat(s.shirt), pantsM = mat(s.pants), shoeM = mat(s.shoes || '#2b2b2b');
+
+  // legs
+  const legs = [];
+  for (const side of [-1, 1]) {
+    const hip = new THREE.Group(); hip.position.set(side * 0.125, 0.8, 0);
+    hip.add(box(0.24, 0.68, 0.26, pantsM, 0, -0.34, 0));
+    hip.add(box(0.25, 0.12, 0.3, shoeM, 0, -0.74, 0.02));
+    body.add(hip); legs.push(hip);
+  }
+  if (s.dress) body.add(box(0.6, 0.5, 0.36, mat(s.dress === true ? (s.shirt2 || s.shirt) : s.dress), 0, 0.62, 0));
+  // torso with painted front
+  const torsoMats = [shirtM, shirtM, shirtM, shirtM, new THREE.MeshLambertMaterial({ map: shirtTex(s.shirt, s.shirt_detail || 'plain', s.shirt2, s.skin) }), shirtM];
+  const torso = box(0.5, 0.72, 0.28, torsoMats, 0, 1.16, 0); body.add(torso);
+  // arms (shoulder pivot); hand anchor at bottom
+  const arms = [];
+  const sleeveLong = s.sleeves !== 'short';
+  for (const side of [-1, 1]) {
+    const sh = new THREE.Group(); sh.position.set(side * 0.36, 1.48, 0);
+    sh.add(box(0.22, sleeveLong ? 0.6 : 0.3, 0.24, shirtM, 0, sleeveLong ? -0.28 : -0.13, 0));
+    if (!sleeveLong) sh.add(box(0.21, 0.3, 0.23, skinM, 0, -0.43, 0));
+    sh.add(box(0.2, 0.14, 0.22, skinM, 0, -0.64, 0));
+    const hand = new THREE.Group(); hand.position.set(0, -0.68, 0.04); sh.add(hand);
+    sh.userData.hand = hand;
+    body.add(sh); arms.push(sh);
+  }
+  // head
+  const neck = new THREE.Group(); neck.position.set(0, 1.54, 0); body.add(neck);
+  const faceMat = new THREE.MeshLambertMaterial({ map: null });
+  const head = box(0.46, 0.44, 0.42, [skinM, skinM, skinM, skinM, faceMat, skinM], 0, 0.22, 0); neck.add(head);
+  addHair(neck, s.hair, s);
+  if (s.hat) addHat(neck, s.hat);
+  if (s.beard) { const bm = mat(s.beard === true ? (s.hair?.color || '#ddd') : s.beard); neck.add(box(0.48, 0.13, 0.1, bm, 0, 0.02, 0.2)); neck.add(box(0.3, 0.1, 0.1, bm, 0, -0.06, 0.2)); neck.add(box(0.06, 0.2, 0.36, bm, -0.24, 0.12, 0.02)); neck.add(box(0.06, 0.2, 0.36, bm, 0.24, 0.12, 0.02)); }
+  if (s.cape) { const cape = box(0.52, 1.0, 0.04, mat(s.cape), 0, 1.0, -0.17); cape.rotation.x = 0.06; body.add(cape); }
+  if (s.backpack) body.add(box(0.4, 0.46, 0.18, mat(s.backpack), 0, 1.16, -0.22));
+  if (s.scarf) body.add(box(0.52, 0.1, 0.32, mat(s.scarf), 0, 1.5, 0));
+
+  const scale = s.scale ?? (s.kid ? 0.82 : 1);
+  root.scale.setScalar(scale);
+  root.userData = { spec: s, body, legs, arms, neck, head, faceMat, scale, seed: hashStr(name), faceKey: '' };
+  return root;
+}
+
+function addHair(neck, hair, s) {
+  if (!hair || hair.style === 'bald') return;
+  const m = mat(hair.color || '#4a3020');
+  const top = 0.44;
+  const add = (w, h, d, x, y, z) => neck.add(box(w, h, d, m, x, y, z));
+  switch (hair.style) {
+    case 'short': add(0.5, 0.12, 0.46, 0, top + 0.04, 0); add(0.5, 0.26, 0.08, 0, 0.32, -0.2); add(0.06, 0.14, 0.4, -0.24, 0.36, 0); add(0.06, 0.14, 0.4, 0.24, 0.36, 0); break;
+    case 'spiky': add(0.5, 0.1, 0.46, 0, top + 0.03, 0); for (let i = -1; i <= 1; i++) for (let j = -1; j <= 0; j++) { const b = box(0.12, 0.14, 0.12, m, i * 0.15, top + 0.12, j * 0.15 + 0.06); b.rotation.z = i * 0.3; neck.add(b); } add(0.5, 0.26, 0.08, 0, 0.32, -0.2); break;
+    case 'long': add(0.5, 0.12, 0.46, 0, top + 0.04, 0); add(0.52, 0.6, 0.1, 0, 0.16, -0.21); add(0.07, 0.5, 0.42, -0.25, 0.2, -0.01); add(0.07, 0.5, 0.42, 0.25, 0.2, -0.01); add(0.48, 0.08, 0.06, 0, top - 0.02, 0.2); break;
+    case 'bob': add(0.52, 0.12, 0.48, 0, top + 0.04, 0); add(0.54, 0.36, 0.1, 0, 0.28, -0.21); add(0.08, 0.34, 0.44, -0.26, 0.28, 0); add(0.08, 0.34, 0.44, 0.26, 0.28, 0); add(0.5, 0.1, 0.06, 0, top - 0.03, 0.21); break;
+    case 'ponytail': add(0.5, 0.12, 0.46, 0, top + 0.04, 0); add(0.5, 0.3, 0.08, 0, 0.3, -0.2); add(0.14, 0.4, 0.14, 0, 0.2, -0.3); break;
+    case 'pigtails': add(0.5, 0.12, 0.46, 0, top + 0.04, 0); add(0.5, 0.3, 0.08, 0, 0.3, -0.2); add(0.14, 0.34, 0.14, -0.32, 0.22, -0.06); add(0.14, 0.34, 0.14, 0.32, 0.22, -0.06); break;
+    case 'bun': add(0.5, 0.12, 0.46, 0, top + 0.04, 0); add(0.5, 0.3, 0.08, 0, 0.3, -0.2); add(0.2, 0.18, 0.2, 0, top + 0.18, -0.06); break;
+    case 'curly': add(0.52, 0.14, 0.48, 0, top + 0.05, 0); for (let i = -2; i <= 2; i++) add(0.12, 0.12, 0.12, i * 0.11, top + 0.15, (i % 2) * 0.08); add(0.52, 0.3, 0.1, 0, 0.3, -0.2); break;
+    case 'mohawk': add(0.12, 0.2, 0.46, 0, top + 0.1, 0); break;
+    case 'side': add(0.5, 0.12, 0.46, 0, top + 0.04, 0); add(0.5, 0.26, 0.08, 0, 0.32, -0.2); add(0.3, 0.12, 0.08, -0.1, top - 0.04, 0.2); break;
+    default: add(0.5, 0.12, 0.46, 0, top + 0.04, 0);
+  }
+}
+
+function addHat(neck, hat) {
+  const t = typeof hat === 'string' ? { type: hat } : hat;
+  const c = t.color;
+  const add = (w, h, d, col, x, y, z) => { const b = box(w, h, d, mat(col), x, y, z); neck.add(b); return b; };
+  const top = 0.44;
+  switch (t.type) {
+    case 'cap': add(0.52, 0.14, 0.48, c || '#d23c3c', 0, top + 0.06, 0); add(0.46, 0.04, 0.2, c || '#d23c3c', 0, top + 0.0, 0.3); break;
+    case 'tophat': add(0.6, 0.04, 0.56, c || '#222', 0, top + 0.02, 0); add(0.4, 0.38, 0.38, c || '#222', 0, top + 0.22, 0); add(0.41, 0.06, 0.39, '#b8323f', 0, top + 0.07, 0); break;
+    case 'crown': for (const [x, z] of [[-0.18, 0], [0.18, 0], [0, 0.18], [0, -0.18]]) add(x ? 0.06 : 0.42, 0.14, z ? 0.06 : 0.42, c || '#e8c547', x, top + 0.07, z); for (const x of [-0.18, 0, 0.18]) add(0.06, 0.1, 0.06, c || '#e8c547', x, top + 0.18, 0.18); break;
+    case 'beanie': add(0.52, 0.2, 0.48, c || '#2f8f6f', 0, top + 0.06, 0); add(0.54, 0.06, 0.5, shade(c || '#2f8f6f', 0.8), 0, top - 0.04, 0); break;
+    case 'wizard': { add(0.62, 0.04, 0.58, c || '#4b3a9c', 0, top + 0.02, 0); const cone = new THREE.Mesh(new THREE.ConeGeometry(0.28, 0.6, 4), mat(c || '#4b3a9c')); cone.rotation.y = Math.PI / 4; cone.position.set(0, top + 0.32, 0); cone.castShadow = true; neck.add(cone); break; }
+    case 'helmet': add(0.52, 0.24, 0.48, c || '#9aa3ad', 0, top - 0.0, 0); add(0.08, 0.3, 0.08, '#b8323f', 0, top + 0.2, 0); break;
+    case 'chef': add(0.5, 0.08, 0.46, '#fff', 0, top + 0.03, 0); add(0.44, 0.3, 0.42, '#fff', 0, top + 0.22, 0); break;
+    case 'hood': add(0.54, 0.16, 0.5, c || '#5a3a7a', 0, top + 0.06, 0); add(0.54, 0.5, 0.1, c || '#5a3a7a', 0, 0.22, -0.23); add(0.08, 0.5, 0.46, c || '#5a3a7a', -0.27, 0.22, 0); add(0.08, 0.5, 0.46, c || '#5a3a7a', 0.27, 0.22, 0); break;
+    case 'bow': add(0.1, 0.1, 0.06, c || '#e8508a', 0.12, top + 0.04, 0.16); add(0.12, 0.14, 0.04, c || '#e8508a', 0.02, top + 0.04, 0.16); add(0.12, 0.14, 0.04, c || '#e8508a', 0.22, top + 0.04, 0.16); break;
+    case 'flower': add(0.12, 0.12, 0.08, c || '#f06aa0', 0.18, top, 0.14); add(0.05, 0.05, 0.1, '#f7d64a', 0.18, top, 0.16); break;
+    case 'headband': add(0.48, 0.06, 0.44, c || '#d23c3c', 0, top - 0.06, 0); break;
+    case 'straw': add(0.8, 0.04, 0.76, c || '#d8b45a', 0, top + 0.03, 0); add(0.44, 0.16, 0.42, c || '#d8b45a', 0, top + 0.12, 0); break;
+    case 'party': { const cone = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.4, 4), mat(c || '#3fb6e0')); cone.rotation.y = Math.PI / 4; cone.position.set(0, top + 0.22, 0); neck.add(cone); break; }
+  }
+}
+
+// ---------- props held ----------
+export function setHeld(ch, propName) {
+  const ud = ch.userData;
+  if (ud.heldName === propName) return;
+  const hand = ud.arms[1].userData.hand;
+  hand.clear();
+  ud.heldName = propName;
+  if (!propName) return;
+  const p = makeProp(typeof propName === 'string' ? { type: propName, held: true } : { ...propName, held: true });
+  hand.add(p);
+}
+
+// ---------- face ----------
+export function setFace(ch, expr, blink, talk, look = 0) {
+  const ud = ch.userData, s = ud.spec;
+  const opts = { skin: s.skin, expr, blink: !!blink, talk: !!talk, glasses: !!s.glasses, mustache: s.mustache ? (s.mustache === true ? (s.hair?.color || '#3a2a1a') : s.mustache) : 0, freckles: !!s.freckles, look };
+  const key = JSON.stringify(opts);
+  if (key === ud.faceKey) return;
+  ud.faceKey = key;
+  ud.faceMat.map = faceTex(opts); ud.faceMat.needsUpdate = true;
+}
+
+// ---------- motion ----------
+const D = Math.PI / 180;
+const ease = (x) => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
+const backOut = (x) => { x = Math.min(1, Math.max(0, x)); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+
+// Clips. t = seconds since clip started, g = global time. Returns pose.
+// Pose: {legs:[xL,xR], arms:[[x,z],[x,z]] (L,R), head:[pitch,yaw,roll], bob, lean, roll, sit, lie}
+export const CLIPS = {
+  idle(t, g, r) { const b = Math.sin(g * 2.2 + r * 6); return { arms: [[b * 3 * D, 4 * D], [-b * 3 * D, -4 * D]], head: [Math.sin(g * 0.9 + r) * 3 * D, Math.sin(g * 0.5 + r * 3) * 10 * D, 0], bob: b * 0.008 }; },
+  talk(t, g, r) { const p = CLIPS.idle(t, g, r); const gest = Math.max(0, Math.sin(g * 1.7 + r * 4)); p.arms[1] = [-(20 + 35 * gest) * D, -8 * D]; p.arms[0] = [-(10 + 20 * Math.max(0, Math.sin(g * 1.3 + 2))) * D, 6 * D]; p.head[0] += Math.sin(g * 7) * 4 * D; p.talk = true; return p; },
+  walk(t, g, r, sp = 1) { const ph = g * 7 * sp; const s = Math.sin(ph); return { legs: [s * 32 * D, -s * 32 * D], arms: [[-s * 30 * D, 4 * D], [s * 30 * D, -4 * D]], bob: Math.abs(Math.cos(ph)) * 0.05, head: [0, 0, 0] }; },
+  run(t, g, r) { const ph = g * 12; const s = Math.sin(ph); return { legs: [s * 55 * D, -s * 55 * D], arms: [[-s * 60 * D, 6 * D], [s * 60 * D, -6 * D]], bob: Math.abs(Math.cos(ph)) * 0.1, lean: 12 * D, head: [-6 * D, 0, 0] }; },
+  wave(t, g, r) { const p = CLIPS.idle(t, g, r); const up = backOut(t / 0.35); p.arms[1] = [0, (-150 * up + Math.sin(g * 10) * 18 * up) * D]; p.head[2] = 6 * D * up; return p; },
+  point(t, g, r) { const p = CLIPS.idle(t, g, r); const up = backOut(t / 0.3); p.arms[1] = [-88 * up * D, -4 * D]; p.lean = 4 * D * up; return p; },
+  point_up(t, g, r) { const p = CLIPS.idle(t, g, r); const up = backOut(t / 0.3); p.arms[1] = [-170 * up * D, -6 * D]; p.head[0] = -15 * D * up; return p; },
+  cheer(t, g, r) { const s = Math.sin(g * 9); return { arms: [[0, (150 + s * 15) * D], [0, -(150 + s * 15) * D]], bob: Math.max(0, Math.sin(g * 9)) * 0.12, head: [-10 * D, 0, s * 5 * D], face: 'happy' }; },
+  jump(t, g, r) { const ph = (t % 0.9) / 0.9; const h = Math.max(0, Math.sin(ph * Math.PI)); return { legs: [-h * 20 * D, -h * 20 * D], arms: [[0, h * 120 * D], [0, -h * 120 * D]], bob: h * 0.6 }; },
+  hop(t, g, r) { const h = Math.max(0, Math.sin(Math.min(1, t / 0.6) * Math.PI)); return { arms: [[0, h * 100 * D], [0, -h * 100 * D]], bob: h * 0.5 }; },
+  shrug(t, g, r) { const k = ease(t / 0.25) * (1 - ease((t - 1.2) / 0.3)); return { arms: [[-30 * k * D, 45 * k * D], [-30 * k * D, -45 * k * D]], head: [0, 0, 12 * k * D], bob: 0.03 * k }; },
+  laugh(t, g, r) { const s = Math.sin(g * 18); return { arms: [[-35 * D, 18 * D], [-35 * D, -18 * D]], head: [(-16 + s * 6) * D, 0, s * 4 * D], bob: Math.abs(s) * 0.03, lean: -6 * D, face: 'laugh' }; },
+  sad(t, g, r) { const b = Math.sin(g * 1.2); return { arms: [[4 * D, 2 * D], [4 * D, -2 * D]], head: [22 * D, 0, b * 2 * D], lean: 8 * D, bob: -0.04, face: 'sad' }; },
+  scared(t, g, r) { const s = Math.sin(g * 40) * 1.5 * D; return { arms: [[-30 * D, 70 * D], [-30 * D, -70 * D]], head: [8 * D, s * 2, s], lean: -6 * D, roll: s, face: 'scared' }; },
+  think(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms[1] = [-140 * D, 28 * D]; p.arms[0] = [-40 * D, -30 * D]; p.head = [-6 * D, 8 * D, 10 * D]; return p; },
+  nod(t, g, r) { const p = CLIPS.idle(t, g, r); p.head[0] = Math.sin(t * 9) * 14 * D * (t < 1.4 ? 1 : 0); return p; },
+  headshake(t, g, r) { const p = CLIPS.idle(t, g, r); p.head[1] = Math.sin(t * 11) * 22 * D * (t < 1.4 ? 1 : 0); return p; },
+  look_around(t, g, r) { const p = CLIPS.idle(t, g, r); p.head[1] = Math.sin(t * 1.8) * 45 * D; return p; },
+  hold(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms[1] = [-55 * D, -4 * D]; return p; },
+  hold_up(t, g, r) { const p = CLIPS.idle(t, g, r); const up = backOut(t / 0.4); p.arms[1] = [-160 * up * D, -4 * D]; p.head[0] = -12 * up * D; return p; },
+  give(t, g, r) { const p = CLIPS.idle(t, g, r); const up = ease(t / 0.5); p.arms[1] = [-80 * up * D, -4 * D]; p.arms[0] = [-60 * up * D, 4 * D]; p.lean = 6 * D * up; return p; },
+  turn_key(t, g, r) { const p = CLIPS.idle(t, g, r); const up = ease(t / 0.3); p.arms[1] = [-85 * up * D, -4 * D]; p.handRoll = ease((t - 0.5) / 0.4) * 90 * D; p.lean = 5 * D; return p; },
+  knock(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms[1] = [(-95 + Math.max(0, Math.sin(t * 14)) * 25) * D, -4 * D]; return p; },
+  dance(t, g, r) { const s = Math.sin(g * 8), c = Math.cos(g * 4); return { arms: [[0, (60 + s * 50) * D], [0, -(60 - s * 50) * D]], legs: [s * 18 * D, -s * 18 * D], head: [0, c * 15 * D, s * 10 * D], bob: Math.abs(s) * 0.08, roll: c * 5 * D }; },
+  sit(t, g, r) { const b = Math.sin(g * 2); return { legs: [-90 * D, -90 * D], arms: [[-30 * D, 4 * D], [-30 * D, -4 * D]], sit: 0.42, head: [b * 2 * D, Math.sin(g * 0.6 + r) * 10 * D, 0] }; },
+  sleep(t, g, r) { return { lie: 1, head: [0, 0, 0], arms: [[0, 6 * D], [0, -6 * D]], face: 'sleepy', bob: Math.sin(g * 1.5) * 0.01 }; },
+  lie(t, g, r) { return { lie: 1, arms: [[0, 30 * D], [0, -30 * D]] }; },
+  fall(t, g, r) { const k = ease(t / 0.5); return { lie: k, arms: [[0, 60 * k * D], [0, -60 * k * D]], face: 'shocked' }; },
+  facepalm(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms[1] = [-150 * D, 25 * D]; p.head = [18 * D, 0, 0]; p.face = 'bored'; return p; },
+  hands_hips(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms = [[-12 * D, 35 * D], [-12 * D, -35 * D]]; return p; },
+  cross_arms(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms = [[-75 * D, -35 * D], [-75 * D, 35 * D]]; p.head[0] = -4 * D; return p; },
+  bow(t, g, r) { const k = Math.sin(Math.min(1, t / 1.2) * Math.PI); return { lean: 40 * k * D, arms: [[0, 0], [0, 0]] }; },
+  reach(t, g, r) { const p = CLIPS.idle(t, g, r); const up = ease(t / 0.4); p.arms = [[-100 * up * D, 2 * D], [-100 * up * D, -2 * D]]; p.lean = 10 * up * D; return p; },
+  shiver(t, g, r) { const s = Math.sin(g * 50) * 2 * D; return { arms: [[-70 * D, -30 * D], [-70 * D, 30 * D]], roll: s, head: [10 * D, 0, s], face: 'worried' }; },
+  stomp(t, g, r) { const s = Math.max(0, Math.sin(g * 10)); return { legs: [-s * 30 * D, 0], arms: [[10 * D, 20 * D], [10 * D, -20 * D]], face: 'angry', head: [10 * D, 0, 0] }; },
+  sweep(t, g, r) { const s = Math.sin(g * 5); return { arms: [[-50 * D, -20 * D + s * 10 * D], [-55 * D, 20 * D + s * 10 * D]], lean: 14 * D, head: [16 * D, 0, 0], roll: s * 3 * D }; },
+  eat(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms[1] = [(-130 + Math.max(0, Math.sin(g * 6)) * 20) * D, 18 * D]; p.talk = Math.sin(g * 14) > 0; return p; },
+  float(t, g, r) { const s = Math.sin(g * 2); return { bob: 0.4 + s * 0.15, arms: [[0, 40 * D], [0, -40 * D]], legs: [10 * D, -5 * D], head: [-5 * D, 0, s * 4 * D] }; },
+};
+
+// Apply a pose to a character at time g with clip state.
+export function pose(ch, clipName, t, g, extra = {}) {
+  const ud = ch.userData, r = (ud.seed % 1000) / 1000;
+  const fn = CLIPS[clipName] || CLIPS.idle;
+  const p = fn(t, g, r, extra.speed || 1);
+  const legs = p.legs || [0, 0], arms = p.arms || [[0, 0], [0, 0]], head = p.head || [0, 0, 0];
+  ud.legs[0].rotation.x = legs[0]; ud.legs[1].rotation.x = legs[1];
+  ud.arms[0].rotation.set(arms[0][0], 0, arms[0][1]);
+  ud.arms[1].rotation.set(arms[1][0], 0, arms[1][1]);
+  ud.arms[1].userData.hand.rotation.y = p.handRoll || 0;
+  ud.neck.rotation.set(head[0] + (extra.headPitch || 0), head[1] + (extra.headYaw || 0), head[2]);
+  const sit = p.sit || 0, lie = p.lie || 0;
+  ud.body.position.y = (p.bob || 0) - sit;
+  ud.body.rotation.set((p.lean || 0), 0, (p.roll || 0));
+  if (lie) { ud.body.rotation.x = -Math.PI / 2 * lie; ud.body.position.y = 0.22 * lie + (p.bob || 0); ud.body.position.z = 0.9 * lie; } else ud.body.position.z = 0;
+  return p;
+}
