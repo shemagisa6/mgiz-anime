@@ -2,6 +2,7 @@
 
 Chaîne : YouTube **Mceee**, via le connecteur Uplika, compte `conn_414b7099261e63ec`.
 L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiquement, sans fin.
+Dépôt : `shemagisa6/mgiz-anime`, branche **blocky-world-shorts** (pas main).
 Tout est en français. Voix : Piper `fr_FR-tom-medium` (Tom), jamais une autre sauf demande.
 
 ## 0. Préparer la machine
@@ -53,5 +54,5 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
 Mets à jour `shorts/series.md` (règle, mystères, cliffhanger, ce que la partie suivante doit faire) et
 `shorts/posted.md` (date, heure, titre, id du post), puis :
 ```bash
-git add -A && git commit -m "Épisodes du <date>" && git push origin HEAD:main
+git add -A && git commit -m "Épisodes du <date>" && git push origin HEAD:blocky-world-shorts
 ```
