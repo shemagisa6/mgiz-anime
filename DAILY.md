@@ -36,7 +36,7 @@ Lis `shorts/series.md` (journal des histoires) et `shorts/posted.md` (ce qui est
 - Histoire intrigante, au moins 265 mots (la voix est resserrée ensuite, il faut rester ≥ 1 min 30), vidéo d'au moins 1 min 30.
 - Couper au moment le plus fou (cliffhanger).
 - Dernière phrase : « Abonne-toi pour la partie deux ! » (pour une Partie N : « …pour la partie <N+1> ! » en lettres).
-- Titre : « Ici, … <1 emoji> (Partie N) ». Une Partie 2+ commence par un rappel d'une phrase.
+- Titre : nouvelle histoire « Dans ce monde, … <1 emoji> (Partie 1) » ; les histoires commencées avec « Ici, … » gardent leur titre. Une Partie 2+ commence par un rappel d'une phrase.
   L'objet étrange (porte, lettre, minuit…) doit tenir dans les 40 premiers caractères : c'est ce qu'un téléphone affiche (règle yt-package).
 - **Accroche à l'écran (méthode yt-script / yt-shorts, ajoutée le 2026-12-18)** : la 1re phrase pose la règle étrange ou la question,
   et le 1er plan affiche dès 0 s un texte de 2 à 3 mots MAX, différent des mots prononcés, en gros :
