@@ -17,8 +17,18 @@ Le skill est dans `.claude/skills/blocky-world-shorts/` (lis son SKILL.md et ses
 
 ## 1. Choisir les 3 épisodes du jour
 Lis `shorts/series.md` (journal des histoires) et `shorts/posted.md` (ce qui est publié).
-- 2 suites : la Partie suivante des 2 histoires ouvertes les plus anciennes (ce que « Partie N doit » dit dans series.md).
-- 1 nouvelle histoire : nouvelle règle étrange, Partie 1.
+- **Données d'abord** (ajouté le 2026-12-18 à la demande de l'utilisateur) :
+  - `get_insights` sur le dernier post YouTube de chaque histoire ouverte (ids dans posted.md) → vues et j'aime.
+  - `list_replies` sur les posts des 3 derniers jours (YouTube et TikTok) → ce que les gens demandent, devinent ou débattent.
+    Note-le dans series.md sous l'histoire concernée et sers-t'en dans la partie suivante (une théorie de commentaire peut devenir le twist).
+    Ne réponds jamais publiquement à un commentaire sans l'accord de l'utilisateur.
+- 2 suites : la Partie suivante des 2 histoires ouvertes **qui ont le plus de vues** (à égalité : la plus ancienne). Une histoire dont la
+  Partie 1 a plus de 1 000 vues et pas encore de Partie 2 passe avant tout le reste. Suis « Partie N doit » dans series.md.
+- 1 nouvelle histoire : prends une idée de `shorts/tendances.md` (barre-la une fois utilisée). Chaque lundi, refais la recherche
+  (`search_youtube_videos` q « dans ce monde », country FR, format shorts, period 1m ; et « in this world », US) et ajoute
+  en haut de tendances.md ce qui a changé et 5 nouvelles idées originales (jamais une copie d'un titre existant).
+- Titre d'une **nouvelle** histoire : « Dans ce monde, <règle qui touche tout le monde> <1 emoji> (Partie 1) » (c'est ce que les gens
+  tapent et le nom de la chaîne). Les suites gardent le titre de leur Partie 1.
 - Une histoire se termine en 3 à 4 parties ; la dernière partie peut finir sans cliffhanger mais garde « Abonne-toi ».
 - Garde au plus 6 histoires ouvertes à la fois.
 
