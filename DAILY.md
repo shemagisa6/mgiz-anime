@@ -1,6 +1,6 @@
 # Routine quotidienne : 3 Shorts « Dans ce monde… » par jour
 
-Chaîne : YouTube **Mceee**, via le connecteur Uplika, compte `conn_414b7099261e63ec`.
+Chaînes (via le connecteur Uplika) : YouTube **Dans ce monde** (ex-Mceee) `conn_414b7099261e63ec` **et TikTok** @fr.en.leons `conn_c6dc0343787664ca` (demandé par l'utilisateur le 2026-12-18 : « poster les vidéos aussi sur TikTok »).
 L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiquement, sans fin.
 Dépôt : `shemagisa6/mgiz-anime`, branche **blocky-world-shorts** (pas main).
 Tout est en français. Voix : l'utilisateur veut ElevenLabs (voix Hugo, id `ma0VAF0g0SUBIfA6Hu3t`, modèle eleven_v4, 1 seule génération) quand le forfait a assez de crédits (`account_get_usage` ; ~1 550 crédits par vidéo, plan gratuit 10 000/mois, remise à zéro vers le 12 du mois). Sinon Piper `fr_FR-tom-medium` (Tom). Une histoire garde de préférence la même voix d'une partie à l'autre. Si la voix ElevenLabs fait < 90 s : `ffmpeg -af atempo=0.97`.
@@ -48,6 +48,10 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
 - Sans `scheduledAt` (l'envoi part tout de suite ; YouTube rend la vidéo publique à `publishAt`).
 - Si la réponse est `youtube_quota_exhausted` : `update_post` avec `scheduledAt` = `resetsAt` + 5 min
   (et renvoie toutes les options youtube, elles sont remplacées en entier). Ne réessaie pas en boucle.
+- **TikTok** : un 2e `publish` séparé, même `mediaIds`, sur `["conn_c6dc0343787664ca"]`, avec `scheduledAt` = le même créneau que YouTube (ISO avec décalage, ex. `2026-12-20T12:15:00-05:00`).
+  Appelle d'abord `get_publish_options` (conn_c6dc0343787664ca) : `canPost` doit être vrai.
+  `content` : titre de l'épisode (ligne 1) + 1 phrase d'accroche + « Abonne-toi pour la partie N ! » + `#danscemonde #histoire #mystère #animation #pourtoi #fyp`.
+  `options.tiktok` : `privacyLevel: "PUBLIC_TO_EVERYONE"`, `isAigc: false`, `postMode: "direct"` (pas de title pour une vidéo).
 - Ne supprime jamais un post. Vérifie avec `get_post` à la fin.
 
 ## 5. Garder la mémoire de la série
