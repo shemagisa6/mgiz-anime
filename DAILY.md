@@ -8,7 +8,9 @@ Tout est en français. Voix : l'utilisateur veut ElevenLabs (voix Hugo, id `ma0V
 ## 0. Préparer la machine
 ```bash
 bash .claude/skills/blocky-world-shorts/kit/tools/setup.sh
+mkdir -p ~/.claude/youtube && cp .claude/youtube/voice.md ~/.claude/youtube/voice.md
 ```
+Les skills YouTube `yt-*` (pack MIT de Jake Schincariol, ajouté le 2026-12-18 à la demande de l'utilisateur) sont aussi dans `.claude/skills/`. Ils écrivent et analysent, ils ne publient rien.
 Le skill est dans `.claude/skills/blocky-world-shorts/` (lis son SKILL.md et ses références avant d'écrire).
 `K=.claude/skills/blocky-world-shorts/kit`. Chaque épisode vit dans `shorts/<slug>/` et son
 `make_story.py` importe `shorts/lib_story.py` (cast récurrent : moi, lea, boulanger, mamie, papi, maman, maire).
@@ -37,6 +39,13 @@ Contrôle : planche QA (`ffmpeg -i out.mp4 -vf "fps=1/3.5,scale=216:384,tile=7x4
 regarde-la, corrige les plans ratés (render.mjs frames "S-E" --clean puis découpe/concat), durée ≥ 90 s,
 `ebur128=peak=true` : I ≈ -14 LUFS, pic ≤ -1 dBFS. Ne publie pas une vidéo ratée.
 Ne commite pas les .mp4/.mp3/work/ (voir .gitignore).
+
+## 3 bis. Vérifier le titre et la description (skills yt-*)
+- Titre : `python3 .claude/skills/yt-package/title.py --title "<titre>"`. Corrige si le score est < 80
+  ou si le sujet est coupé sur mobile (~40 caractères) ; garde le format « Ici, … <emoji> (Partie N) ».
+- Description : applique `/yt-seo` (les 2 premières lignes = ce que les gens taperaient, en français).
+- N'utilise PAS le score de `hookscore.py` : il ne comprend que l'anglais et note mal un bon hook français.
+  La méthode de `/yt-script` (hook dans les 15 premières secondes, une seule promesse) reste valable.
 
 ## 4. Publier (Uplika)
 Pour chaque vidéo : `media_presign` (video/mp4, bytes, durée, aiGenerated false) → `curl -X PUT -H "Content-Type: video/mp4" --data-binary @fichier "<uploadUrl>"` → `media_complete`.
