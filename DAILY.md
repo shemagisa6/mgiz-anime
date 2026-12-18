@@ -23,15 +23,22 @@ Lis `shorts/series.md` (journal des histoires) et `shorts/posted.md` (ce qui est
 - Garde au plus 6 histoires ouvertes à la fois.
 
 ## 2. Règles de l'utilisateur (toujours)
-- Histoire intrigante, au moins 240 mots, vidéo d'au moins 1 min 30.
+- Histoire intrigante, au moins 265 mots (la voix est resserrée ensuite, il faut rester ≥ 1 min 30), vidéo d'au moins 1 min 30.
 - Couper au moment le plus fou (cliffhanger).
 - Dernière phrase : « Abonne-toi pour la partie deux ! » (pour une Partie N : « …pour la partie <N+1> ! » en lettres).
 - Titre : « Ici, … <1 emoji> (Partie N) ». Une Partie 2+ commence par un rappel d'une phrase.
+  L'objet étrange (porte, lettre, minuit…) doit tenir dans les 40 premiers caractères : c'est ce qu'un téléphone affiche (règle yt-package).
+- **Accroche à l'écran (méthode yt-script / yt-shorts, ajoutée le 2026-12-18)** : la 1re phrase pose la règle étrange ou la question,
+  et le 1er plan affiche dès 0 s un texte de 2 à 3 mots MAX, différent des mots prononcés, en gros :
+  `{"type": "title", "t": 0, "dur": 2.4, "text": "NE DORS PAS", "y": 0.16, "size": 140}` (dans `fx` du plan 0).
+  Le 1er plan est un gros plan expressif (visage choqué/effrayé), pas un plan large vide : c'est aussi la couverture TikTok.
 - Même cast, mêmes lieux, mêmes looks d'une partie à l'autre.
 
 ## 3. Fabriquer chaque vidéo (une à la fois)
 Suis les étapes du skill : script.txt → `python3 $K/tools/tts_local.py script.txt voice.mp3`
 → `python3 $K/tools/align.py voice.mp3 --script script.txt --lang fr --out work`
+→ `python3 $K/tools/tighten.py voice.mp3 work/words.json` (coupe les silences > 0,38 s par le milieu, méthode yt-edit :
+  ~8 s de pauses en moins, rythme plus nerveux ; s'il dit STOP, la voix passerait sous 90 s → allonge le script et refais la voix)
 → make_story.py → story.json → stills (vérifie le storyboard !) →
 `node $K/tools/render.mjs video story.json work/words.json work/video.mp4 --workers 3`
 → `python3 $K/tools/finish.py story.json work/words.json work/video.mp4 voice.mp3 out/<slug>-partie-<N>.mp4`.
@@ -60,7 +67,7 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
 - **TikTok** : un 2e `publish` séparé, même `mediaIds`, sur `["conn_c6dc0343787664ca"]`, avec `scheduledAt` = le même créneau que YouTube (ISO avec décalage, ex. `2026-12-20T12:15:00-05:00`).
   Appelle d'abord `get_publish_options` (conn_c6dc0343787664ca) : `canPost` doit être vrai.
   `content` : titre de l'épisode (ligne 1) + 1 phrase d'accroche + « Abonne-toi pour la partie N ! » + `#danscemonde #histoire #mystère #animation #pourtoi #fyp`.
-  `options.tiktok` : `privacyLevel: "PUBLIC_TO_EVERYONE"`, `isAigc: false`, `postMode: "direct"` (pas de title pour une vidéo).
+  `options.tiktok` : `privacyLevel: "PUBLIC_TO_EVERYONE"`, `isAigc: false`, `postMode: "direct"`, `videoCoverTimestampMs: 1000` (la couverture = le gros plan + l'accroche du plan 0 ; pas de title pour une vidéo).
 - Ne supprime jamais un post. Vérifie avec `get_post` à la fin.
 
 ## 5. Garder la mémoire de la série
