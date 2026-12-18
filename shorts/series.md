@@ -25,3 +25,24 @@
 - Exemples : boulanger (croissants gratuits), Mamie Rose (réveils interdits), Léa (plus de devoirs).
 - Mystère : la couronne n'avait jamais choisi Moi ; ce matin elle est NOIRE ; les gens s'écartent, le maire ferme ses volets, Léa recule. Papi : « Elle ne choisit pas un roi. Elle choisit quelqu'un pour réveiller le château » (fermé depuis 100 ans).
 - Cliffhanger : au coucher du soleil la couronne ne s'enlève plus ; toutes les fenêtres du château s'allument une par une ; en haut de la plus haute tour, une silhouette encapuchonnée fait signe de venir.
+
+## 1b. Ici, chaque maison a une porte interdite 🚪 — Partie 2 (fabriquée 2026-12-18)
+- Dossier : shorts/porte-interdite-2 — voix Tom.
+- Révélé : derrière la porte, une copie de la chambre de Moi, de nuit, il neige des étoiles. Sur le lit : Papi enfant (« petitpapi »), coincé là depuis 50 ans — « la partie de lui qui est restée » (d'où « tu ne reviens pas pareil »). Photo dans un tiroir : Maman à 10 ans devant une porte dorée avec une clé → Maman est déjà venue, « elle n'est pas ressortie entière non plus ».
+- Règle ajoutée : « Ne laisse jamais la porte se fermer. »
+- Cliffhanger : la porte claque ; quelqu'un frappe 3 fois de l'autre côté ; une voix dit « Laisse-moi entrer » — c'est la voix de Moi (silhouette noire « ombre » = double de Moi).
+- Partie 3 doit : qui est le double ? (la partie de Moi qui est « restée dehors » ?) ; comment ressortir ; Maman/Papi vieux réagissent dans le vrai monde.
+
+## 2b. Ici, à dix ans, tu reçois une lettre du futur ✉️ — Partie 2 (fabriquée 2026-12-18)
+- Dossier : shorts/lettre-du-futur-2 — voix Tom.
+- Révélé : toutes les lettres de la ville disent « SUIS-LE. » (suivre Moi). Maman rend la 1re lettre : au dos, une carte avec une croix sur la vieille boîte aux lettres rouillée de la place. Lettre de Léa : « Quand il te demandera de l'aide… dis non. » Léa répond « Non » (à sa lettre) et suit Moi.
+- Cliffhanger : à 7 h la vieille boîte s'ouvre seule, une lettre vole jusqu'à Moi, écrite de sa main : « DERNIÈRE LETTRE » — « Si tu lis ça, c'est que je n'existe plus. »
+- Partie 3 doit : que veut dire « je n'existe plus » (le Moi du futur a disparu ? la boîte = le facteur) ; pourquoi la ville doit le suivre ; Léa reste avec lui.
+
+## 4. Ici, à minuit, tout le monde doit dormir 🌙 — Partie 1 (fabriquée 2026-12-18)
+- Dossier : shorts/minuit — voix ElevenLabs Hugo (demande de l'utilisateur ; ×0.97 → 92 s). Les parties suivantes : Hugo si crédits ElevenLabs, sinon Tom.
+- Règle : à minuit pile, tout le monde doit dormir ; à 23 h 59 la ville éteint tout ; les enfants sont couchés à 23 h 30 et enfermés à clé. Le maire : « C'est pour votre sécurité. »
+- Exemples : le boulanger s'endort debout avec sa baguette ; Mamie Rose met 3 réveils pour être sûre de s'endormir.
+- Mystère : Moi fait semblant de dormir ; à minuit et une, sa porte se déverrouille seule ; Maman marche dans la rue en pyjama, yeux fermés ; tous les adultes (boulanger, Mamie Rose, Papi, maire + voisins) marchent les yeux fermés vers la place et forment un cercle. Au milieu : Léa, seule, réveillée, qui regarde Moi.
+- Cliffhanger : tous les adultes ouvrent les yeux en même temps, se tournent vers Moi ; Maman, avec une voix qui n'est pas la sienne : « Tu n'aurais pas dû voir ça. »
+- Partie 2 doit : pourquoi Léa est au centre (elle est éveillée / choisie ?) ; qui parle à travers les adultes ; ce qui arrive à ceux qui ne dorment pas.

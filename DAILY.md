@@ -3,7 +3,7 @@
 Chaîne : YouTube **Mceee**, via le connecteur Uplika, compte `conn_414b7099261e63ec`.
 L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiquement, sans fin.
 Dépôt : `shemagisa6/mgiz-anime`, branche **blocky-world-shorts** (pas main).
-Tout est en français. Voix : Piper `fr_FR-tom-medium` (Tom), jamais une autre sauf demande.
+Tout est en français. Voix : l'utilisateur veut ElevenLabs (voix Hugo, id `ma0VAF0g0SUBIfA6Hu3t`, modèle eleven_v4, 1 seule génération) quand le forfait a assez de crédits (`account_get_usage` ; ~1 550 crédits par vidéo, plan gratuit 10 000/mois, remise à zéro vers le 12 du mois). Sinon Piper `fr_FR-tom-medium` (Tom). Une histoire garde de préférence la même voix d'une partie à l'autre. Si la voix ElevenLabs fait < 90 s : `ffmpeg -af atempo=0.97`.
 
 ## 0. Préparer la machine
 ```bash

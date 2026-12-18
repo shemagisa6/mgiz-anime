@@ -34,3 +34,18 @@ def save(title, shots, cast_names, highlight, music, path="story.json", end_hold
     story = {"title": title, "fps": 30, "end_hold": end_hold, "captions": {"style": "word", "highlight": highlight},
              "music": music, "vignette": 0.3, "cast": {k: CAST[k] for k in cast_names}, "shots": shots}
     json.dump(story, open(path, "w"), ensure_ascii=False, indent=1); print(len(shots), "shots")
+
+# --- word finder: shot start by phrase instead of hard-coded index
+import re as _re, unicodedata as _ud
+def _norm(t):
+    t = _ud.normalize("NFD", t.lower()); t = "".join(c for c in t if _ud.category(c) != "Mn")
+    return _re.sub(r"[^a-z0-9']", "", t.replace("’", "'"))
+_WORDS = None
+def W(phrase, after=0, path="work/words.json"):
+    """Index of the first word of `phrase` (at or after word `after`) in words.json."""
+    global _WORDS
+    if _WORDS is None: _WORDS = [_norm(x["w"]) for x in json.load(open(path))["words"]]
+    p = [_norm(x) for x in phrase.split() if _norm(x)]
+    for i in range(after, len(_WORDS) - len(p) + 1):
+        if _WORDS[i:i + len(p)] == p: return i
+    raise SystemExit(f"phrase not found after {after}: {phrase!r}")
