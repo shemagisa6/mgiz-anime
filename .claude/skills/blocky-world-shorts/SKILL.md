@@ -51,6 +51,11 @@ It prints the duration: under 90 s → lengthen the script, or `--speed 1.05` (m
 Keep the same narrator voice for the whole series. Standard French only, never a Québec accent.
 Voices are downloaded once by `setup.sh` into `~/piper-voices` (from huggingface.co; the environment must allow huggingface.co and us.aws.cdn.hf.co).
 
+**Free and expressive: Chatterbox** (Resemble AI's open-source Multilingual V3, MIT, added 2026-12-19 at the user's request « plug ça Bloc »): real intonation and emotion, no credits, no limit, but slower (~4x real time on a 4-core CPU: ~7-10 min for a 1:40 voice, with the checks).
+Install once: `bash kit/tools/setup_chatterbox.sh` (own venv `~/chatterbox-venv`, ~6 GB; needs pypi.org, github.com, huggingface.co).
+`python3 kit/tools/tts_chatterbox.py script.txt voice.mp3` → clones `kit/voices/tom_ref.wav` (Tom, the series voice) with natural prosody. Same tags as above (`[whispers]`, `[dramatically]`… become emotion/volume changes). Every sentence is re-heard by Whisper and regenerated if it does not match; it lists the sentences still wrong at the end: rewrite them with simpler words. Options: `--exaggeration 0.6` (more emotion), `--cfg 0.4` (slower), `--ref other.wav` (10-20 s of clean FRENCH speech, never a real person's voice without their consent).
+Chatterbox puts an inaudible watermark (Perth) in the audio.
+
 **Optional, paid: ElevenLabs** (more acting, costs ~1,500 credits per 1:30; only if the user asks for it): `creative_generate_speech`, model `eleven_v4`, `generations_count: 1`, voice **"Hugo - Breezy and Playful"** (from `creative_list_voices`, languages ["fr"]). Check `account_get_usage` first and get a yes. Never call it twice to retry. Poll `creative_get_flow_run_status`, download the mp3. If the status has `media[0].words`, copy it into `work/el_words.json` for exact timing.
 If the user brings their own recording, use it as voice.mp3.
 
@@ -104,6 +109,6 @@ Through the Uplika connector, YouTube only (no TikTok unless asked):
 
 ## Files
 - `kit/engine/` engine (three.js r170, Lilita One font, OFL): `engine.js` (shots, camera, captions, fx), `chars.js` (characters, 40 clips), `textures.js` (faces: 22 expressions, shirts, surfaces), `props.js` (60+ props), `sets.js` (street, square, castle, room styles, beach, forest, field, snow, desert, sky, studio).
-- `kit/tools/` `setup.sh`, `align.py`, `render.mjs` (cast | stills | frames | video), `finish.py`.
+- `kit/tools/` `setup.sh`, `tts_local.py` (Piper), `tts_chatterbox.py` + `setup_chatterbox.sh` (Chatterbox, ref voices in `kit/voices/`), `align.py`, `render.mjs` (cast | stills | frames | video), `finish.py`.
 - `kit/example/` the 23-second test episode « Ici, chaque mensonge fait neiger ❄️ » (script, ElevenLabs words, words.json, story.json), plus `lib_story.py` (shared series helpers and cast).
 - `references/scene-spec.md` story.json reference. `references/story-format.md` script formula, example and checklist.
