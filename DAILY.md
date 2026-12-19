@@ -3,7 +3,7 @@
 Chaînes (via le connecteur Uplika) : YouTube **Dans ce monde** (ex-Mceee) `conn_414b7099261e63ec` **et TikTok** @fr.en.leons `conn_c6dc0343787664ca` (demandé par l'utilisateur le 2026-12-18 : « poster les vidéos aussi sur TikTok »).
 L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiquement, sans fin.
 Dépôt : `shemagisa6/mgiz-anime`, branche **blocky-world-shorts** (pas main).
-Tout est en français. Voix : l'utilisateur veut ElevenLabs (voix Hugo, id `ma0VAF0g0SUBIfA6Hu3t`, modèle eleven_v4, 1 seule génération) quand le forfait a assez de crédits (`account_get_usage` ; ~1 550 crédits par vidéo, plan gratuit 10 000/mois, remise à zéro vers le 12 du mois). Sinon **Chatterbox** (Tom cloné, voix naturelle et gratuite ; choix de l'utilisateur le 2026-12-19 : « Passer à Chatterbox »). Piper `fr_FR-tom-medium` seulement si Chatterbox ne s'installe pas ou plante. Une histoire garde de préférence la même voix d'une partie à l'autre. Si la voix ElevenLabs fait < 90 s : `ffmpeg -af atempo=0.97`.
+Tout est en français. Voix : l'utilisateur veut ElevenLabs (voix « Dans ce monde - Narrateur », id `REAeEgw2ekS4DOj4mgrv` (depuis le 2026-12-19 ; avant : Hugo), modèle eleven_v4, 1 seule génération) quand le forfait a assez de crédits (`account_get_usage` ; ~1 550 crédits par vidéo, plan gratuit 10 000/mois, remise à zéro vers le 12 du mois). Sinon **Chatterbox** avec la référence `kit/voices/narrateur_ref.wav` (la même voix « Narrateur », gratuite ; choix de l'utilisateur le 2026-12-19 : « Passer à Chatterbox » puis « je veux une voix comme ça », voix n° 2). Toutes les histoires passent à cette voix, suites comprises. Piper `fr_FR-tom-medium` seulement si Chatterbox ne s'installe pas ou plante. Si la voix ElevenLabs fait < 90 s : `ffmpeg -af atempo=0.97`.
 
 ## 0. Préparer la machine
 ```bash
@@ -24,7 +24,7 @@ Lis `shorts/series.md` (journal des histoires) et `shorts/posted.md` (ce qui est
 - Garde au plus 6 histoires ouvertes à la fois.
 
 ## 2. Règles de l'utilisateur (toujours)
-- Histoire intrigante, au moins 265 mots (la voix est resserrée ensuite, il faut rester ≥ 1 min 30), vidéo d'au moins 1 min 30.
+- Histoire intrigante, au moins 300 mots (la voix est resserrée ensuite, il faut rester ≥ 1 min 30), vidéo d'au moins 1 min 30.
 - Couper au moment le plus fou (cliffhanger).
 - Dernière phrase : « Abonne-toi pour la partie deux ! » (pour une Partie N : « …pour la partie <N+1> ! » en lettres).
 - Titre : « Ici, … <1 emoji> (Partie N) ». Une Partie 2+ commence par un rappel d'une phrase.
@@ -38,7 +38,7 @@ Lis `shorts/series.md` (journal des histoires) et `shorts/posted.md` (ce qui est
 ## 3. Fabriquer chaque vidéo (une à la fois)
 Suis les étapes du skill : script.txt → `python3 $K/tools/tts_chatterbox.py script.txt voice.mp3`
   (7-10 min par voix sur CPU, lance-la en arrière-plan ; s'il liste des phrases « CHECK », simplifie-les et refais la voix ;
-  Chatterbox parle ~10 % plus vite que Piper : vise ≥ 275 mots ; secours : `tts_local.py`, Piper)
+  le Narrateur parle vite (~3,2 mots/s) : vise ≥ 300 mots ; secours : `tts_local.py`, Piper)
 → `python3 $K/tools/align.py voice.mp3 --script script.txt --lang fr --out work`
 → `python3 $K/tools/tighten.py voice.mp3 work/words.json` (coupe les silences > 0,38 s par le milieu, méthode yt-edit :
   ~8 s de pauses en moins, rythme plus nerveux ; s'il dit STOP, la voix passerait sous 90 s → allonge le script et refais la voix)

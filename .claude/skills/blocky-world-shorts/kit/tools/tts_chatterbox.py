@@ -6,9 +6,10 @@
 
 Much more natural than Piper (real intonation, emotion), no credits, no limit, but slower:
 about 4x real time on a 4-core CPU (a 1:40 voice takes ~7-8 min). Uses a GPU if there is one.
-It clones the voice of a 10-20 s reference clip (--ref). Default: voices/tom_ref.wav, Tom
-(the series' Piper voice) re-read with Chatterbox's natural prosody. The reference must be
-French, otherwise the accent leaks in.
+It clones the voice of a 10-20 s reference clip (--ref). Default: voices/narrateur_ref.wav, the
+series narrator since 2026-12-19 (young, energetic, fast TikTok storyteller; a NEW voice designed
+in the user's ElevenLabs account, « Dans ce monde - Narrateur »). voices/tom_ref.wav = the old Tom.
+The reference must be French, otherwise the accent leaks in.
 
 Install once: bash setup_chatterbox.sh (venv in ~/chatterbox-venv; this script re-launches
 itself inside it). Weights come from huggingface.co (ResembleAI/chatterbox, ~3 GB).
@@ -45,7 +46,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
 ap.add_argument("script"); ap.add_argument("out")
-ap.add_argument("--ref", default=os.path.join(HERE, "..", "voices", "tom_ref.wav"),
+ap.add_argument("--ref", default=os.path.join(HERE, "..", "voices", "narrateur_ref.wav"),
                 help="10-20 s clean French clip of the voice to clone ('none' = Chatterbox's built-in voice)")
 ap.add_argument("--exaggeration", type=float, default=0.5, help="emotion 0.25-1.0 (0.5 = neutral narrator)")
 ap.add_argument("--cfg", type=float, default=0.5, help="pace/guidance 0.2-0.8 (lower = slower, more deliberate)")
