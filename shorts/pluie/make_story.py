@@ -6,7 +6,7 @@ S = []
 def shot(w, **k): S.append(dict(w=w, **k))
 RAIN = [{"type": "rain"}]
 NOTE = lambda t, x, y, c="#fff2a0": [dict(type="box", at=[x, -4.25], w=1.3, h=0.42, d=0.02, y=y, color=c), dict(type="text", text=t, at=[x, -4.22], y=y, w=1.2, h=0.32, color="#2a2a3a")]
-MAMIE = room("home", pieces=NOTE("TU AS UN CHAT", -2.0, 2.1) + NOTE("IL S'APPELLE BISCUIT", -2.0, 1.6) + NOTE("CLÉS = TIROIR", 1.8, 2.0) + NOTE("ÉTEINS LE FOUR", 2.2, 1.4, "#ffc8d8"))
+MAMIE = room("home", pieces=NOTE("TU AS UN CHAT", 0.6, 2.15) + NOTE("IL S'APPELLE BISCUIT", 0.6, 1.65) + NOTE("CLÉS = TIROIR", 2.4, 2.0) + NOTE("ÉTEINS LE FOUR", 2.4, 1.45, "#ffc8d8"))
 SCHOOL = room("school")
 # hook
 shot(0, set=dict(type="street"), look="OVERCAST", actors=[A("moi", [0, 0], face="scared", look=0.5, do="look_around")], cam={"size": "close", "on": "moi", "move": "push_in"},
@@ -21,7 +21,7 @@ shot(W("Les parapluies"), set=dict(type="street"), look="OVERCAST", actors=[A("p
 shot(W("Et chacun écrit"), set=room("home"), look="INDOOR_WARM", actors=[A("maman", [0, -2.0], do="hold", holds="book", face="worried", look=0.6)], cam={"size": "medium", "on": "maman", "move": "push_in"})
 shot(W("Le boulanger note"), set=room("bakery"), look="INDOOR_WARM", actors=[A("boulanger", [0, -2.2], do="think", face="confused")], cam={"size": "medium", "on": "boulanger", "move": "orbit_right"})
 shot(W("Mamie Rose a collé"), set=MAMIE, look="INDOOR_WARM", actors=[A("mamie", [0.2, -2.6], yaw=0, face="confused", do="look_around")], cam={"size": "wide", "on": [0, -3.4], "move": "push_in"})
-shot(W("Sur son frigo"), set=MAMIE, look="INDOOR_WARM", cam={"from": [-2.0, 1.85, -1.8], "to": [-2.0, 1.85, -4.3], "fov": 40, "end": {"from": [-2.0, 1.85, -2.4], "to": [-2.0, 1.85, -4.3], "fov": 38}}, sfx=[{"w": W("Biscuit"), "kind": "ding"}])
+shot(W("Sur son frigo"), set=MAMIE, look="INDOOR_WARM", cam={"from": [1.5, 1.85, -0.3], "to": [1.5, 1.8, -4.3], "fov": 46, "end": {"from": [1.5, 1.85, -1.0], "to": [1.5, 1.8, -4.3], "fov": 44}}, sfx=[{"w": W("Biscuit"), "kind": "ding"}])
 # le secret
 shot(W("Moi j'ai un secret"), set=room("home", night=True), look="NIGHT", actors=[A("moi", [0, -2.0], do="hold", holds="book", face="determined")], cam={"size": "close", "on": "moi", "move": "push_in"},
      sfx=[{"w": W("Je n'oublie jamais"), "kind": "magic"}], fx=[{"type": "sparkles"}])
@@ -43,7 +43,7 @@ shot(W("Pendant l'averse"), set=dict(type="square"), look="OVERCAST", actors=[A(
 shot(W("Ils marchaient sous la pluie"), set=dict(type="street"), look="OVERCAST", actors=[A("gris", [0, 0], do="walk", face="neutral")], cam={"size": "medium", "on": "gris", "move": "pan_right"}, fx=RAIN)
 shot(W("Et eux non plus"), set=dict(type="street"), look="OVERCAST", actors=[A("gris", [0, 0], face="evil")], cam={"size": "close", "on": "gris", "move": "push_in"}, fx=RAIN)
 shot(W("Ils sont entrés chez Léa"), set=room("home", night=True, pieces=[dict(type="bed", at=[-3.6, -3.0])]), look="DARK", actors=[A("gris", [-2.0, -2.6], yaw=-60, do="reach", face="neutral"), A("gris2", [0.4, -1.4], yaw=180, face="neutral", look=0.3)],
-     cam={"size": "full", "on": [-1.0, -2.2], "move": "creep"}, sfx=[{"w": W("Ils ont pris"), "kind": "creak"}])
+     cam={"from": [1.6, 1.7, 1.2], "to": [-1.4, 1.0, -2.4], "fov": 48, "end": {"from": [1.2, 1.6, 0.4], "to": [-1.4, 1.0, -2.4], "fov": 46}}, sfx=[{"w": W("Ils ont pris"), "kind": "creak"}])
 shot(W("Et ils sont repartis"), set=dict(type="street"), look="OVERCAST", actors=[A("gris", [-0.4, 0], to=[-0.4, -6], yaw=180, do="walk", holds="box"), A("gris2", [0.5, 0.2], to=[0.5, -5.8], yaw=180, do="walk")],
      cam={"size": "wide", "on": [0, -2], "move": "static"}, fx=RAIN)
 # Léa ne sait plus

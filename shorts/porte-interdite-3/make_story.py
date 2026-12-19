@@ -35,7 +35,7 @@ shot(W("Toc"), set=room("home", **OTHER, pieces=[door(**GOLD, open=0.0)]), look=
      fx=[{"type": "shake", "w": W("Toc"), "dur": 0.2, "amount": 0.05}, {"type": "shake", "w": W("Toc") + 1, "dur": 0.2, "amount": 0.05}, {"type": "shake", "w": W("Toc") + 2, "dur": 0.25, "amount": 0.06}],
      sfx=[{"w": W("Toc"), "kind": "thud"}, {"w": W("Toc") + 1, "kind": "thud"}, {"w": W("Toc") + 2, "kind": "thud", "gain": 1.2}])
 shot(W("Laisse-moi entrer"), set=room("home", night=True, pieces=[door(**GOLD, open=0.0)]), look="SPOOKY", actors=[A("ombre", [0.3, -3.0], yaw=0, do="talk", talk=True, face="smile")],
-     cam={"size": "close", "on": "ombre", "move": "push_in"}, sfx=[{"w": W("Maman nous attend"), "kind": "heartbeat"}])
+     cam={"size": "medium", "on": "ombre", "move": "push_in"}, sfx=[{"w": W("Maman nous attend"), "kind": "heartbeat"}])
 shot(W("Et de très loin"), set=room("home"), look="INDOOR_COOL", actors=[A("maman", [0, -2.0], do="look_around", face="worried", talk=True)], cam={"size": "medium", "on": "maman", "move": "push_in"})
 shot(W("Et le vieux Papi"), set=room("home"), look="INDOOR_COOL", actors=[A("papi", [0, -2.2], do="knock", face="worried")], cam={"size": "medium", "on": "papi", "move": "push_in"},
      sfx=[{"w": W("canne"), "kind": "thud"}])

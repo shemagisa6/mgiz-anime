@@ -3,7 +3,7 @@ from lib_story import *
 S = []
 def shot(w, **k): S.append(dict(w=w, **k))
 MAIL = dict(type="mailbox", at=[0, -1.2], color="#7a4a2a")
-SQ = lambda **k: dict(type="square", pieces=[MAIL], **k)
+SQ = lambda pieces=None, **k: dict(type="square", pieces=pieces or [MAIL], **k)
 MAILCAM = {"from": [0.9, 1.4, 1.9], "to": [0, 1.0, -1.2], "fov": 44, "end": {"from": [0.6, 1.3, 0.9], "to": [0, 1.0, -1.2], "fov": 40}}
 HANG = [dict(type="box", at=[-3.6 + (i % 8) * 1.0, -1.0 - (i // 8) * 1.2], w=0.35, h=0.25, d=0.02, y=3.1 + 0.25 * ((i * 7) % 3), color="#f4ecd8") for i in range(32)]
 DESK = [dict(type="table", at=[0, -3.0], w=2.2, color="#4a3020"), dict(type="chair", at=[0, -3.8]), dict(type="candle", at=[-0.7, -3.0], y_offset=0.96),
@@ -38,7 +38,7 @@ shot(W("C'est là que j'ai vu"), set=SQ(), look="OVERCAST", actors=[A("moi", [0,
 st3, cm3 = letter(["Il est dans", "la boîte."], color="#a81e2a", paper="#f4ecd8", tilt=0.2)
 shot(W("Il est dans la boîte"), set=st3, look="DARK", cam=cm3, fx=[{"type": "shake", "w": W("Il est dans la boîte"), "dur": 0.3, "amount": 0.04}], sfx=[{"w": W("Il est dans la boîte"), "kind": "sting"}])
 shot(W("J'ai ouvert la vieille"), set=SQ(), look="OVERCAST", actors=[A("moi", [0.15, -0.5], yaw=180, do="reach", face="determined")], cam=MAILCAM, sfx=[{"w": W("J'ai ouvert") + 2, "kind": "creak"}])
-shot(W("Il y avait un escalier"), set=SQ(pieces=[MAIL, dict(type="portal", at=[0, -1.6], color="#6a4aff")]), look="SPOOKY", cam=MAILCAM,
+shot(W("Il y avait un escalier"), set=SQ(pieces=[MAIL, dict(type="portal", at=[0, -1.9], color="#6a4aff")]), look="SPOOKY", cam={"from": [1.8, 1.9, 3.4], "to": [0, 1.0, -1.4], "fov": 46, "end": {"from": [1.3, 1.7, 2.4], "to": [0, 1.0, -1.4], "fov": 44}},
      fx=[{"type": "flash", "w": W("Il y avait un escalier"), "dur": 0.3}, {"type": "sparkles"}], sfx=[{"w": W("Il y avait un escalier"), "kind": "magic"}])
 shot(W("Qui descendait"), set=room("cave", night=True), look="DARK", actors=[A("moi", [0, -3.6], yaw=0, face="scared")], cam={"size": "wide", "on": [0, -3.6], "move": "drop"}, fx=[{"type": "dust"}])
 shot(W("Léa m'a regardé"), set=SQ(), look="OVERCAST", actors=[A("lea", [-0.5, 0.2], face_to="moi", do="talk", face="worried", talk=True), A("moi", [0.5, 0.3], face_to="lea", face="determined")],
@@ -50,8 +50,8 @@ shot(W("En bas il y avait"), set=HALLSET(), look="DARK", actors=[A("lea", [-0.6,
      cam={"from": [0, 2.6, 4.6], "to": [0, 1.4, -2.5], "fov": 52, "end": {"from": [0, 2.2, 3.4], "to": [0, 1.6, -2.5], "fov": 48}}, fx=[{"type": "dust"}, {"type": "fireflies"}], sfx=[{"w": W("immense"), "kind": "chime"}])
 shot(W("Des milliers de lettres"), set=HALLSET(), look="DARK", cam={"size": "wide", "on": [0, -1.5], "move": "crane_up"}, fx=[{"type": "dust"}])
 shot(W("Une grande table"), set=HALLSET(), look="DARK", cam={"size": "full", "on": [0, -3.2], "move": "push_in"}, fx=[{"type": "fireflies"}])
-shot(W("Sur le dossier"), set=HALLSET(), look="DARK", cam={"from": [0.6, 1.4, -1.6], "to": [0, 1.1, -4.2], "fov": 40, "end": {"from": [0.4, 1.3, -2.4], "to": [0, 1.1, -4.2], "fov": 38}}, sfx=[{"w": W("Mon sweat"), "kind": "heartbeat"}])
-shot(W("Et quelqu'un était déjà"), set=HALLSET(), look="SPOOKY", actors=[A("maire", [0, -3.75], yaw=0, do="sit", face="neutral", look=0.7)], cam={"size": "full", "on": [0, -3.4], "angle": "back", "move": "creep"})
+shot(W("Sur le dossier"), set=HALLSET(), look="DARK", cam={"from": [1.2, 1.7, -0.2], "to": [0, 1.0, -4.0], "fov": 42, "end": {"from": [0.9, 1.6, -1.0], "to": [0, 1.0, -4.0], "fov": 40}}, sfx=[{"w": W("Mon sweat"), "kind": "heartbeat"}])
+shot(W("Et quelqu'un était déjà"), set=HALLSET(), look="DARK", actors=[A("maire", [0, -3.75], yaw=0, do="sit", face="neutral", look=0.7)], cam={"from": [0, 1.9, 0.8], "to": [0, 1.3, -3.7], "fov": 44, "end": {"from": [0, 1.8, -0.2], "to": [0, 1.3, -3.7], "fov": 42}})
 shot(W("Ce n'était pas moi"), set=HALLSET(), look="DARK", actors=[A("moi", [0, 1.0], yaw=180, face="shocked", do="scared")], cam={"size": "close", "on": "moi", "move": "push_in"})
 shot(W("C'était le maire"), set=HALLSET(), look="SPOOKY", actors=[A("maire", [0, -3.75], yaw=0, do="sit", face="evil")], cam={"size": "medium", "on": "maire", "angle": "low", "move": "push_in"},
      fx=[{"type": "flash", "w": W("maire", after=W("C'était le")), "dur": 0.2}, {"type": "shake", "w": W("maire", after=W("C'était le")), "dur": 0.4, "amount": 0.05}], sfx=[{"w": W("maire", after=W("C'était le")), "kind": "crash"}])
