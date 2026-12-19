@@ -44,7 +44,7 @@ Short sentences (5-12 words). Numbers in words. Names that are easy to read in c
 Add ElevenLabs v4 audio tags sparingly, at mood changes only: `[mischievously]`, `[whispers]`, `[warmly]`, `[nervous]`, `[dramatically]`, `[chuckles]`, `[sighs]`, `[short pause]`, `[pause]`. Use … for suspense. Then show the script (word count, estimated length ≥ 1:30, the cliffhanger) and ask for approval: « Je valide ? Réponds "ok" ou dis-moi ce qu'il faut changer. »
 
 ## Stage 3: Voiceover
-**Default: the free offline voice (Piper), no credits, no limit** (the user's choice: their ElevenLabs account is on the free plan, 10,000 credits/month ≈ 6 videos).
+**Since 2026-12-19 the user's free voice is Chatterbox (see below; « Passer à Chatterbox »); Piper is the fast fallback.** Piper: free offline voice, no credits, no limit (the user's choice: their ElevenLabs account is on the free plan, 10,000 credits/month ≈ 6 videos).
 `python3 kit/tools/tts_local.py script.txt voice.mp3` → default voice `fr_FR-tom-medium` (male, standard French, best tested: 97 % Whisper match). Other voices: `--voice ~/piper-voices/fr_FR-upmc-medium.onnx --speaker pierre` (male) or `--speaker jessica`, `fr_FR-siwis-medium` (female). Never `fr_FR-gilles-low` (drops nasal sounds). Don't use `--pitch` (hurts clarity).
 The ElevenLabs tags in the script become pauses and delivery changes (see the header of `tts_local.py`). Piper cannot whisper or laugh, so write the emotion into the words and use … and short sentences for suspense.
 It prints the duration: under 90 s → lengthen the script, or `--speed 1.05` (max 1.1).
