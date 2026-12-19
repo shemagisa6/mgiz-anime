@@ -46,3 +46,23 @@
 - Mystère : Moi fait semblant de dormir ; à minuit et une, sa porte se déverrouille seule ; Maman marche dans la rue en pyjama, yeux fermés ; tous les adultes (boulanger, Mamie Rose, Papi, maire + voisins) marchent les yeux fermés vers la place et forment un cercle. Au milieu : Léa, seule, réveillée, qui regarde Moi.
 - Cliffhanger : tous les adultes ouvrent les yeux en même temps, se tournent vers Moi ; Maman, avec une voix qui n'est pas la sienne : « Tu n'aurais pas dû voir ça. »
 - Partie 2 doit : pourquoi Léa est au centre (elle est éveillée / choisie ?) ; qui parle à travers les adultes ; ce qui arrive à ceux qui ne dorment pas.
+
+## 1c. Ici, chaque maison a une porte interdite 🚪 — Partie 3 (fabriquée 2026-12-19)
+- Dossier : shorts/porte-interdite-3 — voix Tom (ElevenLabs : 656 crédits restants seulement).
+- Révélé : passer la porte coupe en deux ; une partie reste coincée de l'autre côté, l'autre (l'« ombre ») rentre à la maison et la famille ne voit pas la différence. Si Moi laisse entrer l'ombre, c'est elle qui ressort. Autre sortie : la fenêtre, avec la clé dorée (une seule fois) — mais le petit Papi resterait coincé. Moi prend la main du petit Papi et ouvre la porte : l'ombre n'est plus là, le petit Papi a disparu aussi. Dans le vrai monde, Maman criait son prénom, le vieux Papi tapait le mur avec sa canne.
+- Cliffhanger : Maman en bas des escaliers, sourire « trop parfait » : « Ton frère t'attend pour le dîner. » — Moi n'a pas de frère (l'ombre est assise à table).
+- Partie 4 (dernière) doit : l'ombre vit maintenant dans la famille comme « frère » ; Maman est-elle elle-même une ombre (elle aussi « pas ressortie entière ») ? où est passé le petit Papi (rentré dans le vieux Papi ?) ; Moi doit réunir ses deux moitiés ; finir l'histoire.
+
+## 2c. Ici, à dix ans, tu reçois une lettre du futur ✉️ — Partie 3 (fabriquée 2026-12-19)
+- Dossier : shorts/lettre-du-futur-3 — voix Tom.
+- Révélé : au dos de la dernière lettre, une liste « CORRIGÉ » (mardi de la grande pluie, boulangerie en feu, le pont, le bus) : le Moi adulte écrivait les lettres pour réparer l'avenir de toute la ville. S'il n'existe plus, plus personne ne recevra de lettre. Le maire sourit. Petite phrase : « Il est dans la boîte. » La vieille boîte aux lettres cache un escalier ; la lettre de Léa lui dit de dire non, elle dit non… et descend la première. En bas : une salle immense, des milliers de lettres accrochées au plafond, une table, une plume, le sweat turquoise de Moi en grand sur la chaise.
+- Cliffhanger : quelqu'un écrit déjà à la table — le maire : « À partir d'aujourd'hui, c'est moi qui écris l'avenir. »
+- Partie 4 (dernière) doit : qu'a fait le maire au Moi adulte (enfermé dans une lettre ? effacé ?) ; Moi et Léa reprennent la plume ; « Ne fais confiance à personne. Même pas à moi. » prend son sens ; finir l'histoire.
+
+## 5. Ici, quand il pleut, tout le monde oublie ☔ — Partie 1 (fabriquée 2026-12-19)
+- Dossier : shorts/pluie — voix Tom.
+- Règle : quand il pleut, toute la journée s'efface de la mémoire de tous. Parapluies obligatoires, fenêtres fermées, chacun écrit tout dans un carnet (le boulanger note ses recettes sur ses bras, Mamie Rose a des papiers partout : « Tu as un chat. Il s'appelle Biscuit. »).
+- Secret : Moi n'oublie jamais. À l'école, le maire : « Ceux qui n'oublient pas sont malades. Il faut les signaler. »
+- Mystère : pendant l'averse de mardi, des hommes en manteau gris (« gris », haut-de-forme gris) sortent de la mairie sans parapluie et n'oublient rien ; ils entrent chez Léa, prennent quelque chose dans sa chambre. Le lendemain Léa ne reconnaît plus Moi (« Tu es nouveau ? ») alors qu'ils sont amis depuis leurs 4 ans.
+- Cliffhanger : la météo annonce 3 jours de pluie sans arrêt ; un papier mouillé glissé sous la porte : « On sait que tu n'oublies pas. »
+- Partie 2 doit : qui sont les hommes gris et ce qu'ils ont pris chez Léa (ses souvenirs ? son carnet ?) ; pourquoi Moi n'oublie pas ; ce qui arrive pendant les 3 jours de pluie.
