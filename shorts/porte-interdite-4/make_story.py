@@ -17,8 +17,8 @@ shot(W("Je suis ressorti"), set=room("home", night=True, pieces=[door(**GOLD, op
 shot(W("Et maintenant"), set=room("home", night=True, pieces=[dict(type="bed", at=[-1.0, -2.8])]), look="NIGHT", actors=[A("ombre", [-1.0, -2.6], do="sleep", face="sleepy")],
      cam={"size": "full", "on": [-1.0, -2.8], "move": "creep"}, sfx=[{"w": W("Et maintenant") + 3, "kind": "sting", "gain": 0.5}])
 # famille
-shot(W("Maman l'appelle"), set=room("home", pieces=TABLE), look="INDOOR_WARM", actors=[A("maman", [0.4, -1.6], face_to="ombre", do="give", face="happy", talk=True), A("ombre", [-0.8, -3.2], yaw=0, do="sit", face="smug")],
-     cam={"size": "full", "on": [0, -2.4], "move": "push_in"})
+shot(W("Maman l'appelle"), set=room("home", pieces=[dict(type="chair", at=[-0.8, -3.3])]), look="INDOOR_WARM", actors=[A("maman", [1.3, -2.9], face_to="ombre", do="give", face="happy", talk=True), A("ombre", [-0.8, -3.3], yaw=0, do="sit", face="smug")],
+     cam={"size": "full", "on": ["maman", "ombre"], "move": "push_in"})
 shot(W("Et Papi lui"), set=room("home"), look="INDOOR_WARM", actors=[A("papi", [0, -2.2], face="sad")], cam={"size": "close", "on": "papi", "move": "push_in"})
 # nuit
 shot(W("Cette nuit"), set=room("home", night=True), look="NIGHT", actors=[A("moi", [2.6, -3.0], yaw=0, do="sit", face="worried")], cam={"size": "medium", "on": "moi", "move": "push_in"},
@@ -55,7 +55,7 @@ shot(W("La porte dorée"), set=room("home", night=True, pieces=[door(**GOLD, ope
      cam={"from": [0.4, 1.8, 1.6], "to": [0.3, 1.2, -4.3], "fov": 50, "end": {"from": [0.4, 1.7, 0.6], "to": [0.3, 1.2, -4.3], "fov": 48}}, fx=[{"type": "sparkles"}], sfx=[{"w": W("La porte dorée"), "kind": "magic"}])
 shot(W("J'ai tourné la clé"), set=room("home", night=True, pieces=[door(**GOLD, open=1.0)]), look="DREAM", cam={"from": [0.3, 1.4, -0.4], "to": [0.3, 1.2, -4.3], "fov": 46, "end": {"from": [0.3, 1.35, -1.8], "to": [0.3, 1.2, -4.3], "fov": 42}},
      fx=[{"type": "flash", "w": W("Une lumière immense"), "dur": 0.4}, {"type": "sparkles"}], sfx=[{"w": W("J'ai tourné la clé") + 3, "kind": "click"}, {"w": W("Une lumière immense"), "kind": "whoosh"}])
-shot(W("De l'autre côté"), set=room("home", **OTHER), look="NIGHT", actors=[A("lea_maman", [-0.6, -2.4], yaw=0, face="amazed"), A("petitpapi", [0.6, -2.4], yaw=0, face="amazed")],
+shot(W("De l'autre côté", after=W("J'ai tourné la clé")), set=room("home", **OTHER), look="NIGHT", actors=[A("lea_maman", [-0.6, -2.4], yaw=0, face="amazed"), A("petitpapi", [0.6, -2.4], yaw=0, face="amazed")],
      cam={"size": "full", "on": [0, -2.4], "move": "push_in"}, fx=[{"type": "snow"}, {"type": "sparkles"}])
 shot(W("J'ai pris la main"), set=room("home", **OTHER), look="NIGHT", actors=[A("moi", [0.4, -2.0], face_to="ombre", do="give", face="determined"), A("ombre", [-0.4, -2.0], face_to="moi", do="give", face="smile")],
      cam={"size": "medium", "on": [0, -2.0], "move": "orbit_left"}, fx=[{"type": "sparkles"}])
