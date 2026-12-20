@@ -11,6 +11,9 @@
 | 2026-12-20 | 12:15 | Ici, quand il pleut, tout le monde oublie ☔ (Partie 1) | post_3432b81d32be24f6 (51YN7HCQa7g, privé → public à l'heure) |
 | 2026-12-20 | 17:15 | Ici, chaque maison a une porte interdite 🚪 (Partie 3) | post_08eedf9426edbc45 (phMqw7Lb0LM, privé → public à l'heure) |
 | 2026-12-20 | 19:15 | Ici, à dix ans, tu reçois une lettre du futur ✉️ (Partie 3) | post_c367f7d93c7bcf3a (2-4tpvqkSkI, privé → public à l'heure) |
+| 2026-12-21 | 12:15 | Ici, mentir fait pousser une fleur 🌸 (Partie 1) | post_9329b30a0eca5218 (rY8Kvqj0rSg, privé → public à l'heure) |
+| 2026-12-21 | 17:15 | Ici, chaque maison a une porte interdite 🚪 (Partie 4) | post_819494b149c5be59 (t-x3-XKXypk, privé → public à l'heure) |
+| 2026-12-21 | 19:15 | Ici, à dix ans, tu reçois une lettre du futur ✉️ (Partie 4) | post_01ccbadb3d4aecc5 (privé → public à l'heure) |
 
 Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'utilisateur (« juste post les vidéos simple »), ces 3 posts partent en public dès la remise à zéro, le 18 vers 3 h ET. Le 18 compte donc déjà 3 vidéos : la routine commence le 19.
 
@@ -27,3 +30,6 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-20 | 12:15 | Ici, quand il pleut, tout le monde oublie ☔ (Partie 1) | post_a4e72acfce1a819d |
 | 2026-12-20 | 17:15 | Ici, chaque maison a une porte interdite 🚪 (Partie 3) | post_2eba5a844847bb95 |
 | 2026-12-20 | 19:15 | Ici, à dix ans, tu reçois une lettre du futur ✉️ (Partie 3) | post_deed3022bc62d0b1 |
+| 2026-12-21 | 12:15 | Ici, mentir fait pousser une fleur 🌸 (Partie 1) | post_8b93db40a794d993 |
+| 2026-12-21 | 17:15 | Ici, chaque maison a une porte interdite 🚪 (Partie 4) | post_a4a22530c55f9bf4 |
+| 2026-12-21 | 19:15 | Ici, à dix ans, tu reçois une lettre du futur ✉️ (Partie 4) | post_b6209783c90db347 |

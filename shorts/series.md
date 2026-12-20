@@ -66,3 +66,22 @@
 - Mystère : pendant l'averse de mardi, des hommes en manteau gris (« gris », haut-de-forme gris) sortent de la mairie sans parapluie et n'oublient rien ; ils entrent chez Léa, prennent quelque chose dans sa chambre. Le lendemain Léa ne reconnaît plus Moi (« Tu es nouveau ? ») alors qu'ils sont amis depuis leurs 4 ans.
 - Cliffhanger : la météo annonce 3 jours de pluie sans arrêt ; un papier mouillé glissé sous la porte : « On sait que tu n'oublies pas. »
 - Partie 2 doit : qui sont les hommes gris et ce qu'ils ont pris chez Léa (ses souvenirs ? son carnet ?) ; pourquoi Moi n'oublie pas ; ce qui arrive pendant les 3 jours de pluie.
+
+## 1d. Ici, chaque maison a une porte interdite 🚪 — Partie 4, FIN (fabriquée 2026-12-20)
+- Dossier : shorts/porte-interdite-4 — voix Chatterbox « Narrateur ».
+- Révélé : l'ombre est « la partie de toi qui a peur ». Maman aussi s'est coupée en deux à 10 ans ; la vraie petite Maman est restée derrière la porte. Papi, Moi, l'ombre et Maman passent la porte dorée : Moi prend la main de l'ombre, Papi celle du petit Papi, Maman s'agenouille devant la petite fille. Flash → tous « entiers ».
+- Histoire terminée.
+
+## 2d. Ici, à dix ans, tu reçois une lettre du futur ✉️ — Partie 4, FIN (fabriquée 2026-12-20)
+- Dossier : shorts/lettre-du-futur-4 — voix Chatterbox « Narrateur ».
+- Révélé : c'est le maire qui a écrit la fausse dernière lettre ; Léa lui dit non. Une enveloppe turquoise garde la voix du Moi adulte. Moi écrit « À partir de demain, chacun écrira sa propre lettre. » — les lettres tombent, le maire disparaît (il ne reste que son chapeau). La ville écrit ses propres lettres ; Moi écrit « Je t'attends. », la réponse : « Merci. »
+- Histoire terminée.
+
+## 6. Ici, mentir fait pousser une fleur 🌸 — Partie 1 (fabriquée 2026-12-20)
+- Dossier : shorts/fleurs — voix Chatterbox « Narrateur ».
+- Règle : chaque mensonge fait pousser une fleur sur ta tête (moteur : chapeau `flowers`, option `black`).
+- Exemples : le maire n'a jamais eu une seule fleur. Maman porte un chapeau de paille depuis 3 ans ; dessous, des centaines de fleurs. « Papa est en voyage » fait pousser une fleur noire.
+- Cliffhanger : une lettre de l'écriture de Papa, datée d'hier : « Ne lui dis rien. Il ne doit pas savoir que je suis toujours dans la maison. »
+- Partie 2 doit : où est Papa dans la maison ; pourquoi le maire n'a jamais de fleur (lien ?) ; ce que veut dire la fleur noire.
+
+Histoires ouvertes au 2026-12-21 : couronne (P1), minuit (P1), pluie (P1), fleurs (P1). Prochaines suites (les plus anciennes) : couronne P2 + minuit P2.
