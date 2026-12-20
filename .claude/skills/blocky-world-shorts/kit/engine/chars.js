@@ -101,7 +101,14 @@ function addHat(neck, hat) {
     case 'chef': add(0.5, 0.08, 0.46, '#fff', 0, top + 0.03, 0); add(0.44, 0.3, 0.42, '#fff', 0, top + 0.22, 0); break;
     case 'hood': add(0.54, 0.16, 0.5, c || '#5a3a7a', 0, top + 0.06, 0); add(0.54, 0.5, 0.1, c || '#5a3a7a', 0, 0.22, -0.23); add(0.08, 0.5, 0.46, c || '#5a3a7a', -0.27, 0.22, 0); add(0.08, 0.5, 0.46, c || '#5a3a7a', 0.27, 0.22, 0); break;
     case 'bow': add(0.1, 0.1, 0.06, c || '#e8508a', 0.12, top + 0.04, 0.16); add(0.12, 0.14, 0.04, c || '#e8508a', 0.02, top + 0.04, 0.16); add(0.12, 0.14, 0.04, c || '#e8508a', 0.22, top + 0.04, 0.16); break;
-    case 'flower': add(0.12, 0.12, 0.08, c || '#f06aa0', 0.18, top, 0.14); add(0.05, 0.05, 0.1, '#f7d64a', 0.18, top, 0.16); break;
+    case 'flower': add(0.16, 0.16, 0.08, c || '#f06aa0', 0.16, top + 0.1, 0.14); add(0.06, 0.06, 0.1, '#f7d64a', 0.16, top + 0.1, 0.17); break;
+    case 'flowers': { // head covered in flowers (lies); t.black adds one black flower in front
+      const cols = ['#f06aa0', '#e8323c', '#9a5ad8', '#ff9ad0', '#f7a8c8', '#d84a8a'];
+      let i = 0;
+      for (const x of [-0.2, 0, 0.2]) for (const z of [-0.2, 0, 0.2]) { add(0.18, 0.16, 0.18, cols[i++ % 6], x, top + 0.16 + ((i * 7) % 3) * 0.03, z); add(0.06, 0.06, 0.06, '#f7d64a', x, top + 0.26, z); }
+      for (const x of [-0.27, 0.27]) for (const z of [-0.15, 0.1]) add(0.06, 0.12, 0.12, cols[i++ % 6], x, top - 0.08, z);
+      if (t.black) { add(0.22, 0.2, 0.1, '#121014', 0.05, top + 0.1, 0.27); add(0.07, 0.07, 0.04, '#8a1a1a', 0.05, top + 0.1, 0.33); }
+      break; }
     case 'headband': add(0.48, 0.06, 0.44, c || '#d23c3c', 0, top - 0.06, 0); break;
     case 'straw': add(0.8, 0.04, 0.76, c || '#d8b45a', 0, top + 0.03, 0); add(0.44, 0.16, 0.42, c || '#d8b45a', 0, top + 0.12, 0); break;
     case 'party': { const cone = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.4, 4), mat(c || '#3fb6e0')); cone.rotation.y = Math.PI / 4; cone.position.set(0, top + 0.22, 0); neck.add(cone); break; }
