@@ -35,7 +35,7 @@ shot(W("Léa m'a attrapé"), set=SQ_N, look="NIGHT", actors=[A("lea", [0, 0], do
 shot(W("On a couru"), set=NIGHT_ST, look="NIGHT", actors=[A("lea", [-4, 0.4], to=[4, 0.4], speed=4.2, face="scared"), A("moi", [-5, 1.2], to=[3, 1.2], speed=4.2, face="scared")],
      cam={"size": "wide", "on": [0, 0.8], "move": "pan_right"})
 shot(W("On s'est cachés"), set=BAKERY_N, look="INDOOR_COOL", actors=[A("moi", [-1.2, 0.5], do="sit", face="scared", face_to=[0, 4]), A("lea", [-2.1, 0.5], do="sit", face="worried", face_to=[0, 4])],
-     cam={"from": [-1.6, 0.9, 2.8], "to": [-1.6, 0.6, 0.4], "fov": 44, "end": {"from": [-1.6, 0.85, 2.2], "to": [-1.6, 0.6, 0.4], "fov": 42}}, fx=[{"type": "dust"}])
+     cam={"size": "full", "on": ["moi", "lea"], "move": "push_in"}, fx=[{"type": "dust"}])
 shot(W("Dehors il y avait des pas"), set=NIGHT_ST, look="NIGHT", crowd={"n": 12, "w": 8, "d": 2, "at": [0, -1.5], "do": ["walk"], "face": ["evil"], "kids": "adults", "yaw": 90},
      cam={"size": "wide", "on": [0, -1.5], "move": "pan_right"}, sfx=[{"w": W("Lents"), "kind": "thud", "gain": 0.6}, {"w": W("Des dizaines"), "kind": "thud", "gain": 0.6}])
 shot(W("Puis plus rien"), set=BAKERY_N, look="INDOOR_COOL", actors=[A("lea", [0, 0], do="sit", face="worried", face_to=[0, 4])], cam={"size": "close", "on": "lea", "move": "push_in"})
@@ -49,7 +49,7 @@ shot(W("Une croix par nuit"), set=BAKERY_N, look="INDOOR_COOL", actors=[A("lea",
 # l'Invité
 shot(W("Elle m'a tout expliqué"), set=SQ_N, look="NIGHT", actors=ring(face="sleepy", face_to=[0, -1.5]), cam={"size": "establishing", "on": [0, -3], "move": "crane_up"})
 shot(W("Quelque chose qui vient"), set=SQ_GLOW, look="NIGHT", cam={"from": [0, 3.5, 1.0], "to": [0, 0.3, -7], "fov": 44, "end": {"from": [0, 3.0, -1.5], "to": [0, 0.3, -7], "fov": 42}},
-     fx=[{"type": "fireflies"}, {"type": "title", "w": W("Elle l'appelle"), "text": "L'INVITÉ", "y": 0.16, "size": 150}], sfx=[{"w": W("Elle l'appelle"), "kind": "magic"}])
+     fx=[{"type": "fireflies"}, {"type": "tint", "color": "rgba(140,60,255,0.2)"}, {"type": "title", "w": W("Elle l'appelle"), "text": "L'INVITÉ", "y": 0.16, "size": 150}], sfx=[{"w": W("Elle l'appelle"), "kind": "magic"}])
 shot(W("L'Invité marche"), set=NIGHT_ST, look="NIGHT", crowd={"n": 14, "w": 7, "d": 4, "at": [0, -1.5], "do": ["walk"], "face": ["sleepy"], "kids": "adults"},
      cam={"from": [0, 7.0, 8.0], "to": [0, 0.6, -2.0], "fov": 46, "end": {"from": [0, 6.2, 6.5], "to": [0, 0.6, -2.0], "fov": 42}})
 shot(W("Il parle avec leurs voix"), set=NIGHT_ST, look="NIGHT", actors=[A("maire", [0, 0], do="talk", face="evil", talk=True)], cam={"size": "close", "on": "maire", "angle": "low", "move": "push_in"})
@@ -83,7 +83,7 @@ shot(W("Il n'a plus besoin"), set="square", look="OVERCAST", actors=[A("lea", [0
 # le soir
 shot(W("Ce soir Maman"), set=HOME_N, look="INDOOR_WARM", actors=[A("maman", [-0.4, -1.8], do="give", holds="cup", face="smile", face_to="moi"), A("moi", [1.1, -1.0], face_to="maman", face="worried")],
      cam={"size": "full", "on": ["maman", "moi"], "move": "push_in"})
-shot(W("J'ai fait semblant de boire"), set=room("home", night=True, pieces=[dict(type="flower", at=[1.2, -3.8]), dict(type="bush", at=[1.9, -3.8], flowers=True)]), look="INDOOR_WARM",
+shot(W("J'ai fait semblant de boire"), set=room("home", night=True, pieces=[dict(type="flower", at=[1.2, -3.8]), dict(type="flower", at=[1.6, -3.9])]), look="INDOOR_WARM",
      actors=[A("moi", [0.9, -2.6], face_to=[1.5, -3.8], do="hold", holds="cup", face="determined")], cam={"size": "medium", "on": "moi", "angle": "front_right", "move": "push_in"},
      sfx=[{"w": W("dans le pot de fleurs"), "kind": "splash", "gain": 0.6}])
 shot(W("À minuit moins une"), set=HOME_N, look="NIGHT", cam={"from": [1.6, 2.0, -0.6], "to": [2.6, 2.3, -4.5], "fov": 42, "end": {"from": [2.0, 2.1, -2.0], "to": [2.6, 2.3, -4.5], "fov": 40}},

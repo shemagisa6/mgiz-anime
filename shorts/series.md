@@ -84,4 +84,23 @@
 - Cliffhanger : une lettre de l'écriture de Papa, datée d'hier : « Ne lui dis rien. Il ne doit pas savoir que je suis toujours dans la maison. »
 - Partie 2 doit : où est Papa dans la maison ; pourquoi le maire n'a jamais de fleur (lien ?) ; ce que veut dire la fleur noire.
 
-Histoires ouvertes au 2026-12-21 : couronne (P1), minuit (P1), pluie (P1), fleurs (P1). Prochaines suites (les plus anciennes) : couronne P2 + minuit P2.
+## 3b. Ici, chaque matin quelqu'un se réveille roi 👑 — Partie 2 (fabriquée 2026-12-21)
+- Dossier : shorts/couronne-noire-2 — voix Chatterbox « Narrateur ».
+- Révélé : la couronne noire tire Moi vers le château ; Léa s'excuse d'avoir reculé et vient avec lui. Dedans, un couloir de portraits de tous les rois d'un jour (boulanger, Mamie Rose, Léa) peints il y a cent ans (« PEINT EN 1926 ») : le château savait qui serait roi et quel jour. Au bout, un dernier tableau caché sous un drap noir (pas encore soulevé). En haut de la tour, la silhouette à capuche = le vieux roi (« vieuxroi », barbe blanche, couronne dorée, cape) : il dort là depuis cent ans et prête les couronnes dorées pour que la ville soit heureuse pendant son sommeil ; trop vieux, la couronne noire choisit son remplaçant, pour toujours.
+- Cliffhanger : au lever du soleil, aucun bruit, personne ne s'est réveillé (Maman dort) ; « personne ne se réveillera… tant que tu ne seras pas assis sur ce trône. »
+- Partie 3 doit : ce que montre le tableau sous le drap noir (Moi vieux sur le trône ? ou un autre enfant ?) ; Léa est éveillée car elle est avec Moi ; trouver une 3e voie (partager la couronne ? réveiller la ville sans s'asseoir ?) ; peut être la fin (3 ou 4 parties).
+
+## 4b. Ici, à minuit, tout le monde doit dormir 🌙 — Partie 2 (fabriquée 2026-12-21)
+- Dossier : shorts/minuit-2 — voix Chatterbox « Narrateur » (passage « J'ai demandé » recollé).
+- Révélé : Léa et Moi s'enfuient, se cachent sous le comptoir de la boulangerie. Léa ne dort plus à minuit depuis 3 ans (une croix au feutre par nuit sur son bras) : à minuit « l'Invité », venu de sous la place, entre dans les adultes endormis, marche avec leurs jambes, parle avec leurs voix et leur fait creuser sous la fontaine ; « ils sont presque arrivés ». À 1 h tout le monde se recouche ; le matin Maman ne se souvient de rien mais a de la terre sous les ongles. Le maire : « À partir de ce soir, les enfants aussi dormiront à minuit. » Léa : « Il a fini de creuser. Maintenant… il veut les enfants. » Moi verse le lait chaud de Maman dans le pot de fleurs.
+- Cliffhanger : à minuit moins une, Léa tape à la fenêtre de Moi, les yeux fermés, et dit avec une voix qui n'est pas la sienne : « Ouvre. »
+- Partie 3 doit : Léa est-elle prise par l'Invité (elle s'est endormie ?) ; ce qu'il y a sous la fontaine ; comment chasser l'Invité ; peut être la fin.
+
+## 7. Ici, les miroirs montrent demain 🪞 — Partie 1 (fabriquée 2026-12-21)
+- Dossier : shorts/miroirs — voix Chatterbox « Narrateur » (« n'en ont pas » remplacé par « disparaissent »).
+- Règle : les miroirs montrent demain ; tout le monde s'y regarde le matin (boulanger : pain brûlé ; Mamie Rose : pluie ; Léa : mauvaise note → elle révise). Règle : on ne couvre jamais un miroir. Le maire : « ceux qui ne veulent pas voir demain… disparaissent. » À l'écran : plans « demain » = look DREAM + teinte bleue + étiquette « DEMAIN ».
+- Mystère : demain c'est l'anniversaire de Moi (hier il se voyait avec gâteau et 10 bougies) ; ce matin, dans tous les miroirs, il n'est nulle part. Maman, dans le reflet, pleure sur son lit en serrant son sweat ; elle couvre le miroir. Dans les vitrines : Léa seule sur leur banc, une affiche « DISPARU ». Papi : seul le grand miroir de la mairie (sous un drap noir) montre plus loin.
+- Cliffhanger : le grand miroir montre la ville dans très longtemps (« DANS 100 ANS »), vide, en ruine ; au milieu, seul, le maire, pas plus vieux d'un jour ; il se retourne et dit : « Je t'attendais. »
+- Partie 2 doit : pourquoi Moi disparaît demain (le maire ?) ; pourquoi le maire ne vieillit pas et garde son miroir couvert ; ce que veut dire « ceux qui ne veulent pas voir demain… disparaissent ».
+
+Histoires ouvertes au 2026-12-22 : pluie (P1), fleurs (P1), couronne (P2), minuit (P2), miroirs (P1) → 5 ouvertes. Prochaines suites (les plus anciennes ouvertes) : couronne P3 + minuit P3 (elles peuvent finir en P3 ou P4) ; puis pluie P2 + fleurs P2.

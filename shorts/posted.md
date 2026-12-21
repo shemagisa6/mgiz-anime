@@ -14,6 +14,9 @@
 | 2026-12-21 | 12:15 | Ici, mentir fait pousser une fleur 🌸 (Partie 1) | post_9329b30a0eca5218 (rY8Kvqj0rSg, privé → public à l'heure) |
 | 2026-12-21 | 17:15 | Ici, chaque maison a une porte interdite 🚪 (Partie 4) | post_819494b149c5be59 (t-x3-XKXypk, privé → public à l'heure) |
 | 2026-12-21 | 19:15 | Ici, à dix ans, tu reçois une lettre du futur ✉️ (Partie 4) | post_01ccbadb3d4aecc5 (QR7OWZXp83s, privé → public à l'heure) |
+| 2026-12-22 | 12:15 | Ici, les miroirs montrent demain 🪞 (Partie 1) | post_228e0ab43306d215 (SnBi_eiAoKM, privé → public à l'heure) |
+| 2026-12-22 | 17:15 | Ici, chaque matin quelqu'un se réveille roi 👑 (Partie 2) | post_a0ae64fb2a986482 (Ltl2STyzDUI, privé → public à l'heure) |
+| 2026-12-22 | 19:15 | Ici, à minuit, tout le monde doit dormir 🌙 (Partie 2) | post_2cd4797436ad1316 (EaWc0ENvDlM, privé → public à l'heure) |
 
 Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'utilisateur (« juste post les vidéos simple »), ces 3 posts partent en public dès la remise à zéro, le 18 vers 3 h ET. Le 18 compte donc déjà 3 vidéos : la routine commence le 19.
 
@@ -33,3 +36,6 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-21 | 12:15 | Ici, mentir fait pousser une fleur 🌸 (Partie 1) | post_8b93db40a794d993 |
 | 2026-12-21 | 17:15 | Ici, chaque maison a une porte interdite 🚪 (Partie 4) | post_a4a22530c55f9bf4 |
 | 2026-12-21 | 19:15 | Ici, à dix ans, tu reçois une lettre du futur ✉️ (Partie 4) | post_b6209783c90db347 |
+| 2026-12-22 | 12:15 | Ici, les miroirs montrent demain 🪞 (Partie 1) | post_3ad083676c0e4dc9 |
+| 2026-12-22 | 17:15 | Ici, chaque matin quelqu'un se réveille roi 👑 (Partie 2) | post_f08bef045772a321 |
+| 2026-12-22 | 19:15 | Ici, à minuit, tout le monde doit dormir 🌙 (Partie 2) | post_a2ff6c32f3b4e6c8 |
