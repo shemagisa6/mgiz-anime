@@ -17,6 +17,7 @@
 | 2026-12-22 | 12:15 | Ici, les miroirs montrent demain 🪞 (Partie 1) | post_228e0ab43306d215 (SnBi_eiAoKM, privé → public à l'heure) |
 | 2026-12-22 | 17:15 | Ici, chaque matin quelqu'un se réveille roi 👑 (Partie 2) | post_a0ae64fb2a986482 (Ltl2STyzDUI, privé → public à l'heure) |
 | 2026-12-22 | 19:15 | Ici, à minuit, tout le monde doit dormir 🌙 (Partie 2) | post_2cd4797436ad1316 (EaWc0ENvDlM, privé → public à l'heure) |
+| 2026-12-23 | 12:15 | Ici, quand il neige, les statues bougent ❄️ (Partie 1) | post_24b84b3571c5a30f (quota YouTube Uplika épuisé le 22 → envoi programmé 2026-12-23 08:05 UTC, privé → public à 12 h 15 ; le 1er essai post_3f6fa8c8f9cd3328 a échoué, youtube_daily_cap) |
 
 Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'utilisateur (« juste post les vidéos simple »), ces 3 posts partent en public dès la remise à zéro, le 18 vers 3 h ET. Le 18 compte donc déjà 3 vidéos : la routine commence le 19.
 
@@ -39,3 +40,4 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-22 | 12:15 | Ici, les miroirs montrent demain 🪞 (Partie 1) | post_3ad083676c0e4dc9 |
 | 2026-12-22 | 17:15 | Ici, chaque matin quelqu'un se réveille roi 👑 (Partie 2) | post_f08bef045772a321 |
 | 2026-12-22 | 19:15 | Ici, à minuit, tout le monde doit dormir 🌙 (Partie 2) | post_a2ff6c32f3b4e6c8 |
+| 2026-12-23 | 12:15 | Ici, quand il neige, les statues bougent ❄️ (Partie 1) | post_5c3957cc6154effc |

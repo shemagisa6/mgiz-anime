@@ -104,3 +104,10 @@
 - Partie 2 doit : pourquoi Moi disparaît demain (le maire ?) ; pourquoi le maire ne vieillit pas et garde son miroir couvert ; ce que veut dire « ceux qui ne veulent pas voir demain… disparaissent ».
 
 Histoires ouvertes au 2026-12-22 : pluie (P1), fleurs (P1), couronne (P2), minuit (P2), miroirs (P1) → 5 ouvertes. Prochaines suites (les plus anciennes ouvertes) : couronne P3 + minuit P3 (elles peuvent finir en P3 ou P4) ; puis pluie P2 + fleurs P2.
+
+## 8. Ici, quand il neige, les statues bougent ❄️ — Partie 1 (fabriquée 2026-12-22)
+- Dossier : shorts/statues — voix Chatterbox « Narrateur ».
+- Règle : quand il neige, les statues avancent (un pas à la fois) ; on ne regarde jamais une statue quand il neige. Statue du fondateur (personnage « fondateur » tout en pierre grise, haut-de-forme, doigt vers le ciel) sur un socle au centre de la place (place sans fontaine).
+- En cent ans elle a fait 3 fois le tour de la place. Première neige : elle est dans notre rue et son doigt montre notre maison. Elle a écrasé la boîte aux lettres du maire. Papi : enfant, une statue est venue chez son meilleur ami ; le lendemain l'ami avait disparu et une nouvelle statue de petit garçon était sur la place (personnage « petit »).
+- Cliffhanger : la nuit, 112 pas, trois coups à la porte ; par le trou de la serrure, la statue devant la porte, et sur son socle un nom gravé : celui de Moi.
+- Partie 2 doit : pourquoi la statue vient chercher Moi (le fondateur veut un remplaçant ? les statues sont des enfants « gardés » ?) ; le meilleur ami de Papi = le petit garçon de pierre (peut-on le ramener ?) ; ce qui se passe si on regarde une statue.
