@@ -54,7 +54,7 @@ shot(W("Et je l'ai tiré"), set=PAINTING, look="INDOOR_WARM", actors=PAINT_KIDS,
 shot(W("Sur le tableau il y avait le trône"), set=PAINTING, look="INDOOR_WARM", actors=PAINT_KIDS, cam={"size": "full", "on": [0, -4.1], "move": "push_in"}, fx=[{"type": "sparkles"}])
 shot(W("Il y en avait deux"), set=PAINTING, look="INDOOR_WARM", actors=PAINT_KIDS, cam={"from": [0, 1.5, 0.4], "to": [0, 1.2, -4.1], "fov": 40, "end": {"from": [0, 1.45, -1.4], "to": [0, 1.2, -4.1], "fov": 36}},
      fx=[{"type": "title", "w": W("Il y en avait deux"), "text": "DEUX", "y": 0.16, "size": 160}], sfx=[{"w": W("Il y en avait deux"), "kind": "sting"}])
-shot(W("Chacun avec une moitié"), set=PAINTING, look="INDOOR_WARM", actors=PAINT_KIDS, cam={"from": [0, 1.75, -1.6], "to": [0, 1.6, -4.1], "fov": 34, "end": {"from": [0, 1.72, -2.2], "to": [0, 1.62, -4.1], "fov": 32}},
+shot(W("Chacun avec une moitié"), set=PAINTING, look="INDOOR_WARM", actors=PAINT_KIDS, cam={"size": "medium", "on": ["moi_roi", "lea_reine"], "move": "push_in"},
      fx=[{"type": "sparkles"}], sfx=[{"w": W("moitié de couronne"), "kind": "chime"}])
 st, cm = letter(["LE DERNIER ROI", "NE SERA PAS SEUL"], color="#3a2a10", paper="#d8b860", night=True)
 shot(W("En bas il était écrit"), set=st, look="INDOOR_WARM", cam=cm, sfx=[{"w": W("pas seul"), "kind": "magic", "gain": 0.6}])
@@ -64,8 +64,8 @@ shot(W("Le vieux roi s'est approché"), set=PAINTING, look="INDOOR_WARM", actors
      cam={"from": [-2.6, 1.6, 0.6], "to": [1.0, 1.4, -3.8], "fov": 46, "end": {"from": [-2.0, 1.6, 0.0], "to": [1.2, 1.4, -3.8], "fov": 42}})
 shot(W("Et il s'est mis à pleurer"), set=PAINTING, look="INDOOR_COOL", actors=[A("vieuxroi", [0, -1.4], face="cry", do="cry", face_to=[0, 3])], cam={"size": "close", "on": "vieuxroi", "move": "push_in"})
 shot(W("Cent ans que je pensais"), set=PAINTING, look="INDOOR_COOL", actors=[A("vieuxroi", [0, -1.4], face="sad", do="talk", talk=True, face_to=[0, 3])],
-     cam={"size": "medium", "on": "vieuxroi", "move": "push_in"}, fx=[{"type": "title", "w": W("devait être seul"), "text": "SEUL", "y": 0.16, "size": 150}])
-shot(W("J'étais trop fatigué"), set=TOWER_ROOM, look="NIGHT", actors=[A("vieuxroi", [0, -3.4], y=0.42, do="sleep", face="sleepy", face_to=[0, 3])],
+     cam={"size": "medium", "on": "vieuxroi", "move": "push_in"}, fx=[{"type": "title", "w": W("devait être seul"), "text": "SEUL", "y": 0.5, "size": 150}])
+shot(W("J'étais trop fatigué"), set=TOWER_ROOM, look="NIGHT", actors=[A("vieuxroi", [0, -3.4], y=0.42, do="sit", face="sleepy", face_to=[0, 3])],
      cam={"size": "medium", "on": "vieuxroi", "move": "pull_out"}, fx=[{"type": "dust"}])
 # la couronne cassée
 shot(W("J'ai enlevé la couronne noire"), set=PAINTING, look="INDOOR_COOL", actors=[A("moi_noire", [0, -1.0], face="determined", do="reach", face_to=[0, 3])],
@@ -78,8 +78,8 @@ shot(W("Les deux moitiés"), set=PAINTING, look="INDOOR_WARM", actors=[A("moi_ro
 shot(W("J'en ai donné une à Léa"), set=PAINTING, look="INDOOR_WARM", actors=[A("moi_roi", [0.7, -1.2], face="happy", face_to="lea_reine"), A("lea_reine", [-0.7, -1.2], face="happy", face_to="moi_roi", do="cheer")],
      cam={"size": "medium", "on": ["moi_roi", "lea_reine"], "move": "push_in"}, fx=[{"type": "sparkles"}], sfx=[{"w": W("une à Léa"), "kind": "chime"}])
 # le trône à deux
-shot(W("On est remontés"), set=TWIN, look="MORNING", actors=[A("moi_roi", [-0.9, 1.0], face="determined", face_to=[0, -3]), A("lea_reine", [0.9, 1.0], face="determined", face_to=[0, -3])],
-     cam={"from": [3.4, 1.8, 3.2], "to": [0, 1.0, -3.0], "fov": 48, "end": {"from": [2.6, 1.8, 2.4], "to": [0, 1.0, -3.0], "fov": 46}})
+shot(W("On est remontés"), set=TWIN, look="MORNING", actors=[A("moi_roi", [-0.8, -1.2], face="determined", face_to=[0, 3]), A("lea_reine", [0.8, -1.2], face="determined", face_to=[0, 3])],
+     cam={"size": "full", "on": ["moi_roi", "lea_reine"], "move": "push_in"})
 shot(W("On s'est assis"), set=TWIN, look="MORNING", actors=TWIN_SEAT, cam={"from": [0, 1.9, 3.0], "to": [0, 1.1, -3.4], "fov": 44, "end": {"from": [0, 1.8, 1.8], "to": [0, 1.1, -3.4], "fov": 42}},
      fx=[{"type": "flash", "w": W("En même temps", after=W("On s'est assis")), "dur": 0.2}], sfx=[{"w": W("En même temps", after=W("On s'est assis")), "kind": "thud"}])
 shot(W("Et tout en bas"), set="square", look="MORNING", cam={"size": "establishing", "on": [0, -4], "move": "crane_up"}, sfx=[{"w": W("une cloche a sonné"), "kind": "bell"}, {"w": W("Puis une autre"), "kind": "bell", "gain": 0.7}])
@@ -100,8 +100,8 @@ shot(W("Chaque matin ce sont deux"), set="street", look="MORNING", actors=[A("mo
      cam={"size": "medium", "on": ["moi_roi", "lea_reine"], "move": "push_in"}, fx=[{"type": "title", "w": W("Ensemble"), "text": "2 ROIS", "y": 0.16, "size": 140}])
 shot(W("Le lendemain"), set=room("bakery"), look="INDOOR_WARM", actors=[A("boulanger_roi", [-0.8, -1.4], face="angry", face_to="maire_roi", do="talk", talk=True), A("maire_roi", [0.8, -1.4], face="angry", face_to="boulanger_roi", events=[{"w": W("prix des croissants"), "do": "talk", "talk": True}])],
      cam={"size": "medium", "on": ["boulanger_roi", "maire_roi"], "move": "push_in"}, sfx=[{"w": W("Ils se sont disputés"), "kind": "boing"}])
-shot(W("Mais le soir"), set=room("bakery"), look="SUNSET", actors=[A("boulanger_roi", [-0.8, -1.4], face="laugh", face_to="maire_roi", do="laugh"), A("maire_roi", [0.8, -1.4], face="laugh", face_to="boulanger_roi", do="laugh")],
-     cam={"size": "medium", "on": ["boulanger_roi", "maire_roi"], "move": "orbit_right"}, sfx=[{"w": W("fini par rire"), "kind": "pop"}])
+shot(W("Mais le soir"), set=room("bakery"), look="SUNSET", actors=[A("boulanger_roi", [-0.8, -1.4], face="laugh", face_to=[0, 3], do="laugh"), A("maire_roi", [0.8, -1.4], face="laugh", face_to=[0, 3], do="laugh")],
+     cam={"size": "full", "on": ["boulanger_roi", "maire_roi"], "move": "push_in"}, sfx=[{"w": W("fini par rire"), "kind": "pop"}])
 shot(W("Et moi chaque fois"), set=CASTLE_EVE, look="SUNSET", actors=[A("moi_roi", [0.8, 2.5], face_to=[0, -12], face="smile"), A("lea_reine", [-0.8, 2.5], face_to=[0, -12], face="smile")],
      cam={"from": [3.0, 1.4, 7.0], "to": [0, 4, -12], "fov": 46, "end": {"from": [2.6, 1.4, 6.0], "to": [0, 6, -12], "fov": 42}})
 shot(W("Comme si quelqu'un nous disait"), set=CASTLE_EVE, look="SUNSET", cam={"from": [0, 1.6, 6], "to": [0, 11, -13.4], "fov": 40, "end": {"from": [0, 1.6, 5], "to": [0, 12.8, -13.4], "fov": 22}},
