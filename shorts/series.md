@@ -111,3 +111,9 @@ Histoires ouvertes au 2026-12-22 : pluie (P1), fleurs (P1), couronne (P2), minui
 - En cent ans elle a fait 3 fois le tour de la place. Première neige : elle est dans notre rue et son doigt montre notre maison. Elle a écrasé la boîte aux lettres du maire. Papi : enfant, une statue est venue chez son meilleur ami ; le lendemain l'ami avait disparu et une nouvelle statue de petit garçon était sur la place (personnage « petit »).
 - Cliffhanger : la nuit, 112 pas, trois coups à la porte ; par le trou de la serrure, la statue devant la porte, et sur son socle un nom gravé : celui de Moi.
 - Partie 2 doit : pourquoi la statue vient chercher Moi (le fondateur veut un remplaçant ? les statues sont des enfants « gardés » ?) ; le meilleur ami de Papi = le petit garçon de pierre (peut-on le ramener ?) ; ce qui se passe si on regarde une statue.
+
+## 3c. Ici, chaque matin quelqu'un se réveille roi 👑 — Partie 3, FIN (fabriquée 2026-12-22)
+- Dossier : shorts/couronne-noire-3 — voix Chatterbox « Narrateur » (« côte à côte » remplacé par « l'un à côté de l'autre », recollé).
+- Révélé : Léa est éveillée car la couronne l'a choisie aussi. Sous le drap noir : Moi et Léa assis côte à côte sur le trône, chacun une moitié de couronne — « Le dernier roi ne sera pas seul. » Le vieux roi pleure : il s'est endormi parce qu'il portait tout seul. Moi casse la couronne noire en deux, les moitiés deviennent dorées ; Moi et Léa s'assoient ensemble sur deux trônes → la ville se réveille ; le vieux roi devient poussière d'or (« Merci. Je peux enfin me reposer. »).
+- Nouvelle règle : chaque matin, deux personnes se réveillent rois ensemble et décident à deux (le lendemain : le boulanger et le maire, disputes sur le prix des croissants, puis rires). Une petite lumière dorée dans la tour.
+- Histoire terminée.
