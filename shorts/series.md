@@ -125,3 +125,28 @@ Histoires ouvertes au 2026-12-22 : pluie (P1), fleurs (P1), couronne (P2), minui
 - Partie 4 (FIN) doit : ce qu'il y a derrière la porte (l'Invité = qui ? le premier habitant enfermé il y a 300 ans ?) ; comment Moi et Léa le renferment ou le libèrent pour de bon (le lait/le sommeil ? les mains de tous les enfants réveillés ensemble ?) ; la règle de minuit disparaît, Maman et les adultes se souviennent.
 
 Histoires ouvertes au 2026-12-22 (après les vidéos du 23) : pluie (P1), fleurs (P1), minuit (P3), miroirs (P1), statues (P1) → 5 ouvertes (couronne terminée). Prochaines suites (les plus anciennes ouvertes) : pluie P2 + fleurs P2.
+
+## 9. Ici, un cadeau de Noël est interdit 🎁 — Partie 1 (fabriquée 2026-12-23)
+- Dossier : shorts/cadeau — voix Chatterbox « Narrateur ».
+- Règle : le soir de Noël, sous chaque sapin, il y a un cadeau de trop (papier rouge, ruban doré, léger comme vide). Personne ne l'a acheté, on ne l'ouvre jamais ; il disparaît le 26 au matin. Le boulanger le cache sous une couverture, Mamie Rose le pose dans la neige, le maire dit « c'est une tradition ».
+- Papi : son grand frère en a ouvert un quand ils étaient petits ; il l'a refermé tout de suite, le lendemain il ne riait plus, ne parlait plus, passait ses journées à regarder la porte « comme s'il attendait quelqu'un ».
+- Cette année : le cadeau est bleu et porte un nom, celui de Moi. Maman le range en haut de l'armoire (« Va te coucher. Tout de suite. »). Léa appelle : chez elle, chez le boulanger, chez Mamie Rose, partout le cadeau porte le même nom, celui de Moi.
+- Cliffhanger : à 23 h 55 le cadeau est revenu sous le sapin ; l'étiquette est écrite de la main de Moi : « Ouvre-moi avant minuit. Après, ce sera trop tard. » Premier coup de minuit ; dans la boîte, la voix de Moi chuchote : « Dépêche-toi. »
+- Partie 2 doit : ce qu'il y a dans la boîte (un message de Moi du futur ? le frère de Papi ?) ; pourquoi tous les cadeaux portent son nom ; ce qui arrive après minuit.
+
+## 5b. Ici, quand il pleut, tout le monde oublie ☔ — Partie 2 (fabriquée 2026-12-23)
+- Dossier : shorts/pluie-2 — voix Chatterbox « Narrateur » (« Des milliers de bocaux » remplacé par « Des milliers de pots en verre », recollé).
+- Révélé : la pluie ne fait rien oublier. Les hommes gris sortent de la mairie avec des bocaux en verre et aspirent par les fenêtres les souvenirs (petites lumières bleues) ; la pluie sert à ce que personne ne les voie. Dans le carnet de Léa, les pages avec le nom de Moi ont été arrachées.
+- La cave de la mairie : des milliers de bocaux étiquetés (« Mamie Rose — le jour de Biscuit », « Le boulanger — première fournée », « Léa — Moi et la cabane »). Moi vole le bocal de Léa, l'ouvre devant elle : la lumière entre dans ses yeux, elle se souvient (« T'étais où ? Ça fait trois jours que je te cherche ! »).
+- Sur la dernière étagère : un bocal vide avec le nom de Moi.
+- Cliffhanger : le 3e soir, un homme gris frappe : « Nous venons chercher votre fils. » Maman : « Mon fils ? Mais… je n'ai pas d'enfant. »
+- Partie 3 doit : Maman a été vidée de ses souvenirs de Moi ; pourquoi Moi n'oublie pas (et pourquoi ils veulent son souvenir à lui / le remplir) ; Moi et Léa rendent les bocaux à la ville ? qui commande les hommes gris (le maire ?).
+
+## 6b. Ici, mentir fait pousser une fleur 🌸 — Partie 2 (fabriquée 2026-12-23)
+- Dossier : shorts/fleurs-2 — voix Chatterbox « Narrateur ».
+- Révélé : des pas au-dessus du plafond ; Maman dit « On n'a pas de grenier » (nouvelle fleur). Trappe peinte dans le plafond du couloir. Au grenier : Papa, longue barbe, une seule fleur noire sur la tête.
+- Le secret : Papa était le coiffeur du maire ; chaque matin à 6 h il lui coupait des dizaines, des centaines de fleurs. Le maire est le plus grand menteur de la ville. Papa a voulu tout raconter ; le maire : « Si tu parles, ta famille disparaît. » Papa se cache, Maman ment chaque jour pour le protéger. « La fleur noire, c'est un mensonge pour sauver quelqu'un qu'on aime. »
+- Cliffhanger : à l'école le maire demande « Ton papa ? Toujours en voyage ? » ; Moi répond « Oui. En voyage. » → une fleur noire pousse. Le maire sourit : « C'est bien ce que je pensais. »
+- Partie 3 doit : le maire vient à la maison ; comment prouver devant toute la ville que le maire ment (lui faire pousser ses fleurs en public sans coiffeur ? une question piège ?) ; Papa redescend du grenier.
+
+Histoires ouvertes au 2026-12-23 (après les vidéos du 24) : fleurs (P2), minuit (P3), miroirs (P1), statues (P1), pluie (P2), cadeau (P1) → 6 ouvertes. Prochaines suites (les plus anciennes ouvertes) : minuit P4 (FIN) + miroirs P2.

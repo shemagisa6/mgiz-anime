@@ -2949,7 +2949,7 @@
     "style": "school",
     "pieces": []
    },
-   "look": "SPOOKY",
+   "look": "INDOOR_COOL",
    "actors": [
     {
      "who": "moi_noire",
