@@ -5,7 +5,7 @@ CAST["gris2"] = dict(CAST["gris"], skin="#c68a5a")
 S = []
 def shot(w, **k): S.append(dict(w=w, **k))
 RAIN = {"type": "rain"}
-JAR = {"type": "box", "w": 0.26, "h": 0.36, "d": 0.26, "color": "#7ac8ff", "glow": 1.3}
+JAR = {"type": "box", "w": 0.26, "h": 0.36, "d": 0.26, "color": "#2a6aff", "glow": 0.7}
 JAR_EMPTY = {"type": "box", "w": 0.26, "h": 0.36, "d": 0.26, "color": "#c8d8e0"}
 ST_N = dict(type="street", night=True)
 HOME_N = room("home", night=True)
@@ -17,7 +17,7 @@ def cellar(empty_label=False):
             p.append(dict(type="box", at=[x, -4.1], w=2.2, h=0.08, d=0.6, y=y, color="#5a3a22"))
             for j in range(5):
                 if random.random() < 0.85:
-                    p.append(dict(type="box", at=[round(x - 0.85 + j * 0.42, 2), -4.05], w=0.24, h=0.32, d=0.24, y=y + 0.08, color="#7ac8ff", glow=1.2))
+                    p.append(dict(type="box", at=[round(x - 0.85 + j * 0.42, 2), -4.05], w=0.24, h=0.32, d=0.24, y=y + 0.08, color="#2a6aff", glow=0.7))
     return room("hall", night=True, pieces=p)
 CELLAR = cellar()
 LABEL = lambda lines: letter(lines, color="#2a2a3a", paper="#f2ead0", night=True)
@@ -55,7 +55,7 @@ shot(W("Le deuxième soir"), set=ST_N, look="NIGHT", actors=[A("gris", [-1.0, -3
      cam={"size": "wide", "on": [0, -3], "move": "creep"}, fx=[RAIN])
 shot(W("Je me suis glissé"), set=room("hall", night=True), look="DARK", actors=[A("moi", [2.5, 0.5], to=[0.5, -1.5], speed=0.8, face="scared")], cam={"size": "full", "on": "moi", "move": "creep"})
 shot(W("En bas il y avait des étagères"), set=CELLAR, look="NIGHT", cam={"from": [0, 2.0, 3.5], "to": [0, 1.6, -4.1], "fov": 52, "end": {"from": [0, 2.0, 2.0], "to": [0, 1.6, -4.1], "fov": 50}},
-     fx=[{"type": "tint", "color": "rgba(80,160,255,0.12)"}, {"type": "dust"}], sfx=[{"w": W("Des milliers de bocaux"), "kind": "magic"}])
+     fx=[{"type": "tint", "color": "rgba(80,160,255,0.12)"}, {"type": "dust"}], sfx=[{"w": W("Des milliers de pots"), "kind": "magic"}])
 shot(W("Et sur chaque bocal"), set=CELLAR, look="NIGHT", actors=[A("moi", [0.4, -2.8], face_to=[0.4, -4.1], face="amazed")],
      cam={"from": [2.4, 1.7, -0.8], "to": [0, 1.5, -4.1], "fov": 46, "end": {"from": [2.0, 1.7, -1.4], "to": [0, 1.5, -4.1], "fov": 44}}, fx=[{"type": "sparkles"}])
 st, cm = LABEL(["MAMIE ROSE", "LE JOUR DE BISCUIT"])
@@ -78,8 +78,8 @@ shot(W("J'ai pleuré"), set=room("home"), look="INDOOR_WARM", actors=[A("moi", [
 shot(W("Mais en rentrant chez moi"), set=ST_N, look="NIGHT", actors=[A("moi", [-2, 0.5], to=[2, 0.5], speed=0.8, face="worried")], cam={"size": "full", "on": "moi", "move": "creep"}, fx=[RAIN])
 st, cm = LABEL(["MOI", "(VIDE)"])
 shot(W("Sur la dernière étagère"), set=st, look="INDOOR_COOL", cam=cm, sfx=[{"w": W("Avec mon nom dessus"), "kind": "sting"}])
-shot(W("Le troisième soir"), set=HOME_N, look="NIGHT", actors=[A("maman", [0.6, -3.2], face_to=[0.6, -4.5], do="reach", face="neutral")],
-     cam={"size": "full", "on": "maman", "move": "push_in"}, fx=[RAIN], sfx=[{"w": W("quelqu'un a frappé"), "kind": "thud"}, {"w": W("quelqu'un a frappé") + 1, "kind": "thud"}])
+shot(W("Le troisième soir"), set=room("home", night=True, pieces=[door(0.3)]), look="NIGHT", actors=[A("maman", [-1.0, -2.0], to=[0.0, -3.0], speed=0.8, face="worried")],
+     cam={"from": [1.8, 1.4, 0.8], "to": [0.2, 1.2, -3.8], "fov": 50, "end": {"from": [1.5, 1.4, 0.0], "to": [0.2, 1.2, -3.8], "fov": 48}}, fx=[RAIN], sfx=[{"w": W("quelqu'un a frappé"), "kind": "thud"}, {"w": W("quelqu'un a frappé") + 1, "kind": "thud"}])
 shot(W("C'était un homme gris"), set=ST_N, look="NIGHT", actors=[A("gris", [0, -0.5], face="smug", holds=JAR_EMPTY, face_to=[0, 6])], cam={"size": "medium", "on": "gris", "angle": "low", "move": "push_in"}, fx=[RAIN])
 shot(W("Bonsoir madame"), set=ST_N, look="NIGHT", actors=[A("gris", [0, -0.5], face="smile", talk=True, holds=JAR_EMPTY, face_to=[0, 6])], cam={"size": "close", "on": "gris", "move": "push_in"}, fx=[RAIN],
      sfx=[{"w": W("chercher votre fils"), "kind": "heartbeat"}])
