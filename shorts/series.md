@@ -151,8 +151,8 @@ Histoires ouvertes au 2026-12-22 (après les vidéos du 23) : pluie (P1), fleurs
 
 Histoires ouvertes au 2026-12-23 (après les vidéos du 24) : fleurs (P2), minuit (P3), miroirs (P1), statues (P1), pluie (P2), cadeau (P1) → 6 ouvertes. Prochaines suites (les plus anciennes ouvertes) : minuit P4 (FIN) + miroirs P2.
 
-## Ici, tes rêves passent à la télé 📺 — Partie 1 (écrite le 2026-12-23, PAS ENCORE PUBLIÉE)
-- Dossier : shorts/reves-tele — voix Conteur, 1er épisode rendu dans Blender, 1 min 11.
+## Ici, tes rêves passent à la télé 📺 — Partie 1 (publication 2026-12-25 12 h 15)
+- Dossier : shorts/reves-tele — voix Conteur, 1er épisode rendu dans Blender, 1 min 10.
 - Règle : chaque matin à 7 h, les rêves de tout le monde passent à la télé ; interdit d'éteindre.
 - Exemples : le boulanger danse avec sa baguette, Mamie Rose vole une couronne, Léa a les réponses du contrôle.
 - Mystère : l'écran de Moi reste toujours noir ; ce matin il s'allume et montre Moi endormi, vu par quelqu'un. Une main avec une bague rouge : Maman. « C'est le mien. Et ce n'est pas un rêve… c'est un souvenir. »

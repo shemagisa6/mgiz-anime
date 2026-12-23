@@ -49,7 +49,7 @@ Donc, chaque jour, lis `shorts/series.md` et `shorts/posted.md`, puis fais :
 - **1 suite** : la Partie suivante de l'histoire ouverte dont la Partie 1 a fait le plus de vues (« Partie N doit » dans series.md).
 - Une histoire se termine en 2 ou 3 parties ; la dernière partie peut finir sans cliffhanger mais garde « Abonne-toi ».
 - Les vieilles histoires peu vues peuvent attendre.
-- `shorts/reves-tele` (Partie 1) est prête : script, plans et story déjà écrits, **pas encore publiée**. Prends-la comme 1re nouvelle histoire (refais la voix et le rendu, relance `make_story.py`), puis retire cette ligne.
+- Série du 25/12 seulement : `reves-tele` P1 (nouvelle histoire n° 1) est déjà programmée à 12 h 15. Il reste 1 nouvelle histoire (17 h 15) + 1 suite (19 h 15) pour ce jour-là. Retire cette ligne ensuite.
 
 ## 2. Règles de l'utilisateur (toujours)
 - Histoire intrigante, **205-235 mots** (voix de 62 à 74 s). Vidéo d'environ 1 minute, jamais plus de 1 min 17.
