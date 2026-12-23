@@ -1,0 +1,3098 @@
+{
+ "title": "Ici, mentir fait pousser une fleur 🌸 (Partie 2)",
+ "fps": 30,
+ "end_hold": 1.6,
+ "captions": {
+  "style": "word",
+  "highlight": [
+   "Papa",
+   "grenier",
+   "trappe",
+   "noire.",
+   "menteur",
+   "coiffeur.",
+   "disparaît.",
+   "protéger.",
+   "voyage.",
+   "pensais.",
+   "Abonne-toi"
+  ]
+ },
+ "music": {
+  "mood": "mystery",
+  "stop_at_word": 193,
+  "level": 0.5
+ },
+ "vignette": 0.3,
+ "cast": {
+  "moi": {
+   "skin": "#f2c79b",
+   "shirt": "#2fa4a8",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_noire": {
+   "skin": "#f2c79b",
+   "shirt": "#2fa4a8",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true,
+   "hat": {
+    "type": "flower",
+    "color": "#0a0a0c",
+    "scale": 1.0
+   }
+  },
+  "maman_chapeau": {
+   "skin": "#f2c79b",
+   "shirt": "#d8563a",
+   "shirt_detail": "buttons",
+   "shirt2": "#f4e0c0",
+   "pants": "#3a3a5a",
+   "hair": {
+    "style": "long",
+    "color": "#5a3820"
+   },
+   "hat": {
+    "type": "straw",
+    "color": "#8a5a8a"
+   }
+  },
+  "maman_fleurs": {
+   "skin": "#f2c79b",
+   "shirt": "#d8563a",
+   "shirt_detail": "buttons",
+   "shirt2": "#f4e0c0",
+   "pants": "#3a3a5a",
+   "hair": {
+    "style": "long",
+    "color": "#5a3820"
+   },
+   "hat": {
+    "type": "flowers",
+    "black": true
+   }
+  },
+  "papa": {
+   "skin": "#d8a878",
+   "shirt": "#5a6a4a",
+   "shirt_detail": "buttons",
+   "pants": "#3a3a2a",
+   "hair": {
+    "style": "curly",
+    "color": "#4a3020"
+   },
+   "beard": "#4a3020",
+   "hat": {
+    "type": "flower",
+    "color": "#0a0a0c",
+    "scale": 1.0
+   }
+  },
+  "papa_jeune": {
+   "skin": "#d8a878",
+   "shirt": "#f4f0e6",
+   "shirt_detail": "buttons",
+   "pants": "#2a2a3a",
+   "hair": {
+    "style": "short",
+    "color": "#4a3020"
+   }
+  },
+  "maire": {
+   "skin": "#c68a5a",
+   "shirt": "#2a2a3a",
+   "shirt_detail": "tie",
+   "shirt2": "#c8323a",
+   "pants": "#2a2a3a",
+   "hair": {
+    "style": "side",
+    "color": "#1a1a1a"
+   },
+   "hat": {
+    "type": "tophat",
+    "color": "#1a1a22"
+   },
+   "mustache": "#1a1a1a",
+   "scarf": "#c8a83a"
+  },
+  "maire_fleurs": {
+   "skin": "#c68a5a",
+   "shirt": "#2a2a3a",
+   "shirt_detail": "tie",
+   "shirt2": "#c8323a",
+   "pants": "#2a2a3a",
+   "hair": {
+    "style": "side",
+    "color": "#1a1a1a"
+   },
+   "hat": {
+    "type": "flowers"
+   },
+   "mustache": "#1a1a1a",
+   "scarf": "#c8a83a"
+  }
+ },
+ "shots": [
+  {
+   "w": 0,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      0,
+      -1.6
+     ],
+     "face": "sad",
+     "look": 0.4
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "papa",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0,
+     "dur": 2.4,
+     "text": "PAPA ?",
+     "y": 0.16,
+     "size": 150
+    }
+   ],
+   "sfx": [
+    {
+     "w": 0,
+     "kind": "heartbeat"
+    }
+   ]
+  },
+  {
+   "w": 16,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     }
+    ]
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "maman_fleurs",
+     "at": [
+      0,
+      -2.0
+     ],
+     "face": "worried"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "maman_fleurs",
+    "angle": "high",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 25,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.0
+      ],
+      "w": 1.25,
+      "h": 1.78,
+      "d": 0.03,
+      "y": 0.86,
+      "color": "#f4ecd8"
+     },
+     {
+      "type": "text",
+      "text": "Ne lui dis rien.",
+      "at": [
+       0,
+       -0.97
+      ],
+      "y": 2.3400000000000003,
+      "w": 1.05,
+      "h": 0.26,
+      "color": "#2a2a3a"
+     },
+     {
+      "type": "text",
+      "text": "Il ne doit pas savoir",
+      "at": [
+       0,
+       -0.97
+      ],
+      "y": 2.0200000000000005,
+      "w": 1.05,
+      "h": 0.26,
+      "color": "#2a2a3a"
+     },
+     {
+      "type": "text",
+      "text": "que je suis toujours",
+      "at": [
+       0,
+       -0.97
+      ],
+      "y": 1.7000000000000002,
+      "w": 1.05,
+      "h": 0.26,
+      "color": "#2a2a3a"
+     },
+     {
+      "type": "text",
+      "text": "dans la maison.",
+      "at": [
+       0,
+       -0.97
+      ],
+      "y": 1.3800000000000003,
+      "w": 1.05,
+      "h": 0.26,
+      "color": "#2a2a3a"
+     }
+    ],
+    "night": false
+   },
+   "look": "INDOOR_COOL",
+   "cam": {
+    "from": [
+     0.0,
+     1.45,
+     2.3
+    ],
+    "to": [
+     0,
+     1.45,
+     -1.0
+    ],
+    "fov": 40,
+    "end": {
+     "from": [
+      0.0,
+      1.45,
+      1.8
+     ],
+     "to": [
+      0,
+      1.45,
+      -1.0
+     ],
+     "fov": 40
+    }
+   },
+   "sfx": [
+    {
+     "w": 45,
+     "kind": "sting",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "w": 49,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     }
+    ]
+   },
+   "look": "INDOOR_COOL",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -1.6
+     ],
+     "face": "shocked",
+     "look": 0.4
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "moi",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "w": 53,
+     "text": "3 ANS",
+     "y": 0.16,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "w": 56,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "cupboard",
+      "at": [
+       0,
+       -3.8
+      ]
+     }
+    ]
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -2.8
+     ],
+     "face_to": [
+      0,
+      -3.8
+     ],
+     "do": "reach",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": [
+     0,
+     -3.0
+    ],
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "w": 59,
+     "kind": "creak",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "w": 61,
+   "set": {
+    "type": "room",
+    "style": "hall",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "banner",
+      "at": [
+       -3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     },
+     {
+      "type": "banner",
+      "at": [
+       3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -1.4
+     ],
+     "do": "look_around",
+     "face": "worried"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": "moi",
+    "move": "creep"
+   }
+  },
+  {
+   "w": 63,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       -0.6,
+       -2.8
+      ]
+     }
+    ]
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.9,
+      -1.6
+     ],
+     "face": "sad",
+     "do": "shrug"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": [
+     0.2,
+     -2.2
+    ],
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "w": 36,
+     "text": "RIEN",
+     "y": 0.16,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "w": 67,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.8
+      ]
+     }
+    ],
+    "night": true
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -1.4
+     ],
+     "face": "scared",
+     "look": 0.8
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "moi",
+    "angle": "high",
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "w": 74,
+     "kind": "thud",
+     "gain": 0.6
+    },
+    {
+     "w": 75,
+     "kind": "thud",
+     "gain": 0.6
+    },
+    {
+     "w": 76,
+     "kind": "thud",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "w": 81,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "table",
+      "at": [
+       0,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "maman_chapeau",
+     "at": [
+      -0.6,
+      -3.2
+     ],
+     "yaw": 0,
+     "do": "eat",
+     "face": "smile"
+    },
+    {
+     "who": "moi",
+     "at": [
+      0.8,
+      -1.9
+     ],
+     "face_to": "maman_chapeau",
+     "face": "smug",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": [
+     0,
+     -2.6
+    ],
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 95,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     }
+    ]
+   },
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "maman_chapeau",
+     "at": [
+      0,
+      -2.0
+     ],
+     "face": "neutral",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "maman_chapeau",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 102,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     }
+    ]
+   },
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "maman_chapeau",
+     "at": [
+      0,
+      -2.0
+     ],
+     "face": "worried"
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "maman_chapeau",
+    "angle": "high",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "shake",
+     "w": 110,
+     "dur": 0.3,
+     "amount": 0.04
+    }
+   ],
+   "sfx": [
+    {
+     "w": 110,
+     "kind": "boing"
+    }
+   ]
+  },
+  {
+   "w": 113,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.8
+      ],
+      "w": 1.0,
+      "h": 0.06,
+      "d": 1.0,
+      "y": 3.3,
+      "color": "#d8c8a8"
+     },
+     {
+      "type": "chair",
+      "at": [
+       0,
+       -1.8
+      ]
+     }
+    ],
+    "night": true
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -1.8
+     ],
+     "y": 0.5,
+     "do": "reach",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": "moi",
+    "angle": "low",
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "w": 132,
+     "kind": "click"
+    }
+   ]
+  },
+  {
+   "w": 143,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.8
+      ],
+      "w": 1.0,
+      "h": 0.06,
+      "d": 1.0,
+      "y": 3.3,
+      "color": "#d8c8a8"
+     },
+     {
+      "type": "chair",
+      "at": [
+       0,
+       -1.8
+      ]
+     }
+    ],
+    "night": true
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -1.8
+     ],
+     "y": 0.5,
+     "do": "hold_up",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "moi",
+    "angle": "low",
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "w": 146,
+     "kind": "creak"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust"
+    }
+   ]
+  },
+  {
+   "w": 149,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "cam": {
+    "size": "wide",
+    "on": [
+     0,
+     -2.8
+    ],
+    "move": "creep"
+   },
+   "fx": [
+    {
+     "type": "dust"
+    }
+   ]
+  },
+  {
+   "w": 160,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      0,
+      -2.4
+     ],
+     "do": "sit",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": "papa",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 176,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      0,
+      -2.4
+     ],
+     "do": "sit",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "papa",
+    "angle": "high",
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "w": 182,
+     "kind": "sting",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "w": 184,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      0,
+      -2.0
+     ],
+     "face": "cry",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "papa",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 191,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -1.6
+     ],
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "moi",
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "w": 191,
+     "kind": "heartbeat"
+    }
+   ]
+  },
+  {
+   "w": 193,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DREAM",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      -0.35,
+      -2.0
+     ],
+     "face_to": "moi",
+     "do": "give",
+     "face": "cry"
+    },
+    {
+     "who": "moi",
+     "at": [
+      0.4,
+      -1.9
+     ],
+     "face_to": "papa",
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": [
+     0,
+     -2.0
+    ],
+    "move": "orbit_left"
+   },
+   "fx": [
+    {
+     "type": "hearts"
+    }
+   ]
+  },
+  {
+   "w": 206,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "face_to": "moi",
+     "do": "talk",
+     "face": "sad",
+     "talk": true
+    },
+    {
+     "who": "moi",
+     "at": [
+      0.7,
+      -1.7
+     ],
+     "face_to": "papa",
+     "face": "worried"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": [
+     0,
+     -1.9
+    ],
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 211,
+   "set": {
+    "type": "room",
+    "style": "hall",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "banner",
+      "at": [
+       -3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     },
+     {
+      "type": "banner",
+      "at": [
+       3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     }
+    ]
+   },
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "papa_jeune",
+     "at": [
+      0.8,
+      -2.0
+     ],
+     "face_to": "maire",
+     "do": "sweep",
+     "face": "smile"
+    },
+    {
+     "who": "maire",
+     "at": [
+      -0.6,
+      -2.0
+     ],
+     "do": "sit",
+     "face": "smug",
+     "yaw": 0
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": [
+     0,
+     -2.0
+    ],
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "color": "rgba(255,220,150,0.15)"
+    }
+   ]
+  },
+  {
+   "w": 218,
+   "set": "street",
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "papa_jeune",
+     "at": [
+      -2,
+      0.5
+     ],
+     "to": [
+      2,
+      0.5
+     ],
+     "face": "smile"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": "papa_jeune",
+    "move": "pan_right"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "w": 220,
+     "text": "6:00",
+     "y": 0.16,
+     "size": 150
+    },
+    {
+     "type": "tint",
+     "color": "rgba(255,220,150,0.15)"
+    }
+   ],
+   "sfx": [
+    {
+     "w": 220,
+     "kind": "bell"
+    }
+   ]
+  },
+  {
+   "w": 228,
+   "set": {
+    "type": "room",
+    "style": "hall",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "banner",
+      "at": [
+       -3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     },
+     {
+      "type": "banner",
+      "at": [
+       3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     }
+    ]
+   },
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "maire_fleurs",
+     "at": [
+      0,
+      -2.0
+     ],
+     "do": "sit",
+     "face": "smug",
+     "yaw": 0
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "maire_fleurs",
+    "angle": "high",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "tint",
+     "color": "rgba(255,220,150,0.15)"
+    },
+    {
+     "type": "sparkles",
+     "on": "maire_fleurs"
+    }
+   ],
+   "sfx": [
+    {
+     "w": 240,
+     "kind": "pop"
+    },
+    {
+     "w": 18,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "w": 244,
+   "set": "square",
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "maire",
+     "at": [
+      0,
+      0
+     ],
+     "do": "wave",
+     "face": "smile"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "maire",
+    "angle": "low",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 254,
+   "set": "square",
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "maire_fleurs",
+     "at": [
+      0,
+      0
+     ],
+     "do": "hands_hips",
+     "face": "evil"
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "maire_fleurs",
+    "angle": "low",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "w": 255,
+     "text": "MENTEUR",
+     "y": 0.16,
+     "size": 140
+    }
+   ],
+   "sfx": [
+    {
+     "w": 255,
+     "kind": "sting"
+    }
+   ]
+  },
+  {
+   "w": 262,
+   "set": {
+    "type": "room",
+    "style": "hall",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "banner",
+      "at": [
+       -3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     },
+     {
+      "type": "banner",
+      "at": [
+       3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     }
+    ]
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "maire",
+     "at": [
+      0,
+      -2.0
+     ],
+     "do": "sit",
+     "face": "smug",
+     "yaw": 0
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "maire",
+    "move": "orbit_right"
+   }
+  },
+  {
+   "w": 269,
+   "set": {
+    "type": "room",
+    "style": "hall",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "banner",
+      "at": [
+       -3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     },
+     {
+      "type": "banner",
+      "at": [
+       3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     }
+    ]
+   },
+   "look": "INDOOR_COOL",
+   "actors": [
+    {
+     "who": "papa_jeune",
+     "at": [
+      0.7,
+      -1.8
+     ],
+     "face_to": "maire",
+     "do": "point",
+     "face": "angry",
+     "talk": true
+    },
+    {
+     "who": "maire",
+     "at": [
+      -0.7,
+      -2.0
+     ],
+     "face_to": "papa_jeune",
+     "face": "neutral"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": [
+     0,
+     -1.9
+    ],
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 282,
+   "set": {
+    "type": "room",
+    "style": "hall",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "banner",
+      "at": [
+       -3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     },
+     {
+      "type": "banner",
+      "at": [
+       3,
+       -4.3
+      ],
+      "y": 4.2,
+      "color": "#5a2a5a"
+     }
+    ]
+   },
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "maire",
+     "at": [
+      0,
+      -2.0
+     ],
+     "do": "point",
+     "face": "evil",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "maire",
+    "angle": "low",
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "w": 285,
+     "kind": "sting"
+    }
+   ]
+  },
+  {
+   "w": 288,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      0,
+      -2.4
+     ],
+     "do": "sit",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "size": "wide",
+    "on": [
+     0,
+     -2.6
+    ],
+    "move": "pull_out"
+   }
+  },
+  {
+   "w": 292,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     }
+    ]
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "maman_chapeau",
+     "at": [
+      0,
+      -2.0
+     ],
+     "face": "sad",
+     "do": "hold"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "maman_chapeau",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 301,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       -3.8,
+       -3.0
+      ]
+     },
+     {
+      "type": "table",
+      "at": [
+       3.2,
+       -1.4
+      ]
+     },
+     {
+      "type": "chair",
+      "at": [
+       2.4,
+       -0.8
+      ],
+      "rot": 180
+     },
+     {
+      "type": "shelf",
+      "at": [
+       -2.3,
+       -4.2
+      ],
+      "w": 1.6
+     },
+     {
+      "type": "rug",
+      "at": [
+       0,
+       0.6
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       3.2,
+       -1.4
+      ],
+      "y_offset": 0.96
+     },
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -3.0
+      ]
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.1,
+       -2.4
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       -2.0,
+       -3.6
+      ],
+      "w": 0.8,
+      "h": 0.7,
+      "d": 0.8,
+      "color": "#7a5a3a"
+     },
+     {
+      "type": "box",
+      "at": [
+       2.2,
+       -3.4
+      ],
+      "w": 0.9,
+      "h": 0.5,
+      "d": 0.7,
+      "color": "#6a4a2a"
+     }
+    ],
+    "night": true
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      0,
+      -2.0
+     ],
+     "face": "sad",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "papa",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "sparkles",
+     "on": "papa"
+    }
+   ]
+  },
+  {
+   "w": 315,
+   "set": {
+    "type": "room",
+    "style": "school",
+    "pieces": []
+   },
+   "look": "INDOOR_COOL",
+   "actors": [
+    {
+     "who": "maire",
+     "at": [
+      0,
+      -2.8
+     ],
+     "to": [
+      0,
+      -2.0
+     ],
+     "face": "smile"
+    }
+   ],
+   "crowd": {
+    "n": 8,
+    "w": 5,
+    "d": 2,
+    "at": [
+     0,
+     -0.2
+    ],
+    "face_to": "maire",
+    "kids": "all"
+   },
+   "cam": {
+    "size": "full",
+    "on": "maire",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 325,
+   "set": {
+    "type": "room",
+    "style": "school",
+    "pieces": []
+   },
+   "look": "INDOOR_COOL",
+   "actors": [
+    {
+     "who": "maire",
+     "at": [
+      0,
+      -1.6
+     ],
+     "face": "smile",
+     "talk": true,
+     "do": "bow"
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "maire",
+    "angle": "low",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 339,
+   "set": {
+    "type": "room",
+    "style": "school",
+    "pieces": []
+   },
+   "look": "INDOOR_COOL",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -1.4
+     ],
+     "face": "determined",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "moi",
+    "move": "push_in"
+   }
+  },
+  {
+   "w": 350,
+   "set": {
+    "type": "room",
+    "style": "school",
+    "pieces": []
+   },
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "moi_noire",
+     "at": [
+      0,
+      -1.4
+     ],
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "moi_noire",
+    "angle": "high",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "shake",
+     "w": 354,
+     "dur": 0.3,
+     "amount": 0.04
+    }
+   ],
+   "sfx": [
+    {
+     "w": 354,
+     "kind": "boing"
+    }
+   ]
+  },
+  {
+   "w": 358,
+   "set": {
+    "type": "room",
+    "style": "school",
+    "pieces": []
+   },
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "maire",
+     "at": [
+      0,
+      -1.6
+     ],
+     "face": "smug",
+     "look": 0.4
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "maire",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "w": 364,
+     "text": "NOIRE",
+     "y": 0.16,
+     "size": 150
+    }
+   ],
+   "sfx": [
+    {
+     "w": 364,
+     "kind": "sting"
+    }
+   ]
+  },
+  {
+   "w": 367,
+   "set": {
+    "type": "room",
+    "style": "school",
+    "pieces": []
+   },
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "maire",
+     "at": [
+      0,
+      -1.6
+     ],
+     "face": "evil",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "maire",
+    "angle": "low",
+    "move": "push_in",
+    "dist": 1.1
+   },
+   "sfx": [
+    {
+     "w": 373,
+     "kind": "heartbeat"
+    }
+   ]
+  },
+  {
+   "w": 379,
+   "set": {
+    "type": "room",
+    "style": "school",
+    "pieces": []
+   },
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "moi_noire",
+     "at": [
+      0,
+      -1.4
+     ],
+     "face": "scared",
+     "do": "scared"
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "moi_noire",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "w": 379,
+     "text": "PARTIE 3 ?",
+     "y": 0.2,
+     "size": 120
+    }
+   ],
+   "sfx": [
+    {
+     "w": 379,
+     "kind": "pop"
+    }
+   ]
+  }
+ ]
+}

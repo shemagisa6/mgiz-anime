@@ -1,6 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from lib_story import *
-BLACK = {"type": "flower", "color": "#121014"}
+BLACK = {"type": "flower", "color": "#0a0a0c", "scale": 1.0}
 CAST["maman_chapeau"] = dict(CAST["maman"], hat={"type": "straw", "color": "#8a5a8a"})
 CAST["maman_fleurs"] = dict(CAST["maman"], hat={"type": "flowers", "black": True})
 CAST["papa"] = {"skin": "#d8a878", "shirt": "#5a6a4a", "shirt_detail": "buttons", "pants": "#3a3a2a", "hair": {"style": "curly", "color": "#4a3020"}, "beard": "#4a3020", "hat": BLACK}
@@ -41,7 +41,7 @@ shot(W("Je l'ai poussée"), set=HALL, look="NIGHT", actors=[A("moi", [0, -1.8], 
      sfx=[{"w": W("Elle s'est ouverte"), "kind": "creak"}], fx=[{"type": "dust"}])
 shot(W("Là-haut il faisait sombre"), set=ATTIC, look="DARK", cam={"size": "wide", "on": [0, -2.8], "move": "creep"}, fx=[{"type": "dust"}])
 shot(W("Au fond assis"), set=ATTIC, look="DARK", actors=[A("papa", [0, -2.4], do="sit", face="sad")], cam={"size": "full", "on": "papa", "move": "push_in"})
-shot(W("Et sur la tête une seule"), set=ATTIC, look="DARK", actors=[A("papa", [0, -2.4], do="sit", face="sad")], cam={"size": "close", "on": "papa", "angle": "high", "move": "push_in"},
+shot(W("Et sur la tête une seule"), set=ATTIC, look="DARK", actors=[A("papa", [0, -2.4], do="sit", face="sad")], cam={"size": "medium", "on": "papa", "angle": "high", "move": "push_in"},
      sfx=[{"w": W("fleur noire"), "kind": "sting", "gain": 0.6}])
 shot(W("Il a levé les yeux"), set=ATTIC, look="DARK", actors=[A("papa", [0, -2.0], face="cry", talk=True)], cam={"size": "close", "on": "papa", "move": "push_in"})
 shot(W("C'était Papa"), set=ATTIC, look="DARK", actors=[A("moi", [0, -1.6], face="cry")], cam={"size": "close", "on": "moi", "move": "push_in"}, sfx=[{"w": W("C'était Papa"), "kind": "heartbeat"}])
@@ -72,7 +72,7 @@ shot(W("Le lendemain à l'école"), set=room("school"), look="INDOOR_COOL", acto
      cam={"size": "full", "on": "maire", "move": "push_in"})
 shot(W("Il s'est penché"), set=room("school"), look="INDOOR_COOL", actors=[A("maire", [0, -1.6], face="smile", talk=True, do="bow")], cam={"size": "close", "on": "maire", "angle": "low", "move": "push_in"})
 shot(W("J'ai pensé à Papa"), set=room("school"), look="INDOOR_COOL", actors=[A("moi", [0, -1.4], face="determined", talk=True)], cam={"size": "close", "on": "moi", "move": "push_in"})
-shot(W("J'ai senti quelque chose"), set=room("school"), look="SPOOKY", actors=[A("moi_noire", [0, -1.4], face="scared")], cam={"size": "close", "on": "moi_noire", "angle": "high", "move": "push_in"},
+shot(W("J'ai senti quelque chose"), set=room("school"), look="INDOOR_COOL", actors=[A("moi_noire", [0, -1.4], face="scared")], cam={"size": "medium", "on": "moi_noire", "angle": "high", "move": "push_in"},
      fx=[{"type": "shake", "w": W("pousser sur ma tête"), "dur": 0.3, "amount": 0.04}], sfx=[{"w": W("pousser sur ma tête"), "kind": "boing"}])
 shot(W("Le maire a regardé"), set=room("school"), look="SPOOKY", actors=[A("maire", [0, -1.6], face="smug", look=0.4)], cam={"size": "close", "on": "maire", "move": "push_in"},
      fx=[{"type": "title", "w": W("Elle était noire"), "text": "NOIRE", "y": 0.16, "size": 150}], sfx=[{"w": W("Elle était noire"), "kind": "sting"}])

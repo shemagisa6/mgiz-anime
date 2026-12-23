@@ -21,6 +21,7 @@
 | 2026-12-23 | 17:15 | Ici, chaque matin quelqu'un se réveille roi 👑 (Partie 3) | post_b2c0dd4ef32871dc (SW87nBjYOTM, envoi programmé 2026-12-23 08:10 UTC après le quota, privé → public à 17 h 15) |
 | 2026-12-23 | 19:15 | Ici, à minuit, tout le monde doit dormir 🌙 (Partie 3) | post_5b3659b5877255bc (iXO-tJyoxcw, envoi programmé 2026-12-23 08:15 UTC après le quota, privé → public à 19 h 15) |
 | 2026-12-24 | 12:15 | Ici, un cadeau de Noël est interdit 🎁 (Partie 1) | post_c70e2d1d492f77a8 (envoi programmé 2026-12-24 08:05 UTC après le quota — 1er essai post_15ca8920f3d07c3a échoué youtube_daily_cap ; privé → public à 12 h 15) |
+| 2026-12-24 | 17:15 | Ici, quand il pleut, tout le monde oublie ☔ (Partie 2) | post_7eeadca74b54868e (envoi programmé 2026-12-24 08:10 UTC, quota ; privé → public à 17 h 15) |
 
 Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'utilisateur (« juste post les vidéos simple »), ces 3 posts partent en public dès la remise à zéro, le 18 vers 3 h ET. Le 18 compte donc déjà 3 vidéos : la routine commence le 19.
 
@@ -47,6 +48,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-23 | 17:15 | Ici, chaque matin quelqu'un se réveille roi 👑 (Partie 3) | post_36f9f90b179f05a2 |
 | 2026-12-23 | 19:15 | Ici, à minuit, tout le monde doit dormir 🌙 (Partie 3) | post_5b5fa314f08db088 |
 | 2026-12-24 | 12:15 | Ici, un cadeau de Noël est interdit 🎁 (Partie 1) | post_5ed95cac73844752 |
+| 2026-12-24 | 17:15 | Ici, quand il pleut, tout le monde oublie ☔ (Partie 2) | post_25106e9c8fb5894e |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
