@@ -14,10 +14,10 @@ The audio carries VoiceStudio's inaudible AudioSeal AI watermark.
 import os, sys
 PY = "/opt/voicestudio/app/.venv/bin/python"
 HERE = os.path.dirname(os.path.abspath(__file__))
-if not os.path.exists(PY): sys.exit(f"VoiceStudio not installed: run  bash {HERE}/setup_voicestudio.sh")
+if not os.path.exists(PY) or not __import__("shutil").which("deep-filter"): sys.exit(f"VoiceStudio not installed: run  bash {HERE}/setup_voicestudio.sh")
 if os.path.realpath(sys.prefix) != os.path.realpath("/opt/voicestudio/app/.venv"): os.execv(PY, [PY] + sys.argv)
 
-import argparse, io, json, re, subprocess, tempfile, urllib.request
+import argparse, io, json, re, shutil, subprocess, tempfile, urllib.request
 from difflib import SequenceMatcher
 import numpy as np, soundfile as sf
 
@@ -29,7 +29,7 @@ ap.add_argument("--tries", type=int, default=4)
 a = ap.parse_args()
 
 API = "http://127.0.0.1:3900"
-NAME = "Conteur"
+NAME = "Conteur (net)"  # reference cleaned on 2026-12-23: no fan noise
 REF = os.path.join(HERE, "..", "voices", "conteur_ref.wav")
 REF_TEXT = ("Dans ce monde, chaque maison a une porte interdite. Personne ne sait ce qu'il y a derrière. "
             "Hier soir, la mienne s'est ouverte toute seule. Et de l'autre côté, quelqu'un m'attendait.")
@@ -106,12 +106,20 @@ for j in jobs:
         out += [synth(j[0]) * j[1], np.zeros(int(SR * a.gap), "float32")]
     else: out.append(np.zeros(int(SR * j), "float32"))
 x = np.concatenate(out); x = x / np.abs(x).max() * .89
-tmp = tempfile.mktemp(suffix=".wav"); sf.write(tmp, x, SR)
+# clean the voice: the user wants no hiss / fan noise behind it
+d = tempfile.mkdtemp(); tmp = os.path.join(d, "voice.wav"); sf.write(tmp, x, SR)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-ar", "48000", os.path.join(d, "v48.wav")], check=True)
+subprocess.run(["deep-filter", "-D", "-o", os.path.join(d, "clean"), os.path.join(d, "v48.wav")], check=True, stdout=subprocess.DEVNULL)
+tmp = os.path.join(d, "clean", "v48.wav"); y, ys = sf.read(tmp, dtype="float32")
+fr = y[: len(y) // 960 * 960].reshape(-1, 960); rms = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-9)
+noise = np.percentile(rms[rms > -100], 5) - np.percentile(rms, 90) if (rms > -100).any() else -99
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=2:attack=8:release=120,aresample=44100",
                 "-ac", "1", "-c:a", "libmp3lame", "-b:a", "192k", a.out], check=True)
-os.remove(tmp)
+shutil.rmtree(d)
 dur = len(x) / SR
 print(f"{a.out}: {dur:.1f} s (VoiceStudio, Conteur); {sum(s >= .85 for s, _ in scores)}/{len(scores)} passages heard right, mean {np.mean([s for s, _ in scores]):.2f}")
+print(f"background noise: {noise:.0f} dB under the voice")
+if noise > -35: print("WARNING: hiss behind the voice - do not use this file")
 for s, t in scores:
     if s < .85: print(f"  CHECK {s:.2f}: {t}  -> rewrite with simpler words and redo")
 # tighten.py then removes about 14 % of silence: the voice must end up between 62 and 74 s

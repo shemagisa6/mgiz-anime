@@ -10,6 +10,7 @@
   "stop_at_word": N makes the music stop on a word (twist sting) and a low drone carry on.
 - SFX: every {"sfx": [{"w": word, "kind": ...}]} in the shots. Kinds: pop whoosh ding chime thud click
   creak magic boing sting bell splash crash swoosh_up tick heartbeat.
+  whoosh, swoosh_up, splash and crash are silent: the user wants no "shhh" and no fan-like sound in the videos.
 - The voice is never edited or re-timed. Soft peak limit, then a one linear gain to -14 LUFS, then a -3 dBFS limiter so decoded AAC peaks stay under -1 dB.
 """
 import json, subprocess, sys, os, tempfile, wave
@@ -135,10 +136,7 @@ def place(x, off_s, total_s):
 def sfx(kind):
     n = lambda d: np.arange(int(d * SR)) / SR
     if kind == 'pop': t = n(0.12); return np.sin(2 * np.pi * (400 + 900 * t / 0.12) * t) * np.exp(-t * 40)
-    if kind in ('whoosh', 'swoosh_up'):
-        t = n(0.5); x = rng.standard_normal(len(t)); k = np.sin(np.pi * t / 0.5) ** 2
-        y = np.convolve(x, np.ones(30) / 30, 'same') * k
-        return y * (1.5 if kind == 'whoosh' else 1.2)
+    if kind in ('whoosh', 'swoosh_up', 'splash', 'crash'): return np.zeros(10)  # noise effects: silent (user's rule, 2026-12-23)
     if kind == 'ding': return tone(midi(84), 1.2, 'bell', 0.8)
     if kind == 'chime': return sum(place(tone(midi(m), 1.0, 'bell', 0.5), i * 0.08, 1.4) for i, m in enumerate([79, 83, 86, 91]))
     if kind == 'thud': t = n(0.35); return np.sin(2 * np.pi * (60 + 60 * np.exp(-t * 20)) * t) * np.exp(-t * 12) + rng.standard_normal(len(t)) * np.exp(-t * 40) * 0.2
@@ -146,10 +144,8 @@ def sfx(kind):
     if kind == 'creak': t = n(0.9); return np.sign(np.sin(2 * np.pi * (180 + 60 * np.sin(t * 9)) * t)) * 0.15 * np.sin(np.pi * t / 0.9)
     if kind == 'magic': return sum(place(tone(midi(m), 0.6, 'bell', 0.35), i * 0.05, 1.2) for i, m in enumerate([84, 88, 91, 96, 100, 103]))
     if kind == 'boing': t = n(0.5); return np.sin(2 * np.pi * (200 + 120 * np.sin(t * 40) * np.exp(-t * 4)) * t) * np.exp(-t * 6)
-    if kind == 'sting': return sum(tone(midi(m), 2.0, 'pad', 0.5) for m in [45, 52, 56]) + tone(midi(33), 2.0, 'bass', 1.0)
+    if kind == 'sting': return sum(tone(midi(m), 1.6, 'piano', 0.5) for m in [57, 64, 68])  # no low hum
     if kind == 'bell': return tone(midi(55), 3.0, 'bell', 1.0)
-    if kind == 'splash': t = n(0.7); return rng.standard_normal(len(t)) * np.exp(-t * 6) * 0.6
-    if kind == 'crash': t = n(1.0); return (rng.standard_normal(len(t)) * np.exp(-t * 4) + np.sin(2 * np.pi * 70 * t) * np.exp(-t * 8)) * 0.7
     if kind == 'tick': t = n(0.05); return np.sin(2 * np.pi * 2000 * t) * np.exp(-t * 120)
     if kind == 'heartbeat': b = np.sin(2 * np.pi * 55 * n(0.15)) * np.exp(-n(0.15) * 25); return place(b, 0, 0.9) + place(b, 0.25, 0.9) * 0.7
     return np.zeros(10)
@@ -188,6 +184,8 @@ def main():
             at = words[e['w']]['s'] if 'w' in e and e['w'] < len(words) else e.get('t', 0)
             add(fx, sfx(e['kind']) * e.get('gain', 1.0), max(0, at + e.get('offset', 0)))
     vr = gated_rms(v)
+    f = voice[:len(voice) // 960 * 960].reshape(-1, 960); r = 20 * np.log10(np.sqrt((f ** 2).mean(1)) + 1e-9); r = r[r > -100]
+    if np.percentile(r, 5) - np.percentile(r, 90) > -35: sys.exit('STOP: there is hiss behind the voice. Run: deep-filter -D -o clean <voice 48 kHz wav>, then use the clean file.')
     level = mus_cfg.get('level', 0.3 if not mus_cfg.get('synth') else 0.5)
     if np.abs(mbed).max() > 0: mbed *= level * vr / gated_rms(mbed, -30)
     if np.abs(fx).max() > 0:

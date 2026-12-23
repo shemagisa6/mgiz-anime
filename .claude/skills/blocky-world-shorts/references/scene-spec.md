@@ -96,7 +96,7 @@ Explicit camera: `{"from": [x, y, z], "to": [x, y, z], "fov": 40, "end": {"from"
 - Screen: flash (white), fade_in, fade_out (black), shake (`amount` 0.03-0.1), tint (`color` rgba), title (`text`, `y`, `size`, `color`: big text on screen).
 
 ### sfx (in finish.py)
-`{"w": 32, "kind": "ding", "gain": 1.0, "offset": 0}` or `"t"` seconds. Kinds: pop, whoosh, ding, chime, thud, click, creak, magic, boing, sting, bell, splash, crash, swoosh_up, tick, heartbeat.
+`{"w": 32, "kind": "ding", "gain": 1.0, "offset": 0}` or `"t"` seconds. Kinds: pop, ding, chime, thud, click, creak, magic, boing, sting, bell, tick, heartbeat. (whoosh, swoosh_up, splash and crash are silent: the user wants no "shhh" noise.)
 
 ## props (`type`)
 Buildings and town: house (`w`,`d`,`h`,`color`,`color2` roof,`text` sign,`texture`), shop (`text`,`awning`), tower, clocktower (`hour`,`minute`), castle_wall, gate (`open`,`glow`), wall, door (`open`,`glow`,`lock`,`color`), window (`glow`), stall (`text`,`goods`), lamp, lantern (floats), fence, bench, fountain, well, cart (`goods`), sign (`text`), banner, carpet, line (`color`,`d`,`angle`: a glowing line on the ground), mailbox, statue, boat.

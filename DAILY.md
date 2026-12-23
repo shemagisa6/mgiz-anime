@@ -8,6 +8,7 @@ Tout est en français.
 **Règles données par l'utilisateur le 2026-12-23 (elles remplacent les anciennes) :**
 - **Voix : « Conteur »** (VoiceStudio, `kit/voices/conteur_ref.wav`) dans TOUTES les vidéos, suites comprises. Aucune autre voix : si VoiceStudio ne marche pas, ne fabrique pas la vidéo avec une autre voix, dis-le dans le résumé.
 - **Son de fond : `kit/audio/fond.mp3`** (envoyé par l'utilisateur) derrière la voix dans TOUTES les vidéos. `finish.py` le met tout seul.
+- **Aucun souffle ni bruit de ventilateur** : on entend seulement la voix, le son de fond et de petits bruitages nets. `tts_voicestudio.py` nettoie la voix (DeepFilterNet), `finish.py` refuse une voix qui souffle et coupe les « whoosh ». Une voix faite avant ce changement est à refaire.
 - **Environ 1 minute, JAMAIS plus de 1 min 17** (la durée du son de fond). `finish.py` refuse au-delà de 77 s.
 - **Image finale dans Blender** (`render.mjs blender`) : meilleurs personnages, meilleurs mouvements.
 - **Refaire le même genre que les vidéos qui percent** (section 1).

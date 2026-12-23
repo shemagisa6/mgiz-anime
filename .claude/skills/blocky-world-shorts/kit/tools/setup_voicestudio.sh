@@ -71,3 +71,10 @@ for f in config.json tokenizer.json vocabulary.txt model.bin; do
   [ -s $D/$f ] || { curl -fsSL --retry 5 -o $D/$f.tmp https://huggingface.co/Systran/faster-whisper-small/resolve/main/$f && mv $D/$f.tmp $D/$f; }
 done
 echo "  ok  voicestudio + whisper check"
+
+# DeepFilterNet (MIT/Apache-2.0): removes the steady fan-like hiss from the voice
+if ! deep-filter --version >/dev/null 2>&1; then
+  T=$(mktemp); curl -fsSL --retry 3 -o "$T" https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl
+  echo "70775e251eee44c0f2451a1e833326cf8bcbbe304d3e7cd12851e6fce72ef7da  $T" | sha256sum -c - >/dev/null && install -m755 "$T" /usr/local/bin/deep-filter; rm -f "$T"
+fi
+deep-filter --version >/dev/null && echo "  ok  deep-filter (voice cleaning)"
