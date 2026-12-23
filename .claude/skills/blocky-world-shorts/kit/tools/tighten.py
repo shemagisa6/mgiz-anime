@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """Resserre le rythme de la voix (méthode yt-edit : couper les silences par le MILIEU).
 
-Usage : python3 tighten.py voice.mp3 work/words.json [--max 0.38] [--min-total 90]
+Usage : python3 tighten.py voice.mp3 work/words.json [--max 0.38] [--min-total 60]
 - Toute pause entre deux mots plus longue que --max est ramenée à --max (on coupe au milieu,
   pour garder une respiration de chaque côté).
 - Garde l'original : voice_raw_untight.mp3 et work/words_untight.json.
 - Réécrit voice.mp3 et work/words.json avec les nouveaux temps (pas besoin de réaligner).
 - Si la voix resserrée ferait moins de --min-total secondes, s'arrête sans rien changer
-  (allonge le script plutôt que de passer sous 1 min 30).
+  (allonge le script plutôt que de passer sous 1 min).
 """
 import argparse, json, shutil, subprocess, sys, os
 
 ap = argparse.ArgumentParser()
 ap.add_argument('voice'); ap.add_argument('words')
 ap.add_argument('--max', type=float, default=0.38)
-ap.add_argument('--min-total', type=float, default=90.0)
+ap.add_argument('--min-total', type=float, default=60.0)
 a = ap.parse_args()
 
 raw = json.load(open(a.words))

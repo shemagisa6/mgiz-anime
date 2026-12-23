@@ -9,7 +9,7 @@
 - Cliffhanger : une porte dorée apparaît dans la chambre avec le prénom de Moi + une clé dorée ; la porte s'ouvre toute seule et une voix dit son prénom.
 - Partie 2 doit : rappeler en 1 phrase, révéler à qui est la voix (piste : Papi jeune ? le Moi du futur ?), expliquer pourquoi Maman se tait, ouvrir un nouveau mystère.
 
-> Voix de la série : Piper fr_FR-tom-medium (gratuite), choisie par l'utilisateur, pour TOUS les épisodes.
+> Voix de la série depuis le 2026-12-23 : « Conteur » (VoiceStudio, `kit/voices/conteur_ref.wav`), choisie par l'utilisateur, pour TOUS les nouveaux épisodes, suites comprises.
 
 ## 2. Ici, à dix ans, tu reçois une lettre du futur ✉️ — Partie 1 (2026-12-17)
 - Dossier : shorts/lettre-du-futur (make_story.py importe shorts/lib_story.py)
@@ -68,36 +68,36 @@
 - Partie 2 doit : qui sont les hommes gris et ce qu'ils ont pris chez Léa (ses souvenirs ? son carnet ?) ; pourquoi Moi n'oublie pas ; ce qui arrive pendant les 3 jours de pluie.
 
 ## 1d. Ici, chaque maison a une porte interdite 🚪 — Partie 4, FIN (fabriquée 2026-12-20)
-- Dossier : shorts/porte-interdite-4 — voix Chatterbox « Narrateur ».
+- Dossier : shorts/porte-interdite-4 — ancienne voix « Narrateur ».
 - Révélé : l'ombre est « la partie de toi qui a peur ». Maman aussi s'est coupée en deux à 10 ans ; la vraie petite Maman est restée derrière la porte. Papi, Moi, l'ombre et Maman passent la porte dorée : Moi prend la main de l'ombre, Papi celle du petit Papi, Maman s'agenouille devant la petite fille. Flash → tous « entiers ».
 - Histoire terminée.
 
 ## 2d. Ici, à dix ans, tu reçois une lettre du futur ✉️ — Partie 4, FIN (fabriquée 2026-12-20)
-- Dossier : shorts/lettre-du-futur-4 — voix Chatterbox « Narrateur ».
+- Dossier : shorts/lettre-du-futur-4 — ancienne voix « Narrateur ».
 - Révélé : c'est le maire qui a écrit la fausse dernière lettre ; Léa lui dit non. Une enveloppe turquoise garde la voix du Moi adulte. Moi écrit « À partir de demain, chacun écrira sa propre lettre. » — les lettres tombent, le maire disparaît (il ne reste que son chapeau). La ville écrit ses propres lettres ; Moi écrit « Je t'attends. », la réponse : « Merci. »
 - Histoire terminée.
 
 ## 6. Ici, mentir fait pousser une fleur 🌸 — Partie 1 (fabriquée 2026-12-20)
-- Dossier : shorts/fleurs — voix Chatterbox « Narrateur ».
+- Dossier : shorts/fleurs — ancienne voix « Narrateur ».
 - Règle : chaque mensonge fait pousser une fleur sur ta tête (moteur : chapeau `flowers`, option `black`).
 - Exemples : le maire n'a jamais eu une seule fleur. Maman porte un chapeau de paille depuis 3 ans ; dessous, des centaines de fleurs. « Papa est en voyage » fait pousser une fleur noire.
 - Cliffhanger : une lettre de l'écriture de Papa, datée d'hier : « Ne lui dis rien. Il ne doit pas savoir que je suis toujours dans la maison. »
 - Partie 2 doit : où est Papa dans la maison ; pourquoi le maire n'a jamais de fleur (lien ?) ; ce que veut dire la fleur noire.
 
 ## 3b. Ici, chaque matin quelqu'un se réveille roi 👑 — Partie 2 (fabriquée 2026-12-21)
-- Dossier : shorts/couronne-noire-2 — voix Chatterbox « Narrateur ».
+- Dossier : shorts/couronne-noire-2 — ancienne voix « Narrateur ».
 - Révélé : la couronne noire tire Moi vers le château ; Léa s'excuse d'avoir reculé et vient avec lui. Dedans, un couloir de portraits de tous les rois d'un jour (boulanger, Mamie Rose, Léa) peints il y a cent ans (« PEINT EN 1926 ») : le château savait qui serait roi et quel jour. Au bout, un dernier tableau caché sous un drap noir (pas encore soulevé). En haut de la tour, la silhouette à capuche = le vieux roi (« vieuxroi », barbe blanche, couronne dorée, cape) : il dort là depuis cent ans et prête les couronnes dorées pour que la ville soit heureuse pendant son sommeil ; trop vieux, la couronne noire choisit son remplaçant, pour toujours.
 - Cliffhanger : au lever du soleil, aucun bruit, personne ne s'est réveillé (Maman dort) ; « personne ne se réveillera… tant que tu ne seras pas assis sur ce trône. »
 - Partie 3 doit : ce que montre le tableau sous le drap noir (Moi vieux sur le trône ? ou un autre enfant ?) ; Léa est éveillée car elle est avec Moi ; trouver une 3e voie (partager la couronne ? réveiller la ville sans s'asseoir ?) ; peut être la fin (3 ou 4 parties).
 
 ## 4b. Ici, à minuit, tout le monde doit dormir 🌙 — Partie 2 (fabriquée 2026-12-21)
-- Dossier : shorts/minuit-2 — voix Chatterbox « Narrateur » (passage « J'ai demandé » recollé).
+- Dossier : shorts/minuit-2 — ancienne voix « Narrateur » (passage « J'ai demandé » recollé).
 - Révélé : Léa et Moi s'enfuient, se cachent sous le comptoir de la boulangerie. Léa ne dort plus à minuit depuis 3 ans (une croix au feutre par nuit sur son bras) : à minuit « l'Invité », venu de sous la place, entre dans les adultes endormis, marche avec leurs jambes, parle avec leurs voix et leur fait creuser sous la fontaine ; « ils sont presque arrivés ». À 1 h tout le monde se recouche ; le matin Maman ne se souvient de rien mais a de la terre sous les ongles. Le maire : « À partir de ce soir, les enfants aussi dormiront à minuit. » Léa : « Il a fini de creuser. Maintenant… il veut les enfants. » Moi verse le lait chaud de Maman dans le pot de fleurs.
 - Cliffhanger : à minuit moins une, Léa tape à la fenêtre de Moi, les yeux fermés, et dit avec une voix qui n'est pas la sienne : « Ouvre. »
 - Partie 3 doit : Léa est-elle prise par l'Invité (elle s'est endormie ?) ; ce qu'il y a sous la fontaine ; comment chasser l'Invité ; peut être la fin.
 
 ## 7. Ici, les miroirs montrent demain 🪞 — Partie 1 (fabriquée 2026-12-21)
-- Dossier : shorts/miroirs — voix Chatterbox « Narrateur » (« n'en ont pas » remplacé par « disparaissent »).
+- Dossier : shorts/miroirs — ancienne voix « Narrateur » (« n'en ont pas » remplacé par « disparaissent »).
 - Règle : les miroirs montrent demain ; tout le monde s'y regarde le matin (boulanger : pain brûlé ; Mamie Rose : pluie ; Léa : mauvaise note → elle révise). Règle : on ne couvre jamais un miroir. Le maire : « ceux qui ne veulent pas voir demain… disparaissent. » À l'écran : plans « demain » = look DREAM + teinte bleue + étiquette « DEMAIN ».
 - Mystère : demain c'est l'anniversaire de Moi (hier il se voyait avec gâteau et 10 bougies) ; ce matin, dans tous les miroirs, il n'est nulle part. Maman, dans le reflet, pleure sur son lit en serrant son sweat ; elle couvre le miroir. Dans les vitrines : Léa seule sur leur banc, une affiche « DISPARU ». Papi : seul le grand miroir de la mairie (sous un drap noir) montre plus loin.
 - Cliffhanger : le grand miroir montre la ville dans très longtemps (« DANS 100 ANS »), vide, en ruine ; au milieu, seul, le maire, pas plus vieux d'un jour ; il se retourne et dit : « Je t'attendais. »
@@ -106,20 +106,20 @@
 Histoires ouvertes au 2026-12-22 : pluie (P1), fleurs (P1), couronne (P2), minuit (P2), miroirs (P1) → 5 ouvertes. Prochaines suites (les plus anciennes ouvertes) : couronne P3 + minuit P3 (elles peuvent finir en P3 ou P4) ; puis pluie P2 + fleurs P2.
 
 ## 8. Ici, quand il neige, les statues bougent ❄️ — Partie 1 (fabriquée 2026-12-22)
-- Dossier : shorts/statues — voix Chatterbox « Narrateur ».
+- Dossier : shorts/statues — ancienne voix « Narrateur ».
 - Règle : quand il neige, les statues avancent (un pas à la fois) ; on ne regarde jamais une statue quand il neige. Statue du fondateur (personnage « fondateur » tout en pierre grise, haut-de-forme, doigt vers le ciel) sur un socle au centre de la place (place sans fontaine).
 - En cent ans elle a fait 3 fois le tour de la place. Première neige : elle est dans notre rue et son doigt montre notre maison. Elle a écrasé la boîte aux lettres du maire. Papi : enfant, une statue est venue chez son meilleur ami ; le lendemain l'ami avait disparu et une nouvelle statue de petit garçon était sur la place (personnage « petit »).
 - Cliffhanger : la nuit, 112 pas, trois coups à la porte ; par le trou de la serrure, la statue devant la porte, et sur son socle un nom gravé : celui de Moi.
 - Partie 2 doit : pourquoi la statue vient chercher Moi (le fondateur veut un remplaçant ? les statues sont des enfants « gardés » ?) ; le meilleur ami de Papi = le petit garçon de pierre (peut-on le ramener ?) ; ce qui se passe si on regarde une statue.
 
 ## 3c. Ici, chaque matin quelqu'un se réveille roi 👑 — Partie 3, FIN (fabriquée 2026-12-22)
-- Dossier : shorts/couronne-noire-3 — voix Chatterbox « Narrateur » (« côte à côte » remplacé par « l'un à côté de l'autre », recollé).
+- Dossier : shorts/couronne-noire-3 — ancienne voix « Narrateur » (« côte à côte » remplacé par « l'un à côté de l'autre », recollé).
 - Révélé : Léa est éveillée car la couronne l'a choisie aussi. Sous le drap noir : Moi et Léa assis côte à côte sur le trône, chacun une moitié de couronne — « Le dernier roi ne sera pas seul. » Le vieux roi pleure : il s'est endormi parce qu'il portait tout seul. Moi casse la couronne noire en deux, les moitiés deviennent dorées ; Moi et Léa s'assoient ensemble sur deux trônes → la ville se réveille ; le vieux roi devient poussière d'or (« Merci. Je peux enfin me reposer. »).
 - Nouvelle règle : chaque matin, deux personnes se réveillent rois ensemble et décident à deux (le lendemain : le boulanger et le maire, disputes sur le prix des croissants, puis rires). Une petite lumière dorée dans la tour.
 - Histoire terminée.
 
 ## 4c. Ici, à minuit, tout le monde doit dormir 🌙 — Partie 3 (fabriquée 2026-12-22)
-- Dossier : shorts/minuit-3 — voix Chatterbox « Narrateur » (« Puis Léa s'est retournée » remplacé par « Puis Léa a fait demi-tour », recollé).
+- Dossier : shorts/minuit-3 — ancienne voix « Narrateur » (« Puis Léa s'est retournée » remplacé par « Puis Léa a fait demi-tour », recollé).
 - Révélé : Léa s'est endormie (pas de nouvelle croix) ; l'Invité parle par elle : « Tu es le dernier enfant réveillé de la ville. Viens à la fontaine. » À minuit tous les enfants sortent en pyjama, les yeux fermés, en ligne vers la place ; Moi se glisse au bout de la ligne. La fontaine a disparu : un trou rougeoyant et un escalier sous la terre. En bas, une immense porte de pierre couverte de centaines de traces de mains d'enfants ; les enfants posent la main un par un, rien ne se passe (« Pas celui-là. Le suivant. »). Moi attrape Léa ; une seconde, elle se réveille : « Il ne peut pas l'ouvrir avec des enfants endormis. Il lui faut un enfant… réveillé. »
 - Cliffhanger : Moi avait posé sa main sur la pierre pour ne pas tomber ; la porte tremble, une lumière rouge sort de la fente ; la voix rit : « Merci. Ça fait trois cents ans que je t'attends. »
 - Partie 4 (FIN) doit : ce qu'il y a derrière la porte (l'Invité = qui ? le premier habitant enfermé il y a 300 ans ?) ; comment Moi et Léa le renferment ou le libèrent pour de bon (le lait/le sommeil ? les mains de tous les enfants réveillés ensemble ?) ; la règle de minuit disparaît, Maman et les adultes se souviennent.
@@ -127,7 +127,7 @@ Histoires ouvertes au 2026-12-22 : pluie (P1), fleurs (P1), couronne (P2), minui
 Histoires ouvertes au 2026-12-22 (après les vidéos du 23) : pluie (P1), fleurs (P1), minuit (P3), miroirs (P1), statues (P1) → 5 ouvertes (couronne terminée). Prochaines suites (les plus anciennes ouvertes) : pluie P2 + fleurs P2.
 
 ## 9. Ici, un cadeau de Noël est interdit 🎁 — Partie 1 (fabriquée 2026-12-23)
-- Dossier : shorts/cadeau — voix Chatterbox « Narrateur ».
+- Dossier : shorts/cadeau — ancienne voix « Narrateur ».
 - Règle : le soir de Noël, sous chaque sapin, il y a un cadeau de trop (papier rouge, ruban doré, léger comme vide). Personne ne l'a acheté, on ne l'ouvre jamais ; il disparaît le 26 au matin. Le boulanger le cache sous une couverture, Mamie Rose le pose dans la neige, le maire dit « c'est une tradition ».
 - Papi : son grand frère en a ouvert un quand ils étaient petits ; il l'a refermé tout de suite, le lendemain il ne riait plus, ne parlait plus, passait ses journées à regarder la porte « comme s'il attendait quelqu'un ».
 - Cette année : le cadeau est bleu et porte un nom, celui de Moi. Maman le range en haut de l'armoire (« Va te coucher. Tout de suite. »). Léa appelle : chez elle, chez le boulanger, chez Mamie Rose, partout le cadeau porte le même nom, celui de Moi.
@@ -135,7 +135,7 @@ Histoires ouvertes au 2026-12-22 (après les vidéos du 23) : pluie (P1), fleurs
 - Partie 2 doit : ce qu'il y a dans la boîte (un message de Moi du futur ? le frère de Papi ?) ; pourquoi tous les cadeaux portent son nom ; ce qui arrive après minuit.
 
 ## 5b. Ici, quand il pleut, tout le monde oublie ☔ — Partie 2 (fabriquée 2026-12-23)
-- Dossier : shorts/pluie-2 — voix Chatterbox « Narrateur » (« Des milliers de bocaux » remplacé par « Des milliers de pots en verre », recollé).
+- Dossier : shorts/pluie-2 — ancienne voix « Narrateur » (« Des milliers de bocaux » remplacé par « Des milliers de pots en verre », recollé).
 - Révélé : la pluie ne fait rien oublier. Les hommes gris sortent de la mairie avec des bocaux en verre et aspirent par les fenêtres les souvenirs (petites lumières bleues) ; la pluie sert à ce que personne ne les voie. Dans le carnet de Léa, les pages avec le nom de Moi ont été arrachées.
 - La cave de la mairie : des milliers de bocaux étiquetés (« Mamie Rose — le jour de Biscuit », « Le boulanger — première fournée », « Léa — Moi et la cabane »). Moi vole le bocal de Léa, l'ouvre devant elle : la lumière entre dans ses yeux, elle se souvient (« T'étais où ? Ça fait trois jours que je te cherche ! »).
 - Sur la dernière étagère : un bocal vide avec le nom de Moi.
@@ -143,10 +143,18 @@ Histoires ouvertes au 2026-12-22 (après les vidéos du 23) : pluie (P1), fleurs
 - Partie 3 doit : Maman a été vidée de ses souvenirs de Moi ; pourquoi Moi n'oublie pas (et pourquoi ils veulent son souvenir à lui / le remplir) ; Moi et Léa rendent les bocaux à la ville ? qui commande les hommes gris (le maire ?).
 
 ## 6b. Ici, mentir fait pousser une fleur 🌸 — Partie 2 (fabriquée 2026-12-23)
-- Dossier : shorts/fleurs-2 — voix Chatterbox « Narrateur ».
+- Dossier : shorts/fleurs-2 — ancienne voix « Narrateur ».
 - Révélé : des pas au-dessus du plafond ; Maman dit « On n'a pas de grenier » (nouvelle fleur). Trappe peinte dans le plafond du couloir. Au grenier : Papa, longue barbe, une seule fleur noire sur la tête.
 - Le secret : Papa était le coiffeur du maire ; chaque matin à 6 h il lui coupait des dizaines, des centaines de fleurs. Le maire est le plus grand menteur de la ville. Papa a voulu tout raconter ; le maire : « Si tu parles, ta famille disparaît. » Papa se cache, Maman ment chaque jour pour le protéger. « La fleur noire, c'est un mensonge pour sauver quelqu'un qu'on aime. »
 - Cliffhanger : à l'école le maire demande « Ton papa ? Toujours en voyage ? » ; Moi répond « Oui. En voyage. » → une fleur noire pousse. Le maire sourit : « C'est bien ce que je pensais. »
 - Partie 3 doit : le maire vient à la maison ; comment prouver devant toute la ville que le maire ment (lui faire pousser ses fleurs en public sans coiffeur ? une question piège ?) ; Papa redescend du grenier.
 
 Histoires ouvertes au 2026-12-23 (après les vidéos du 24) : fleurs (P2), minuit (P3), miroirs (P1), statues (P1), pluie (P2), cadeau (P1) → 6 ouvertes. Prochaines suites (les plus anciennes ouvertes) : minuit P4 (FIN) + miroirs P2.
+
+## Ici, tes rêves passent à la télé 📺 — Partie 1 (écrite le 2026-12-23, PAS ENCORE PUBLIÉE)
+- Dossier : shorts/reves-tele — voix Conteur, 1er épisode rendu dans Blender, 1 min 11.
+- Règle : chaque matin à 7 h, les rêves de tout le monde passent à la télé ; interdit d'éteindre.
+- Exemples : le boulanger danse avec sa baguette, Mamie Rose vole une couronne, Léa a les réponses du contrôle.
+- Mystère : l'écran de Moi reste toujours noir ; ce matin il s'allume et montre Moi endormi, vu par quelqu'un. Une main avec une bague rouge : Maman. « C'est le mien. Et ce n'est pas un rêve… c'est un souvenir. »
+- Cliffhanger : dans le lit, il y a deux enfants, et le deuxième (sweat rouge) a le visage de Moi.
+- Partie 2 doit : dire qui est le deuxième enfant et où il est passé ; pourquoi Maman garde la bague rouge ; pourquoi l'écran de Moi restait noir.

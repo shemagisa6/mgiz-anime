@@ -85,7 +85,8 @@ window.loadStory = (story, words) => {
 
 // ---------- actors ----------
 function actorState(a, shot, t) {
-  const st = { pos: [...(a.at || [0, 0])], yaw: a.yaw ?? 0, faceTo: a.face_to, clip: a.do || 'idle', clipT0: shot.t0, face: a.face || 'neutral', faceT: shot.t0, holds: a.holds, talk: a.talk, look: a.look ?? 0, y: a.y ?? 0, hidden: !!a.hidden, speed: 1 };
+  const st = { pos: [...(a.at || [0, 0])], yaw: a.yaw ?? 0, faceTo: a.face_to, clip: a.do || 'idle', clipT0: shot.t0, face: a.face || 'neutral', faceT: shot.t0, holds: a.holds, talk: a.talk, look: a.look ?? 0, y: a.y ?? 0, hidden: !!a.hidden, speed: 1, prev: null };
+  const setClip = (c, t0) => { if (c !== st.clip) st.prev = { clip: st.clip, t0: st.clipT0, at: t0 }; st.clip = c; st.clipT0 = t0; };
   const evs = (a.events || []).map((e) => ({ ...e, _t: evTime(e, shot) })).sort((x, y) => x._t - y._t);
   let move = null;
   if (a.to) evs.unshift({ to: a.to, _t: shot.t0 + (a.move_delay ?? 0), run: a.do === 'run', then: a.then });
@@ -95,13 +96,13 @@ function actorState(a, shot, t) {
     const dur = dist / move.v, k = Math.min(1, (until - move.t0) / dur);
     st.pos = [move.from[0] + dx * k, move.from[1] + dz * k];
     st.yaw = Math.atan2(dx, dz) * 180 / Math.PI;
-    if (k >= 1) { st.clip = move.then || 'idle'; st.clipT0 = move.t0 + dur; move = null; if (st.endFaceTo !== undefined) st.faceTo = st.endFaceTo; return false; }
-    st.clip = move.run ? 'run' : 'walk'; return true;
+    if (k >= 1) { setClip(move.then || 'idle', move.t0 + dur); move = null; if (st.endFaceTo !== undefined) st.faceTo = st.endFaceTo; return false; }
+    { const w = move.run ? 'run' : 'walk'; if (st.clip !== w) setClip(w, move.t0); } return true;
   };
   for (const e of evs) {
     if (e._t > t) break;
     finishMove(e._t);
-    if (e.do) { st.clip = e.do; st.clipT0 = e._t; }
+    if (e.do) { if (e.do === st.clip) st.clipT0 = e._t; else setClip(e.do, e._t); }
     if (e.face) { st.face = e.face; st.faceT = e._t; }
     if (e.holds !== undefined) st.holds = e.holds;
     if (e.talk !== undefined) st.talk = e.talk;
@@ -318,7 +319,7 @@ function drawCaption(c) {
 
 // ---------- frame ----------
 let lastShotKey = null;
-window.renderFrame = (f, opts = {}) => {
+function setupFrame(f) { // pose the whole world for frame f (shared by the three.js preview and the Blender export)
   const t = f / FPS;
   let si = SHOTS.findIndex((s) => t >= s.t0 && t < s.t1); if (si < 0) si = SHOTS.length - 1;
   const shot = SHOTS[si];
@@ -346,7 +347,8 @@ window.renderFrame = (f, opts = {}) => {
     ch.visible = !st.hidden;
     ch.position.set(st.pos[0], st.y, st.pos[1]);
     const yaw = resolveYaw(st, st.pos); ch.rotation.y = yaw; current.actorYaw[a.who] = yaw;
-    const p = pose(ch, st.clip, t - st.clipT0, t, { speed: st.speed, headYaw: a.head_yaw ? a.head_yaw * D2R : 0 });
+    const p = pose(ch, st.clip, t - st.clipT0, t, { speed: st.speed, headYaw: a.head_yaw ? a.head_yaw * D2R : 0,
+      prev: st.prev && { clip: st.prev.clip, t: t - st.prev.t0 }, blend: st.prev ? (t - st.prev.at) / 0.28 : 1 });
     let expr = st.face; if (p.face && st.clipT0 >= st.faceT) expr = p.face;
     const seed = ch.userData.seed % 97;
     const blink = ((t + seed * 0.13) % 3.6) < 0.11;
@@ -386,9 +388,14 @@ window.renderFrame = (f, opts = {}) => {
   // camera shake
   for (const e of active.filter((e) => e.type === 'shake')) { const t0 = evTime(e, shot); const kk = Math.max(0, 1 - (t - t0) / (e.dur ?? 0.4)); const a = (e.amount ?? 0.06) * kk; camera.position.x += Math.sin(t * 90) * a; camera.position.y += Math.cos(t * 77) * a; }
   runParticles(active, t, shot);
-  renderer.render(scene, camera);
-  // composite
-  ctx.drawImage(renderer.domElement, 0, 0, W, H);
+  scene.updateMatrixWorld(); camera.updateMatrixWorld();
+  return { t, si, shot, active, look, set };
+}
+window.renderFrame = (f, opts = {}) => {
+  const { t, shot, active } = setupFrame(f);
+  ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+  if (opts.bg) ctx.drawImage(opts.bg, 0, 0, W, H); // picture already rendered by Blender
+  else { renderer.render(scene, camera); ctx.drawImage(renderer.domElement, 0, 0, W, H); }
   // vignette
   const vg = ctx.createRadialGradient(W / 2, H / 2, H * 0.3, W / 2, H / 2, H * 0.75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, `rgba(0,0,0,${STORY.vignette ?? 0.28})`); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
   for (const e of active) {
@@ -402,6 +409,49 @@ window.renderFrame = (f, opts = {}) => {
   if (!opts.noCaptions) { const c = captionAt(t); if (c) drawCaption(c); }
   if (opts.label) { ctx.save(); ctx.font = '64px Cap, sans-serif'; ctx.fillStyle = 'rgba(0,0,0,0.6)'; ctx.fillRect(0, 0, W, 110); ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.fillText(opts.label, 30, 80); ctx.restore(); }
   return out.toDataURL('image/jpeg', opts.quality ?? 0.9);
+};
+
+// Same frame, picture from Blender (base64 JPEG) + captions, titles, flashes.
+window.composeFrame = async (f, b64, opts = {}) => {
+  const bg = await createImageBitmap(await (await fetch('data:image/jpeg;base64,' + b64)).blob());
+  return window.renderFrame(f, { ...opts, bg });
+};
+
+// ---------- Blender export ----------
+// exportFrame(f) -> what changed since the last call. Geometry, materials and textures are sent once, by key.
+const X = { ids: new Map(), last: new Map(), geos: new Map(), mats: new Map(), texs: new Map(), n: 0 };
+const r4 = (x) => Math.round(x * 1e4) / 1e4;
+window.exportReset = () => { X.last.clear(); };
+window.setFps = (n) => { STORY.fps = n; FPS = n; for (const s of SHOTS) { s.f0 = Math.round(s.t0 * n); s.f1 = Math.round(s.t1 * n) - 1; } return { frames: Math.round(DURATION * n), shots: SHOTS.map((s) => ({ i: s.i, f0: s.f0, f1: s.f1 })) }; };
+window.exportFrame = (f) => {
+  const { si, active, look, set } = setupFrame(f);
+  const out = { f, shot: si, cam: camera.matrixWorld.elements.map(r4), fov: r4(camera.fov), look: LOOKS[look] || LOOKS.DAY_SUN, indoor: !!set.indoor, sun: sun.position.clone().sub(sun.target.position).normalize().toArray().map(r4), fill: fill.intensity ? { c: '#' + fill.color.getHexString(), i: fill.intensity, p: fill.position.toArray() } : null, set: {}, gone: [], inst: {}, geos: {}, mats: {}, texs: {} };
+  const texKey = (tx) => { if (!tx) return null; const k = tx.uuid; if (!X.texs.has(k)) { X.texs.set(k, 1); out.texs[k] = tx.image.toDataURL('image/png'); } return k; };
+  const matKey = (m) => {
+    const d = { c: '#' + m.color.getHexString(), e: m.emissive ? '#' + m.emissive.getHexString() : null, ei: m.emissive ? r4(m.emissiveIntensity) : 0, o: m.transparent ? r4(m.opacity) : 1, tr: !!m.transparent, basic: !!m.isMeshBasicMaterial, fog: m.fog !== false, map: texKey(m.map), rep: m.map ? [m.map.repeat.x, m.map.repeat.y] : null };
+    const k = JSON.stringify(d); if (!X.mats.has(k)) { X.mats.set(k, 'm' + X.mats.size); out.mats[X.mats.get(k)] = d; } return X.mats.get(k);
+  };
+  const geoKey = (g, r) => {
+    const k = g.uuid + (r || ''); if (X.geos.has(k)) return X.geos.get(k);
+    const id = 'g' + X.geos.size; X.geos.set(k, id);
+    if (g.type === 'BoxGeometry') { const p = g.parameters; out.geos[id] = { box: [p.width, p.height, p.depth], r: r || 0 }; }
+    else out.geos[id] = { p: Array.from(g.attributes.position.array, r4), uv: g.attributes.uv ? Array.from(g.attributes.uv.array, r4) : null, i: g.index ? Array.from(g.index.array) : null, t: g.type };
+    return id;
+  };
+  const seen = new Set();
+  scene.traverseVisible((o) => {
+    if (!o.isMesh || o === sky) return;
+    if (o.isInstancedMesh) { const m = o.material; out.inst[o.uuid] = { c: '#' + m.color.getHexString(), m: Array.from(o.instanceMatrix.array, r4), col: o.instanceColor ? Array.from(o.instanceColor.array, r4) : null }; return; }
+    if (!X.ids.has(o.uuid)) X.ids.set(o.uuid, X.n++);
+    const id = X.ids.get(o.uuid); seen.add(id);
+    const mk = Array.isArray(o.material) ? o.material.map(matKey) : [matKey(o.material)];
+    const e = o.matrixWorld.elements, key = e.map(r4).join() + '|' + mk.join();
+    if (X.last.get(id) === key) return;
+    X.last.set(id, key);
+    out.set[id] = [geoKey(o.geometry, o.userData.r), mk, e.map(r4), o.castShadow ? 1 : 0];
+  });
+  for (const id of [...X.last.keys()]) if (!seen.has(id)) { X.last.delete(id); out.gone.push(id); }
+  return out;
 };
 
 // Face sheet: every expression for one cast member (fast, 2D only).

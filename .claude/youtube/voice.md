@@ -31,6 +31,6 @@ description, ni dans les hashtags).
 
 ## Mon format
 
-YouTube Short + TikTok, 1080x1920, au moins 1 min 30, personnages 3D en blocs, sous-titres mot à mot,
+YouTube Short + TikTok, 1080x1920, environ 1 minute (jamais plus de 1 min 17), personnages 3D en blocs animés dans Blender, voix « Conteur », sous-titres mot à mot,
 musique et bruitages. Pas d'intro, pas de visage réel. Chaque vidéo est une partie d'une série et
 coupe au moment le plus intrigant. Titre : « Ici, … <1 emoji> (Partie N) ».

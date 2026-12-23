@@ -3,12 +3,15 @@
 //   node render.mjs cast   <story.json> <outdir>                      cast lineup + face sheets
 //   node render.mjs stills <story.json> <words.json> <outdir>         one labelled still per shot + contact sheets
 //   node render.mjs frames <story.json> <words.json> <outdir> "0,45,90-95" [--clean]   (--clean: no label, to patch frames into a video)
-//   node render.mjs video  <story.json> <words.json> <out.mp4> [--workers N]   silent video (finish.py adds sound)
-import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, statSync } from 'node:fs';
+//   node render.mjs blender        <story.json> <words.json> <out.mp4> [--fps 24] [--size 720x1280] [--samples 4]   FINAL silent video, rendered in Blender
+//   node render.mjs blender-stills <story.json> <words.json> <outdir>   storyboard rendered in Blender (one image per shot + sheets)
+//   node render.mjs video  <story.json> <words.json> <out.mp4> [--workers N]   fast three.js preview video
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, statSync, createWriteStream } from 'node:fs';
 import { join, dirname, resolve, extname } from 'node:path';
 import { spawn, execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import os from 'node:os';
+import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { execSync } from 'node:child_process';
 
@@ -134,6 +137,40 @@ async function main() {
     if (!process.env.KEEP_PARTS) rmSync(tmp, { recursive: true, force: true });
     await browser.close(); return;
   }
-  console.error('usage: render.mjs cast|stills|frames|video ...'); process.exit(1);
+  if (mode === 'blender' || mode === 'blender-stills') {
+    // 1) the engine poses every frame and exports the scene  2) Blender renders it  3) the engine puts captions/titles on top
+    const stills = mode === 'blender-stills';
+    const fps = Number(flag('--fps', 24)), size = flag('--size', '720x1280'), samples = flag('--samples', '4');
+    const py = process.env.BLENDER_PY || '/opt/blender-py/bin/python';
+    if (!existsSync(py)) { console.error(`Blender not found (${py}): run  bash kit/tools/setup_blender.sh`); process.exit(1); }
+    const tmp = stills ? join(outP, 'blender') : outP + '.blender'; mkdirSync(tmp, { recursive: true });
+    const page = await openPage(browser);
+    await page.evaluate(([s, w]) => window.loadStory(s, w), [story, words]);
+    const info = await page.evaluate((n) => window.setFps(n), fps);
+    const list = stills ? info.shots.map((s) => Math.round((s.f0 + s.f1) / 2)) : Array.from({ length: info.frames }, (_, i) => i);
+    // a changed story or engine must not reuse old pictures
+    const key = createHash('sha1').update(JSON.stringify([story, words, fps, size, samples, stills])).update(['engine.js', 'chars.js', 'props.js', 'sets.js', 'textures.js'].map((f) => readFileSync(join(ENGINE, f))).join('')).update(readFileSync(join(ENGINE, '..', 'tools', 'blender_render.py'))).digest('hex');
+    const kf = join(tmp, 'key'); if (!existsSync(kf) || readFileSync(kf, 'utf8') !== key) { rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true }); writeFileSync(kf, key); }
+    const sp = join(tmp, 'scene.jsonl');
+    const t0 = Date.now(); const ws = createWriteStream(sp);
+    for (const f of list) { const s = await page.evaluate((x) => JSON.stringify(window.exportFrame(x)), f); if (!ws.write(s + '\n')) await new Promise((r) => ws.once('drain', r)); }
+    await new Promise((r) => ws.end(r));
+    console.log(`scene exported: ${list.length} frames, ${(statSync(sp).size / 1e6).toFixed(0)} MB, ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+    await new Promise((r, j) => spawn(py, [join(ENGINE, '..', 'tools', 'blender_render.py'), sp, join(tmp, 'img'), '--size', size, '--samples', samples], { stdio: ['ignore', 'inherit', 'inherit'] }).on('close', (c) => (c === 0 ? r() : j(new Error('blender ' + c)))));
+    const compose = (f, o) => page.evaluate(([x, b, oo]) => window.composeFrame(x, b, oo), [f, readFileSync(join(tmp, 'img', `f_${String(f).padStart(5, '0')}.jpg`)).toString('base64'), o]);
+    if (stills) {
+      const files = [];
+      for (const [i, f] of list.entries()) { const fp = join(outP, `shot_${String(i + 1).padStart(4, '0')}.jpg`); writeFileSync(fp, b64(await compose(f, { label: `#${i + 1}  ${(f / fps).toFixed(1)}s` }))); files.push(fp); }
+      for (let k = 0; k * 12 < files.length; k++) { const sh = join(outP, `sheet_${k + 1}.jpg`); sheet(files.slice(k * 12, k * 12 + 12), sh, 4); console.log('sheet ->', sh); }
+    } else {
+      const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-vf', 'hqdn3d=0:0:3:3', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', outP], { stdio: ['pipe', 'inherit', 'inherit'] });
+      for (const f of list) if (!ff.stdin.write(b64(await compose(f, { quality: 0.95 })))) await new Promise((r) => ff.stdin.once('drain', r));
+      ff.stdin.end(); await new Promise((r, j) => ff.on('close', (c) => (c === 0 ? r() : j(new Error('ffmpeg ' + c)))));
+      if (!process.env.KEEP_PARTS) rmSync(tmp, { recursive: true, force: true });
+    }
+    console.log(`${outP} in ${((Date.now() - t0) / 60000).toFixed(1)} min`);
+    await browser.close(); return;
+  }
+  console.error('usage: render.mjs cast|stills|frames|video|blender|blender-stills ...'); process.exit(1);
 }
 main().catch((e) => { console.error(e); process.exit(1); });

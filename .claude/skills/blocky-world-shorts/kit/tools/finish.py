@@ -3,7 +3,9 @@
 
   python3 finish.py story.json work/words.json work/video.mp4 voice.mp3 out/final.mp4
 
-- Music: synthesized bed in the mood of story.music.mood (whimsical, mystery, emotional, upbeat,
+- Music: ALWAYS the user's own track, kit/audio/fond.mp3 (77.7 s), under the voice for the whole video.
+  The video must never be longer than 77 s (user's rule: 1 min 17 max); finish.py refuses otherwise.
+  Only if story.music.synth is true: synthesized bed in the mood of story.music.mood (whimsical, mystery, emotional, upbeat,
   spooky, epic, calm), level = story.music.level x voice level (gated RMS, default 0.5 = -6 dB).
   "stop_at_word": N makes the music stop on a word (twist sting) and a low drone carry on.
 - SFX: every {"sfx": [{"w": word, "kind": ...}]} in the shots. Kinds: pop whoosh ding chime thud click
@@ -166,6 +168,7 @@ def main():
     story = json.load(open(storyP, encoding='utf-8'))
     wd = json.load(open(wordsP, encoding='utf-8')); words = wd['words'] if isinstance(wd, dict) else wd
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', videoP], capture_output=True, text=True).stdout.strip())
+    if dur > 77.0: sys.exit(f'STOP: video is {dur:.1f} s, the limit is 77 s (1 min 17). Shorten the script and redo the voice.')
     voice = load_audio(voiceP)
     total = int(dur * SR)
     v = np.zeros(total); v[:min(total, len(voice))] = voice[:total]
@@ -173,7 +176,11 @@ def main():
     mood = mus_cfg.get('mood', 'whimsical')
     stop_w = mus_cfg.get('stop_at_word')
     stop_t = words[stop_w]['s'] - 0.05 if stop_w is not None and stop_w < len(words) else None
-    mbed = music(dur, mood, stop_t) if mood != 'none' else np.zeros(total)
+    if mus_cfg.get('synth'):
+        mbed = music(dur, mood, stop_t) if mood != 'none' else np.zeros(total)
+    else:
+        mbed = load_audio(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'audio', 'fond.mp3'))[:total].copy()
+        fo = min(int(0.8 * SR), len(mbed)); mbed[-fo:] *= np.linspace(1, 0, fo)
     mbed = np.pad(mbed, (0, max(0, total - len(mbed))))[:total]
     fx = np.zeros(total)
     for shot in story['shots']:
@@ -181,7 +188,7 @@ def main():
             at = words[e['w']]['s'] if 'w' in e and e['w'] < len(words) else e.get('t', 0)
             add(fx, sfx(e['kind']) * e.get('gain', 1.0), max(0, at + e.get('offset', 0)))
     vr = gated_rms(v)
-    level = mus_cfg.get('level', 0.5)
+    level = mus_cfg.get('level', 0.3 if not mus_cfg.get('synth') else 0.5)
     if np.abs(mbed).max() > 0: mbed *= level * vr / gated_rms(mbed, -30)
     if np.abs(fx).max() > 0:
         fx *= min(level * vr / gated_rms(fx, -30), 0.7 * np.abs(v).max() / np.abs(fx).max())

@@ -1,6 +1,6 @@
 ---
 name: blocky-world-shorts
-description: Make a French YouTube Short in the "Dans ce monde…" format - an intriguing 3D blocky-character story about a world with one strange rule, at least 1 min 30, cut on a cliffhanger that ends « Abonne-toi pour la partie deux », 1080x1920, with word-by-word captions, music and SFX, rendered in code (no Blender, no Roblox Studio). Offers 10 ideas, writes the script, makes a free French voiceover (Piper; ElevenLabs optional), builds the cast, storyboard and final MP4, and can publish to YouTube Shorts via Uplika. Use for any "blocky", "monde avec une règle", "Dans ce monde", or blocky 3D story video request.
+description: Make a French YouTube Short in the "Dans ce monde…" format - an intriguing 3D blocky-character story about a world with one strange rule, about 1 minute (never over 1 min 17), cut on a cliffhanger that ends « Abonne-toi pour la partie deux », 1080x1920, rendered in Blender, with the « Conteur » voice (VoiceStudio), the series background track, word-by-word captions and SFX. Offers 10 ideas, writes the script, makes the free French voiceover, builds the cast, storyboard and final MP4, and can publish to YouTube Shorts via Uplika. Use for any "blocky", "monde avec une règle", "Dans ce monde", or blocky 3D story video request.
 ---
 
 # Blocky World Shorts: idea → script → voice → cast → storyboard → MP4 → YouTube Shorts
@@ -8,13 +8,17 @@ description: Make a French YouTube Short in the "Dans ce monde…" format - an i
 Everything the user sees is in **French** (ideas, script, French voices, captions, titles, descriptions). Talk to the user in French. The user lives in **Canada**: times and schedules are in their time zone (Eastern, `America/Toronto`, unless they say otherwise), and the voice is **standard French, not Québécois** (user's choice).
 The look: original blocky 3D characters (box bodies, painted faces) in colourful block worlds. It is our own style: never use Roblox, Minecraft or any brand name, logo or character in the video, title or tags.
 
-The kit is in `kit/` next to this file (engine + tools, three.js and the caption font are vendored, no network needed to render). Locate it with
+The kit is in `kit/` next to this file (engine + tools, three.js and the caption font are vendored; the final picture is rendered by Blender, installed by `setup_blender.sh`). Locate it with
 `find / -name SKILL.md -path "*blocky-world-shorts*" 2>/dev/null` and treat `kit/` as read-only. Work in `~/shorts/<slug>/`.
 
 Stages 1-3 need the user's choice or approval. From stage 4 on, work without stopping except at the storyboard check (stage 6) and before publishing (stage 9). Keep a task list.
 
 ## The user's rules for this series (always)
-- **Minimum 1 min 30** (target 1:35-2:00, never under 1:30; under 2:30 max). Check the voice duration after stage 3: if it is under 90 s, lengthen the script before going on.
+- **About 1 minute, NEVER over 1 min 17** (the background track lasts 1 min 17). Voice between 62 and 74 s (over 60 s, so TikTok counts it as a long video). `finish.py` refuses a video over 77 s.
+- **One voice for every video: « Conteur »** (VoiceStudio, `kit/voices/conteur_ref.wav`). No other voice.
+- **One background track for every video: `kit/audio/fond.mp3`**, always under the voice. `finish.py` adds it by itself.
+- **Final render in Blender** (`render.mjs blender`): rounded, jointed characters, soft light and shadows.
+- **Stay close to what works on the channel**: see « Ce qui marche » in `DAILY.md` (simple rule about everyday life, that you can see at once; a family secret; Part 1).
 - **Intriguing stories**: a real mystery that grows all along (a secret, a door nobody opens, a rule that is breaking, someone who is not who they seem), not only gags.
 - **Cut at the craziest moment**: the story stops right on the reveal, mid-action, before the answer (« …et la porte s'est ouverte toute seule. Derrière, il y avait… »).
 - **Last line, always**: « Abonne-toi pour la partie deux ! » (part 2: « …pour la partie trois », and so on). Said by the narrator, on the cliffhanger image, with a big on-screen text.
@@ -24,8 +28,8 @@ Stages 1-3 need the user's choice or approval. From stage 4 on, work without sto
 
 ## Why the format works (keep every video on it)
 - **A world with ONE strange rule**, stated in the first sentence: "Dans ce monde, …". The rule is visual and simple.
-- **1 min 30 – 2 min**, one emoji in the title. YouTube Shorts accept up to 3 min; stay under 2 min 30.
-- **A new shot on almost every sentence** (60-90 shots for 2 min). Constant change keeps people watching.
+- **About 1 minute** (62-74 s of voice), one emoji in the title.
+- **A new shot on almost every sentence** (25-35 shots for 1 min). Constant change keeps people watching.
 - **Narrator is "Moi"**, a kid in that world, who ends up with the weird, funny or unfair version of the rule. A mystery that keeps growing, a cliffhanger, and « Abonne-toi pour la partie deux ! ».
 
 ## Stage 1: 10 ideas
@@ -38,32 +42,25 @@ Rules for ideas: all original (never copy another creator's story), kid-friendly
 Ask: « Choisis un numéro (ou "d'autres idées") ».
 
 ## Stage 2: Script (after the pick)
-Write the narration only, in natural spoken French, ~2.4 words/s: at least **240 words** (≈ 1 min 35), up to ~300 (2 min). Never under 230. Structure (see `references/story-format.md` for a full example and checklist):
+Write the narration only, in natural spoken French, about 3.2 words/s with the Conteur voice: **205-235 words** (62-74 s). Never more than 240. Structure (see `references/story-format.md` for a full example and checklist):
 1. Hook = the rule, first sentence. 2. How it works, 3-4 concrete examples with named characters (one line each, one image each). 3. "Il n'y a qu'une règle / Le truc bizarre, c'est que…" (mystery). 4. "Moi ?" the narrator's own case, funny or unfair. 5. Escalation: the mystery gets bigger and closer. 6. Cliffhanger: cut on the most intriguing moment, before the answer. 7. « Abonne-toi pour la partie deux ! » (last sentence, alone).
 Short sentences (5-12 words). Numbers in words. Names that are easy to read in captions (Léa, Tom, Nino, Papi, Mamie, Jade…).
-Add ElevenLabs v4 audio tags sparingly, at mood changes only: `[mischievously]`, `[whispers]`, `[warmly]`, `[nervous]`, `[dramatically]`, `[chuckles]`, `[sighs]`, `[short pause]`, `[pause]`. Use … for suspense. Then show the script (word count, estimated length ≥ 1:30, the cliffhanger) and ask for approval: « Je valide ? Réponds "ok" ou dis-moi ce qu'il faut changer. »
+No audio tags in brackets: the emotion comes from the words, the punctuation and … for suspense. Then show the script (word count, estimated length ≤ 1:14, the cliffhanger) and ask for approval: « Je valide ? Réponds "ok" ou dis-moi ce qu'il faut changer. »
 
 ## Stage 3: Voiceover
-**Since 2026-12-19 the user's free voice is Chatterbox (see below; « Passer à Chatterbox »); Piper is the fast fallback.** Piper: free offline voice, no credits, no limit (the user's choice: their ElevenLabs account is on the free plan, 10,000 credits/month ≈ 6 videos).
-`python3 kit/tools/tts_local.py script.txt voice.mp3` → default voice `fr_FR-tom-medium` (male, standard French, best tested: 97 % Whisper match). Other voices: `--voice ~/piper-voices/fr_FR-upmc-medium.onnx --speaker pierre` (male) or `--speaker jessica`, `fr_FR-siwis-medium` (female). Never `fr_FR-gilles-low` (drops nasal sounds). Don't use `--pitch` (hurts clarity).
-The ElevenLabs tags in the script become pauses and delivery changes (see the header of `tts_local.py`). Piper cannot whisper or laugh, so write the emotion into the words and use … and short sentences for suspense.
-It prints the duration: under 90 s → lengthen the script, or `--speed 1.05` (max 1.1).
-Keep the same narrator voice for the whole series. Standard French only, never a Québec accent.
-Voices are downloaded once by `setup.sh` into `~/piper-voices` (from huggingface.co; the environment must allow huggingface.co and us.aws.cdn.hf.co).
-
-**Free and expressive: Chatterbox** (Resemble AI's open-source Multilingual V3, MIT, added 2026-12-19 at the user's request « plug ça Bloc »): real intonation and emotion, no credits, no limit, but slower (~4x real time on a 4-core CPU: ~7-10 min for a 1:40 voice, with the checks).
-Install once: `bash kit/tools/setup_chatterbox.sh` (own venv `~/chatterbox-venv`, ~6 GB; needs pypi.org, github.com, huggingface.co).
-`python3 kit/tools/tts_chatterbox.py script.txt voice.mp3` → clones `kit/voices/narrateur_ref.wav`, the series narrator since 2026-12-19 (the user asked for a voice like a TikTok « Dans cette ville… » storyteller: young, high, very expressive, ~3.2 words/s; it is a NEW voice designed in their ElevenLabs account, « Dans ce monde - Narrateur », id `REAeEgw2ekS4DOj4mgrv`, never a copy of that creator's voice). It talks faster than Tom: write ≥ 300 words. `--ref kit/voices/tom_ref.wav` = the old Tom. Same tags as above (`[whispers]`, `[dramatically]`… become emotion/volume changes). Every sentence is re-heard by Whisper and regenerated if it does not match; it lists the sentences still wrong at the end: rewrite them with simpler words. Options: `--exaggeration 0.6` (more emotion), `--cfg 0.4` (slower), `--ref other.wav` (10-20 s of clean FRENCH speech, never a real person's voice without their consent).
-Chatterbox puts an inaudible watermark (Perth) in the audio.
-
-**Optional, paid: ElevenLabs** (more acting, costs ~1,500 credits per 1:30; only if the user asks for it): `creative_generate_speech`, model `eleven_v4`, `generations_count: 1`, voice **"Hugo - Breezy and Playful"** (from `creative_list_voices`, languages ["fr"]). Check `account_get_usage` first and get a yes. Never call it twice to retry. Poll `creative_get_flow_run_status`, download the mp3. If the status has `media[0].words`, copy it into `work/el_words.json` for exact timing.
+The voice is **« Conteur »**, chosen by the user on 2026-12-23 for all videos, sequels included. It is made by VoiceStudio (open source, free, offline, no credits) with the VoxCPM2 engine, cloned from `kit/voices/conteur_ref.wav`, itself a voice designed by AI, not a real person's.
+Once per machine: `bash kit/tools/setup_voicestudio.sh` (about 1-4 min; needs github.com, pypi.org, huggingface.co, download.pytorch.org, download-r2.pytorch.org).
+`python3 kit/tools/tts_voicestudio.py script.txt voice.mp3` (in the background: 5-8 min for 1 min of voice). Every passage is heard again by Whisper and redone if a word is wrong; it lists the passages that still look wrong at the end (a number read « 7h » for « sept heures » is fine; otherwise use simpler words).
+Voice under 62 s: add a sentence. Over 74 s: cut the script and redo the voice. Never speed the voice up to make it fit.
+Stop VoiceStudio before rendering (`voicestudio stop`): it frees memory and processor for Blender.
+The voice carries an inaudible watermark (AudioSeal). If VoiceStudio cannot run, do not switch to another voice: say so and stop.
 If the user brings their own recording, use it as voice.mp3.
 
 ## Stage 4: Word timing
-`python3 kit/tools/align.py voice.mp3 --script script.txt --el work/el_words.json --out work` (ElevenLabs timing, 100 % match)
-or `python3 kit/tools/align.py voice.mp3 --script script.txt --lang fr --out work` (Whisper `small`; it can be 0.3-0.5 s early after whispers and laughs, so check captions on those words).
+`python3 kit/tools/align.py voice.mp3 --script script.txt --lang fr --out work` (Whisper `small`; it can be 0.3-0.5 s early in places, so check captions there).
+Then `python3 kit/tools/tighten.py voice.mp3 work/words.json` (cuts silences over 0.38 s).
 It writes `work/words.json` and `work/words.txt` (numbered words, one sentence per line, with start times). Plan shots from words.txt.
-Setup once per machine: `bash kit/tools/setup.sh` (checks Node, ffmpeg, Playwright + Chromium, numpy, Whisper).
+Setup once per machine: `bash kit/tools/setup.sh` (checks Node, ffmpeg, Playwright + Chromium, numpy, Whisper) and `bash kit/tools/setup_blender.sh` (Blender).
 
 ## Stage 5: Cast + story.json
 Write `story.json` (full schema, every set, look, clip, expression, prop, camera move, fx and sfx: `references/scene-spec.md`; a worked example: `kit/example/`). For series episodes, write a small `make_story.py` that imports `kit/example/lib_story.py` (copy it next to the episode folder): door/room/letter helpers, furniture that keeps doors clear, and the recurring cast (moi, lea, boulanger, mamie, papi, maman, maire) so characters look the same in every part.
@@ -74,21 +71,21 @@ Write `story.json` (full schema, every set, look, clip, expression, prop, camera
 - Vertical frame is narrow: keep groups tight (actors 0.9-1.2 apart), use `full` rather than `wide` for 2-3 people, `wide` only for crowds/places.
 - Faces carry the comedy: change `face` with `events` on the key word (`{"w": 42, "face": "wink"}`), clips for actions (`point`, `shrug`, `laugh`, `cheer`, `scared`, `hold_up`, `give`, `turn_key`, `walk` with `"to"`).
 - Captions: one word at a time (default). Put names and rule words in `captions.highlight` (yellow).
-- Music: `music.mood` (whimsical, mystery, emotional, upbeat, spooky, epic, calm) and `stop_at_word` on the cliffhanger (music cuts, low drone, add an sfx `sting` or `heartbeat`). Level 0.5 = music at half the voice level (-6 dB); lower it if the user finds it loud.
+- Music: nothing to choose. `finish.py` puts `kit/audio/fond.mp3` under the voice from start to end (about 10 dB below it; `music.level` 0.3 by default). For the cliffhanger use sfx `sting` or `heartbeat`.
 - **Ending**: the cliffhanger shot is a slow push_in on the reveal (door, shadow, face in shock); on « Abonne-toi pour la partie deux ! » keep that image and add `{"type": "title", "w": <index of « Abonne-toi »>, "text": "PARTIE 2 ?", "y": 0.22, "size": 120}` plus an sfx `boing` or `pop` on « Abonne-toi ». No new information after the cliffhanger.
 - SFX on the words they illustrate: `pop`, `whoosh`, `ding`, `chime`, `thud`, `click`, `creak`, `magic`, `boing`, `sting`, `bell`, `splash`, `crash`, `swoosh_up`, `tick`, `heartbeat`. About one every 2-4 shots; not on every cut.
 
 ## Stage 6: Storyboard check (stop here)
-`node kit/tools/render.mjs stills story.json work/words.json work/stills` → one labelled still per shot (mid-shot) + `sheet_N.jpg` (12 per sheet). Look at every sheet yourself first and fix: faces hidden by arms, props or the frame edge; camera inside a wall or a character; a character facing away by mistake; empty or repeated framings; captions covering a face (`captions.y`); dark shots. Re-render the stills after fixes.
+Quick preview while you work: `render.mjs stills` (a few seconds, square blocks). Final look: `node kit/tools/render.mjs blender-stills story.json work/words.json work/stills` (about 2-4 s per shot) → one labelled still per shot (mid-shot) + `sheet_N.jpg` (12 per sheet). Look at every sheet yourself first and fix: faces hidden by arms, props or the frame edge; camera inside a wall or a character; a character facing away by mistake; empty or repeated framings; captions covering a face (`captions.y`); dark shots. Re-render the stills after fixes.
 Send the sheets to the user with a one-line summary per sheet and ask: « Le storyboard te va ? Dis "render" ou ce qu'il faut corriger. »
 
-## Stage 7: Render
-`node kit/tools/render.mjs video story.json work/words.json work/video.mp4 --workers 3` with Bash `run_in_background` (about 4 frames/s on 4 CPUs: 2 min ≈ 15 min). Report progress. If it stops, run it again: finished parts are kept (`.done`).
-Spot-check 4-6 frames with `render.mjs frames` if anything was changed after the storyboard.
+## Stage 7: Render (Blender)
+`node kit/tools/render.mjs blender story.json work/words.json work/video.mp4` with Bash `run_in_background`: about 2 s per image, 24 images/s, so about 1 h for a 1 min 10 video (give the command `timeout` 7200000: the default 30 min would cut it). One render at a time: it already uses the whole processor. If it stops, run the same command again: images already made are kept.
+How it works: the engine poses every frame (jointed skeleton, blended gestures, camera), `blender_render.py` rebuilds the scene in Blender (rounded blocks, sun, sky light, shadows) and renders it with Cycles, then the engine adds captions and titles. `story.json` is the same for the preview and for Blender. `render.mjs video` = quick preview without Blender, never for publishing.
 
 ## Stage 8: Sound + final file
 `python3 kit/tools/finish.py story.json work/words.json work/video.mp4 voice.mp3 out/<slug>.mp4`
-It synthesizes the music bed and SFX, sets music at `music.level` × voice (gated RMS), never edits the voice, normalizes to about -14 LUFS with a peak limiter, and muxes H.264 + AAC. Check it prints music at -6.0 dB vs voice (or the level you set).
+It adds the background track `kit/audio/fond.mp3` and the SFX, never edits the voice, refuses anything over 77 s, normalizes to about -14 LUFS with a peak limiter, and muxes H.264 + AAC. Check it prints music at about -10.5 dB vs voice.
 QA: `ffmpeg -i out/<slug>.mp4 -vf "fps=1,scale=216:384,tile=8x4" -frames:v 1 out/qa.jpg`, look at it. Send the MP4 to the user (SendUserFile) with the title and description.
 
 ## Stage 9: Publish to YouTube Shorts (only after the user says yes)
@@ -104,11 +101,12 @@ Through the Uplika connector, YouTube only (no TikTok unless asked):
 - A cut or a big change at least every 1-3 s; every shot moves; nobody is frozen.
 - Every named character looks the same in every shot; the narrator always wears the same clothes.
 - Captions are in sync (each word appears as it is said) and readable (no face behind them).
-- At least 1 min 30. The video stops on the cliffhanger image, then « Abonne-toi pour la partie deux ! » with « PARTIE 2 ? » on screen, then ~1 s hold.
+- About 1 minute, never over 1 min 17. The video stops on the cliffhanger image, then « Abonne-toi pour la partie deux ! » with « PARTIE 2 ? » on screen, then ~1 s hold.
 - Title: French, curiosity, one emoji, « (Partie N) ».
 
 ## Files
 - `kit/engine/` engine (three.js r170, Lilita One font, OFL): `engine.js` (shots, camera, captions, fx), `chars.js` (characters, 40 clips), `textures.js` (faces: 22 expressions, shirts, surfaces), `props.js` (60+ props), `sets.js` (street, square, castle, room styles, beach, forest, field, snow, desert, sky, studio).
-- `kit/tools/` `setup.sh`, `tts_local.py` (Piper), `tts_chatterbox.py` + `setup_chatterbox.sh` (Chatterbox, ref voices in `kit/voices/`), `align.py`, `render.mjs` (cast | stills | frames | video), `finish.py`.
-- `kit/example/` the 23-second test episode « Ici, chaque mensonge fait neiger ❄️ » (script, ElevenLabs words, words.json, story.json), plus `lib_story.py` (shared series helpers and cast).
+- `kit/tools/` `setup.sh`, `setup_voicestudio.sh` + `tts_voicestudio.py` (voice; reference in `kit/voices/`), `setup_blender.sh` + `blender_render.py` (final picture), `align.py`, `tighten.py`, `render.mjs` (cast | stills | frames | video | blender | blender-stills), `finish.py`.
+- `kit/audio/fond.mp3` the background track of every video (sent by the user on 2026-12-23).
+- `kit/example/` the 23-second test episode « Ici, chaque mensonge fait neiger ❄️ » (script, words.json, story.json), plus `lib_story.py` (shared series helpers and cast).
 - `references/scene-spec.md` story.json reference. `references/story-format.md` script formula, example and checklist.

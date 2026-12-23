@@ -21,13 +21,4 @@ ok "python3 + numpy"
 python3 -c "import whisper" 2>/dev/null || { echo "installing openai-whisper (word timing)"; pip install -q openai-whisper || echo "WARN: whisper not installed; align.py will need it"; }
 python3 -c "import whisper" 2>/dev/null && ok "whisper"
 
-# free French voices (Piper) for tts_local.py
-python3 -c "import piper_tts" 2>/dev/null || python3 -c "import piper" 2>/dev/null || { echo "installing piper-tts"; pip install -q piper-tts || echo "WARN: piper-tts not installed"; }
-mkdir -p ~/piper-voices
-B=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR
-for v in tom/medium/fr_FR-tom-medium upmc/medium/fr_FR-upmc-medium siwis/medium/fr_FR-siwis-medium; do
-  n=$(basename $v)
-  [ -s ~/piper-voices/$n.onnx ] || { curl -sSfL -o ~/piper-voices/$n.onnx "$B/$v.onnx" && curl -sSfL -o ~/piper-voices/$n.onnx.json "$B/$v.onnx.json"; } || echo "WARN: could not download $n (allow huggingface.co and us.aws.cdn.hf.co)"
-done
-[ -s ~/piper-voices/fr_FR-tom-medium.onnx ] && ok "piper voice fr_FR-tom-medium"
 echo "setup done"

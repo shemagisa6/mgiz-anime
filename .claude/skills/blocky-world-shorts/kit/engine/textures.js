@@ -213,7 +213,7 @@ const faceCache = new Map();
 export function faceTex(opts) {
   const key = JSON.stringify(opts);
   if (faceCache.has(key)) return faceCache.get(key);
-  const s = 256, c = canvas(s, s), g = c.getContext('2d');
+  const s = 256, c = canvas(s * 3, s * 3), g = c.getContext('2d'); g.scale(3, 3);
   g._skin = opts.skin;
   g.fillStyle = opts.skin; g.fillRect(0, 0, s, s);
   const e = EXPRESSIONS[opts.expr] || EXPRESSIONS.neutral;
@@ -222,11 +222,13 @@ export function faceTex(opts) {
   const ey = 112, ex = 58;
   if (e.blush) { g.fillStyle = 'rgba(240,90,110,0.45)'; g.beginPath(); g.ellipse(128 - 78, 158, 22, 12, 0, 0, 7); g.ellipse(128 + 78, 158, 22, 12, 0, 0, 7); g.fill(); }
   if (opts.freckles) { g.fillStyle = shade(opts.skin, 0.72); for (const sx of [-1, 1]) for (let i = 0; i < 4; i++) g.fillRect(128 + sx * (62 + (i % 2) * 14) - 3, 148 + Math.floor(i / 2) * 10, 6, 6); }
-  for (const side of [-1, 1]) { drawEyes(g, eyes, 128 + side * ex, ey, side, opts.look || 0); drawBrows(g, e.brows, 128 + side * ex, ey, side); }
+  // eyes, brows and mouth are drawn bigger than life so the emotion reads on a phone
+  const big = (k, cx, cy, fn) => { g.save(); g.translate(cx, cy); g.scale(k, k); g.translate(-cx, -cy); fn(); g.restore(); };
+  for (const side of [-1, 1]) { const cx = 128 + side * ex; big(1.34, cx, ey, () => drawEyes(g, eyes, cx, ey, side, opts.look || 0)); big(1.3, cx, ey, () => drawBrows(g, e.brows, cx, ey, side)); }
   if (e.tears) { g.fillStyle = '#6cc7ff'; g.fillRect(128 - ex - 6, ey + 6, 10, 40); g.fillRect(128 + ex - 4, ey + 6, 10, 40); }
-  if (opts.glasses) { g.strokeStyle = '#2a2a33'; g.lineWidth = 6; for (const side of [-1, 1]) { g.strokeRect(128 + side * ex - 28, ey - 26, 56, 50); } g.beginPath(); g.moveTo(128 - ex + 28, ey - 6); g.lineTo(128 + ex - 28, ey - 6); g.stroke(); }
+  if (opts.glasses) { g.strokeStyle = '#2a2a33'; g.lineWidth = 6; for (const side of [-1, 1]) { g.strokeRect(128 + side * ex - 36, ey - 36, 72, 70); } g.beginPath(); g.moveTo(128 - ex + 36, ey - 6); g.lineTo(128 + ex - 36, ey - 6); g.stroke(); }
   if (opts.mustache) { g.fillStyle = opts.mustache; g.fillRect(128 - 36, 170, 72, 14); }
-  drawMouth(g, mouth, 128, 188);
+  big(1.28, 128, 194, () => drawMouth(g, mouth, 128, 194));
   const t = toTex(c); faceCache.set(key, t); return t;
 }
 
@@ -235,7 +237,7 @@ const shirtCache = new Map();
 export function shirtTex(color, detail, color2, skin) {
   const key = [color, detail, color2, skin].join('|');
   if (shirtCache.has(key)) return shirtCache.get(key);
-  const w = 200, h = 288, c = canvas(w, h), g = c.getContext('2d');
+  const w = 200, h = 288, c = canvas(w * 2, h * 2), g = c.getContext('2d'); g.scale(2, 2);
   g.fillStyle = color; g.fillRect(0, 0, w, h);
   const c2 = color2 || shade(color, 0.7);
   switch (detail) {

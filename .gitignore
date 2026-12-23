@@ -7,3 +7,5 @@
 __pycache__/
 node_modules/
 *.log
+!.claude/skills/blocky-world-shorts/kit/audio/*.mp3
+!.claude/skills/blocky-world-shorts/kit/voices/*.wav

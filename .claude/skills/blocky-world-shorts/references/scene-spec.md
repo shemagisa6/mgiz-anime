@@ -8,7 +8,7 @@ Units: 1 unit ≈ 1 m. An adult is 2 units tall, a kid (`"kid": true`) 0.82×. T
   "title": "Ici, chaque mensonge fait neiger ❄️",
   "fps": 30, "end_hold": 1.2,
   "captions": {"style": "word", "highlight": ["neige", "Léa"], "y": 0.7, "size": 118, "upper": false},
-  "music": {"mood": "whimsical", "stop_at_word": 52, "level": 0.5},
+  "music": {"level": 0.3},
   "vignette": 0.28,
   "cast": { "moi": { ... }, "lea": { ... } },
   "shots": [ { "w": 0, ... }, { "w": 8, ... } ]
@@ -19,7 +19,7 @@ Units: 1 unit ≈ 1 m. An adult is 2 units tall, a kid (`"kid": true`) 0.82×. T
 `style`: `word` (one word at a time, default), `chunk` (`"chunk": 3` words at a time with the current word), `off`. `highlight`: words shown in yellow (`highlight_color`). `y`: vertical position 0-1 (0.7 default; move to 0.6-0.75 if a face sits behind). `upper`: uppercase.
 
 ## music
-`mood`: whimsical, mystery, emotional, upbeat, spooky, epic, calm, none. `stop_at_word`: index where the music cuts (twist) and a low drone continues. `level`: music level relative to the voice (0.5 = −6 dB; SFX follow the same level, capped under the voice peaks).
+The user's track `kit/audio/fond.mp3` is always used; only `level` matters (0.3 default). The rest applies only with `"synth": true` (old episodes): `mood`: whimsical, mystery, emotional, upbeat, spooky, epic, calm, none. `stop_at_word`: index where the music cuts (twist) and a low drone continues. `level`: music level relative to the voice (0.5 = −6 dB; SFX follow the same level, capped under the voice peaks).
 
 ## cast
 ```json
@@ -28,7 +28,7 @@ Units: 1 unit ≈ 1 m. An adult is 2 units tall, a kid (`"kid": true`) 0.82×. T
          "hair": {"style": "bald", "color": "#d8d0c0"}, "hat": {"type": "cap", "color": "#d23c3c"},
          "beard": "#e8e4d8", "mustache": true, "glasses": true, "freckles": true,
          "dress": "#7a4a9c", "cape": "#b8323f", "backpack": "#2f8f6f", "scarf": "#d23c3c",
-         "kid": true, "scale": 1.1}
+         "kid": true, "scale": 1.1, "ring": "#e0202c"}
 ```
 - skin examples: `#f7d8b8` `#f2c79b` `#e0a878` `#c68a5a` `#a86a42` `#8d5a3a`
 - shirt_detail: plain, stripes, buttons, vest, overalls, apron, tie, belt, emblem, star, armor, robe, jacket, hoodie, collar, scarf (shirt2 = second colour)
@@ -101,7 +101,7 @@ Explicit camera: `{"from": [x, y, z], "to": [x, y, z], "fov": 40, "end": {"from"
 ## props (`type`)
 Buildings and town: house (`w`,`d`,`h`,`color`,`color2` roof,`text` sign,`texture`), shop (`text`,`awning`), tower, clocktower (`hour`,`minute`), castle_wall, gate (`open`,`glow`), wall, door (`open`,`glow`,`lock`,`color`), window (`glow`), stall (`text`,`goods`), lamp, lantern (floats), fence, bench, fountain, well, cart (`goods`), sign (`text`), banner, carpet, line (`color`,`d`,`angle`: a glowing line on the ground), mailbox, statue, boat.
 Nature: tree, pine (`snow`), palm, bush (`flowers`), rock, flower, mountain, hill, cloud, water (`w`,`d`,`color`), fire.
-Interior: table, chair, bed, shelf, counter, oven, cupboard (`open`,`glow`), chest (`open`,`glow`), crate, barrel, rug, candle, portal, box (`w`,`h`,`d`,`color`,`texture`,`glow`,`y`), text (`text`, floating big text).
+Interior: table, chair, bed, shelf, counter, oven, cupboard (`open`,`glow`), chest (`open`,`glow`), crate, barrel, rug, candle, portal, tv (`w`,`h`,`y`,`screen` colour, `text`), box (`w`,`h`,`d`,`color`,`texture`,`glow`,`y`), text (`text`, floating big text).
 Sky: stars, moon, sun (put far away, e.g. `"at": [0, -150], "y_offset": 40`).
 Hand props (`holds`): key, bread, broom, mop, bucket, book, lamp_hand, coin, ball, flag, sword, cup, letter, map, phone, cake, wand, gem, shovel.
 Common options: `at` [x, z], `rot` degrees, `scale`, `y_offset`, `color`, `seed`. Texts are drawn with the caption font: write them in French and in capitals (BOULANGERIE, ÉCOLE, MAIRIE).
