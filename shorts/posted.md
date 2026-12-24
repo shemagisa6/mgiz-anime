@@ -57,6 +57,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-25 | 19:15 | Ici, mentir fait pousser une fleur 🌸 (Partie 3) | YT post_5910ebd11e7ee621 (10WW5WfJxIU, privé → public à l'heure) · TikTok post_8256126d03778c09 |
 | 2026-12-26 | 12:15 | Ici, un cadeau de Noël est interdit 🎁 (Partie 2) | YT post_eeb79eeb9c2e6090 (iHBR97aIvN8, privé → public à l'heure) · TikTok post_caee324af8f6b087 |
 | 2026-12-26 | 17:15 | Ici, tout le monde naît avec une clé 🔑 (Partie 1) | YT post_22d31f01f75985f7 (envoi programmé le 25/12 à 08:05 UTC après la recharge du quota, puis public à l'heure ; post_4333fe7a3fa41e8d a échoué : youtube_daily_cap, ne pas le relancer) · TikTok post_6d638e0991685772 |
+| 2026-12-26 | 19:15 | Ici, les photos bougent la nuit 📸 (Partie 1) | YT post_9b46b5fc3fbd349b (envoi programmé le 25/12 à 08:10 UTC, puis public à l'heure) · TikTok post_735464253586d7bb |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
