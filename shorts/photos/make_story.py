@@ -12,7 +12,7 @@ def cadre(x=0, z=-4.4, y=1.5, back=False): # le cadre accroché au mur
     return p + ([dict(type="box", at=[x, z + 0.05], w=1.3, h=0.9, d=0.03, y=y + 0.1, color="#b89868", texture="planks")] if back else [dict(type="box", at=[x, z + 0.05], w=1.3, h=0.9, d=0.03, y=y + 0.1, color="#e8d8b0"),
         *[dict(type="box", at=[x + dx, z + 0.08], w=0.2, h=0.3, d=0.03, y=y + 0.2, color=c) for dx, c in ((-0.34, "#d8563a"), (0, "#2fa4a8"), (0.34, "#4a7a3a"))], *[dict(type="box", at=[x + dx, z + 0.08], w=0.22, h=0.22, d=0.03, y=y + 0.51, color="#f2c79b") for dx in (-0.34, 0, 0.34)]])
 FAM = [("maman", -0.62), ("moi", 0.0), ("papi", 0.62)]
-def fam(**over): return [A(n, [x, -2.6 if n != "moi" else -2.2], yaw=0, **dict(dict(do="static_smile" if False else "idle", face="smile"), **over.get(n, {}))) for n, x in FAM if over.get(n) is not False]
+def fam(**over): return [A(n, [x, -2.6 if n != "moi" else -2.2], **{"yaw": 0, "do": "idle", "face": "smile", **over.get(n, {})}) for n, x in FAM]
 SAL = room("home", night=True, pieces=cadre())
 SALJ = room("home", pieces=cadre())
 SALB = room("home", night=True, pieces=cadre(back=True))
