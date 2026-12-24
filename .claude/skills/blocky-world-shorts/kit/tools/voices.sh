@@ -1,0 +1,13 @@
+#!/bin/bash
+# voices.sh <slug> [slug...] : for each shorts/<slug>, make the Conteur voice, align it and tighten it. Skips the ones already done.
+K=$(cd "$(dirname "$0")/.." && pwd); S=$(cd "$K/../../../../shorts" && pwd)
+for s in "$@"; do
+  cd "$S/$s" || continue
+  [ -f work/voice.ok ] && continue
+  mkdir -p work out
+  python3 $K/tools/tts_voicestudio.py script.txt voice.mp3 > tts.log 2>&1 && ! grep -qE "CHECK|WARNING" tts.log &&
+  python3 $K/tools/align.py voice.mp3 --script script.txt --lang fr --out work >> tts.log 2>&1 &&
+  python3 $K/tools/tighten.py voice.mp3 work/words.json >> tts.log 2>&1 && touch work/voice.ok
+  echo "$s: $([ -f work/voice.ok ] && echo ok || echo FAILED) $(ffprobe -v error -show_entries format=duration -of csv=p=0 voice.mp3) s"
+done
+voicestudio stop; echo "voices done"

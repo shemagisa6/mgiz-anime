@@ -1,4 +1,4 @@
-# Routine quotidienne : 3 Shorts « Dans ce monde… » par jour
+# Production en continu : 3 Shorts « Dans ce monde… » par jour
 
 Chaînes (via le connecteur Uplika) : YouTube **Dans ce monde** (ex-Mceee) `conn_414b7099261e63ec` **et TikTok** @fr.en.leons `conn_c6dc0343787664ca` (demandé par l'utilisateur le 2026-12-18 : « poster les vidéos aussi sur TikTok »).
 L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiquement, sans fin.
@@ -12,6 +12,15 @@ Tout est en français.
 - **Environ 1 minute, JAMAIS plus de 1 min 17** (la durée du son de fond). `finish.py` refuse au-delà de 77 s.
 - **Image finale dans Blender** (`render.mjs blender`) : meilleurs personnages, meilleurs mouvements.
 - **Refaire le même genre que les vidéos qui percent** (section 1).
+
+## Production en continu (demande de l'utilisateur, 2026-12-23)
+« Fais le plus de vidéos possible, programme-les à des jours différents, 3 par jour ; quand les tokens se rechargent, reprends automatiquement. »
+- La tâche planifiée se réveille à 3 h 07, 8 h 07, 13 h 07, 18 h 07 et 23 h 07 (Toronto). À chaque réveil : regarde `/tmp/queue.log`, `/tmp/voices.log` et `ps`, contrôle et publie les vidéos finies, puis lance la suite.
+- Travaille par **lots de 3 à 6** : écris les scripts → `setsid nohup bash $K/tools/voices.sh <slug>… > /tmp/voices.log 2>&1 &` (≈ 10 min par voix) → make_story.py de chacun → `blender-stills`, regarde-les → `setsid nohup bash $K/tools/queue.sh <slug:partie>… > /tmp/queue.log 2>&1 &` (≈ 1 h 30 par vidéo). Les deux continuent sans Claude ; relancer la même commande reprend où ça en était.
+- Pendant qu'un lot est rendu, écris et prépare le lot suivant (pas de voix en même temps qu'un rendu : elles se ralentissent).
+- Créneaux : remplis les créneaux libres **dans l'ordre** (12 h 15, 17 h 15, 19 h 15, puis le jour suivant), jamais plus de 3 par jour. Une suite sort toujours après la partie d'avant.
+- Commence par un lot dès qu'il n'y a plus rien en cours. La qualité passe avant la quantité : pas d'histoire recopiée, chaque vidéo est contrôlée.
+- Vidéo programmée plus de 2 jours à l'avance : vérifie au réveil suivant que le post TikTok a toujours son média (Uplika garde les fichiers quelques jours) ; sinon renvoie le fichier et mets le post à jour.
 
 ## 0. Préparer la machine
 ```bash
@@ -91,7 +100,7 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
 - `content` : 1-2 phrases d'accroche + « Abonne-toi pour la partie N ! » + `#shorts #histoire #mystère #animation #danscemonde`
 - `options.youtube` : `title`, `privacyStatus: "private"`, `publishAt` = créneau du jour en heure de Toronto,
   `containsSyntheticMedia: false`, `defaultLanguage: "fr"`, `categoryId: "24"`, `tags`.
-- Créneaux (America/Toronto) : **12 h 15, 17 h 15, 19 h 15** (vidéo 1, 2, 3), sur le **premier jour dont les 3 créneaux sont libres** dans `shorts/posted.md` et dont 12 h 15 n'est pas déjà passé. Jamais plus de 3 vidéos le même jour.
+- Créneaux (America/Toronto) : **12 h 15, 17 h 15, 19 h 15** (vidéo 1, 2, 3), sur le **premier créneau libre** dans `shorts/posted.md` (ordre chronologique, au moins 1 h dans le futur). Jamais plus de 3 vidéos le même jour.
 - Sans `scheduledAt` (l'envoi part tout de suite ; YouTube rend la vidéo publique à `publishAt`).
 - Si la réponse est `youtube_quota_exhausted` : `update_post` avec `scheduledAt` = `resetsAt` + 5 min
   (et renvoie toutes les options youtube, elles sont remplacées en entier). Ne réessaie pas en boucle.
