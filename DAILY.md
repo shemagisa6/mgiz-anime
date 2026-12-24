@@ -1,6 +1,6 @@
 # Production en continu : 3 Shorts « Dans ce monde… » par jour
 
-Chaînes (via le connecteur Uplika) : YouTube **Dans ce monde** (ex-Mceee) `conn_414b7099261e63ec` **et TikTok** @fr.en.leons `conn_c6dc0343787664ca` (demandé par l'utilisateur le 2026-12-18 : « poster les vidéos aussi sur TikTok »).
+Chaîne (via le connecteur Uplika) : YouTube **Dans ce monde** (ex-Mceee) `conn_414b7099261e63ec`, **et rien d'autre**. Plus de TikTok (utilisateur, 2026-12-24 : « Tu as pas besoin de upload sur TikTok ») : n'y programme plus rien, sauf s'il le redemande. Les posts TikTok déjà prévus sont en brouillon dans Uplika.
 L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiquement, sans fin.
 Dépôt : `shemagisa6/mgiz-anime`, branche **blocky-world-shorts** (pas main).
 Tout est en français.
@@ -20,21 +20,19 @@ Tout est en français.
 - Pendant qu'un lot est rendu, écris et prépare le lot suivant (pas de voix en même temps qu'un rendu : elles se ralentissent).
 - Créneaux : remplis les créneaux libres **dans l'ordre** (12 h 15, 17 h 15, 19 h 15, puis le jour suivant), jamais plus de 3 par jour. Une suite sort toujours après la partie d'avant.
 - Commence par un lot dès qu'il n'y a plus rien en cours. La qualité passe avant la quantité : pas d'histoire recopiée, chaque vidéo est contrôlée.
-- Vidéo programmée plus de 2 jours à l'avance : vérifie au réveil suivant que le post TikTok a toujours son média (Uplika garde les fichiers quelques jours) ; sinon renvoie le fichier et mets le post à jour.
 
 ### Objectif : toujours une semaine d'avance (utilisateur, 2026-12-23 : « je veux une semaine de videos pas juste 2 jours »)
-Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube ET TikTok sont programmés) :
+Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programmé) :
 | Jour | 12 h 15 | 17 h 15 | 19 h 15 |
 |---|---|---|---|
 | 25/12 | reves-tele P1 ✅ | secrets P1 ✅ | fleurs-3 P3 (fin) ✅ |
 | 26/12 | cadeau-2 P2 ✅ | cle P1 ✅ | photos P1 ✅ |
-| 27/12 | bouton P1 ✅ | fil P1 | miroirs-2 P2 |
+| 27/12 | bouton P1 ✅ | fil P1 ✅ | miroirs-2 P2 |
 | 28/12 | telephone P1 | livre P1 | pluie-3 P3 (fin) |
 | 29/12 | bus P1 | arbre P1 | statues-2 P2 |
 | 30/12 | ascenseur P1 | ballon P1 | reves-tele-2 P2 |
 | 31/12 | voeu P1 (Nouvel An, garder ce jour) | radio P1 | minuit-4 P4 (fin, garder ce jour) |
 
-À chaque réveil : pour les TikTok programmés à plus de 48 h, vérifier que la vidéo est encore servie (`curl -sI https://cdn.uplika.com/…/med_….mp4` → 200, l'adresse est dans `get_post`). `mediaExpiresAt` = 48 h après l'envoi ; pas confirmé si un post programmé garde son fichier. Sinon : renvoyer le fichier (`shorts/<slug>/out/`) et `update_post` avec le nouveau média.
 
 Défaut vu après le rendu (un seul plan, même durée) : corrige `make_story.py`, relance-le, puis depuis `shorts/<slug>` : `bash $K/tools/patch_shot.sh <n° du plan> <partie>` refait ce plan (~10 min) et le remet dans la vidéo. Regarde toujours les planches (`tools/stills.sh`) AVANT le rendu complet. Mains d'une autre couleur (farine, gants) : `hands` dans CAST.
 
@@ -87,7 +85,7 @@ Donc, chaque jour, lis `shorts/series.md` et `shorts/posted.md`, puis fais :
 - **Accroche à l'écran (méthode yt-script / yt-shorts, ajoutée le 2026-12-18)** : la 1re phrase pose la règle étrange ou la question,
   et le 1er plan affiche dès 0 s un texte de 2 à 3 mots MAX, différent des mots prononcés, en gros :
   `{"type": "title", "t": 0, "dur": 2.4, "text": "NE DORS PAS", "y": 0.16, "size": 140}` (dans `fx` du plan 0).
-  Le 1er plan est un gros plan expressif (visage choqué/effrayé), pas un plan large vide : c'est aussi la couverture TikTok.
+  Le 1er plan est un gros plan expressif (visage choqué/effrayé), pas un plan large vide.
 - Même cast, mêmes lieux, mêmes looks d'une partie à l'autre.
 
 ## 3. Fabriquer chaque vidéo (une à la fois)
@@ -122,14 +120,6 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
 - Sans `scheduledAt` (l'envoi part tout de suite ; YouTube rend la vidéo publique à `publishAt`).
 - Si la réponse est `youtube_quota_exhausted` : `update_post` avec `scheduledAt` = `resetsAt` + 5 min
   (et renvoie toutes les options youtube, elles sont remplacées en entier). Ne réessaie pas en boucle.
-- **TikTok** : un 2e `publish` séparé, même `mediaIds`, sur `["conn_c6dc0343787664ca"]`, avec `scheduledAt` = le même créneau que YouTube (ISO avec décalage, ex. `2026-12-20T12:15:00-05:00`).
-  Appelle d'abord `get_publish_options` (conn_c6dc0343787664ca) : `canPost` doit être vrai.
-  `content` : titre de l'épisode (ligne 1) + 1 phrase d'accroche + « Abonne-toi pour la partie N ! » + `#danscemonde #histoire #mystère #animation #pourtoi #fyp`.
-  `options.tiktok` : `privacyLevel: "PUBLIC_TO_EVERYONE"`, `isAigc: false`, `postMode: "direct"`, `videoCoverTimestampMs: 1000` (la couverture = le gros plan + l'accroche du plan 0 ; pas de title pour une vidéo).
-- **TikTok 100 % automatique (demande de l'utilisateur, 2026-12-23 : il ne veut rien avoir à cliquer).** L'envoi en brouillon dans la boîte TikTok est coupé (`tiktok.inboxFallback` = false dans `list_accounts`) : ne le réactive pas et n'utilise pas `postMode: "draft"` sans son accord.
-  Si la limite TikTok d'Uplika est pleine (`tiktok_creator_cap`), Uplika réessaie tout seul chaque heure pendant 12 h après l'heure prévue.
-  Au début de chaque série, regarde les posts TikTok de la veille (`list_posts`) : un post n'est vraiment en ligne que s'il a un `permalink`. « published » avec un avertissement « inbox » = brouillon, PAS en ligne.
-  Post échoué avec `tiktok_creator_cap` : `retry_post` une fois ; s'il échoue encore, dis-le clairement dans le résumé.
 - Ne supprime jamais un post. Vérifie avec `get_post` à la fin.
 
 ## 5. Garder la mémoire de la série

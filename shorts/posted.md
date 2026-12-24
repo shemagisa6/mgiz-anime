@@ -59,8 +59,11 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-26 | 17:15 | Ici, tout le monde naît avec une clé 🔑 (Partie 1) | YT post_22d31f01f75985f7 (envoi programmé le 25/12 à 08:05 UTC après la recharge du quota, puis public à l'heure ; post_4333fe7a3fa41e8d a échoué : youtube_daily_cap, ne pas le relancer) · TikTok post_6d638e0991685772 |
 | 2026-12-26 | 19:15 | Ici, les photos bougent la nuit 📸 (Partie 1) | YT post_9b46b5fc3fbd349b (envoi programmé le 25/12 à 08:10 UTC, puis public à l'heure) · TikTok post_735464253586d7bb |
 | 2026-12-27 | 12:15 | Ici, chaque maison a un bouton rouge 🔴 (Partie 1) | YT post_7fbcd90e595a3b7c (envoi programmé le 25/12 à 08:15 UTC, puis public à l'heure) · TikTok post_9c7bc8d092b5577c |
+| 2026-12-27 | 17:15 | Ici, un fil rouge sort de ton poignet 🧵 (Partie 1) | YT post_211cbf801b637e48 (envoi programmé le 25/12 à 08:20 UTC, puis public à l'heure) · pas de TikTok |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
 
 Note 2026-12-23 : en vérifiant les 18 posts TikTok de la série envoyés du 18 au 23/12, TOUS sont partis en BROUILLON dans la boîte de réception TikTok (limite de créateurs d'Uplika), pas seulement miroirs P1. Ils ne sont en ligne que si Miguel les a publiés dans l'app. Envoi en brouillon coupé le 2026-12-23 ; à partir du 24/12, Uplika réessaie chaque heure pendant 12 h.
+
+Note 2026-12-24 : Miguel ne veut plus d'envoi sur TikTok. Cadeau P1 et Pluie P2 sont encore parties en ligne le 24/12 (21:15 et 22:15 UTC). Les 8 TikTok suivants (fleurs P2, rêves P1, secrets P1, fleurs P3, cadeau P2, clé P1, photos P1, bouton P1) sont passés en brouillon dans Uplika : rien n'est supprimé, rien ne part.
