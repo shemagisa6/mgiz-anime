@@ -54,6 +54,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-24 | 19:15 | Ici, mentir fait pousser une fleur 🌸 (Partie 2) | post_e1f131e3a020c5f5 |
 | 2026-12-25 | 12:15 | Ici, tes rêves passent à la télé 📺 (Partie 1) | post_dadc09572dc3ea83 |
 | 2026-12-25 | 17:15 | Ici, tes secrets s'affichent sur ta tête 🔢 (Partie 1) | YT post_698658b9c84b6ee5 (mMIQz7y7yvw, privé → public à l'heure) · TikTok post_f60bb496ae9b27a3 |
+| 2026-12-25 | 19:15 | Ici, mentir fait pousser une fleur 🌸 (Partie 3) | YT post_5910ebd11e7ee621 (10WW5WfJxIU, privé → public à l'heure) · TikTok post_8256126d03778c09 |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
