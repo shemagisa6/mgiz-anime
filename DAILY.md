@@ -22,6 +22,21 @@ Tout est en français.
 - Commence par un lot dès qu'il n'y a plus rien en cours. La qualité passe avant la quantité : pas d'histoire recopiée, chaque vidéo est contrôlée.
 - Vidéo programmée plus de 2 jours à l'avance : vérifie au réveil suivant que le post TikTok a toujours son média (Uplika garde les fichiers quelques jours) ; sinon renvoie le fichier et mets le post à jour.
 
+### Objectif : toujours une semaine d'avance (utilisateur, 2026-12-23 : « je veux une semaine de videos pas juste 2 jours »)
+Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube ET TikTok sont programmés) :
+| Jour | 12 h 15 | 17 h 15 | 19 h 15 |
+|---|---|---|---|
+| 25/12 | reves-tele P1 ✅ | secrets P1 | fleurs-3 P3 (fin) |
+| 26/12 | cadeau-2 P2 | cle P1 | photos P1 |
+| 27/12 | bouton P1 | fil P1 | miroirs-2 P2 |
+| 28/12 | telephone P1 | livre P1 | pluie-3 P3 (fin) |
+| 29/12 | bus P1 | arbre P1 | statues-2 P2 |
+| 30/12 | ascenseur P1 | ballon P1 | reves-tele-2 P2 |
+| 31/12 | voeu P1 (Nouvel An, garder ce jour) | radio P1 | minuit-4 P4 (fin, garder ce jour) |
+
+Rends dans l'ordre du calendrier. Quand tout est programmé, écris la semaine suivante de la même façon (2 nouvelles histoires + 1 suite par jour, d'après les meilleures performances) et remplace ce tableau.
+Titres : 🔢 Ici, tes secrets s'affichent sur ta tête · 📸 Ici, les photos bougent la nuit · 🔑 Ici, tout le monde naît avec une clé · 🔴 Ici, chaque maison a un bouton rouge · 🧵 Ici, un fil rouge sort de ton poignet · 📞 Ici, les téléphones appellent hier · 📖 Ici, un livre écrit ta vie tout seul · 🚌 Ici, un bus vient te chercher la nuit · 🌳 Ici, un arbre pousse quand tu nais · 🛗 Ici, l'ascenseur a un bouton de trop · 🎈 Ici, ne lâche jamais ton ballon · 🎆 Ici, le feu d'artifice écrit ton nom · 📻 Ici, la radio dit ce qui va arriver (emoji après le titre, puis « (Partie N) »).
+
 ## 0. Préparer la machine
 ```bash
 bash .claude/skills/blocky-world-shorts/kit/tools/setup.sh
