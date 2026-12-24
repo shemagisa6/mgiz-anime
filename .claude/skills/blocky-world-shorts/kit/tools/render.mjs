@@ -147,9 +147,11 @@ async function main() {
     const page = await openPage(browser);
     await page.evaluate(([s, w]) => window.loadStory(s, w), [story, words]);
     const info = await page.evaluate((n) => window.setFps(n), fps);
-    const list = stills ? info.shots.map((s) => Math.round((s.f0 + s.f1) / 2)) : Array.from({ length: info.frames }, (_, i) => i);
+    const only = flag('--shot', ''); const one = only && info.shots[Number(only) - 1];   // --shot 23: that shot alone, to put back into a finished video with patch_shot.sh
+    if (one) console.log(`shot ${only}: frames ${one.f0}-${one.f1} of ${info.frames}`, JSON.stringify(one));
+    const list = stills ? (one ? [one] : info.shots).map((s) => Math.round((s.f0 + s.f1) / 2)) : one ? Array.from({ length: one.f1 - one.f0 + 1 }, (_, i) => one.f0 + i) : Array.from({ length: info.frames }, (_, i) => i);
     // a changed story or engine must not reuse old pictures
-    const key = createHash('sha1').update(JSON.stringify([story, words, fps, size, samples, stills])).update(['engine.js', 'chars.js', 'props.js', 'sets.js', 'textures.js'].map((f) => readFileSync(join(ENGINE, f))).join('')).update(readFileSync(join(ENGINE, '..', 'tools', 'blender_render.py'))).digest('hex');
+    const key = createHash('sha1').update(JSON.stringify([story, words, fps, size, samples, stills, ...(only ? [only] : [])])).update(['engine.js', 'chars.js', 'props.js', 'sets.js', 'textures.js'].map((f) => readFileSync(join(ENGINE, f))).join('')).update(readFileSync(join(ENGINE, '..', 'tools', 'blender_render.py'))).digest('hex');
     const kf = join(tmp, 'key'); if (!existsSync(kf) || readFileSync(kf, 'utf8') !== key) { rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true }); writeFileSync(kf, key); }
     const sp = join(tmp, 'scene.jsonl');
     const t0 = Date.now(); const ws = createWriteStream(sp);

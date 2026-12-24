@@ -20,12 +20,12 @@ function box(w, h, d, material, x = 0, y = 0, z = 0, r) {
 
 export const DEFAULT_LOOK = { skin: '#f2c79b', shirt: '#3d7be0', pants: '#33415c', shoes: '#2b2b2b', hair: { style: 'short', color: '#5a3820' } };
 
-// spec: {skin, shirt, shirt2, shirt_detail, pants, shoes, sleeves:'short'|'long', hair:{style,color}, hat:{type,color}, beard, mustache, glasses, freckles, dress, cape, backpack, kid:true|scale}
+// spec: {skin, hands (other hand color: gloves, flour, paint), shirt, shirt2, shirt_detail, pants, shoes, sleeves:'short'|'long', hair:{style,color}, hat:{type,color}, beard, mustache, glasses, freckles, dress, cape, backpack, kid:true|scale}
 export function makeCharacter(spec = {}, name = 'x') {
   const s = { ...DEFAULT_LOOK, ...spec };
   const root = new THREE.Group(); root.name = name;
   const body = new THREE.Group(); root.add(body);
-  const skinM = mat(s.skin), shirtM = mat(s.shirt), pantsM = mat(s.pants), shoeM = mat(s.shoes || '#2b2b2b');
+  const skinM = mat(s.skin), handM = mat(s.hands || s.skin), shirtM = mat(s.shirt), pantsM = mat(s.pants), shoeM = mat(s.shoes || '#2b2b2b');
 
   // Jointed body: hips -> knees, waist (upper) -> shoulders -> elbows -> hands, neck -> head -> hanging hair.
   const legs = [], knees = [];
@@ -54,8 +54,8 @@ export function makeCharacter(spec = {}, name = 'x') {
     el.add(box(0.185, 0.32, 0.2, sleeveLong ? shirtM : skinM, 0, -0.12, 0, 0.075));
     if (sleeveLong) el.add(box(0.205, 0.07, 0.22, mat(shade(s.shirt, 0.85)), 0, -0.25, 0, 0.03));
     const wrist = new THREE.Group(); wrist.position.set(0, -0.28, 0); el.add(wrist);
-    wrist.add(box(0.175, 0.17, 0.2, skinM, 0, -0.07, 0.005, 0.075));
-    wrist.add(box(0.06, 0.11, 0.075, skinM, -side * 0.095, -0.045, 0.07, 0.029));
+    wrist.add(box(0.175, 0.17, 0.2, handM, 0, -0.07, 0.005, 0.075));
+    wrist.add(box(0.06, 0.11, 0.075, handM, -side * 0.095, -0.045, 0.07, 0.029));
     const hand = new THREE.Group(); hand.position.set(0, -0.1, 0.04); wrist.add(hand);
     if (s.ring && side > 0) wrist.add(box(0.076, 0.03, 0.09, mat('#e8c547'), -0.095, -0.05, 0.07, 0.013), box(0.055, 0.055, 0.04, mat(s.ring, { emissive: s.ring, emissiveIntensity: 0.4 }), -0.095, -0.05, 0.122, 0.017)); // ring on the thumb
     sh.userData.hand = hand;

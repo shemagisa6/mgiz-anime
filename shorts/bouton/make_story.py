@@ -33,9 +33,8 @@ shot("Et j'ai dormi", CHN, "NIGHT", [A("moi", [1.1, -3.1], y=0.6, do="sleep", fa
 shot("Ce matin il y avait", ch(*FAR(-0.35, -4.42, 1.05), B(-0.35, -4.2, 0.07, 0.1, 0.012, 1.31, "#5a1a1c")), "MORNING", [], X([-0.1, 1.45, -2.6], [-0.35, 1.32, -4.4], [-0.3, 1.38, -3.4]), [], [N("sting", "trace de doigt")])
 shot("J'ai regardé les mains", R("home"), "INDOOR_COOL", [A("maman", [0, -1.9], do="hold_up", face="confused")], C("medium", "maman", yaw=0), [], [N("click", "Maman Rien")])
 shot("Les mains de Papi", R("home"), "INDOOR_COOL", [A("papi", [0, -1.9], do="hold_up", face="confused")], C("medium", "papi", yaw=0), [], [N("click", "Papi Rien")])
-CAST["moi_blanc"] = dict(CAST["moi"])
-MB = [B(sx * 0.24, -1.28, 0.24, 0.24, 0.24, 0.98, "#ffffff") for sx in (-1, 1)]
-shot("Puis j'ai regardé", R("home", *MB, *[B(sx * 0.24 + dx, -1.17, 0.05, 0.12, 0.05, 1.2, "#ffffff") for sx in (-1, 1) for dx in (-0.08, 0, 0.08)]), "INDOOR_COOL", [A("moi", [0, -1.9], do="idle", face="shocked")], X([0, 1.55, 0.6], [0, 1.4, -1.6], [0, 1.5, 0.35], fov=39), [F("dust")], [N("sting", "Elles étaient blanches")])
+CAST["moi_blanc"] = dict(CAST["moi"], hands="#ffffff")
+shot("Puis j'ai regardé", R("home"), "INDOOR_COOL", [A("moi_blanc", [0, -1.9], do="scared", face="shocked")], X([0, 1.55, 1.05], [0, 1.4, -1.6], [0, 1.5, 0.8], fov=39), [F("dust")], [N("sting", "Elles étaient blanches")])
 shot("C'est moi Chaque nuit", CHN, "DARK", [A("moi", [0.2, -3.6], face_to=[-0.35, -4.3], do="reach", face="sleepy")], X([-1.7, 1.7, -1.6], [0.0, 1.2, -4.0], [-1.4, 1.6, -2.0]), [F("tint", color="rgba(80,120,255,0.18)"), T("CHAQUE NUIT", "Chaque nuit", size=110)], [N("click", "j'appuie")])
 shot("Sous mon lit", CH, "INDOOR_COOL", [A("moi", [0, -1.8], do="hold", holds={"type": "book", "color": "#2a2a3a"}, face="shocked")], C("medium", "moi", yaw=0), [], [N("creak", "un carnet")])
 st, cm = page(["N'OUBLIE PAS", "N'OUBLIE PAS", "N'OUBLIE PAS", "N'OUBLIE PAS"])
