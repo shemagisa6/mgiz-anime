@@ -16,7 +16,7 @@ def letter(lines, color="#2a2a3a", paper="#f4ecd8", night=False, tilt=0.0):
     n = len(lines); ph = 0.5 + 0.32 * n
     pieces = [dict(type="box", at=[0, -1.0], w=1.25, h=ph, d=0.03, y=1.75 - ph / 2, color=paper)]
     for i, t in enumerate(lines):
-        pieces.append(dict(type="text", text=t, at=[0, -0.97], y=1.75 + ph / 2 - 0.3 - i * 0.32, w=1.05, h=0.26, color=color))
+        pieces.append(dict(type="text", text=t, at=[0, -0.97], y=1.75 + ph / 2 - 0.3 - i * 0.32, w=1.05, h=0.26, color=color, stroke=paper))
     st = room("home", night=night, pieces=pieces)
     cam = {"from": [tilt, 1.45, 2.3], "to": [0, 1.45, -1.0], "fov": 40, "end": {"from": [tilt * 0.5, 1.45, 1.8], "to": [0, 1.45, -1.0], "fov": 40}}
     return st, cam
@@ -77,7 +77,7 @@ def R(style="home", *p, night=False, bare=False, **k):
     return room(style, night=night, pieces=p, **k)
 def SET(kind, *p, **k): return dict(type=kind, pieces=list(p), **k)
 def B(x, z, w, h, d, y, c, **k): return dict(type="box", at=[x, z], w=w, h=h, d=d, y=y, color=c, **k)
-def TXT(t, x, z, y, w=1.0, h=0.3, c="#ffffff"): return dict(type="text", text=t, at=[x, z], y=y, w=w, h=h, color=c)
+def TXT(t, x, z, y, w=1.0, h=0.3, c="#ffffff", stroke=None): return dict(type="text", text=t, at=[x, z], y=y, w=w, h=h, color=c, **({"stroke": stroke} if stroke else {}))
 def P(kind, x, z, **k): return dict(type=kind, at=[x, z], **k)
 def CROWD(n=10, at=(0, -2), w=6, d=1.8, do=("idle",), face=("neutral",), **k): return dict(n=n, at=list(at), w=w, d=d, do=list(do), face=list(face), kids="mixed", **k)
 def end(title, highlight): save(title, S, sorted({a["who"] for s in S for a in s["actors"]}), highlight, {"level": 0.3})
