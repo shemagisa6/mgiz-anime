@@ -26,7 +26,7 @@ Tout est en français.
 Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube ET TikTok sont programmés) :
 | Jour | 12 h 15 | 17 h 15 | 19 h 15 |
 |---|---|---|---|
-| 25/12 | reves-tele P1 ✅ | secrets P1 | fleurs-3 P3 (fin) |
+| 25/12 | reves-tele P1 ✅ | secrets P1 ✅ | fleurs-3 P3 (fin) |
 | 26/12 | cadeau-2 P2 | cle P1 | photos P1 |
 | 27/12 | bouton P1 | fil P1 | miroirs-2 P2 |
 | 28/12 | telephone P1 | livre P1 | pluie-3 P3 (fin) |
