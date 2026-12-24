@@ -1,0 +1,50 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from lib_story import *
+import random
+CAST["petit"] = {"skin": "#e8d0b8", "shirt": "#8a7a5a", "shirt_detail": "vest", "shirt2": "#5a4a3a", "pants": "#4a3e34", "hair": {"style": "bob", "color": "#8a8478"}, "scale": 0.72}
+CAST["maman_nuit"] = dict(CAST["maman"], shirt="#3a4a7a", shirt2="#5a6aa0")
+RD = F("tint", color="rgba(255,60,30,0.14)")
+random.seed(4)
+HANDS = [B(round(random.uniform(-1.7, 1.7), 2), -4.18, 0.22, 0.26, 0.02, round(random.uniform(0.4, 3.6), 2), "#f2dcc0") for _ in range(46)]
+def under(o=0): # la porte de pierre : 0 fermée, 1 fente, 2 ouverte
+    p = [B(0, -4.45, 5.0, 4.5, 0.2, 0, "#a8987e")]
+    if o < 2: p += [B(0, -4.32, 4.2, 4.2, 0.24, 0.1, "#3e3630")] + HANDS + ([B(0, -4.16, 0.45, 4.0, 0.02, 0.2, "#e02a10", glow=0.8)] if o else [])
+    else: p += [B(0, -4.33, 4.2, 4.2, 0.1, 0.1, "#c02410", glow=0.55)] + [B(sx * 2.7, -4.0, 1.4, 4.2, 0.5, 0.1, "#3e3630") for sx in (-1, 1)]
+    return R("hall", *p, *[P("candle", x, -3.4) for x in (-3.4, 3.4)], night=True, bare=True)
+U1, U2 = under(1), under(2)
+POUS = [B(round(random.uniform(-2.2, 2.2), 2), round(random.uniform(-3.4, -0.6), 2), 0.12, 0.03, 0.12, 0.0, "#8a8070") for _ in range(26)]
+def cel(*p, warm=False): return dict(type="room", style="cave", furnish=False, night=True, w=7, wall="#6a4a44" if not warm else "#8a6a54", pieces=POUS + [B(0, -4.4, 1.4, 1.6, 0.05, 0.0, "#4a2a24")] + list(p))
+CEL = cel(P("candle", 1.4, -2.8)); CELW = cel(P("candle", 1.4, -2.8), P("candle", -1.5, -2.6), P("candle", -0.6, -3.6), warm=True)
+VIEUX = F("tint", color="rgba(200,150,80,0.25)")
+def esc(*p): return R("hall", *[B(0, -2.0 - 0.6 * i, 4.6, 0.32 * (i + 1), 0.6, 0, "#7a7268" if i % 2 else "#6a6258", texture="stone") for i in range(4)], *p, night=True, bare=True)
+MAISON = R("home", P("bed", 0, -3.0), night=True, bare=True, wall="#8a7a6a", window_x=2.6)
+shot(0, U1, "DARK", [A("moi", [0, -1.8], face="shocked", events=[{"t": 1.3, "do": "scared"}])], C("medium", "moi", yaw=0, angle="straight"), [RD, HOOK("IL EST LIBRE", 130)], [N("sting", gain=0.6)])
+shot("Et ce soir j'ai", U1, "DARK", [A("moi", [0.7, -3.3], yaw=190, do="reach", face="shocked")], X([-1.6, 1.9, 0.4], [0.3, 1.4, -3.9], [-1.2, 1.8, -0.4], fov=48), [RD], [N("heartbeat", "qu'il ne fallait pas")])
+shot("La pierre a roulé", U2, "DARK", [], X([0, 1.8, 3.0], [0, 1.8, -4.3], [0, 1.7, 1.6], fov=52), [RD, F("shake", dur=0.8, amount=0.05), F("flash", "Une lumière rouge", dur=0.25)], [N("thud", "La pierre a roulé", gain=1.2), N("sting", "Une lumière rouge")])
+shot("Et derrière la porte", U2, "SPOOKY", [A("petit", [0, -3.4], face="neutral")], X([0, 1.6, 2.2], [0, 0.9, -3.4], [0, 1.4, 0.6]), [RD], [N("heartbeat", "un petit garçon")])
+shot("Tout seul Assis", CEL, "INDOOR_COOL", [A("petit", [0, -2.0], do="sit", y=0.0, face="sad")], X([0.8, 1.5, 0.9], [0, 0.55, -2.0], [0.5, 1.2, 0.2]), [F("dust")], [N("tick", "dans la poussière")])
+shot("Trois cents ans il", CEL, "INDOOR_COOL", [A("petit", [0, -2.0], face="sad", talk=True)], C("close", "petit", yaw=0), [T("300 ANS", "Trois cents ans", size=150)], [N("thud", "Trois cents ans")])
+shot("L'Invité n'était pas", CEL, "INDOOR_COOL", [A("moi", [-0.55, -1.7], yaw=40, face="surprised"), A("petit", [0.5, -2.0], yaw=-20, face="worried")], C("medium", [0, -1.9], yaw=0, dist=1.4), [], [N("chime", "C'était un enfant")])
+shot("Il y a trois cents", MAISON, "NIGHT", [A("petit", [0, -2.9], y=0.62, do="sit", face="cry")], X([-0.4, 1.9, 0.3], [0, 1.2, -2.9], [-0.2, 1.7, -0.6]), [VIEUX], [N("heartbeat", "peur du noir")])
+shot("Alors la ville l'a", under(0), "SPOOKY", [A("maire", [0, -3.0], yaw=0, do="cross_arms", face="angry")], C("full", [0, -3.0], yaw=0, dist=1.15), [VIEUX, F("shake", "l'a enfermé", dur=0.4, amount=0.04)], [N("thud", "l'a enfermé ici")])
+st, cm = letter(["RÈGLE N°1", "À MINUIT,", "ON DORT."], color="#6a1a1a", paper="#e8d8a8", night=True)
+shot("Et elle a inventé", st, "INDOOR_COOL", [], cm, [], [N("ding", "une règle")])
+shot("Comme ça plus personne", dict(type="street", night=True), "NIGHT", [], C("establishing", [0, -5], move="crane_up"), [], [N("sting", "ne l'entend", gain=0.7)])
+shot("Je ne voulais pas", CEL, "INDOOR_COOL", [A("petit", [0, -2.0], face="cry", talk=True, do="sad")], C("close", "petit", yaw=0), [], [N("heartbeat", "vienne me chercher")])
+shot("Léa a ouvert", esc(), "INDOOR_COOL", [A("lea", [0, -1.0], face="sleepy", events=[E("ouvert les yeux", face="surprised")])], C("close", "lea", yaw=0), [], [N("ding", "ouvert les yeux")])
+shot("Puis les autres", esc(), "INDOOR_COOL", [], C("full", [0, -0.6], yaw=0, dist=1.3), [], [N("chime", "les parents")], crowd=CROWD(8, (0, -0.8), 4, 1.0, ("look_around", "idle"), ("surprised", "confused")))
+shot("Toute la ville était", esc(), "INDOOR_COOL", [], X([1.2, 2.8, 4.2], [0, 1.4, -2.0], [0.8, 2.5, 3.2], fov=52), [], [N("tick", "Toute la ville")], crowd=CROWD(14, (0, -0.4), 5, 2.0, ("idle", "look_around"), ("worried", "surprised")))
+shot("Le maire a crié", U2, "SPOOKY", [A("maire", [0, -1.8], do="point", face="angry", talk=True)], C("medium", "maire", yaw=0, angle="low"), [RD, F("shake", "Refermez", dur=0.3, amount=0.04)], [N("thud", "Refermez")])
+shot("Personne n'a bougé", U2, "INDOOR_COOL", [A("lea", [0, -0.8], do="cross_arms", face="determined")], C("medium", [0, -0.9], yaw=0, dist=1.5), [], [N("heartbeat", "Personne n'a bougé")], crowd=CROWD(6, (0, -1.9), 4, 0.8, ("cross_arms",), ("angry", "determined")))
+shot("Maman s'est assise", CELW, "INDOOR_WARM", [A("maman_nuit", [0.42, -2.1], yaw=-15, do="sit", face="smile"), A("petit", [-0.42, -2.0], yaw=15, do="sit", face="surprised")], X([0, 1.5, 0.9], [0, 0.7, -2.0], [0, 1.3, 0.3]), [], [N("chime", "petit garçon")] if False else [N("chime", "à côté du petit")])
+shot("Et elle a chanté", CELW, "GOLDEN", [A("maman_nuit", [0, -2.1], do="sit", face="love", talk=True)], X([0.3, 1.5, -0.2], [0, 1.0, -2.1], [0.2, 1.4, -0.6]), [F("sparkles")], [N("magic", "la chanson")])
+shot("Il a bâillé", CELW, "GOLDEN", [A("maman_nuit", [0.35, -2.1], yaw=-20, do="sit", face="love"), A("petit", [-0.25, -1.95], yaw=20, do="sit", face="sleepy")], X([0, 1.4, 0.3], [0, 0.75, -2.0], [0, 1.25, -0.2]), [F("hearts")], [N("heartbeat", "dans ses bras")])
+shot("Pour la première fois", CELW, "GOLDEN", [A("petit", [0, -2.0], do="sit", face="sleepy")], X([0.15, 1.2, -0.4], [0, 0.85, -2.0], [0.1, 1.1, -0.75]), [F("sparkles")], [N("chime", "trois cents ans" if False else W("Pour la première fois") + 4)])
+st, cm = letter(["RÈGLE N°1", "À MINUIT,", "ON FAIT", "LA FÊTE !"], color="#c8323a", paper="#fff0c0")
+shot("Alors ce soir on", st, "INDOOR_WARM", [], cm, [], [N("ding", "changé la règle")])
+shot("À minuit pile plus", dict(type="square", night=True, fountain=False, hour=12, minute=0), "NIGHT", [], C("establishing", [9, -13]), [F("confetti")], [N("bell", "À minuit pile plus")])
+LAMP = [P("lantern", x, z, y=y, size=0.35, color=c) for x, z, y, c in ((-2.4, -2, 3.0, "#ffd24a"), (-0.8, -3, 3.5, "#ff8a5a"), (0.9, -2.6, 3.2, "#8ae0ff"), (2.5, -2, 3.1, "#ffd24a"))]
+shot("On allume toutes", dict(type="square", night=True, fountain=False, pieces=LAMP), "NIGHT", [], C("wide", [0, -1.4], yaw=0), [F("sparkles")], [N("magic", "les lumières")], crowd=CROWD(12, (0, -1.6), 6, 2.0, ("cheer", "hop"), ("happy", "amazed")))
+shot("Et on fait la fête", dict(type="square", night=True, fountain=False, pieces=LAMP), "GOLDEN", [A("petit", [0, 0.5], do="dance", face="laugh"), A("moi", [-1.0, 0.3], do="dance", face="laugh"), A("lea", [1.0, 0.3], do="dance", face="laugh")], C("full", [0, 0.3], yaw=0, dist=1.25), [F("confetti")], [N("chime", "la fête")], crowd=CROWD(8, (0, -1.8), 6, 1.2, ("dance", "cheer"), ("happy", "laugh")))
+shot("Abonne-toi", dict(type="square", night=True, fountain=False, pieces=LAMP), "GOLDEN", [A("moi", [-0.45, 0], do="wave", face="happy"), A("petit", [0.45, 0], do="wave", face="happy")], C("medium", [0, 0], yaw=0, dist=1.2), [T("FIN", "Abonne-toi", size=150), F("confetti")], [N("pop", "Abonne-toi")])
+end("Ici, à minuit, tout le monde doit dormir 🌙 (Partie 4)", ["minuit", "dormir", "porte", "rouge", "garçon", "cents", "L'Invité", "enfant", "noir", "règle", "chercher", "Léa", "Maman", "chanson", "bras", "fête", "Abonne-toi"])

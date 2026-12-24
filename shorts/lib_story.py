@@ -59,3 +59,25 @@ def pframe(wood="#7a4a2a", mat="#f0e8d8", z=0.95, y=1.24, hw=0.165, hh=0.29):
         p += [dict(type="box", at=[0, z + dz], w=2 * (hw + a), h=t, d=0.02, y=yy, color=c) for yy in (y + hh + a, y - hh - b)]
     return p
 PCAM = {"from": [0, 1.3, 2.0], "to": [0, 1.0, -3.0], "fov": 40, "end": {"from": [0, 1.295, 1.9], "to": [0, 1.0, -3.0], "fov": 40}}
+
+# --- shorthands for the storyboards
+S = []
+def shot(w, set, look, actors=(), cam=None, fx=(), sfx=(), **k):
+    S.append(dict(w=W(w) if isinstance(w, str) else w, set=set, look=look, actors=list(actors), cam=cam, fx=list(fx), sfx=list(sfx), **k))
+def C(size, on, move="push_in", **k): return dict(size=size, on=on, move=move, **k)
+def X(f, to, f2, to2=None, fov=42): return {"from": f, "to": to, "fov": fov, "end": {"from": f2, "to": to2 or to, "fov": fov}}
+def T(text, w=None, y=0.13, size=140, **k): return dict(type="title", text=text, y=y, size=size, **({"t": 0} if w is None else {"w": W(w) if isinstance(w, str) else w}), **k)
+def HOOK(text, size=140, y=0.13): return T(text, y=y, size=size, dur=2.4)
+def F(kind, w=None, **k): return dict(type=kind, **({} if w is None else {"w": W(w) if isinstance(w, str) else w}), **k)
+def N(kind, w=0, **k): return dict(kind=kind, w=W(w) if isinstance(w, str) else w, **k)
+def E(w, **k): return dict(w=W(w) if isinstance(w, str) else w, **k)
+def R(style="home", *p, night=False, bare=False, **k):
+    """Room with extra pieces; bare=True: no furniture."""
+    if bare: return dict(type="room", style=style, furnish=False, night=night, pieces=list(p), **k)
+    return room(style, night=night, pieces=p, **k)
+def SET(kind, *p, **k): return dict(type=kind, pieces=list(p), **k)
+def B(x, z, w, h, d, y, c, **k): return dict(type="box", at=[x, z], w=w, h=h, d=d, y=y, color=c, **k)
+def TXT(t, x, z, y, w=1.0, h=0.3, c="#ffffff"): return dict(type="text", text=t, at=[x, z], y=y, w=w, h=h, color=c)
+def P(kind, x, z, **k): return dict(type=kind, at=[x, z], **k)
+def CROWD(n=10, at=(0, -2), w=6, d=1.8, do=("idle",), face=("neutral",), **k): return dict(n=n, at=list(at), w=w, d=d, do=list(do), face=list(face), kids="mixed", **k)
+def end(title, highlight): save(title, S, sorted({a["who"] for s in S for a in s["actors"]}), highlight, {"level": 0.3})

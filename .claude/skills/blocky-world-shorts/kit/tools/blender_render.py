@@ -8,6 +8,7 @@ Every box becomes a rounded, slightly glossy "toy" block; soft sun, sky light, c
 Writes <outdir>/f_00000.jpg; frames already there are skipped, so a stopped render can simply be run again.
 """
 import sys, os, json, base64, math, time, argparse
+import zlib
 import numpy as np
 import bpy, bmesh
 from mathutils import Matrix, Vector
@@ -154,6 +155,8 @@ def box_geo(dim, r):
     char = r > 0
     if not char: r = 0 if mn < .03 else min(.045, mn * .16)
     r = min(r, mn * .47)
+    if not char and mn >= .03:  # boxes that share a face plane (door frames, signs, keys) went black where they overlap: shrink each size by its own hair
+        e = .0008 + .0011 * (zlib.crc32(repr([round(x, 3) for x in dim]).encode()) % 5); dim = [x - e for x in dim]
     bm = bmesh.new(); uvl = bm.loops.layers.uv.new('uv'); vs = {}
     for i, f in enumerate(BOXF):
         q = []
