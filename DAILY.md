@@ -99,6 +99,10 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
   Appelle d'abord `get_publish_options` (conn_c6dc0343787664ca) : `canPost` doit être vrai.
   `content` : titre de l'épisode (ligne 1) + 1 phrase d'accroche + « Abonne-toi pour la partie N ! » + `#danscemonde #histoire #mystère #animation #pourtoi #fyp`.
   `options.tiktok` : `privacyLevel: "PUBLIC_TO_EVERYONE"`, `isAigc: false`, `postMode: "direct"`, `videoCoverTimestampMs: 1000` (la couverture = le gros plan + l'accroche du plan 0 ; pas de title pour une vidéo).
+- **TikTok 100 % automatique (demande de l'utilisateur, 2026-12-23 : il ne veut rien avoir à cliquer).** L'envoi en brouillon dans la boîte TikTok est coupé (`tiktok.inboxFallback` = false dans `list_accounts`) : ne le réactive pas et n'utilise pas `postMode: "draft"` sans son accord.
+  Si la limite TikTok d'Uplika est pleine (`tiktok_creator_cap`), Uplika réessaie tout seul chaque heure pendant 12 h après l'heure prévue.
+  Au début de chaque série, regarde les posts TikTok de la veille (`list_posts`) : un post n'est vraiment en ligne que s'il a un `permalink`. « published » avec un avertissement « inbox » = brouillon, PAS en ligne.
+  Post échoué avec `tiktok_creator_cap` : `retry_post` une fois ; s'il échoue encore, dis-le clairement dans le résumé.
 - Ne supprime jamais un post. Vérifie avec `get_post` à la fin.
 
 ## 5. Garder la mémoire de la série

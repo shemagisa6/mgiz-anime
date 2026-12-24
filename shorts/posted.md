@@ -56,3 +56,5 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
+
+Note 2026-12-23 : en vérifiant les 18 posts TikTok de la série envoyés du 18 au 23/12, TOUS sont partis en BROUILLON dans la boîte de réception TikTok (limite de créateurs d'Uplika), pas seulement miroirs P1. Ils ne sont en ligne que si Miguel les a publiés dans l'app. Envoi en brouillon coupé le 2026-12-23 ; à partir du 24/12, Uplika réessaie chaque heure pendant 12 h.
