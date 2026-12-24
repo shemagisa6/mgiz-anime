@@ -16,7 +16,7 @@ def place(*p, h=11, m=59): return dict(type="square", fountain=False, clocktower
 CIEL = X([0, 1.2, 4.6], [0, 6.2, -14], [0, 1.2, 3.8], fov=60)
 FOULE = CROWD(14, (0, -2.2), 8, 2.4, ("cheer", "point_up", "idle"), ("amazed", "happy"), yaw=180)
 def lettres(n): # MOI qui s'éteint lettre par lettre
-    return [TXT(l, dx, -15.0, 9.4, 3.4, 3.6, FN if i >= n else "#4a4a66") for i, (l, dx) in enumerate((("M", -2.5), ("O", 0.1), ("I", 2.1)))]
+    return [TXT(l, dx, -15.0, 9.4, 2.2, 3.4, FN if i >= n else "#4a4a66") for i, (l, dx) in enumerate((("M", -2.3), ("O", 0), ("I", 2.0)))]
 PH = "NE DEMANDE RIEN."
 shot(0, place(*lettres(0), *FEUX), "NIGHT", [A("moi", [0, 0.6], face="amazed", events=[{"t": 1.3, "face": "shocked"}])], X([0, 1.0, 4.4], [0, 3.4, -4], [0, 1.0, 3.8], fov=62), [HOOK("1 SEUL VŒU", 130)], [N("sting", gain=0.6)])
 shot("le feu d'artifice écrit", place(ciel("LÉA"), *FEUX), "NIGHT", [], CIEL, [F("sparkles")], [N("magic", "un nom dans le ciel")], crowd=FOULE)

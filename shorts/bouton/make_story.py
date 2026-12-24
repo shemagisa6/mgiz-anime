@@ -23,7 +23,7 @@ shot("Une seule personne", R("home", *btn(0.5, -4.42, 1.2), night=True, bare=Tru
 CHAUSS = [B(x, -1.4, 0.2, 0.16, 0.42, 0, "#4a3020") for x in (-0.16, 0.16)]
 shot("Notre voisin", R("home", *btn(0.5, -4.42, 1.2), bare=True, wall="#7a8a6a"), "OVERCAST", [], C("wide", [0, -3.0], yaw=0), [], [N("heartbeat", "sa maison était là")])
 shot("Ses chaussures aussi", R("home", *CHAUSS, bare=True, wall="#7a8a6a"), "INDOOR_COOL", [], X([0.5, 1.0, 1.0], [0, 0.2, -1.4], [0.3, 0.8, 0.3]), [], [N("sting", "Mais pas lui")])
-shot("Chez nous le bouton", CH, "MORNING", [A("moi", [-1.05, -2.3], yaw=140, face="worried")], X([0.5, 2.1, 1.5], [0.1, 1.0, -3.5], [0.3, 2.0, 0.8], fov=50), [], [N("ding", "juste à côté")])
+shot("Chez nous le bouton", CH, "MORNING", [A("moi", [-0.5, -2.2], yaw=150, face="worried")], X([0.5, 2.1, 1.5], [0.1, 1.0, -3.5], [0.3, 2.0, 0.8], fov=50), [], [N("ding", "juste à côté")])
 shot("Et hier j'ai remarqué", CH, "INDOOR_COOL", [A("moi", [0, -2.2], do="think", face="confused")], C("close", "moi", yaw=0))
 shot("Tous les boutons", R("home", *btn(-0.45, -4.42, 1.3, dust=True), *btn(0.45, -4.42, 1.3, dust=True), *btn(-0.45, -4.42, 0.5, dust=True), *btn(0.45, -4.42, 0.5, dust=True), bare=True), "OVERCAST", [], X([0, 1.45, -1.2], [0, 1.2, -4.4], [0, 1.4, -1.8]), [F("dust")], [N("tick", "poussière")])
 shot("Le mien est propre", CH, "INDOOR_COOL", [], X([-0.2, 1.5, -2.4], [-0.35, 1.3, -4.4], [-0.3, 1.4, -3.1]), [F("sparkles")], [N("sting", "propre")])
