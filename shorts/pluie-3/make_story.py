@@ -16,7 +16,7 @@ def etag(x, tilt=False):
             if random.random() < 0.85: p.append(B(round(x - 0.85 + j * 0.42, 2), -4.05, 0.24, 0.32, 0.24, y + 0.08, BL, glow=0.7))
     return p
 CAVE = R("hall", *[q for x in (-3.6, -1.2, 1.2, 3.6) for q in etag(x)], night=True)
-VIDE = R("hall", *jar(0, -1.2, 1.0, False), B(0, -1.03, 0.0 + 0.28, 0.13, 0.01, 1.12, "#f2ead0"), TXT("MOI", 0, -1.02, 1.185, 0.24, 0.09, "#2a2a3a"), night=True)
+VIDE = R("hall", *jar(0, -1.2, 1.0, False), B(0, -1.03, 0.0 + 0.28, 0.13, 0.01, 1.12, "#f2ead0"), TXT("MOI", 0, -1.02, 1.185, 0.24, 0.09, "#2a2a3a", stroke="#f2ead0"), night=True)
 def tombees(n): # étagères renversées : planches au sol, éclats bleus
     p = []
     for i in range(n):
@@ -37,7 +37,7 @@ shot("Il y avait mon nom", VIDE, "INDOOR_COOL", [], X([0.15, 1.5, 0.2], [0, 1.2,
 shot("C'est dangereux", CAVE, "SPOOKY", [A("maire", [0, -2.0], do="talk", face="evil", talk=True)], C("close", "maire", yaw=0, angle="low"))
 shot("Alors j'ai crié", CAVE, "INDOOR_COOL", [A("moi", [0, -1.8], do="point_up", face="determined", talk=True)], C("medium", "moi", yaw=0), [], [N("ding", "Maintenant Léa")])
 shot("Léa était cachée", CAVE, "INDOOR_COOL", [A("lea", [0, -2.8], do="reach", face="determined")], C("full", "lea", yaw=0), [], [N("pop", "Léa était cachée")])
-shot("Une étagère est tombée", R("hall", *tombees(1), *lum(10, -3.4, -1.8, 0.4, 2.2, -3.4, -1.2), *[q for x in (1.2, 3.6) for q in etag(x)], night=True), "INDOOR_COOL", [], X([1.8, 2.2, 2.0], [-1.0, 0.9, -2.8], [1.4, 2.1, 1.6], fov=50), [F("shake", dur=0.4, amount=0.06), F("dust")], [N("thud", "est tombée")])
+shot("Une étagère est tombée", R("hall", *tombees(1), *lum(10, -3.4, -1.8, 0.4, 2.2, -3.4, -1.2), *[q for x in (1.2, 3.6) for q in etag(x)], night=True), "INDOOR_COOL", [], X([0.8, 2.4, 2.4], [-1.7, 0.7, -2.6], [0.5, 2.2, 1.8], fov=52), [F("shake", dur=0.4, amount=0.06), F("dust")], [N("thud", "est tombée")])
 shot("Puis deux", R("hall", *tombees(2), *lum(20, -3.4, 0, 0.4, 3.0, -3.4, -1.2), *etag(3.6), night=True), "INDOOR_COOL", [], X([1.8, 2.3, 2.2], [-0.4, 1.0, -2.8], [1.5, 2.2, 1.8], fov=50), [F("shake", dur=0.4, amount=0.07), F("dust")], [N("thud", "Puis deux")])
 shot("Puis toutes", MONTE(3), "INDOOR_COOL", [A("maire", [0.9, -3.6], do="scared", face="shocked")], X([0.4, 2.4, 3.0], [0, 1.4, -2.8], [0.2, 2.3, 2.4], fov=50), [F("shake", dur=0.6, amount=0.08), F("dust")], [N("thud", "Puis toutes"), N("sting", W("Puis toutes") + 1, gain=0.7)])
 shot("Et des milliers", VILLE, "NIGHT", [], C("establishing", [0, -5], move="crane_up"), [RAIN, F("sparkles")], [N("magic", "petites lumières bleues")])
@@ -50,7 +50,7 @@ shot("Il a enlevé", R("hall", B(0, -1.35, 0.11, 0.11, 0.11, 1.85, "#4a9aff", gl
 shot("Il m'a regardé", R("hall", night=True), "GOLDEN", [A("papa", [0, -1.9], face="cry", events=[E("Comme tu as", face="love", talk=True)])], C("close", "papa", yaw=0), [], [N("heartbeat", "Comme tu as grandi")])
 shot("Papa a disparu", SET("street"), "OVERCAST", [A("papa", [0, 0.4], to=[0, -5.0], speed=0.9, do="walk")], C("full", [0, -1.4], yaw=0, dist=1.2), [RAIN, F("tint", color="rgba(120,150,190,0.25)")], [N("heartbeat", "un jour de pluie")])
 shot("Tout le monde l'avait", R("hall", night=True), "GOLDEN", [A("moi", [-0.5, -1.9], yaw=30, face="cry"), A("papa", [0.5, -2.0], yaw=-30, face="smile", do="reach")], C("medium", [0, -1.95], yaw=0, dist=1.35), [F("sparkles")], [N("ding", "Sauf moi")])
-shot("On est rentrés", SET("street"), "NIGHT", [A("moi", [-2.8, 0.6], to=[2.2, 0.6], speed=3.6, do="run", face="happy"), A("papa", [-3.8, 0.1], to=[1.2, 0.1], speed=3.6, do="run", face="happy")], C("wide", [-0.3, 0.3], yaw=0, move="pan_right", dist=0.8), [RAIN])
+shot("On est rentrés", SET("street"), "NIGHT", [A("moi", [-2.8, 0.6], to=[1.5, 0.6], speed=3.6, do="run", face="happy"), A("papa", [-3.7, 0.1], to=[0.6, 0.1], speed=3.6, do="run", face="happy")], C("wide", [-0.3, 0.3], yaw=0, move="pan_right", dist=0.8), [RAIN])
 shot("Maman était devant", SET("street"), "NIGHT", [A("maman", [0, -0.4], do="idle", face="cry")], C("full", "maman", yaw=0), [RAIN], [N("tick", "Sans parapluie")])
 shot("Elle a ouvert", SET("street"), "GOLDEN", [A("maman", [0.0, -0.5], do="cheer", face="love"), A("moi", [-0.55, 0.0], yaw=15, face="happy"), A("papa", [0.75, -0.3], yaw=-15, face="happy")], C("medium", [0.05, -0.3], yaw=0, dist=1.5), [RAIN, F("hearts")], [N("chime", "les bras")])
 shot("Depuis quand il", SET("street"), "DAY_SUN", [A("mamie", [-0.8, 0], do="dance", face="happy"), A("boulanger", [0.7, -0.2], do="dance", face="laugh")], C("full", [0, -0.1], yaw=0, dist=1.2), [RAIN], [N("ding", "se cache")])
