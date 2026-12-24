@@ -158,3 +158,29 @@ Histoires ouvertes au 2026-12-23 (après les vidéos du 24) : fleurs (P2), minui
 - Mystère : l'écran de Moi reste toujours noir ; ce matin il s'allume et montre Moi endormi, vu par quelqu'un. Une main avec une bague rouge : Maman. « C'est le mien. Et ce n'est pas un rêve… c'est un souvenir. »
 - Cliffhanger : dans le lit, il y a deux enfants, et le deuxième (sweat rouge) a le visage de Moi.
 - Partie 2 doit : dire qui est le deuxième enfant et où il est passé ; pourquoi Maman garde la bague rouge ; pourquoi l'écran de Moi restait noir.
+
+## Semaine du 25 au 31/12 (scripts et découpages écrits le 2026-12-23 ; dossier = shorts/<nom>, script complet dans script.txt)
+Créneaux et état (✅ = programmé) : tableau de DAILY.md. Ici, la fin de chaque épisode et ce que la suite doit faire.
+
+- **secrets P1** 🔢 — Règle : le nombre de secrets de chacun s'affiche sur sa tête. Fin : Moi n'a pas de chiffre du tout ; « ceux qui n'existent pas » n'en ont pas. P2 doit : dire ce que toute la ville a promis de cacher sur Moi, et qui l'a fait promettre.
+- **fleurs-3 P3 (FIN)** 🌸 — Le chapeau du maire s'envole (des centaines de fleurs), Papa avoue, les fleurs de la famille tombent. Histoire close.
+- **cadeau-2 P2** 🎁 — Dans la boîte : le petit frère de Papi, enfermé depuis 60 ans. « Le cadeau ne peut pas rester vide. » Fin : au 11e coup, Papi dit « Moi ». P3 doit : le 12e coup ; Papi reste-t-il ? casser la règle du cadeau (FIN possible).
+- **cle P1** 🔑 — Règle : tout le monde naît avec une clé. Fin : porte rouge sous la mairie, des dizaines de clés au nom de Moi ; une voix d'enfant : « Encore un ? Tu es le combien, toi ? » P2 doit : dire qui sont les autres « Moi », à qui Maman apporte une assiette chaque nuit.
+- **photos P1** 📸 — Règle : les photos bougent la nuit. Fin : un inconnu dans la photo, et sa main sur la vraie épaule de Moi. P2 doit : dire qui « ne devait pas revenir » (Papi le connaît) et où sont passés Maman et Papi.
+- **bouton P1** 🔴 — Règle : un bouton rouge par maison, interdit d'appuyer. Fin : Moi appuie chaque nuit et l'oublie ; carnet « N'oublie pas d'appuyer avant minuit, sinon ils disparaissent tous » ; minuit est passé, plus un bruit. P2 doit : ville vide ; faire revenir tout le monde ; qui a commencé.
+- **fil P1** 🧵 — Règle : un fil rouge relie à la personne qu'on aime. Fin : celui de Moi descend dans le puits, celui de Maman aussi ; au bout, ça tire très fort. P2 doit : dire qui est au fond du puits (quelqu'un que Maman et Moi aiment tous les deux).
+- **miroirs-2 P2** 🪞 — Moi a survécu à la nuit de ses dix ans, mais dans les yeux de Léa il se voit, avec le maire qui sourit derrière lui. P3 doit : les yeux aussi sont des miroirs ; ce que le maire gagne ; battre le maire (FIN possible).
+- **telephone P1** 📞 — Règle : les téléphones appellent hier. Fin : le Moi de demain : « Maman va frapper. N'ouvre pas. Parce que ce n'est pas… » ; trois coups à la porte. P2 doit : ouvrir ou pas ; qui est derrière la porte.
+- **livre P1** 📖 — Règle : un livre écrit ta vie tout seul. Fin : celui de Moi est écrit à la main ; la porte de « celui qui l'a inventé ». P2 doit : montrer celui qui écrit ; peut-on écrire sa propre fin ?
+- **pluie-3 P3 (FIN)** ☔ — Les bocaux cassent, l'homme gris était Papa, tout le monde se souvient. Histoire close.
+- **bus P1** 🚌 — Règle : un bus vient te chercher la nuit, avec ton nom, pour revivre ton plus beau souvenir. Fin : bus sans nom, Maman pas revenue, Moi monte, tous les passagers se tournent. P2 doit : pourquoi Moi est sur la vieille photo ; ramener Maman.
+- **arbre P1** 🌳 — Règle : un arbre pousse quand tu nais. Fin : le vrai arbre de Moi est noir, enchaîné, un cœur bat dessous. P2 doit : ce que l'arbre retient ; qui l'a enchaîné.
+- **statues-2 P2** ❄️ — Le petit garçon, ami d'enfance de Papi, est libéré ; « Un socle ne reste jamais vide » ; la main de Moi devient grise. P3 doit : empêcher Moi de devenir statue ; détruire le socle (FIN possible).
+- **ascenseur P1** 🛗 — Règle : un bouton de trop, on n'appuie jamais. Fin : un étage identique où Maman, Papi et Léa l'attendent depuis lundi ; la vraie Maman crie d'en bas. P2 doit : qui sont ces doubles ; redescendre.
+- **ballon P1** 🎈 — Règle : ne jamais lâcher son ballon. Fin : le ballon de Moi porte le nom NOA ; celui à son nom était attaché à une pierre. « Tu es qui, toi ? » P2 doit : qui est Noa ; où est le vrai Moi.
+- **reves-tele-2 P2** 📺 — Le deuxième enfant est le frère de Moi, resté dans un rêve. Un seul peut se réveiller ; c'est le garçon au pull rouge qui ouvre les yeux. P3 doit : Moi coincé dans les rêves des autres doit prévenir Maman (la bague).
+- **voeu P1** 🎆 — Règle : le feu d'artifice écrit un nom, un seul vœu. Fin : Moi EST le vœu de Maman, un vœu dure dix ans, son nom s'éteint. P2 doit : avant le 12e coup, trouver un nouveau vœu.
+- **radio P1** 📻 — Règle : la radio dit une phrase et ça arrive. Fin : c'est Maman qui l'écrit ; « ce sera son tour » ; une voix inconnue : « Bonsoir. On t'écoute. » P2 doit : qui parle dans le micro ; la première phrase que Moi doit écrire.
+- **minuit-4 P4 (FIN)** 🌙 — L'Invité était un enfant qui avait peur du noir ; la ville fait la fête à minuit. Histoire close.
+
+Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephone, livre, bus, arbre, ascenseur, ballon, voeu, radio (P1) ; cadeau, statues, miroirs, reves-tele (P2). Choisir les suites selon les vues.
