@@ -16,7 +16,7 @@ def panneau(allume=False, pain=False, z=-1.0, num=True): # le panneau de boutons
     p += [B(0.3, z + 0.06, 0.38, 0.38, 0.08, 1.72, "#e02028" if allume else "#7a2a30", **({"glow": 0.8} if allume else {}))]
     if pain: p += [B(0.3, z + 0.16, 0.5, 0.26, 0.14, 1.78, "#d8904a"), B(0.3, z + 0.17, 0.42, 0.1, 0.14, 1.98, "#e8a860")]
     return dict(type="room", style="lab", furnish=False, wall=MD, night=True, window_x=30, pieces=p)
-PC = X([0.25, 1.65, 1.5], [0, 1.5, -1.0], [0.12, 1.6, 1.0])
+PC = X([0.2, 1.65, 2.1], [0, 1.4, -1.0], [0.08, 1.6, 1.7])
 PCZ = X([0.35, 1.8, 0.7], [0.25, 1.85, -1.0], [0.3, 1.85, 0.2])
 def cabine(*p, col="#9aa0ac", **k): return dict(type="room", style="lab", furnish=False, w=3.6, d=5, h=3.0, wall=col, floor="#5a5a66", ceiling=True, window_x=30, night=True, pieces=[B(0, -1.9, 3.0, 0.1, 0.06, 1.0, "#e8c547"), B(0, -0.8, 1.4, 0.04, 1.0, 2.9, "#fff4d0", glow=0.7), *p], **k)
 def etg(t): return [B(0, -1.92, 1.3, 0.6, 0.06, 2.1, "#101014"), TXT(t, 0, -1.87, 2.4, 1.0, 0.5, "#ffb03a")]
@@ -34,10 +34,10 @@ MARCHES = [B(0, -3.6 + 0.0 - 0.55 * i, 2.6, 0.3 * (i + 1), 0.56, 0, "#a8845a") f
 ESC = dict(type="room", style="hall", furnish=False, wall="#c8b89a", wall_texture="plaster", floor="#8a7a6a", window_x=30, pieces=[B(-1.6 + 0.62 * i, -2.6, 0.62, 0.3 * (i + 1), 1.8, 0, "#b08a5a" if i % 2 else "#a07a4a") for i in range(6)])
 shot("Mamie Rose prend", ESC, "INDOOR_WARM", [A("mamie", [-0.36, -2.5], y=0.9, yaw=40, do="hold", holds="bucket", face="worried")], X([-0.6, 2.2, 1.9], [-0.1, 1.7, -2.5], [-0.4, 2.2, 1.4]), [], [N("pop", "ses courses")])
 shot("Et Léa jure", couloir(*asc(0.0)), "INDOOR_COOL", [A("lea", [0, -2.2], do="talk", face="scared", talk=True)], C("medium", "lea", yaw=0))
-shot("Il était plein", cabine(), "SPOOKY", [], X([0, 1.7, 2.3], [0, 1.2, -1.2], [0, 1.65, 1.8], fov=54), [F("tint", color="rgba(90,140,255,0.2)")], [N("heartbeat", "personne ne bougeait")], crowd=CROWD(7, (0, -0.9), 2.4, 1.2, ("idle",), ("neutral",)))
+shot("Il était plein", cabine(), "INDOOR_COOL", [], X([0, 1.8, 1.7], [0, 1.25, -1.2], [0, 1.75, 1.3], fov=54), [F("tint", color="rgba(90,140,255,0.12)")], [N("heartbeat", "personne ne bougeait")], crowd=CROWD(6, (0, -1.2), 1.9, 0.7, ("idle",), ("neutral",)))
 shot("Moi j'habite", CHZ, "NIGHT", [A("moi", [0, -1.8], face="worried", do="look_around")], C("medium", "moi", yaw=0, angle="high"), [F("shake", "marcher au-dessus", dur=0.4, amount=0.03)], [N("thud", "j'entends marcher"), N("thud", W("j'entends marcher") + 1)])
-TOIT = dict(type="sky", night=True, pieces=[B(0, -2.0, 9, 0.3, 7, 0.0, "#6a6a74", texture="stone"), B(0, -5.4, 9, 0.7, 0.3, 0.3, "#8a5a4a", texture="brick"), B(2.4, -3.6, 0.9, 1.5, 0.9, 0.3, "#a65a3a", texture="brick"), P("moon", -26, -90, y_offset=34)])
-shot("Mais au-dessus", TOIT, "NIGHT", [], X([1.6, 3.0, 4.2], [0, 1.2, -3.0], [1.0, 2.7, 3.2], fov=52), [F("dust")], [N("sting", "que le toit")])
+TOIT = dict(type="street", night=True, pieces=[B(0, -2.0, 12, 0.3, 12, 6.0, "#6a6a74", texture="stone"), B(0, -6.4, 12, 0.8, 0.3, 6.3, "#8a5a4a", texture="brick"), B(1.3, -4.6, 0.9, 1.7, 0.9, 6.3, "#a65a3a", texture="brick"), B(1.3, -4.6, 1.05, 0.15, 1.05, 8.0, "#5a4a4a"), B(-1.4, -5.2, 0.06, 2.0, 0.06, 6.3, "#c8c8d0"), B(-1.4, -5.2, 0.9, 0.05, 0.05, 8.0, "#c8c8d0"), B(-1.4, -5.2, 0.6, 0.05, 0.05, 7.7, "#c8c8d0")])
+shot("Mais au-dessus", TOIT, "NIGHT", [], X([0.8, 8.6, 2.6], [0, 7.2, -4.0], [0.4, 8.3, 1.6], fov=52), [F("dust")], [N("sting", "que le toit")])
 shot("Mardi j'ai entendu", CHZ, "NIGHT", [A("moi", [0, -1.8], do="think", face="confused")], C("close", "moi", yaw=0), [T("MARDI", "Mardi", size=130, dur=1.6), T("MERCREDI", "Mercredi", size=130)], [N("chime", "de la musique"), N("ding", "des rires")])
 shot("Et hier quelqu'un", CHZ, "DARK", [A("moi", [0, -1.8], do="scared", face="shocked")], C("close", "moi", yaw=0), [], [N("sting", "mon nom")])
 shot("Tu as rêvé", chez(night=True), "INDOOR_WARM", [A("maman", [0, -1.5], do="talk", face="worried", talk=True)], C("medium", "maman", yaw=0), [], [N("tick", "Tu as rêvé")])

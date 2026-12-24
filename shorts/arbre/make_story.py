@@ -44,7 +44,7 @@ shot("Maman il est où", R("home"), "INDOOR_COOL", [A("maman", [0.45, -2.0], yaw
 shot("Mais Papi a regardé", R("home"), "INDOOR_COOL", [A("papi", [0, -1.9], yaw=35, face="sad", look=0.9)], C("medium", "papi", yaw=0), [], [N("tick", "la forêt")])
 shot("J'ai couru entre", dict(type="forest", pine=True, grass="#3f5a3a"), "NIGHT", [A("moi", [-2.4, 0.4], to=[2.6, 0.4], speed=3.4, do="run", face="determined")], C("full", "moi", move="creep", dist=1.15), [F("leaves")])
 shot("Et au milieu", FG0, "SPOOKY", [A("moi", [0, 0.6], yaw=180)], X([1.4, 1.0, 4.6], [0, 2.4, -4.6], [0.9, 1.1, 3.6], fov=56), [], [N("sting", "je l'ai vu")])
-shot("Il était immense", FG0, "SPOOKY", [], X([-2.4, 0.7, 1.4], [0, 3.8, -5.2], [-1.6, 0.8, 0.6], fov=60), [], [N("thud", "Tout noir")])
+shot("Il était immense", FG0, "SPOOKY", [], X([-2.4, 0.9, 1.8], [0, 2.7, -5.2], [-1.6, 1.0, 1.0], fov=62), [], [N("thud", "Tout noir")])
 shot("Et sur le tronc", FG0, "SPOOKY", [], X([0.4, 1.7, -0.9], [0, 1.75, -4.3], [0.1, 1.75, -1.9]), [], [N("heartbeat", "mon nom")])
 shot("Autour quelqu'un", FG, "SPOOKY", [], X([-1.6, 1.6, 0.2], [0, 1.5, -4.4], [1.0, 1.7, -0.2], fov=48), [], [N("click", "mis des chaînes"), N("click", "Beaucoup de chaînes")])
 shot("Pas pour le protéger", FG, "DARK", [A("moi", [0, -1.4], face="scared")], C("close", "moi", yaw=0), [], [N("sting", "Pour le retenir")])
