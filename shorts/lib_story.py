@@ -49,3 +49,13 @@ def W(phrase, after=0, path="work/words.json"):
     for i in range(after, len(_WORDS) - len(p) + 1):
         if _WORDS[i:i + len(p)] == p: return i
     raise SystemExit(f"phrase not found after {after}: {phrase!r}")
+
+# --- a picture / mirror / eye held close to the camera: the scene is seen through its frame (use PCAM as the camera)
+def pframe(wood="#7a4a2a", mat="#f0e8d8", z=0.95, y=1.24, hw=0.165, hh=0.29):
+    p = []
+    for c, a, b, dz in ((mat, 0.0, 0.022, 0.0), (wood, 0.022, 0.9, 0.012)):
+        t = b - a
+        p += [dict(type="box", at=[sx * (hw + a + t / 2), z + dz], w=t, h=2 * (hh + b), d=0.02, y=y - hh - b, color=c) for sx in (-1, 1)]
+        p += [dict(type="box", at=[0, z + dz], w=2 * (hw + a), h=t, d=0.02, y=yy, color=c) for yy in (y + hh + a, y - hh - b)]
+    return p
+PCAM = {"from": [0, 1.3, 2.0], "to": [0, 1.0, -3.0], "fov": 40, "end": {"from": [0, 1.295, 1.9], "to": [0, 1.0, -3.0], "fov": 40}}
