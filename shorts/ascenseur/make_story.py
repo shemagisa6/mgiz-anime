@@ -49,8 +49,8 @@ shot("Oui je sais", cabine(), "INDOOR_COOL", [A("moi", [0, -0.9], do="shrug", fa
 shot("Trois Quatre Cinq", cabine(), "INDOOR_COOL", [A("moi", [0, -0.9], face="scared", look=0.0)], X([0, 1.55, 2.2], [0, 1.45, -0.9], [0, 1.5, 1.8], fov=48), [T("3", "Trois", dur=0.45, size=190), T("4", "Quatre", dur=0.45, size=190), T("5", W("Quatre") + 1, dur=0.6, size=190), T("?", "Et il montait", size=200), F("shake", "Et il montait", dur=0.5, amount=0.03)], [N("ding", "Trois"), N("ding", "Quatre"), N("ding", W("Quatre") + 1), N("heartbeat", "montait encore")])
 shot(W("Les portes se sont ouvertes", W("il montait encore")), couloir(*asc(0.9, "#ffd884")), "GOLDEN", [A("moi", [0, -3.3], face="amazed")], C("medium", "moi", yaw=0), [F("sparkles")], [N("magic", W("Les portes se sont ouvertes", W("il montait encore")) + 4)])
 shot("La même table", chez(*GATO), "GOLDEN", [], X([-1.2, 2.2, 1.8], [0, 0.9, -2.5], [-0.6, 2.0, 0.8]), [], [N("chime", "avec un gâteau")])
-FAM = [A("maman", [-0.95, -3.3], face="smile"), A("papi", [0.95, -3.3], face="smile"), A("lea", [0.0, -3.5], face="smile")]
-shot("Maman Papi et Léa", chez(*GATO), "GOLDEN", FAM, X([0, 1.8, 1.7], [0, 1.35, -3.0], [0, 1.75, 1.1]), [], [N("ding", "me souriaient")])
+FAM = [A("maman", [-0.78, -3.4], face="smile"), A("papi", [0.78, -3.4], face="smile"), A("lea", [0.0, -3.15], face="smile")]
+shot("Maman Papi et Léa", chez(*GATO), "GOLDEN", FAM, X([0, 2.5, 1.5], [0, 1.2, -3.0], [0, 2.4, 1.0], fov=56), [], [N("ding", "me souriaient")])
 shot("Te voilà enfin", chez(*GATO), "GOLDEN", [A("maman", [0, -3.4], face="smile", talk=True)], X([0, 1.9, 0.0], [0, 1.6, -3.4], [0, 1.85, -0.7]), [], [N("heartbeat", W("depuis lundi", W("Te voilà enfin")))])
 shot("J'ai fait un pas", chez(*GATO), "GOLDEN", [A("moi", [0, -0.6], face="smile", events=[E("Et derrière moi", face="shocked")])], C("medium", "moi", yaw=0), [F("shake", "refermées", dur=0.4, amount=0.04)], [N("thud", "refermées")])
 shot("Alors tout en bas", couloir(*asc(0.0, etage="?")), "SPOOKY", [A("moi", [0, -3.3], yaw=180, do="knock")], X([0.6, 1.8, 0.6], [0, 1.2, -4.0], [0.4, 1.7, -0.2]), [], [N("heartbeat", "très loin")])
