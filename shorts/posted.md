@@ -61,6 +61,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-27 | 12:15 | Ici, chaque maison a un bouton rouge 🔴 (Partie 1) | YT post_7fbcd90e595a3b7c (envoi programmé le 25/12 à 08:15 UTC, puis public à l'heure) · TikTok post_9c7bc8d092b5577c |
 | 2026-12-27 | 17:15 | Ici, un fil rouge sort de ton poignet 🧵 (Partie 1) | YT post_211cbf801b637e48 (envoi programmé le 25/12 à 08:20 UTC, puis public à l'heure) · pas de TikTok |
 | 2026-12-27 | 19:15 | Ici, les miroirs montrent demain 🪞 (Partie 2) | YT post_3005e8095c27156f (envoi programmé le 25/12 à 08:25 UTC, puis public à l'heure) |
+| 2026-12-28 | 12:15 | Ici, les téléphones appellent hier 📞 (Partie 1) | YT post_8a700464d3cdba00 (envoi programmé le 25/12 à 08:30 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
