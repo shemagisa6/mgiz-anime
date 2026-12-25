@@ -56,17 +56,17 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-25 | 17:15 | Ici, tes secrets s'affichent sur ta tête 🔢 (Partie 1) | YT post_698658b9c84b6ee5 (mMIQz7y7yvw, privé → public à l'heure) · TikTok post_f60bb496ae9b27a3 |
 | 2026-12-25 | 19:15 | Ici, mentir fait pousser une fleur 🌸 (Partie 3) | YT post_5910ebd11e7ee621 (10WW5WfJxIU, privé → public à l'heure) · TikTok post_8256126d03778c09 |
 | 2026-12-26 | 12:15 | Ici, un cadeau de Noël est interdit 🎁 (Partie 2) | YT post_eeb79eeb9c2e6090 (iHBR97aIvN8, privé → public à l'heure) · TikTok post_caee324af8f6b087 |
-| 2026-12-26 | 17:15 | Ici, tout le monde naît avec une clé 🔑 (Partie 1) | YT post_22d31f01f75985f7 (envoi programmé le 25/12 à 08:05 UTC après la recharge du quota, puis public à l'heure ; post_4333fe7a3fa41e8d a échoué : youtube_daily_cap, ne pas le relancer) · TikTok post_6d638e0991685772 |
-| 2026-12-26 | 19:15 | Ici, les photos bougent la nuit 📸 (Partie 1) | YT post_9b46b5fc3fbd349b (envoi programmé le 25/12 à 08:10 UTC, puis public à l'heure) · TikTok post_735464253586d7bb |
-| 2026-12-27 | 12:15 | Ici, chaque maison a un bouton rouge 🔴 (Partie 1) | YT post_7fbcd90e595a3b7c (envoi programmé le 25/12 à 08:15 UTC, puis public à l'heure) · TikTok post_9c7bc8d092b5577c |
-| 2026-12-27 | 17:15 | Ici, un fil rouge sort de ton poignet 🧵 (Partie 1) | YT post_211cbf801b637e48 (envoi programmé le 25/12 à 08:20 UTC, puis public à l'heure) · pas de TikTok |
-| 2026-12-27 | 19:15 | Ici, les miroirs montrent demain 🪞 (Partie 2) | YT post_3005e8095c27156f (envoi programmé le 25/12 à 08:25 UTC, puis public à l'heure) |
-| 2026-12-28 | 12:15 | Ici, les téléphones appellent hier 📞 (Partie 1) | YT post_8a700464d3cdba00 (envoi programmé le 25/12 à 08:30 UTC, puis public à l'heure) |
-| 2026-12-28 | 17:15 | Ici, un livre écrit ta vie tout seul 📖 (Partie 1) | YT post_ebc8900463126391 (envoi programmé le 25/12 à 08:35 UTC, puis public à l'heure) |
-| 2026-12-28 | 19:15 | Ici, quand il pleut, tout le monde oublie ☔ (Partie 3) | YT post_be6bdd63802409e4 (envoi programmé le 25/12 à 08:40 UTC, puis public à l'heure) |
-| 2026-12-29 | 12:15 | Ici, un bus vient te chercher la nuit 🚌 (Partie 1) | YT post_4e82415076a0445a (envoi programmé le 25/12 à 08:45 UTC, puis public à l'heure) |
-| 2026-12-29 | 17:15 | Ici, un arbre pousse quand tu nais 🌳 (Partie 1) | YT post_c3079a6aef239ec0 (envoi programmé le 25/12 à 08:50 UTC, puis public à l'heure) |
-| 2026-12-29 | 19:15 | Ici, quand il neige, les statues bougent ❄️ (Partie 2) | YT post_2936dc230d2774a2 (envoi programmé le 25/12 à 08:55 UTC, puis public à l'heure) |
+| 2026-12-26 | 17:15 | Ici, tout le monde naît avec une clé 🔑 (Partie 1) | YT post_22d31f01f75985f7 → VGhqOKi0dCU, envoyée le 25/12 (envoi programmé le 25/12 à 08:05 UTC après la recharge du quota, puis public à l'heure ; post_4333fe7a3fa41e8d a échoué : youtube_daily_cap, ne pas le relancer) · TikTok post_6d638e0991685772 |
+| 2026-12-26 | 19:15 | Ici, les photos bougent la nuit 📸 (Partie 1) | YT post_9b46b5fc3fbd349b → Szy0xfbuREw, envoyée le 25/12 (envoi programmé le 25/12 à 08:10 UTC, puis public à l'heure) · TikTok post_735464253586d7bb |
+| 2026-12-27 | 12:15 | Ici, chaque maison a un bouton rouge 🔴 (Partie 1) | YT post_7fbcd90e595a3b7c → LKysM_RRosU, envoyée le 25/12 (envoi programmé le 25/12 à 08:15 UTC, puis public à l'heure) · TikTok post_9c7bc8d092b5577c |
+| 2026-12-27 | 17:15 | Ici, un fil rouge sort de ton poignet 🧵 (Partie 1) | YT post_211cbf801b637e48 → BPcsWz16nqg, envoyée le 25/12 (envoi programmé le 25/12 à 08:20 UTC, puis public à l'heure) · pas de TikTok |
+| 2026-12-27 | 19:15 | Ici, les miroirs montrent demain 🪞 (Partie 2) | YT post_3005e8095c27156f → T7FzkeU4VKc, envoyée le 25/12 (envoi programmé le 25/12 à 08:25 UTC, puis public à l'heure) |
+| 2026-12-28 | 12:15 | Ici, les téléphones appellent hier 📞 (Partie 1) | YT post_8a700464d3cdba00 → 3xyNEnx7eb8, envoyée le 25/12 (envoi programmé le 25/12 à 08:30 UTC, puis public à l'heure) |
+| 2026-12-28 | 17:15 | Ici, un livre écrit ta vie tout seul 📖 (Partie 1) | YT post_ebc8900463126391 → 0EFo-fGlfMs, envoyée le 25/12 (envoi programmé le 25/12 à 08:35 UTC, puis public à l'heure) |
+| 2026-12-28 | 19:15 | Ici, quand il pleut, tout le monde oublie ☔ (Partie 3) | YT post_be6bdd63802409e4 → VdrxWIniqTI, envoyée le 25/12 (envoi programmé le 25/12 à 08:40 UTC, puis public à l'heure) |
+| 2026-12-29 | 12:15 | Ici, un bus vient te chercher la nuit 🚌 (Partie 1) | YT post_4e82415076a0445a → 28BmGPmZWmk, envoyée le 25/12 (envoi programmé le 25/12 à 08:45 UTC, puis public à l'heure) |
+| 2026-12-29 | 17:15 | Ici, un arbre pousse quand tu nais 🌳 (Partie 1) | YT post_c3079a6aef239ec0 → aCU8KsDo6uE, envoyée le 25/12 (envoi programmé le 25/12 à 08:50 UTC, puis public à l'heure) |
+| 2026-12-29 | 19:15 | Ici, quand il neige, les statues bougent ❄️ (Partie 2) | YT post_2936dc230d2774a2 → E8k1CUskBwY, envoyée le 25/12 (envoi programmé le 25/12 à 08:55 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
