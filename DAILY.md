@@ -27,6 +27,7 @@ Tout est en français.
 - Finir et programmer toutes les vidéos du calendrier ci-dessous, jusqu'au 07/01 inclus. **N'écrire et ne rendre AUCUNE vidéo « Dans ce monde… » au-delà.** Pas de nouveaux formats de test non plus : Miguel a préféré finir la série.
 - Une fois le calendrier fini : ne plus produire. Les réveils servent seulement à vérifier les publications et à continuer le rattrapage TikTok des vidéos déjà faites (`shorts/tiktok.md`).
 - La nouvelle niche se choisit AVEC Miguel : ne rien lancer dessus sans sa réponse.
+- **EXCEPTION (utilisateur, 2026-12-25 : « si on voit que les vidéos commencent à percer, on va continuer avec le même plan ») :** relever les vues (`get_insights`) régulièrement et faire le bilan le 06/01. Si ça perce (repère proposé par Claude : au moins 3 vidéos sorties depuis le 26/12 au-dessus de 3 000 vues ; avant, presque tout s'arrêtait entre 1 000 et 1 600), la série CONTINUE après le 07/01 avec le même plan, 3 par jour, surtout des Parties 1. Sinon, arrêt et nouvelle niche. Dire le bilan à Miguel dans les deux cas. Point de départ : `shorts/analyse_2026-12-25.md`.
 
 ### Calendrier (une semaine d'avance)
 Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programmé) :
