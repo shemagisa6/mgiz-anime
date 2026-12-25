@@ -21,9 +21,14 @@ Tout est en français.
 - Travaille par **lots de 3 à 6** : écris les scripts → `setsid nohup bash $K/tools/voices.sh <slug>… > /tmp/voices.log 2>&1 &` (≈ 10 min par voix) → make_story.py de chacun → `setsid nohup bash $K/tools/stills.sh <slug>… > /tmp/stills.log 2>&1 &` (attend la fin des voix), regarde `work/stills/sheet_*.jpg` → `setsid nohup bash $K/tools/queue.sh <slug:partie>… > /tmp/queue.log 2>&1 &` (≈ 1 h 30 par vidéo). Les deux continuent sans Claude ; relancer la même commande reprend où ça en était.
 - Pendant qu'un lot est rendu, écris et prépare le lot suivant (jamais une voix en même temps qu'un rendu : 6 min par passage au lieu de 30 s. S'il faut des voix pendant un rendu : `kill -STOP <pid de blender_render.py>`, voix, puis `kill -CONT <pid>`, le rendu reprend où il était).
 - Créneaux : remplis les créneaux libres **dans l'ordre** (12 h 15, 17 h 15, 19 h 15, puis le jour suivant), jamais plus de 3 par jour. Une suite sort toujours après la partie d'avant.
-- Commence par un lot dès qu'il n'y a plus rien en cours. La qualité passe avant la quantité : pas d'histoire recopiée, chaque vidéo est contrôlée.
+- Quand il n'y a plus rien en cours et que le calendrier n'est pas fini, relance la file ; s'il est fini, arrête. La qualité passe avant la quantité : pas d'histoire recopiée, chaque vidéo est contrôlée.
 
-### Objectif : toujours une semaine d'avance (utilisateur, 2026-12-23 : « je veux une semaine de videos pas juste 2 jours »)
+### FIN DE LA SÉRIE LE 07/01/2027 (utilisateur, 2026-12-25 : « continue à faire les vidéos jusqu'au 7 janvier. Après, arrivé le 7 janvier, t'arrêtes. Et on reprend sur une nouvelle niche. »)
+- Finir et programmer toutes les vidéos du calendrier ci-dessous, jusqu'au 07/01 inclus. **N'écrire et ne rendre AUCUNE vidéo « Dans ce monde… » au-delà.** Pas de nouveaux formats de test non plus : Miguel a préféré finir la série.
+- Une fois le calendrier fini : ne plus produire. Les réveils servent seulement à vérifier les publications et à continuer le rattrapage TikTok des vidéos déjà faites (`shorts/tiktok.md`).
+- La nouvelle niche se choisit AVEC Miguel : ne rien lancer dessus sans sa réponse.
+
+### Calendrier (une semaine d'avance)
 Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programmé) :
 | Jour | 12 h 15 | 17 h 15 | 19 h 15 |
 |---|---|---|---|
@@ -42,14 +47,14 @@ Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programm
 | 06/01 | lit P1 | cent-mots P1 | statues-3 P3 (fin) |
 | 07/01 | couleurs P1 | taille P1 | cle-2 P2 |
 
-Histoires du 03 au 07/01 : toutes écrites (scripts et storyboards dans `shorts/<nom>`, suites notées dans `shorts/series.md`). À partir du 08/01 : 1 nouvelle histoire + 2 suites, choisies selon les vues.
+Histoires du 03 au 07/01 : toutes écrites (scripts et storyboards dans `shorts/<nom>`, suites notées dans `shorts/series.md`). Rien après le 07/01.
 Titres du lot 2 (écrit le 25/12) : 🧸 Ici, ton doudou monte la garde · 🏷️ Ici, une étiquette dit qui tu seras · 👟 Ici, tes chaussures décident où tu vas · 🔔 Ici, une cloche sonne si on pense à toi.
 Titres du lot 1 : ☁️ Ici, le bonheur te fait flotter · ⌛ Ici, on paie avec ses années · 📦 Ici, tout ce que tu perds revient · 👻 Ici, la peur te rend invisible.
 
 
 Défaut vu après le rendu (un seul plan, même durée) : corrige `make_story.py`, relance-le, puis depuis `shorts/<slug>` : `bash $K/tools/patch_shot.sh <n° du plan> <partie>` refait ce plan (~10 min) et le remet dans la vidéo. Regarde toujours les planches (`tools/stills.sh`) AVANT le rendu complet. Mains d'une autre couleur (farine, gants) : `hands` dans CAST.
 
-Rends dans l'ordre du calendrier. Quand tout est programmé, écris la semaine suivante de la même façon (2 nouvelles histoires + 1 suite par jour, d'après les meilleures performances) et remplace ce tableau.
+Rends dans l'ordre du calendrier. Quand tout est programmé jusqu'au 07/01, arrête la production (voir « FIN DE LA SÉRIE »).
 Titres : 🔢 Ici, tes secrets s'affichent sur ta tête · 📸 Ici, les photos bougent la nuit · 🔑 Ici, tout le monde naît avec une clé · 🔴 Ici, chaque maison a un bouton rouge · 🧵 Ici, un fil rouge sort de ton poignet · 📞 Ici, les téléphones appellent hier · 📖 Ici, un livre écrit ta vie tout seul · 🚌 Ici, un bus vient te chercher la nuit · 🌳 Ici, un arbre pousse quand tu nais · 🛗 Ici, l'ascenseur a un bouton de trop · 🎈 Ici, ne lâche jamais ton ballon · 🎆 Ici, le feu d'artifice écrit ton nom · 📻 Ici, la radio dit ce qui va arriver (emoji après le titre, puis « (Partie N) »).
 
 ## 0. Préparer la machine
