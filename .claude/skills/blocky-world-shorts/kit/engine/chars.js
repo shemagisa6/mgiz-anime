@@ -66,7 +66,11 @@ export function makeCharacter(spec = {}, name = 'x') {
   const neck = new THREE.Group(); neck.position.set(0, 1.5, 0); neck.scale.setScalar(1.14); up(neck);
   up(box(0.18, 0.14, 0.18, skinM, 0, 1.52, 0, 0.05));
   const faceMat = new THREE.MeshLambertMaterial({ map: null });
-  const head = box(0.46, 0.44, 0.42, [skinM, skinM, skinM, skinM, faceMat, skinM], 0, 0.22, 0, 0.075); neck.add(head);
+  const head = box(0.46, 0.44, 0.42, [skinM, skinM, skinM, skinM, s.mask ? skinM : faceMat, skinM], 0, 0.22, 0, 0.075); neck.add(head);
+  if (s.mask) { // painted plate worn over the face: never blinks, never moves its mouth
+    const mm = mat(s.mask); neck.add(box(0.54, 0.5, 0.05, [mm, mm, mm, mm, faceMat, mm], 0, 0.215, 0.255, 0.02));
+    neck.add(box(0.05, 0.05, 0.05, mat(shade(s.mask, 0.9)), 0, 0.186, 0.29, 0.022)); neck.add(box(0.53, 0.05, 0.46, mat('#2a2a30'), 0, 0.27, 0));
+  }
   neck.add(box(0.05, 0.05, 0.05, mat(shade(s.skin, 0.94)), 0, 0.186, 0.215, 0.022));
   for (const side of [-1, 1]) neck.add(box(0.05, 0.11, 0.09, skinM, side * 0.243, 0.2, 0.01, 0.024));
   const dangle = new THREE.Group(); dangle.position.set(0, 0.36, 0); neck.add(dangle);
@@ -130,6 +134,7 @@ function addHat(neck, hat) {
       break; }
     case 'bear': for (const x of [-0.19, 0.19]) { if (t.torn && x > 0) { add(0.14, 0.06, 0.1, c || '#a8743c', x, top + 0.02, 0); add(0.09, 0.07, 0.07, '#f4f0e6', x, top + 0.07, 0); continue; } add(0.18, 0.18, 0.1, c || '#a8743c', x, top + 0.07, 0); add(0.1, 0.1, 0.03, t.color2 || '#e8c08a', x, top + 0.07, 0.055); } add(0.24, 0.18, 0.06, t.color2 || '#e8c08a', 0, 0.15, 0.235); add(0.09, 0.06, 0.04, '#1a1210', 0, 0.2, 0.275); break; // teddy: ears, muzzle, nose (torn: one ear ripped)
     case 'bunny': for (const x of [-0.13, 0.13]) { add(0.13, 0.42, 0.08, c || '#f0eef4', x, top + 0.2, 0); add(0.07, 0.3, 0.03, t.color2 || '#f0a8c0', x, top + 0.2, 0.045); } break;
+    case 'cat': for (const x of [-0.17, 0.17]) { add(0.16, 0.12, 0.08, c || '#f08a30', x, top + 0.04, 0.2); add(0.08, 0.1, 0.08, c || '#f08a30', x, top + 0.14, 0.2); } for (const sx of [-1, 1]) for (const y of [0.1, 0.16]) add(0.2, 0.018, 0.02, '#2a1a10', sx * 0.27, y, 0.3); break; // ears and whiskers, over a mask
     case 'headband': add(0.48, 0.06, 0.44, c || '#d23c3c', 0, top - 0.06, 0); break;
     case 'straw': add(0.8, 0.04, 0.76, c || '#d8b45a', 0, top + 0.03, 0); add(0.44, 0.16, 0.42, c || '#d8b45a', 0, top + 0.12, 0); break;
     case 'party': { const cone = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.4, 4), mat(c || '#3fb6e0')); cone.rotation.y = Math.PI / 4; cone.position.set(0, top + 0.22, 0); neck.add(cone); break; }
@@ -151,7 +156,7 @@ export function setHeld(ch, propName) {
 // ---------- face ----------
 export function setFace(ch, expr, blink, talk, look = 0) {
   const ud = ch.userData, s = ud.spec;
-  const opts = { skin: s.skin, expr, blink: !!blink, talk: !!talk, glasses: !!s.glasses, mustache: s.mustache ? (s.mustache === true ? (s.hair?.color || '#3a2a1a') : s.mustache) : 0, freckles: !!s.freckles, look };
+  const opts = { skin: s.mask || s.skin, expr, blink: !!blink && !s.mask, talk: !!talk && !s.mask, glasses: !!s.glasses, mustache: s.mustache ? (s.mustache === true ? (s.hair?.color || '#3a2a1a') : s.mustache) : 0, freckles: !!s.freckles, look };
   const key = JSON.stringify(opts);
   if (key === ud.faceKey) return;
   ud.faceKey = key;

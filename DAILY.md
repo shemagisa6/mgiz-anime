@@ -36,11 +36,11 @@ Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programm
 | 02/01 | colis P1 | peur P1 | cadeau-3 P3 (fin) |
 | 03/01 | doudou P1 | etiquette P1 | miroirs-3 P3 (fin) |
 | 04/01 | chaussures P1 | cloche P1 | reves-tele-3 P3 (fin) |
-| 05/01 | masque P1 (à écrire) | deux-fois P1 (à écrire) | secrets-2 P2 (à écrire) |
-| 06/01 | lit P1 (à écrire) | cent-mots P1 (à écrire) | statues-3 P3 (fin, à écrire) |
-| 07/01 | couleurs P1 (à écrire) | taille P1 (à écrire) | cle-2 P2 (à écrire, ou la P1 de la semaine la plus vue) |
+| 05/01 | masque P1 | deux-fois P1 | secrets-2 P2 |
+| 06/01 | lit P1 | cent-mots P1 | statues-3 P3 (fin) |
+| 07/01 | couleurs P1 | taille P1 | cle-2 P2 |
 
-Idées des histoires à écrire : **doudou** 🧸 le doudou monte la garde la nuit ; le mien est déchiré chaque matin, message « Ne regarde pas sous le lit. Regarde au plafond. » · **etiquette** 🏷️ une étiquette au poignet dit qui tu seras ; la mienne est recousue, dessous « À RENDRE » · **chaussures** 👟 elles savent où tu dois aller ; la nuit, les miennes vont vers une maison où une famille m'attend, avec ma photo · **cloche** 🔔 elle sonne quand quelqu'un pense à toi ; la mienne sonne chaque nuit à 3 h · **masque** 🎭 à dix ans on met un masque et on ne l'enlève plus ; Maman enlève le sien la nuit · **deux-fois** 🔁 chaque jour arrive deux fois, la première ne compte pas ; dans la deuxième, Maman n'est plus la même · **lit** 🛏️ les lits voyagent la nuit et rentrent à 7 h ; ce matin, le mien n'est pas rentré au bon endroit · **cent-mots** 💬 cent mots par jour ; Maman n'en a plus jamais le matin, à qui parle-t-elle la nuit ? · **couleurs** 🎨 la tristesse enlève les couleurs · **taille** 📏 la honte fait rétrécir.
+Histoires du 03 au 07/01 : toutes écrites (scripts et storyboards dans `shorts/<nom>`, suites notées dans `shorts/series.md`). À partir du 08/01 : 1 nouvelle histoire + 2 suites, choisies selon les vues.
 Titres du lot 2 (écrit le 25/12) : 🧸 Ici, ton doudou monte la garde · 🏷️ Ici, une étiquette dit qui tu seras · 👟 Ici, tes chaussures décident où tu vas · 🔔 Ici, une cloche sonne si on pense à toi.
 Titres du lot 1 : ☁️ Ici, le bonheur te fait flotter · ⌛ Ici, on paie avec ses années · 📦 Ici, tout ce que tu perds revient · 👻 Ici, la peur te rend invisible.
 
