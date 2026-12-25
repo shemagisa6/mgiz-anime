@@ -73,6 +73,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-31 | 12:15 | Ici, le feu d'artifice écrit ton nom 🎆 (Partie 1) | YT post_f84b4b8fa5cfa04c (envoi programmé le 26/12 à 09:40 UTC, puis public à l'heure) |
 | 2026-12-31 | 17:15 | Ici, la radio dit ce qui va arriver 📻 (Partie 1) | YT post_c659970bade8e255 (envoi programmé le 26/12 à 09:50 UTC, puis public à l'heure) |
 | 2026-12-31 | 19:15 | Ici, à minuit, tout le monde doit dormir 🌙 (Partie 4) | YT post_e25426a172f19a5a (envoi programmé le 26/12 à 10:00 UTC, puis public à l'heure) |
+| 2027-01-01 | 12:15 | Ici, le bonheur te fait flotter ☁️ (Partie 1) | YT post_d3efe757ebb7b0ac (envoi programmé le 26/12 à 10:10 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.

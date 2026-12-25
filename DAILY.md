@@ -32,7 +32,7 @@ Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programm
 | 29/12 | bus P1 ✅ | arbre P1 ✅ | statues-2 P2 ✅ |
 | 30/12 | ascenseur P1 ✅ | ballon P1 ✅ | reves-tele-2 P2 ✅ |
 | 31/12 | voeu P1 ✅ (Nouvel An, garder ce jour) | radio P1 ✅ | minuit-4 P4 ✅ (fin, garder ce jour) |
-| 01/01 | bonheur P1 | annees P1 | voeu-2 P2 (fin, garder ce jour) |
+| 01/01 | bonheur P1 ✅ | annees P1 | voeu-2 P2 (fin, garder ce jour) |
 | 02/01 | colis P1 | peur P1 | cadeau-3 P3 (fin) |
 | 03/01 | doudou P1 | etiquette P1 | miroirs-3 P3 (fin) |
 | 04/01 | chaussures P1 | cloche P1 | reves-tele-3 P3 (fin) |
