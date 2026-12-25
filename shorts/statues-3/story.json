@@ -1,0 +1,1603 @@
+{
+ "title": "Ici, quand il neige, les statues bougent ❄️ (Partie 3)",
+ "fps": 30,
+ "end_hold": 1.6,
+ "actor_speed": true,
+ "captions": {
+  "style": "word",
+  "highlight": [
+   "neige",
+   "statues",
+   "main",
+   "bras",
+   "socle",
+   "marteau",
+   "Rien",
+   "pierre",
+   "statue",
+   "doigt",
+   "Papi",
+   "fils",
+   "prénom",
+   "mien",
+   "compris",
+   "garçon",
+   "yeux",
+   "larme",
+   "chaude",
+   "dansent",
+   "regarder",
+   "Abonne-toi"
+  ]
+ },
+ "music": {
+  "level": 0.3
+ },
+ "vignette": 0.3,
+ "cast": {
+  "ami": {
+   "skin": "#f2c79b",
+   "shirt": "#c8a03a",
+   "shirt_detail": "stripes",
+   "shirt2": "#8a5a2a",
+   "pants": "#5a4a3a",
+   "hair": {
+    "style": "spiky",
+    "color": "#c87a3a"
+   },
+   "scale": 0.85,
+   "freckles": true
+  },
+  "fils": {
+   "skin": "#f2c79b",
+   "shirt": "#a84a3a",
+   "shirt_detail": "stripes",
+   "shirt2": "#8a5a2a",
+   "pants": "#5a4a3a",
+   "hair": {
+    "style": "spiky",
+    "color": "#c87a3a"
+   },
+   "scale": 0.85,
+   "freckles": true,
+   "hat": {
+    "type": "cap",
+    "color": "#5a4a3a"
+   },
+   "scarf": "#e8e4d8"
+  },
+  "fondateur": {
+   "skin": "#a9a69c",
+   "shirt": "#a9a69c",
+   "shirt_detail": "jacket",
+   "shirt2": "#97948a",
+   "pants": "#97948a",
+   "hair": {
+    "style": "short",
+    "color": "#97948a"
+   },
+   "beard": "#97948a",
+   "mustache": "#97948a",
+   "hat": {
+    "type": "tophat",
+    "color": "#97948a"
+   },
+   "scale": 1.35
+  },
+  "lea_h": {
+   "skin": "#f7d8b8",
+   "shirt": "#e8508a",
+   "shirt_detail": "collar",
+   "pants": "#2b2b2b",
+   "hair": {
+    "style": "pigtails",
+    "color": "#c8602a"
+   },
+   "kid": true,
+   "freckles": true,
+   "hat": {
+    "type": "beanie",
+    "color": "#e8508a"
+   },
+   "scarf": "#ffd84a"
+  },
+  "moi": {
+   "skin": "#f2c79b",
+   "shirt": "#2fa4a8",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_bras": {
+   "skin": "#f2c79b",
+   "shirt": "#6aa0a0",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true,
+   "hands": "#a9a69c"
+  },
+  "moi_pierre": {
+   "skin": "#f2c79b",
+   "shirt": "#a9a69c",
+   "shirt_detail": "plain",
+   "pants": "#97948a",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true,
+   "hands": "#a9a69c",
+   "shoes": "#97948a"
+  },
+  "papi": {
+   "skin": "#e0a878",
+   "shirt": "#4a7a3a",
+   "shirt_detail": "vest",
+   "shirt2": "#5a3a22",
+   "pants": "#4a4a4a",
+   "hair": {
+    "style": "bald"
+   },
+   "beard": "#e8e4d8",
+   "glasses": true
+  },
+  "petit": {
+   "skin": "#a9a69c",
+   "shirt": "#a9a69c",
+   "shirt_detail": "hoodie",
+   "pants": "#97948a",
+   "hair": {
+    "style": "spiky",
+    "color": "#97948a"
+   },
+   "scale": 0.85
+  }
+ },
+ "shots": [
+  {
+   "w": 0,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.3
+      ],
+      "w": 0.42,
+      "h": 0.42,
+      "d": 0.3,
+      "y": 1.0,
+      "color": "#a9a69c"
+     },
+     {
+      "type": "box",
+      "at": [
+       -0.15,
+       0.32
+      ],
+      "w": 0.08,
+      "h": 0.26,
+      "d": 0.16,
+      "y": 1.42,
+      "color": "#97948a"
+     },
+     {
+      "type": "box",
+      "at": [
+       -0.04999999999999999,
+       0.32
+      ],
+      "w": 0.08,
+      "h": 0.26,
+      "d": 0.16,
+      "y": 1.42,
+      "color": "#a9a69c"
+     },
+     {
+      "type": "box",
+      "at": [
+       0.05000000000000002,
+       0.32
+      ],
+      "w": 0.08,
+      "h": 0.26,
+      "d": 0.16,
+      "y": 1.42,
+      "color": "#97948a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0.15000000000000005,
+       0.32
+      ],
+      "w": 0.08,
+      "h": 0.26,
+      "d": 0.16,
+      "y": 1.42,
+      "color": "#a9a69c"
+     },
+     {
+      "type": "box",
+      "at": [
+       0.27,
+       0.32
+      ],
+      "w": 0.12,
+      "h": 0.22,
+      "d": 0.16,
+      "y": 1.12,
+      "color": "#97948a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.3
+      ],
+      "w": 0.5,
+      "h": 0.4,
+      "d": 0.38,
+      "y": 0.6,
+      "color": "#2fa4a8"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.2,
+     1.5,
+     2.2
+    ],
+    "to": [
+     0,
+     1.25,
+     0.3
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.1,
+      1.4,
+      1.6
+     ],
+     "to": [
+      0,
+      1.25,
+      0.3
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "title",
+     "text": "JE DEVIENS UNE STATUE",
+     "y": 0.13,
+     "size": 86,
+     "t": 0,
+     "dur": 2.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "sting",
+     "w": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "w": 9,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "moi_bras",
+     "at": [
+      0,
+      -0.6
+     ],
+     "do": "hold",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "moi_bras",
+    "move": "push_in",
+    "yaw": 0
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 16
+    }
+   ]
+  },
+  {
+   "w": 18,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "moi_bras",
+     "at": [
+      0,
+      -0.6
+     ],
+     "do": "shiver",
+     "face": "shocked"
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "moi_bras",
+    "move": "push_in",
+    "yaw": 0
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "thud",
+     "w": 24
+    },
+    {
+     "kind": "thud",
+     "w": 25
+    },
+    {
+     "kind": "thud",
+     "w": 26
+    }
+   ]
+  },
+  {
+   "w": 27,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0.9,
+       -1.8
+      ],
+      "w": 1.0,
+      "h": 0.8,
+      "d": 1.0,
+      "y": 0,
+      "color": "#8c897f"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "ami",
+     "at": [
+      -0.2,
+      -0.7
+     ],
+     "do": "talk",
+     "face": "sad",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     1.6,
+     1.9
+    ],
+    "to": [
+     0.15,
+     1.25,
+     -0.9
+    ],
+    "fov": 46,
+    "end": {
+     "from": [
+      0.15,
+      1.55,
+      1.4
+     ],
+     "to": [
+      0.15,
+      1.25,
+      -0.9
+     ],
+     "fov": 46
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 30
+    }
+   ]
+  },
+  {
+   "w": 38,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.6
+      ],
+      "w": 1.0,
+      "h": 0.8,
+      "d": 1.0,
+      "y": 0,
+      "color": "#8c897f"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "lea_h",
+     "at": [
+      -0.7,
+      -1.0
+     ],
+     "yaw": 60,
+     "do": "stomp",
+     "face": "determined",
+     "holds": {
+      "type": "box",
+      "w": 0.36,
+      "h": 0.2,
+      "d": 0.2,
+      "color": "#8a8e98"
+     },
+     "talk": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     1.8,
+     2.2
+    ],
+    "to": [
+     -0.1,
+     0.9,
+     -1.2
+    ],
+    "fov": 48,
+    "end": {
+     "from": [
+      0.4,
+      1.7,
+      1.6
+     ],
+     "to": [
+      -0.1,
+      0.9,
+      -1.2
+     ],
+     "fov": 48
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "w": 46
+    }
+   ]
+  },
+  {
+   "w": 48,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.4
+      ],
+      "w": 1.2,
+      "h": 0.8,
+      "d": 1.2,
+      "y": 0,
+      "color": "#8c897f"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     1.6,
+     1.4
+    ],
+    "to": [
+     0,
+     0.6,
+     -1.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      1.4,
+      0.8
+     ],
+     "to": [
+      0,
+      0.6,
+      -1.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "shake",
+     "w": 52,
+     "dur": 0.8,
+     "amount": 0.05
+    },
+    {
+     "type": "dust"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "thud",
+     "w": 52
+    },
+    {
+     "kind": "thud",
+     "w": 53
+    },
+    {
+     "kind": "boing",
+     "w": 58
+    }
+   ]
+  },
+  {
+   "w": 60,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "moi_pierre",
+     "at": [
+      0,
+      -0.6
+     ],
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "size": "full",
+    "on": "moi_pierre",
+    "move": "push_in",
+    "yaw": 0,
+    "dist": 0.9
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "creak",
+     "w": 60
+    }
+   ]
+  },
+  {
+   "w": 69,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "SPOOKY",
+   "actors": [
+    {
+     "who": "fondateur",
+     "at": [
+      0,
+      -2.6
+     ],
+     "do": "point",
+     "yaw": 0,
+     "y": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "moi_pierre",
+     "at": [
+      -0.55,
+      -0.4
+     ],
+     "yaw": 170
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     1.5,
+     2.6
+    ],
+    "to": [
+     0.05,
+     1.8,
+     -2.2
+    ],
+    "fov": 50,
+    "end": {
+     "from": [
+      0.4,
+      1.5,
+      1.9
+     ],
+     "to": [
+      0.05,
+      1.8,
+      -2.2
+     ],
+     "fov": 50
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "thud",
+     "w": 73
+    },
+    {
+     "kind": "thud",
+     "w": 78
+    }
+   ]
+  },
+  {
+   "w": 81,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0.3,
+       -1.7
+      ],
+      "w": 1.4,
+      "h": 0.8,
+      "d": 1.4,
+      "y": 0,
+      "color": "#8c897f"
+     },
+     {
+      "type": "box",
+      "at": [
+       0.3,
+       -1.7
+      ],
+      "w": 1.5,
+      "h": 0.12,
+      "d": 1.5,
+      "y": 0.8,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "papi",
+     "at": [
+      -0.6,
+      -0.9
+     ],
+     "yaw": 60,
+     "do": "sweep",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.6,
+     1.8,
+     2.3
+    ],
+    "to": [
+     0,
+     0.95,
+     -1.3
+    ],
+    "fov": 48,
+    "end": {
+     "from": [
+      0.5,
+      1.7,
+      1.8
+     ],
+     "to": [
+      0,
+      0.95,
+      -1.3
+     ],
+     "fov": 48
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "dust"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "creak",
+     "w": 83
+    }
+   ]
+  },
+  {
+   "w": 91,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.4
+      ],
+      "w": 2.0,
+      "h": 1.5,
+      "d": 1.4,
+      "y": 0,
+      "color": "#8c897f"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -0.69
+      ],
+      "w": 1.7,
+      "h": 1.1,
+      "d": 0.03,
+      "y": 0.2,
+      "color": "#a8a598"
+     },
+     {
+      "type": "text",
+      "text": "À MON FILS",
+      "at": [
+       0,
+       -0.66
+      ],
+      "y": 1.0,
+      "w": 1.3,
+      "h": 0.24,
+      "color": "#2a2a2a",
+      "stroke": "#c8c5b8"
+     },
+     {
+      "type": "text",
+      "text": "PERDU DANS",
+      "at": [
+       0,
+       -0.66
+      ],
+      "y": 0.72,
+      "w": 1.3,
+      "h": 0.2,
+      "color": "#2a2a2a",
+      "stroke": "#c8c5b8"
+     },
+     {
+      "type": "text",
+      "text": "LA NEIGE",
+      "at": [
+       0,
+       -0.66
+      ],
+      "y": 0.46,
+      "w": 1.0,
+      "h": 0.2,
+      "color": "#2a2a2a",
+      "stroke": "#c8c5b8"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.3,
+     1.1,
+     1.6
+    ],
+    "to": [
+     0,
+     0.75,
+     -0.7
+    ],
+    "fov": 44,
+    "end": {
+     "from": [
+      0.1,
+      0.95,
+      1.0
+     ],
+     "to": [
+      0,
+      0.75,
+      -0.7
+     ],
+     "fov": 44
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "sting",
+     "w": 100,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "w": 104,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.4
+      ],
+      "w": 2.0,
+      "h": 1.5,
+      "d": 1.4,
+      "y": 0,
+      "color": "#8c897f"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -0.69
+      ],
+      "w": 1.7,
+      "h": 1.1,
+      "d": 0.03,
+      "y": 0.2,
+      "color": "#a8a598"
+     },
+     {
+      "type": "text",
+      "text": "À MON FILS",
+      "at": [
+       0,
+       -0.66
+      ],
+      "y": 1.08,
+      "w": 1.1,
+      "h": 0.17,
+      "color": "#2a2a2a",
+      "stroke": "#c8c5b8"
+     },
+     {
+      "type": "text",
+      "text": "MOI",
+      "at": [
+       0,
+       -0.66
+      ],
+      "y": 0.68,
+      "w": 1.0,
+      "h": 0.42,
+      "color": "#c8202c",
+      "stroke": "#c8c5b8"
+     }
+    ]
+   },
+   "look": "INDOOR_COOL",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.15,
+     1.0,
+     1.2
+    ],
+    "to": [
+     0,
+     0.75,
+     -0.7
+    ],
+    "fov": 44,
+    "end": {
+     "from": [
+      0.05,
+      0.9,
+      0.7
+     ],
+     "to": [
+      0,
+      0.75,
+      -0.7
+     ],
+     "fov": 44
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 111
+    }
+   ]
+  },
+  {
+   "w": 114,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "moi_pierre",
+     "at": [
+      0,
+      -0.6
+     ],
+     "face": "amazed"
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "moi_pierre",
+    "move": "push_in",
+    "yaw": 0
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "w": 116
+    }
+   ]
+  },
+  {
+   "w": 118,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "fondateur",
+     "at": [
+      0,
+      -1.6
+     ],
+     "do": "idle",
+     "yaw": 0,
+     "y": 0,
+     "face": "neutral"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.3,
+     1.8,
+     2.2
+    ],
+    "to": [
+     0,
+     2.0,
+     -1.6
+    ],
+    "fov": 48,
+    "end": {
+     "from": [
+      0.2,
+      1.8,
+      1.5
+     ],
+     "to": [
+      0,
+      2.0,
+      -1.6
+     ],
+     "fov": 48
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 126
+    }
+   ]
+  },
+  {
+   "w": 129,
+   "set": {
+    "type": "snow",
+    "village": false
+   },
+   "look": "GOLDEN",
+   "actors": [
+    {
+     "who": "fils",
+     "at": [
+      0,
+      -0.6
+     ],
+     "do": "wave",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "fils",
+    "move": "push_in",
+    "yaw": 0
+   },
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "tint",
+     "color": "rgba(255,200,120,0.16)"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "w": 131
+    }
+   ]
+  },
+  {
+   "w": 134,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "moi_pierre",
+     "at": [
+      0,
+      -0.6
+     ],
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "moi_pierre",
+    "move": "push_in",
+    "yaw": 0,
+    "angle": "high"
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 142
+    }
+   ]
+  },
+  {
+   "w": 145,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "moi_pierre",
+     "at": [
+      0,
+      -0.6
+     ],
+     "face": "sad",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "moi_pierre",
+    "move": "push_in",
+    "yaw": 0
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 154
+    }
+   ]
+  },
+  {
+   "w": 157,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "fondateur",
+     "at": [
+      0,
+      -1.6
+     ],
+     "do": "point",
+     "yaw": 0,
+     "y": 0,
+     "face": "neutral",
+     "events": [
+      {
+       "w": 168,
+       "do": "idle"
+      }
+     ]
+    }
+   ],
+   "cam": {
+    "from": [
+     0.3,
+     1.8,
+     2.4
+    ],
+    "to": [
+     0,
+     1.9,
+     -1.6
+    ],
+    "fov": 48,
+    "end": {
+     "from": [
+      0.2,
+      1.8,
+      1.7
+     ],
+     "to": [
+      0,
+      1.9,
+      -1.6
+     ],
+     "fov": 48
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "thud",
+     "w": 159
+    },
+    {
+     "kind": "creak",
+     "w": 170
+    }
+   ]
+  },
+  {
+   "w": 173,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "night": true,
+    "pieces": []
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "fondateur",
+     "at": [
+      0,
+      -1.6
+     ],
+     "face": "cry",
+     "do": "idle"
+    }
+   ],
+   "cam": {
+    "size": "close",
+    "on": "fondateur",
+    "move": "push_in",
+    "yaw": 0
+   },
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "sparkles"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "w": 178
+    }
+   ]
+  },
+  {
+   "w": 181,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "pieces": []
+   },
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -0.6
+     ],
+     "do": "cheer",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": "moi",
+    "move": "push_in",
+    "yaw": 0
+   },
+   "fx": [
+    {
+     "type": "sparkles",
+     "on": "moi"
+    },
+    {
+     "type": "flash",
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "magic",
+     "w": 190
+    }
+   ]
+  },
+  {
+   "w": 192,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "pieces": []
+   },
+   "look": "GOLDEN",
+   "actors": [
+    {
+     "who": "fondateur",
+     "at": [
+      0.55,
+      -2.0
+     ],
+     "do": "dance",
+     "face": "happy"
+    },
+    {
+     "who": "petit",
+     "at": [
+      -0.95,
+      -1.4
+     ],
+     "do": "dance",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.1,
+     1.7,
+     4.2
+    ],
+    "to": [
+     0,
+     1.6,
+     -1.8
+    ],
+    "fov": 50,
+    "end": {
+     "from": [
+      0,
+      1.7,
+      3.4
+     ],
+     "to": [
+      0,
+      1.6,
+      -1.8
+     ],
+     "fov": 50
+    }
+   },
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "confetti"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "w": 201
+    }
+   ]
+  },
+  {
+   "w": 203,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "pieces": []
+   },
+   "look": "GOLDEN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      -0.85,
+      -0.5
+     ],
+     "do": "cheer",
+     "face": "laugh"
+    },
+    {
+     "who": "lea_h",
+     "at": [
+      0.05,
+      -0.4
+     ],
+     "do": "cheer",
+     "face": "happy"
+    },
+    {
+     "who": "papi",
+     "at": [
+      0.9,
+      -0.7
+     ],
+     "do": "laugh",
+     "face": "laugh"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": [
+     0,
+     -0.5
+    ],
+    "move": "push_in",
+    "yaw": 0,
+    "dist": 1.45
+   },
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "w": 209
+    }
+   ]
+  },
+  {
+   "w": 211,
+   "set": {
+    "type": "square",
+    "road": "#e3e7ec",
+    "fountain": false,
+    "pieces": []
+   },
+   "look": "GOLDEN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      -0.42,
+      -0.4
+     ],
+     "do": "wave",
+     "face": "happy"
+    },
+    {
+     "who": "lea_h",
+     "at": [
+      0.42,
+      -0.4
+     ],
+     "do": "wave",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": [
+     0,
+     -0.4
+    ],
+    "move": "push_in",
+    "yaw": 0,
+    "dist": 1.25
+   },
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "title",
+     "text": "FIN",
+     "y": 0.13,
+     "size": 150,
+     "w": 211
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "w": 211
+    }
+   ]
+  }
+ ]
+}
