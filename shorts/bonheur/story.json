@@ -332,8 +332,7 @@
       "y_offset": 1.15
      }
     ],
-    "night": false,
-    "ceiling": true
+    "night": false
    },
    "look": "INDOOR_WARM",
    "actors": [
@@ -352,27 +351,27 @@
    "cam": {
     "from": [
      0.5,
-     1.5,
-     1.8
+     1.6,
+     2.6
     ],
     "to": [
      -0.2,
-     1.9,
+     2.1,
      -2.0
     ],
-    "fov": 48,
+    "fov": 50,
     "end": {
      "from": [
       0.3,
-      1.5,
-      1.2
+      1.6,
+      2.1
      ],
      "to": [
       -0.2,
-      1.9,
+      2.1,
       -2.0
      ],
-     "fov": 48
+     "fov": 50
     }
    },
    "fx": [
@@ -442,8 +441,7 @@
       "y_offset": 1.15
      }
     ],
-    "night": false,
-    "ceiling": true
+    "night": false
    },
    "look": "INDOOR_WARM",
    "actors": [

@@ -2903,7 +2903,7 @@
      ],
      "face_to": "garcon",
      "face": "smug",
-     "do": "point",
+     "do": "give",
      "talk": true
     },
     {
@@ -3344,10 +3344,6 @@
    "fx": [
     {
      "type": "sparkles"
-    },
-    {
-     "type": "hearts",
-     "on": "garcon"
     }
    ],
    "sfx": [
@@ -6734,10 +6730,30 @@
     }
    ],
    "cam": {
-    "size": "medium",
-    "on": "esprit",
-    "move": "push_in",
-    "yaw": 0
+    "from": [
+     0.15,
+     1.6,
+     1.7
+    ],
+    "to": [
+     0,
+     1.45,
+     -1.6
+    ],
+    "fov": 48,
+    "end": {
+     "from": [
+      0.08,
+      1.6,
+      1.2
+     ],
+     "to": [
+      0,
+      1.45,
+      -1.6
+     ],
+     "fov": 48
+    }
    },
    "fx": [
     {
