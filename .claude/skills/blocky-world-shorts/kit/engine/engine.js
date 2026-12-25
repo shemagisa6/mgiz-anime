@@ -2,7 +2,7 @@
 import * as THREE from './lib/three.module.min.js';
 import { makeCharacter, setFace, setHeld, pose, CLIPS } from './chars.js';
 import { buildSet } from './sets.js';
-import { faceTex, EXPRESSIONS, rng, hashStr } from './textures.js';
+import { faceTex, EXPRESSIONS, rng, hashStr, STYLE } from './textures.js';
 
 const W = 1080, H = 1920;
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -68,6 +68,7 @@ function wordTime(w) { if (w == null) return 0; if (w <= 0) return 0; if (w >= W
 function evTime(ev, shot) { if (ev.t != null) return shot.t0 + ev.t; if (ev.w != null) return Math.max(shot.t0, wordTime(ev.w) - 0.05); if (ev.at_end) return shot.t1 - (ev.before ?? 0.5); return shot.t0; }
 
 window.loadStory = (story, words) => {
+  STYLE.plastic = story.style === 'plastic';
   STORY = story; WORDS = (words && words.words) || words || []; FPS = story.fps || 30;
   const voiceEnd = WORDS.length ? WORDS[WORDS.length - 1].e : 5;
   DURATION = story.duration || (voiceEnd + (story.end_hold ?? 0.8));
@@ -435,7 +436,7 @@ window.exportFrame = (f) => {
     const k = g.uuid + (r || ''); if (X.geos.has(k)) return X.geos.get(k);
     const id = 'g' + X.geos.size; X.geos.set(k, id);
     if (g.type === 'BoxGeometry') { const p = g.parameters; out.geos[id] = { box: [p.width, p.height, p.depth], r: r || 0 }; }
-    else out.geos[id] = { p: Array.from(g.attributes.position.array, r4), uv: g.attributes.uv ? Array.from(g.attributes.uv.array, r4) : null, i: g.index ? Array.from(g.index.array) : null, t: g.type };
+    else out.geos[id] = { p: Array.from(g.attributes.position.array, r4), uv: g.attributes.uv ? Array.from(g.attributes.uv.array, r4) : null, i: g.index ? Array.from(g.index.array) : null, t: g.type, s: g.userData.smooth ? 1 : 0 };
     return id;
   };
   const seen = new Set();

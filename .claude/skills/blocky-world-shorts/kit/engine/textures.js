@@ -18,6 +18,7 @@ function shade(hex, k) { // k<1 darker, k>1 lighter
   return '#' + c.getHexString();
 }
 export { shade };
+export const STYLE = { plastic: false }; // set by loadStory from story.style
 
 function canvas(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }
 function toTex(c, repeat) {
@@ -96,7 +97,10 @@ export function surfaceTex(kind, color, repeat = [1, 1], seed = 1) {
   const key = kind + color + repeat.join('x') + seed;
   if (texCache.has(key)) return texCache.get(key);
   const s = 256, c = canvas(s, s), g = c.getContext('2d');
-  (painters[kind] || painters.plaster)(g, s, rng(hashStr(key)), color);
+  if (STYLE.plastic && ['grass', 'snow', 'sand', 'dirt'].includes(kind)) { // toy baseplate: flat plastic with studs
+    g.fillStyle = color; g.fillRect(0, 0, s, s); const n = 6, k = s / n;
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const cx = (x + .5) * k, cy = (y + .5) * k; g.fillStyle = shade(color, 0.72); g.beginPath(); g.arc(cx + 2, cy + 3, k * .3, 0, 7); g.fill(); g.fillStyle = shade(color, 1.16); g.beginPath(); g.arc(cx - 1, cy - 1, k * .3, 0, 7); g.fill(); g.fillStyle = shade(color, 1.05); g.beginPath(); g.arc(cx, cy, k * .27, 0, 7); g.fill(); }
+  } else (painters[kind] || painters.plaster)(g, s, rng(hashStr(key)), color);
   const t = toTex(c, repeat);
   texCache.set(key, t);
   return t;
@@ -216,10 +220,10 @@ export function faceTex(opts) {
   const s = 256, c = canvas(s * 3, s * 3), g = c.getContext('2d'); g.scale(3, 3);
   g._skin = opts.skin;
   g.fillStyle = opts.skin; g.fillRect(0, 0, s, s);
-  const e = EXPRESSIONS[opts.expr] || EXPRESSIONS.neutral;
+  const e = { ...(EXPRESSIONS[opts.expr] || EXPRESSIONS.neutral) };
   let eyes = e.eyes; if (opts.blink && !['happy', 'closed', 'heart'].includes(eyes)) eyes = 'closed';
   let mouth = e.mouth; if (opts.talk) mouth = (['grin', 'laugh', 'bigo', 'teeth'].includes(mouth) ? mouth : 'open');
-  const ey = 112, ex = 58;
+  const P = STYLE.plastic, ey = P ? 104 : 112, ex = P ? 50 : 58; if (P && ['neutral', 'smile'].includes(opts.expr)) e.brows = 'none'; if (P && opts.expr === 'neutral' && !opts.talk) mouth = 'smile';
   if (e.blush) { g.fillStyle = 'rgba(240,90,110,0.45)'; g.beginPath(); g.ellipse(128 - 78, 158, 22, 12, 0, 0, 7); g.ellipse(128 + 78, 158, 22, 12, 0, 0, 7); g.fill(); }
   if (opts.freckles) { g.fillStyle = shade(opts.skin, 0.72); for (const sx of [-1, 1]) for (let i = 0; i < 4; i++) g.fillRect(128 + sx * (62 + (i % 2) * 14) - 3, 148 + Math.floor(i / 2) * 10, 6, 6); }
   // eyes, brows and mouth are drawn bigger than life so the emotion reads on a phone
@@ -252,6 +256,11 @@ export function shirtTex(color, detail, color2, skin) {
     case 'star': g.fillStyle = c2; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 22 : 52; g.lineTo(w / 2 + Math.cos(a) * r, 120 + Math.sin(a) * r); } g.fill(); break;
     case 'armor': g.fillStyle = '#9aa3ad'; g.fillRect(16, 0, w - 32, h); g.fillStyle = '#7b848e'; for (let y = 60; y < h; y += 60) g.fillRect(16, y, w - 32, 8); g.fillStyle = c2; g.fillRect(w / 2 - 14, 30, 28, 110); g.fillRect(w / 2 - 44, 60, 88, 26); break;
     case 'robe': g.fillStyle = c2; g.fillRect(w / 2 - 10, 0, 20, h); g.fillStyle = '#e8c547'; g.fillRect(0, h - 40, w, 14); break;
+    case 'open': g.fillStyle = c2; g.fillRect(w / 2 - 38, 0, 76, h); g.fillStyle = shade(color, 0.7); g.fillRect(w / 2 - 42, 0, 7, h); g.fillRect(w / 2 + 35, 0, 7, h); break; // open jacket over a t-shirt
+    case 'bolt': g.fillStyle = c2; g.beginPath(); [[112, 40], [62, 150], [96, 150], [82, 240], [142, 118], [106, 118], [130, 40]].forEach(([x, y]) => g.lineTo(x, y)); g.fill(); break;
+    case 'number': g.fillStyle = c2; g.font = '150px Cap, sans-serif'; g.textAlign = 'center'; g.fillText('7', w / 2, 200); g.fillRect(0, 0, w, 14); break;
+    case 'moons': g.fillStyle = c2; for (const [x, y] of [[50, 50], [140, 90], [60, 150], [150, 200], [70, 245]]) { g.beginPath(); g.arc(x, y, 17, 0, 7); g.fill(); g.fillStyle = color; g.beginPath(); g.arc(x + 9, y - 5, 14, 0, 7); g.fill(); g.fillStyle = c2; } break;
+    case 'half': g.fillStyle = c2; g.fillRect(0, h * 0.5, w, h * 0.5); g.fillStyle = '#fff'; g.fillRect(0, h * 0.5 - 8, w, 14); break;
     case 'jacket': g.fillStyle = c2; g.beginPath(); g.moveTo(w / 2 - 30, 0); g.lineTo(w / 2, 120); g.lineTo(w / 2 + 30, 0); g.fill(); g.fillStyle = shade(color, 0.75); g.fillRect(w / 2 - 3, 120, 6, h); break;
     case 'hoodie': g.fillStyle = shade(color, 0.8); g.fillRect(40, h - 120, w - 80, 70); g.strokeStyle = '#eee'; g.lineWidth = 5; g.beginPath(); g.moveTo(80, 0); g.lineTo(80, 70); g.moveTo(120, 0); g.lineTo(120, 70); g.stroke(); break;
     case 'collar': g.fillStyle = '#fff'; g.beginPath(); g.moveTo(50, 0); g.lineTo(100, 40); g.lineTo(150, 0); g.fill(); break;

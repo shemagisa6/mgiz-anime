@@ -26,6 +26,7 @@ ap.add_argument("script"); ap.add_argument("out")
 ap.add_argument("--seed", type=int, default=7)
 ap.add_argument("--gap", type=float, default=0.25, help="silence between passages (s)")
 ap.add_argument("--tries", type=int, default=4)
+ap.add_argument("--lang", default="fr", choices=["fr", "en"], help="language spoken (same Conteur voice)")
 a = ap.parse_args()
 
 API = "http://127.0.0.1:3900"
@@ -35,18 +36,22 @@ REF_TEXT = ("Dans ce monde, chaque maison a une porte interdite. Personne ne sai
             "Hier soir, la mienne s'est ouverte toute seule. Et de l'autre côté, quelqu'un m'attendait.")
 subprocess.run(["voicestudio", "up"], check=True, stdout=subprocess.DEVNULL)
 
+if a.lang == "en":  # English narrator (user, 2026-12-25: a real US voice, not Conteur's French accent); designed from a description, not a real person
+    NAME, REF = "Narrator US", os.path.join(HERE, "..", "voices", "narrator_us_ref.wav")
+    REF_TEXT = open(REF[:-4] + ".txt", encoding="utf-8").read().strip()
+
 def profile():
     r = json.load(urllib.request.urlopen(API + "/profiles"))
     for p in (r if isinstance(r, list) else r.get("profiles", [])):
         if p["name"] == NAME: return p["id"]
     r = subprocess.run(["curl", "-fsS", API + "/profiles", "--form-string", "name=" + NAME, "-F", f"ref_audio=@{REF}",
-                        "--form-string", "language=fr", "--form-string", "ref_text=" + REF_TEXT],
+                        "--form-string", "language=" + a.lang, "--form-string", "ref_text=" + REF_TEXT],
                        check=True, capture_output=True, text=True)
     return json.loads(r.stdout)["id"]
 VOICE = profile()
 
 def gen(text, seed):
-    body = {"model": "voxcpm2", "voice": VOICE, "language": "fr", "input": text, "response_format": "wav", "seed": seed}
+    body = {"model": "voxcpm2", "voice": VOICE, "language": a.lang, "input": text, "response_format": "wav", "seed": seed}
     q = urllib.request.Request(API + "/v1/audio/speech", json.dumps(body).encode(), {"content-type": "application/json"})
     x, sr = sf.read(io.BytesIO(urllib.request.urlopen(q, timeout=1800).read()), dtype="float32")
     if x.ndim > 1: x = x.mean(1)
@@ -56,9 +61,10 @@ def gen(text, seed):
 
 from faster_whisper import WhisperModel
 asr = WhisperModel("/opt/voicestudio/models/whisper-small", device="cpu", compute_type="int8")
-NUM = "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf vingt".split()
+NUM = ("zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf vingt" if a.lang == "fr" else
+       "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty").split()
 def norm(t):
-    t = re.sub(r"\b(\d{1,2}) ?h\b", r"\1 heures", t)      # Whisper writes « 7h »
+    if a.lang == "fr": t = re.sub(r"\b(\d{1,2}) ?h\b", r"\1 heures", t)      # Whisper writes « 7h »
     t = re.sub(r"\b(\d{1,2})\b", lambda m: NUM[int(m[1])] if int(m[1]) <= 20 else m[1], t.lower())
     return re.sub(r"[^a-zàâäçéèêëîïôöûùüÿœæ]", "", t.replace("œ", "oe"))
 
@@ -70,7 +76,7 @@ def synth(text):
     for k in range(a.tries):
         x, SR = gen(text, a.seed + 1000 * k)
         tmp = tempfile.mktemp(suffix=".wav"); sf.write(tmp, x, SR)
-        h = " ".join(s.text for s in asr.transcribe(tmp, language="fr", condition_on_previous_text=False)[0]); os.remove(tmp)
+        h = " ".join(s.text for s in asr.transcribe(tmp, language=a.lang, condition_on_previous_text=False)[0]); os.remove(tmp)
         s = SequenceMatcher(None, norm(text), norm(h), autojunk=False).ratio()
         if not .5 * want - .3 <= len(x) / SR <= 1.7 * want + .8: s -= .3
         if s > bs: best, bs = x, s
@@ -117,7 +123,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", "highpass=f=70,
                 "-ac", "1", "-c:a", "libmp3lame", "-b:a", "192k", a.out], check=True)
 shutil.rmtree(d)
 dur = len(x) / SR
-print(f"{a.out}: {dur:.1f} s (VoiceStudio, Conteur); {sum(s >= .85 for s, _ in scores)}/{len(scores)} passages heard right, mean {np.mean([s for s, _ in scores]):.2f}")
+print(f"{a.out}: {dur:.1f} s (VoiceStudio, {NAME}); {sum(s >= .85 for s, _ in scores)}/{len(scores)} passages heard right, mean {np.mean([s for s, _ in scores]):.2f}")
 print(f"background noise: {noise:.0f} dB under the voice")
 if noise > -35: print("WARNING: hiss behind the voice - do not use this file")
 for s, t in scores:

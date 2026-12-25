@@ -48,7 +48,7 @@ Short sentences (5-12 words). Numbers in words. Names that are easy to read in c
 No audio tags in brackets: the emotion comes from the words, the punctuation and … for suspense. Then show the script (word count, estimated length ≤ 1:14, the cliffhanger) and ask for approval: « Je valide ? Réponds "ok" ou dis-moi ce qu'il faut changer. »
 
 ## Stage 3: Voiceover
-The voice is **« Conteur »**, chosen by the user on 2026-12-23 for all videos, sequels included. It is made by VoiceStudio (open source, free, offline, no credits) with the VoxCPM2 engine, cloned from `kit/voices/conteur_ref.wav`, itself a voice designed by AI, not a real person's.
+For English stories (`lang` file = en) the voice is `narrator_us_ref.wav` (US narrator) and the look is `style: plastic` with a new hero per story: see DAILY.md « EN ANGLAIS, STYLE ROBLOX ». For French stories the voice is **« Conteur »**, chosen by the user on 2026-12-23 for all videos, sequels included. It is made by VoiceStudio (open source, free, offline, no credits) with the VoxCPM2 engine, cloned from `kit/voices/conteur_ref.wav`, itself a voice designed by AI, not a real person's.
 Once per machine: `bash kit/tools/setup_voicestudio.sh` (about 1-4 min; needs github.com, pypi.org, huggingface.co, download.pytorch.org, download-r2.pytorch.org).
 `python3 kit/tools/tts_voicestudio.py script.txt voice.mp3` (in the background: 5-8 min for 1 min of voice). Every passage is heard again by Whisper and redone if a word is wrong; it lists the passages that still look wrong at the end (a number read « 7h » for « sept heures » is fine; otherwise use simpler words).
 Voice under 62 s: add a sentence. Over 74 s: cut the script and redo the voice. Never speed the voice up to make it fit.

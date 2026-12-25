@@ -1,6 +1,6 @@
 // Blocky characters: build, pose, face. Character height ~2 units (adult), forward = +z.
 import * as THREE from './lib/three.module.min.js';
-import { faceTex, shirtTex, shade, hashStr } from './textures.js';
+import { faceTex, shirtTex, shade, hashStr, STYLE } from './textures.js';
 import { makeProp } from './props.js';
 
 const geoCache = new Map();
@@ -23,6 +23,7 @@ export const DEFAULT_LOOK = { skin: '#f2c79b', shirt: '#3d7be0', pants: '#33415c
 // spec: {skin, hands (other hand color: gloves, flour, paint), shirt, shirt2, shirt_detail, pants, shoes, sleeves:'short'|'long', hair:{style,color}, hat:{type,color}, beard, mustache, glasses, freckles, dress, cape, backpack, kid:true|scale}
 export function makeCharacter(spec = {}, name = 'x') {
   const s = { ...DEFAULT_LOOK, ...spec };
+  if (STYLE.plastic) return makePlastic(s, name);
   const root = new THREE.Group(); root.name = name;
   const body = new THREE.Group(); root.add(body);
   const skinM = mat(s.skin), handM = mat(s.hands || s.skin), shirtM = mat(s.shirt), pantsM = mat(s.pants), shoeM = mat(s.shoes || '#2b2b2b');
@@ -86,6 +87,95 @@ export function makeCharacter(spec = {}, name = 'x') {
   root.scale.setScalar(scale);
   root.userData = { spec: s, body, upper, legs, knees, arms, elbows, hands, dangle, cape, neck, head, faceMat, scale, seed: hashStr(name), faceKey: '' };
   return root;
+}
+
+// ---------- style "plastic": game-avatar look (story.style = 'plastic') ----------
+// Square torso, arms and legs of the same width, hands and feet inside the blocks, round barrel head with a flat drawn face.
+function smooth(g) { g.userData.smooth = true; return g; }
+function lathe(pts, seg = 40) { return smooth(new THREE.LatheGeometry(pts.map(([x, y]) => new THREE.Vector2(x, y)), seg)); }
+function barrel(rad, h, b) { // cylinder with rounded edges, base at y=0
+  const p = [[0, 0]]; for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; p.push([rad - b + Math.sin(a) * b, b - Math.cos(a) * b]); }
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; p.push([rad - b + Math.cos(a) * b, h - b + Math.sin(a) * b]); } p.push([0, h]); return lathe(p);
+}
+const PG = {};
+const pg = (k, f) => PG[k] || (PG[k] = f());
+const mesh = (g, m, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; return o; };
+function makePlastic(s, name) {
+  const root = new THREE.Group(); root.name = name; const body = new THREE.Group(); root.add(body);
+  const skinM = mat(s.skin), handM = mat(s.hands || s.skin), shirtM = mat(s.shirt), pantsM = mat(s.pants), shoeM = mat(s.shoes || '#2b2b2b'), sleeveM = mat(s.sleeve || s.shirt), R = 0.022;
+  const legs = [], knees = [];
+  for (const side of [-1, 1]) {
+    const hip = new THREE.Group(); hip.position.set(side * 0.156, 0.8, 0); hip.add(box(0.302, 0.42, 0.3, pantsM, 0, -0.2, 0, R));
+    const knee = new THREE.Group(); knee.position.set(0, -0.4, 0); hip.add(knee);
+    knee.add(box(0.3, 0.3, 0.298, s.shorts ? skinM : pantsM, 0, -0.13, 0, R), box(0.308, 0.13, 0.31, shoeM, 0, -0.335, 0.003, R), box(0.312, 0.035, 0.316, mat('#f4f4f4'), 0, -0.383, 0.003, 0.01));
+    body.add(hip); legs.push(hip); knees.push(knee);
+  }
+  if (s.dress) body.add(box(0.66, 0.5, 0.36, mat(s.dress === true ? (s.shirt2 || s.shirt) : s.dress), 0, 0.6, 0, 0.04));
+  const upper = new THREE.Group(); upper.position.set(0, 0.84, 0); body.add(upper);
+  const up = (m) => { m.position.y -= 0.84; upper.add(m); return m; };
+  up(box(0.62, 0.75, 0.31, [shirtM, shirtM, shirtM, shirtM, new THREE.MeshLambertMaterial({ map: shirtTex(s.shirt, s.shirt_detail || 'plain', s.shirt2, s.skin) }), shirtM], 0, 1.17, 0, R));
+  const arms = [], elbows = [], hands = [], long = s.sleeves !== 'short';
+  for (const side of [-1, 1]) {
+    const sh = new THREE.Group(); sh.position.set(side * 0.458, 1.43, 0); sh.add(box(0.282, 0.4, 0.3, sleeveM, 0, -0.085, 0, R));
+    const el = new THREE.Group(); el.position.set(0, -0.27, 0); sh.add(el); el.add(box(0.28, 0.3, 0.298, long ? sleeveM : skinM, 0, -0.09, 0, R));
+    const wrist = new THREE.Group(); wrist.position.set(0, -0.22, 0); el.add(wrist); wrist.add(box(0.274, 0.15, 0.292, handM, 0, -0.065, 0, R));
+    const hand = new THREE.Group(); hand.position.set(0, -0.11, 0.05); wrist.add(hand);
+    sh.userData.hand = hand;
+    if (s.no_arm && side > 0) { sh.visible = false; up(box(0.1, 0.16, 0.16, mat('#f4f0e6'), 0.34, 1.38, 0, 0.05)); }
+    up(sh); arms.push(sh); elbows.push(el); hands.push(wrist);
+  }
+  const neck = new THREE.Group(); neck.position.set(0, 1.54, 0); neck.scale.setScalar(1.1); up(neck);
+  const faceMat = new THREE.MeshLambertMaterial({ map: null });
+  const head = mesh(pg('head', () => barrel(0.25, 0.46, 0.055)), skinM); neck.add(head);
+  neck.add(mesh(pg('face', () => smooth(new THREE.CylinderGeometry(0.2503, 0.2503, 0.334, 24, 1, true, -0.72, 1.44))), s.mask ? skinM : faceMat, 0, 0.23, 0));
+  if (s.mask) { const mm = mat(s.mask); neck.add(box(0.5, 0.48, 0.05, [mm, mm, mm, mm, faceMat, mm], 0, 0.225, 0.265, 0.02)); neck.add(mesh(pg('strap', () => smooth(new THREE.CylinderGeometry(0.256, 0.256, 0.05, 32, 1, true))), mat('#2a2a30'), 0, 0.27, 0)); }
+  const dangle = new THREE.Group(); dangle.position.set(0, 0.36, 0); neck.add(dangle);
+  const hats = (Array.isArray(s.hat) ? s.hat : [s.hat]).filter(Boolean).map((h) => typeof h === 'string' ? { type: h } : h);
+  plasticHair(neck, dangle, s.hair, hats.some((h) => ['cap', 'cap_back', 'beanie', 'tophat', 'chef', 'crown', 'straw', 'helmet', 'hood'].includes(h.type)));
+  for (const h of hats) plasticHat(neck, h);
+  if (s.beard) { const bm = mat(s.beard === true ? (s.hair?.color || '#ddd') : s.beard); neck.add(mesh(pg('beard', () => smooth(new THREE.CylinderGeometry(0.272, 0.25, 0.13, 28, 1, false, -1.45, 2.9))), bm, 0, 0.045, 0), box(0.26, 0.12, 0.09, bm, 0, -0.03, 0.215, 0.04)); }
+  let cape = null;
+  if (s.cape) { cape = new THREE.Group(); cape.position.set(0, 1.5, -0.18); cape.add(box(0.62, 1.0, 0.04, mat(s.cape), 0, -0.5, 0, 0.015)); up(cape); }
+  if (s.backpack) up(box(0.46, 0.5, 0.2, mat(s.backpack), 0, 1.18, -0.25, 0.05));
+  if (s.scarf) up(box(0.5, 0.1, 0.36, mat(s.scarf), 0, 1.56, 0, 0.045));
+  const scale = s.scale ?? (s.kid ? 0.82 : 1); root.scale.setScalar(scale);
+  root.userData = { spec: s, body, upper, legs, knees, arms, elbows, hands, dangle, cape, neck, head, faceMat, scale, seed: hashStr(name), faceKey: '' };
+  return root;
+}
+const domeG = (rad, h, y0 = 0) => pg(`dome${rad},${h},${y0}`, () => { const p = []; for (let i = 0; i <= 12; i++) { const a = i / 12 * Math.PI / 2; p.push([Math.cos(a) * rad, Math.sin(a) * h]); } return lathe([[rad, -y0], ...p]); });
+function plasticHair(neck, dangle, hair, hat) { // hat: only what shows under a hat
+  if (!hair || hair.style === 'bald') return;
+  const m = mat(hair.color || '#4a3020'), m2 = mat(hair.color2 || shade(hair.color || '#4a3020', 1.18)), st = hair.style;
+  const lock = (w, h, d, x, y, z, rx = 0, ry = 0, rz = 0, mm = m, to = neck) => { const b = box(w, h, d, mm, x, y, z, Math.min(w, h, d) * 0.42); b.rotation.set(rx, ry, rz); to.add(b); return b; };
+  const ring = (n, a0, a1, f) => { for (let i = 0; i < n; i++) f(a0 + (a1 - a0) * i / (n - 1), i); };
+  if (!hat && !['mohawk', 'afro', 'fade'].includes(st)) neck.add(mesh(domeG(0.272, 0.17, 0.05), m, 0, 0.4, 0));
+  const back = (h, d = 0.08) => ring(9, 1.35, 2 * Math.PI - 1.35, (a, i) => lock(0.17, h, d, Math.sin(a) * 0.262, 0.44 - h / 2, Math.cos(a) * 0.262, 0, a, 0, i % 2 ? m2 : m)); // sides and back of the head
+  switch (st) {
+    case 'fade': neck.add(mesh(domeG(0.258, 0.08, 0.13), m, 0, 0.41, 0)); break;
+    case 'afro': if (!hat) neck.add(mesh(pg('afro', () => smooth(new THREE.SphereGeometry(0.36, 28, 20))), m, 0, 0.5, -0.07)); back(0.26, 0.14); break;
+    case 'mohawk': neck.add(mesh(domeG(0.257, 0.075, 0.1), mat(shade(hair.color || '#333', 0.7)), 0, 0.41, 0)); if (!hat) for (let i = 0; i < 6; i++) lock(0.1, 0.24, 0.12, 0, 0.55 - Math.abs(i - 2) * 0.02, 0.2 - i * 0.09, -0.35 + i * 0.17, 0, 0, i % 2 ? m2 : m); break;
+    case 'locs': ring(13, 1.0, 2 * Math.PI - 1.0, (a, i) => lock(0.075, 0.42, 0.075, Math.sin(a) * 0.275, 0.21 - (i % 3) * 0.02, Math.cos(a) * 0.275, 0, a, 0, i % 2 ? m2 : m)); if (!hat) ring(5, -0.75, 0.75, (a, i) => lock(0.08, 0.17, 0.08, Math.sin(a) * 0.26, 0.42, Math.cos(a) * 0.26, -0.15, a, a * 0.3, i % 2 ? m2 : m)); break;
+    case 'messy': case 'spiky': back(0.24); if (!hat) { ring(7, -1.15, 1.15, (a, i) => lock(0.13, 0.19, 0.09, Math.sin(a) * 0.255, 0.43 + (i % 2) * 0.02, Math.cos(a) * 0.255, -0.2, a, (i % 2 ? 0.35 : -0.25), i % 2 ? m2 : m)); for (const [x, z, rz, rx] of [[-0.14, 0.05, 0.5, 0.2], [0.02, 0.1, -0.15, 0.4], [0.15, 0.02, -0.55, 0.1], [-0.05, -0.12, 0.25, -0.4], [0.12, -0.14, -0.3, -0.5]]) lock(0.13, 0.22, 0.13, x, 0.58, z, rx, 0, rz, x > 0 ? m2 : m); } break;
+    case 'anime': back(0.3); if (!hat) { ring(6, -1.1, 1.1, (a, i) => lock(0.12, 0.21, 0.07, Math.sin(a) * 0.262, 0.435, Math.cos(a) * 0.262, -0.1, a, i % 2 ? 0.2 : -0.2, i % 2 ? m2 : m)); ring(8, 0.6, 2 * Math.PI - 0.6, (a, i) => lock(0.13, 0.32, 0.1, Math.sin(a) * 0.24, 0.55, Math.cos(a) * 0.24, Math.cos(a) * 0.8, 0, -Math.sin(a) * 0.8, i % 2 ? m2 : m)); } break;
+    case 'waves': back(0.3, 0.1); if (!hat) for (const [x, w, h, rz, k] of [[-0.19, 0.12, 0.22, 0.25, 0], [-0.09, 0.12, 0.17, 0.12, 1], [0.01, 0.12, 0.14, -0.1, 0], [0.11, 0.12, 0.18, -0.2, 1], [0.2, 0.11, 0.24, -0.3, 0]]) { lock(w, h, 0.09, x, 0.42, 0.255 - Math.abs(x) * 0.42, -0.15, x * 1.6, rz, k ? m2 : m); lock(w, 0.09, 0.42, x * 1.05, 0.575 - Math.abs(x) * 0.25, 0.02, 0, 0, -x * 1.3, k ? m2 : m); } break;
+    case 'side': case 'swoop': back(0.24); if (!hat) { lock(0.46, 0.17, 0.46, 0.01, 0.52, 0, 0.04, 0, -0.08); lock(0.42, 0.16, 0.16, 0.05, 0.475, 0.19, 0.15, 0, -0.16, m2); lock(0.17, 0.15, 0.12, -0.18, 0.43, 0.165, 0, -0.7, 0.3); } break;
+    case 'curly': back(0.26, 0.12); if (!hat) { ring(7, -1.2, 1.2, (a, i) => lock(0.14, 0.14, 0.14, Math.sin(a) * 0.24, 0.46 + (i % 2) * 0.03, Math.cos(a) * 0.24, 0, a, 0, i % 2 ? m2 : m)); for (let i = 0; i < 9; i++) lock(0.15, 0.13, 0.15, ((i % 3) - 1) * 0.15, 0.575, (Math.floor(i / 3) - 1) * 0.15, 0, i, 0, i % 2 ? m : m2); } break;
+    case 'long': back(0.66, 0.09); if (!hat) { lock(0.26, 0.11, 0.09, -0.12, 0.45, 0.225, 0, -0.5, 0.2, m2); lock(0.26, 0.11, 0.09, 0.12, 0.45, 0.225, 0, 0.5, -0.2); } break;
+    case 'bob': back(0.42, 0.09); if (!hat) ring(5, -0.8, 0.8, (a, i) => lock(0.13, 0.13, 0.07, Math.sin(a) * 0.262, 0.42, Math.cos(a) * 0.262, 0, a, 0, i % 2 ? m2 : m)); break;
+    case 'ponytail': back(0.26); if (!hat) lock(0.4, 0.1, 0.1, 0.02, 0.46, 0.22, 0, 0, -0.12, m2); lock(0.15, 0.46, 0.15, 0, -0.2, -0.33, 0.12, 0, 0, m2, dangle); break;
+    case 'pigtails': back(0.26); if (!hat) { lock(0.24, 0.1, 0.09, -0.11, 0.45, 0.225, 0, -0.45, 0.2, m2); lock(0.24, 0.1, 0.09, 0.11, 0.45, 0.225, 0, 0.45, -0.2); } for (const x of [-1, 1]) { lock(0.15, 0.4, 0.15, x * 0.35, -0.18, -0.04, 0, 0, x * 0.22, m2, dangle); lock(0.1, 0.08, 0.1, x * 0.31, 0.0, -0.04, 0, 0, 0, mat('#ffd84a'), dangle); } break;
+    case 'bun': back(0.26); if (!hat) { lock(0.44, 0.1, 0.12, 0, 0.46, 0.19, 0, 0, 0, m2); neck.add(mesh(pg('bun', () => smooth(new THREE.SphereGeometry(0.13, 20, 14))), m2, 0, 0.64, -0.08)); } break;
+    default: back(0.22); if (!hat) lock(0.42, 0.11, 0.1, 0, 0.45, 0.2, 0, 0, 0, m2);
+  }
+}
+function plasticHat(neck, t) {
+  const c = t.color;
+  switch (t.type) {
+    case 'cap': case 'cap_back': { const k = t.type === 'cap' ? 1 : -1, m = mat(c || '#d23c3c'); neck.add(mesh(domeG(0.285, 0.21, 0.07), m, 0, 0.4, 0), box(0.4, 0.035, 0.26, mat(t.color2 || shade(c || '#d23c3c', 0.8)), 0, 0.35, k * 0.34, 0.015), box(0.07, 0.03, 0.07, mat(t.color2 || shade(c || '#d23c3c', 0.8)), 0, 0.612, 0, 0.012)); if (k > 0 && t.color2) neck.add(box(0.15, 0.1, 0.03, mat(t.color2), 0, 0.465, 0.268, 0.01)); break; }
+    case 'beanie': neck.add(mesh(domeG(0.288, 0.25, 0.05), mat(c || '#2f8f6f'), 0, 0.4, 0), mesh(pg('band', () => barrel(0.3, 0.1, 0.03)), mat(t.color2 || shade(c || '#2f8f6f', 0.78)), 0, 0.33, 0)); break;
+    case 'headphones': { const m = mat(c || '#22222a'), m2 = mat(t.color2 || '#3fd0ff'); for (const x of [-1, 1]) { const a = mesh(pg('ear', () => smooth(new THREE.CylinderGeometry(0.115, 0.115, 0.09, 24))), m, x * 0.3, 0.23, 0); a.rotation.z = Math.PI / 2; const b = mesh(pg('ear2', () => smooth(new THREE.CylinderGeometry(0.075, 0.075, 0.1, 24))), m2, x * 0.305, 0.23, 0); b.rotation.z = Math.PI / 2; neck.add(a, b, box(0.05, 0.14, 0.07, m, x * 0.312, 0.36, 0, 0.02)); } const tor = mesh(pg('hoop', () => smooth(new THREE.TorusGeometry(0.31, 0.032, 10, 28, Math.PI))), m, 0, 0.4, 0); tor.scale.y = 0.62; neck.add(tor); break; }
+    default: addHat(neck, t);
+  }
 }
 
 function addHair(neck, hair, s, dangle) {

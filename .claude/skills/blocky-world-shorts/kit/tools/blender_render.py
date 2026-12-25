@@ -182,7 +182,7 @@ def raw_geo(d):
     v = np.array(d['p'], np.float32).reshape(-1, 3); uv = np.array(d['uv'], np.float32).reshape(-1, 2) if d['uv'] else np.zeros((len(v), 2))
     idx = d['i'] or list(range(len(v)))
     P = [idx[i:i + 3] for i in range(0, len(idx), 3)]
-    return v, P, [tuple(uv[j]) for p in P for j in p], [0] * len(P), [False] * len(P)
+    return v, P, [tuple(uv[j]) for p in P for j in p], [0] * len(P), [bool(d.get('s'))] * len(P)
 
 
 def mesh_from(parts):

@@ -1,0 +1,56 @@
+"""English versions: run the French storyboard of a story with an English voice.
+shorts/<slug>-en/make_story.py calls run(slug, PHR, TEXTS, title, highlight).
+PHR: French phrase used by W(...) -> English phrase, or (phrase, phrase after which to look for it).
+TEXTS: every text shown in the picture, French -> English."""
+import json, os, runpy, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import lib_story as L
+# One hero per story (user, 2026-12-25: game-avatar characters, never the same main character twice). Same hero in all parts of a story.
+HERO = {
+ "colis": {"skin": "#f0c096", "shirt": "#5a6470", "shirt_detail": "open", "shirt2": "#f4f4f4", "pants": "#2f5aa0", "shoes": "#e8e8ec", "hair": {"style": "waves", "color": "#6a3c1c", "color2": "#8a5228"}},
+ "peur": {"skin": "#7a4a2c", "shirt": "#f0b820", "shirt_detail": "hoodie", "pants": "#22242c", "shoes": "#f4f4f4", "hair": {"style": "fade", "color": "#17120f"}, "hat": {"type": "headphones", "color": "#23232b", "color2": "#f0483e"}},
+ "doudou": {"skin": "#f8d4b0", "shirt": "#5aa0e8", "shirt_detail": "moons", "shirt2": "#ffe27a", "pants": "#5aa0e8", "shoes": "#f4f4f4", "hair": {"style": "messy", "color": "#e8b83a", "color2": "#f6d264"}},
+ "etiquette": {"skin": "#e8b88a", "shirt": "#2f8a4e", "shirt_detail": "open", "shirt2": "#f6efd8", "pants": "#c0a070", "shoes": "#5a3a22", "hair": {"style": "swoop", "color": "#191920", "color2": "#33333f"}, "glasses": True},
+ "chaussures": {"skin": "#fbd9bd", "shirt": "#f4f4f4", "shirt_detail": "number", "shirt2": "#2a5ad0", "sleeve": "#2a5ad0", "sleeves": "short", "pants": "#3a4a6a", "hair": {"style": "messy", "color": "#d0591c", "color2": "#ea7a34"}, "hat": {"type": "cap_back", "color": "#d8323c"}, "freckles": True},
+ "cloche": {"skin": "#a86a40", "shirt": "#e8642a", "shirt_detail": "half", "shirt2": "#6a2a8a", "pants": "#3a3a46", "shoes": "#f4f4f4", "hair": {"style": "curly", "color": "#2a1810", "color2": "#442818"}},
+ "masque": {"skin": "#f4dcc8", "shirt": "#1e1e26", "shirt_detail": "bolt", "shirt2": "#b040f0", "pants": "#30303c", "shoes": "#b040f0", "hair": {"style": "anime", "color": "#dfe4f0", "color2": "#b8c4de"}},
+ "deux-fois": {"skin": "#8a5634", "shirt": "#d02c3a", "shirt_detail": "stripes", "shirt2": "#f4f4f4", "pants": "#2a4a7a", "shoes": "#f4f4f4", "hair": {"style": "fade", "color": "#1a1210"}, "hat": {"type": "beanie", "color": "#2fa06a", "color2": "#f4f4f4"}},
+ "lit": {"skin": "#ecc29a", "shirt": "#2a3a7a", "shirt_detail": "moons", "shirt2": "#e8ecff", "pants": "#2a3a7a", "shoes": "#c8d0f0", "hair": {"style": "bob", "color": "#1c1c26", "color2": "#32324a"}},
+ "cent-mots": {"skin": "#6a4028", "shirt": "#12a0a0", "shirt_detail": "open", "shirt2": "#fff0d0", "sleeve": "#f0f0f0", "pants": "#26303c", "shoes": "#f0a020", "hair": {"style": "locs", "color": "#1c1410", "color2": "#4a2c18"}},
+ "couleurs": {"skin": "#e8c49c", "shirt": "#2a6ae0", "shirt_detail": "star", "shirt2": "#9ad0ff", "pants": "#30508a", "shoes": "#1a3a8a", "hair": {"style": "swoop", "color": "#6a4020", "color2": "#8a5a30"}},
+ "taille": {"skin": "#f2cca4", "shirt": "#26262e", "shirt_detail": "bolt", "shirt2": "#ffd02a", "pants": "#6a7a4a", "shoes": "#f4f4f4", "hair": {"style": "waves", "color": "#d8c070", "color2": "#f0dc96"}, "hat": {"type": "cap", "color": "#26262e", "color2": "#ffd02a"}},
+}
+MOMS = [("#5a3820", "long", "#d8563a"), ("#17120f", "bun", "#2a9a8a"), ("#d8a840", "ponytail", "#7a5ad0"), ("#1c1c26", "bob", "#e0a020"), ("#c8602a", "long", "#3a8a5a"), ("#2a1810", "curly", "#d04a8a"),
+        ("#b8c0d8", "ponytail", "#4a4a5a"), ("#1a1210", "curly", "#e8a030"), ("#1c1c26", "long", "#5a9ad8"), ("#1c1410", "ponytail", "#c84848"), ("#6a4020", "bob", "#8a6ad0"), ("#e0c878", "long", "#48a070")]
+def dress(slug):  # new cast for this story
+    i = list(HERO).index(slug); h = dict(HERO[slug], kid=True); hc, st, sh = MOMS[i]; L.CAST["moi"] = h
+    L.CAST["maman"] = {"skin": h["skin"], "shirt": sh, "shirt_detail": ["buttons", "collar", "open", "emblem"][i % 4], "shirt2": "#f6ecd8", "pants": ["#3a3a5a", "#5a4a3a", "#2a4a6a"][i % 3], "hair": {"style": st, "color": hc}}
+    L.CAST["boulanger"] = dict(L.CAST["boulanger"], skin=["#e0a878", "#8a5634", "#f4cda8"][i % 3], pants=["#5a5a6a", "#3a5a8a", "#6a3a2a"][i % 3])
+    L.CAST["mamie"] = dict(L.CAST["mamie"], shirt_detail=["scarf", "buttons", "collar"][i % 3])
+    L.CAST["lea"] = dict(L.CAST["lea"], shirt=["#e8508a", "#30b0c0", "#f0a030", "#8a5ae0"][i % 4], pants="#2b2b3b", hair={"style": ["pigtails", "ponytail", "bob", "long"][i % 4], "color": ["#c8602a", "#2a1a10", "#e8c050", "#6a3a1c"][i % 4]})
+def run(slug, phr, texts, title, highlight):
+    dress(slug)
+    w0, save0, miss, mt = L.W, L.save, [], []
+    def tw(p, after=0, path="work/words.json"):
+        if p not in phr: miss.append(p); return after
+        e = phr[p]
+        try:
+            if isinstance(e, tuple): return w0(e[0], w0(e[1]))
+            return w0(e)
+        except SystemExit as x: miss.append(f"{p} -> {x}"); return 0
+    def walk(o):
+        if isinstance(o, dict): return {k: (tr(v) if k == "text" and isinstance(v, str) else walk(v)) for k, v in o.items()}
+        return [walk(v) for v in o] if isinstance(o, (list, tuple)) else o
+    def tr(t):
+        if t in texts: return texts[t]
+        if any(c.isalpha() for c in t): mt.append(t)
+        return t
+    def save(t, shots, cast, hl, music, **k):
+        shots = walk(shots); ws = [s["w"] for s in shots]
+        if miss or mt: print("MISSING", json.dumps(dict(phrases=miss, texts=sorted(set(mt))), ensure_ascii=False, indent=1)); raise SystemExit(1)
+        bad = [(i, a, b) for i, (a, b) in enumerate(zip(ws, ws[1:])) if b <= a]
+        if bad: raise SystemExit(f"shots out of order: {bad}")
+        save0(title, shots, cast, highlight, music, **k)
+        d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
+    L.W, L.save = tw, save
+    runpy.run_path(os.path.join(HERE, slug, "make_story.py"))

@@ -29,8 +29,17 @@ Tout est en français.
 - La nouvelle niche se choisit AVEC Miguel : ne rien lancer dessus sans sa réponse.
 - **EXCEPTION (utilisateur, 2026-12-25 : « si on voit que les vidéos commencent à percer, on va continuer avec le même plan ») :** relever les vues (`get_insights`) régulièrement et faire le bilan le 06/01. Si ça perce (repère proposé par Claude : au moins 3 vidéos sorties depuis le 26/12 au-dessus de 3 000 vues ; avant, presque tout s'arrêtait entre 1 000 et 1 600), la série CONTINUE après le 07/01 avec le même plan, 3 par jour, surtout des Parties 1. Sinon, arrêt et nouvelle niche. Dire le bilan à Miguel dans les deux cas. Point de départ : `shorts/analyse_2026-12-25.md`.
 
+### LES VIDÉOS RESTANTES : EN ANGLAIS, STYLE ROBLOX (utilisateur, 2026-12-25)
+« le 20 qui reste, tu les fais tout en anglais » · « Fais-moi un vrai accent anglais » (pas l'accent français de Conteur) · « je veux que ça soit des personnages Roblox, A à Z » · « le personnage principal, c'est toujours le même modèle. Moi, j'aime pas ça. »
+- **Ne plus rendre les versions françaises qui restaient** (dossiers sans `-en`). On les garde, on n'efface rien. Ce qui est déjà publié ou programmé en français reste.
+- Dossiers `shorts/<nom>-en` : `script.txt` (anglais), `lang` (= en), `make_story.py` (traduction des repères et des textes à l'image ; il rejoue le storyboard français avec `shorts/lib_en.py`).
+- **Voix** : `kit/voices/narrator_us_ref.wav` (homme afro-américain, accent US, créée par description dans VoiceStudio, aucune vraie personne). `voices.sh` la prend tout seul quand `lang` = en.
+- **Personnages** : `"style": "plastic"` dans story.json (corps d'avatar de jeu : torse, bras et jambes en blocs, tête ronde, sol à plots). **Un héros différent par histoire** (`HERO` dans `lib_en.py`), le même dans toutes les parties d'une même histoire. Jamais le logo ni le nom Roblox dans l'image ou le titre.
+- Dernière phrase : « Subscribe for part two! ». Titres « Here, … <emoji> (Part N) », description et mots-clés en anglais (`#shorts #story #mystery #animation #inthisworld`), `defaultLanguage: en`.
+- Rendu : `tools/queue.sh colis-en:1 peur-en:1 …` → `shorts/<nom>-en/out/<nom>-en-partie-1.mp4`.
+
 ### Calendrier (une semaine d'avance)
-Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programmé) :
+Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | Jour | 12 h 15 | 17 h 15 | 19 h 15 |
 |---|---|---|---|
 | 25/12 | reves-tele P1 ✅ | secrets P1 ✅ | fleurs-3 P3 (fin) ✅ |
@@ -40,13 +49,15 @@ Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programm
 | 29/12 | bus P1 ✅ | arbre P1 ✅ | statues-2 P2 ✅ |
 | 30/12 | ascenseur P1 ✅ | ballon P1 ✅ | reves-tele-2 P2 ✅ |
 | 31/12 | voeu P1 ✅ (Nouvel An, garder ce jour) | radio P1 ✅ | minuit-4 P4 ✅ (fin, garder ce jour) |
-| 01/01 | bonheur P1 ✅ | annees P1 ✅ | voeu-2 P2 (fin, garder ce jour) |
-| 02/01 | colis P1 | peur P1 | cadeau-3 P3 (fin) |
-| 03/01 | doudou P1 | etiquette P1 | miroirs-3 P3 (fin) |
-| 04/01 | chaussures P1 | cloche P1 | reves-tele-3 P3 (fin) |
-| 05/01 | masque P1 | deux-fois P1 | secrets-2 P2 |
-| 06/01 | lit P1 | cent-mots P1 | statues-3 P3 (fin) |
-| 07/01 | couleurs P1 | taille P1 | cle-2 P2 |
+| 01/01 | bonheur P1 ✅ | annees P1 ✅ | colis-en P1 |
+| 02/01 | peur-en P1 | doudou-en P1 | etiquette-en P1 |
+| 03/01 | chaussures-en P1 | cloche-en P1 | masque-en P1 |
+| 04/01 | deux-fois-en P1 | lit-en P1 | cent-mots-en P1 |
+| 05/01 | couleurs-en P1 | taille-en P1 | (à choisir 1) |
+| 06/01 | (à choisir 2) | (à choisir 3) | (à choisir 4) |
+| 07/01 | (à choisir 5) | (à choisir 6) | (à choisir 7) |
+
+Les 7 cases « à choisir » : les suites françaises prévues (voeu-2, cadeau-3, miroirs-3, reves-tele-3, secrets-2, statues-3, cle-2) n'ont pas de partie 1 en anglais. Proposé à Miguel : refaire en anglais les parties 1 qui ont le mieux marché (fleurs, couronne-noire, lettre-du-futur, miroirs, puis pluie, statues, reves-tele). Vérifier sa réponse dans la conversation.
 
 Histoires du 03 au 07/01 : toutes écrites (scripts et storyboards dans `shorts/<nom>`, suites notées dans `shorts/series.md`). Rien après le 07/01.
 Titres du lot 2 (écrit le 25/12) : 🧸 Ici, ton doudou monte la garde · 🏷️ Ici, une étiquette dit qui tu seras · 👟 Ici, tes chaussures décident où tu vas · 🔔 Ici, une cloche sonne si on pense à toi.
