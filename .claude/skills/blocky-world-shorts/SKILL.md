@@ -89,7 +89,7 @@ It adds the background track `kit/audio/fond.mp3` and the SFX, never edits the v
 QA: `ffmpeg -i out/<slug>.mp4 -vf "fps=1,scale=216:384,tile=8x4" -frames:v 1 out/qa.jpg`, look at it. Send the MP4 to the user (SendUserFile) with the title and description.
 
 ## Stage 9: Publish to YouTube Shorts (only after the user says yes)
-Through the Uplika connector, YouTube only (no TikTok unless asked):
+Through the Uplika connector, YouTube, and TikTok as described in `shorts/tiktok.md`:
 - `list_accounts` / `select_channels` to find the YouTube channel; never assume it is connected.
 - Title: the French title with its one emoji and « (Partie 1) » (under 70 characters, no "IA", no brand names). Description: 1-2 French lines that ask a question to drive comments + 3-5 hashtags including `#shorts` (e.g. `#histoire #animation #shorts`).
 - Show the user the title, description, channel and time, and get a yes before `publish`. Use `wait: true` and only say it is live when Uplika confirms. To schedule, pass `scheduledAt` in the user's Canadian time zone (Eastern by default; say the time as « 18 h (heure de l'Est) »). Good default slots for a French-speaking Canada + France audience: 12 h-13 h or 17 h-19 h Eastern.

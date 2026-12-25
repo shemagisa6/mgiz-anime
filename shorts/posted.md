@@ -80,3 +80,5 @@ Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en B
 Note 2026-12-23 : en vérifiant les 18 posts TikTok de la série envoyés du 18 au 23/12, TOUS sont partis en BROUILLON dans la boîte de réception TikTok (limite de créateurs d'Uplika), pas seulement miroirs P1. Ils ne sont en ligne que si Miguel les a publiés dans l'app. Envoi en brouillon coupé le 2026-12-23 ; à partir du 24/12, Uplika réessaie chaque heure pendant 12 h.
 
 Note 2026-12-24 : Miguel ne veut plus d'envoi sur TikTok. Cadeau P1 et Pluie P2 sont encore parties en ligne le 24/12 (21:15 et 22:15 UTC). Les 8 TikTok suivants (fleurs P2, rêves P1, secrets P1, fleurs P3, cadeau P2, clé P1, photos P1, bouton P1) sont passés en brouillon dans Uplika : rien n'est supprimé, rien ne part.
+
+Note 2026-12-25 : Miguel veut de nouveau TikTok, toutes les vidéos. Suivi dans `shorts/tiktok.md`.

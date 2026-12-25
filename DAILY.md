@@ -1,6 +1,6 @@
 # Production en continu : 3 Shorts « Dans ce monde… » par jour
 
-Chaîne (via le connecteur Uplika) : YouTube **Dans ce monde** (ex-Mceee) `conn_414b7099261e63ec`, **et rien d'autre**. Plus de TikTok (utilisateur, 2026-12-24 : « Tu as pas besoin de upload sur TikTok ») : n'y programme plus rien, sauf s'il le redemande. Les posts TikTok déjà prévus sont en brouillon dans Uplika.
+Chaîne (via le connecteur Uplika) : YouTube **Dans ce monde** (ex-Mceee) `conn_414b7099261e63ec`, **et TikTok** @fr.en.leons `conn_c6dc0343787664ca` (utilisateur, 2026-12-25 : « Continue à poster sur TikTok, toutes les vidéos, assure-toi qu'elles sont bien postées, et s'il y a un problème corrige et reposte »). Méthode, calendrier et vérification TikTok : `shorts/tiktok.md`, à suivre à CHAQUE réveil.
 L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiquement, sans fin.
 Dépôt : `shemagisa6/mgiz-anime`, branche **blocky-world-shorts** (pas main).
 Tout est en français.
