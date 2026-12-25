@@ -184,3 +184,12 @@ Créneaux et état (✅ = programmé) : tableau de DAILY.md. Ici, la fin de chaq
 - **minuit-4 P4 (FIN)** 🌙 — L'Invité était un enfant qui avait peur du noir ; la ville fait la fête à minuit. Histoire close.
 
 Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephone, livre, bus, arbre, ascenseur, ballon, voeu, radio (P1) ; cadeau, statues, miroirs, reves-tele (P2). Choisir les suites selon les vues.
+
+## Semaine du 01 au 07/01 (lot 1 écrit le 2026-12-25 ; dossier = shorts/<nom>)
+- **bonheur P1** ☁️ — Règle : quand tu es heureux, tu décolles. Maman met des pierres dans ses chaussures. Papa flotte à côté de la lune depuis la naissance de Moi (trop heureux). Fin : Papa montre quelque chose juste derrière eux (la cabane du jardin s'ouvre, lumière rouge). P2 doit : ce qu'il y a dans la cabane ; comment faire redescendre Papa (la tristesse fait-elle descendre ?).
+- **annees P1** ⌛ — Règle : on paie avec ses années. Papi est en vrai le frère jumeau de Moi : il a donné soixante ans pour le sauver l'hiver dernier. P2 doit : pourquoi Moi ne se souvient pas de lui ; peut-on rendre des années ; Maman savait.
+- **voeu-2 P2 (FIN)** 🎆 — Papi avait gardé son vœu ; il demande un « enfant comme les autres ». Le ciel écrit « Bonne année ». Histoire close.
+- **colis P1** 📦 — Règle : tout ce que tu perds revient dans un carton. Fin : carton au nom de Maman, « Perdu il y a dix ans. Contenu : un garçon » ; « C'est qui, le garçon dans ma maison ? » P2 doit : lequel des deux est le vrai fils ; d'où vient Moi.
+- **peur P1** 👻 — Règle : quand tu as peur, tu deviens invisible. Une petite fille vit cachée chez Moi (troisième assiette, traces dans la farine). Fin : elle a peur « de toi ». P2 doit : pourquoi elle a peur de Moi ; qui elle est (sa sœur ?) ; ce que Maman cache.
+- **cadeau-3 P3 (FIN)** 🎁 — Le cadeau se remplit avec ce qu'on donne (canne, pull, bonnet) ; le garçon rentre « dans sa vraie tête », le vieux frère rit. Histoire close.
+

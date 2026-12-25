@@ -17,7 +17,7 @@ Tout est en français.
 « Fais le plus de vidéos possible, programme-les à des jours différents, 3 par jour ; quand les tokens se rechargent, reprends automatiquement. »
 - La tâche planifiée se réveille à 3 h 07, 8 h 07, 13 h 07, 18 h 07 et 23 h 07 (Toronto). À chaque réveil : regarde `/tmp/queue.log`, `/tmp/voices.log` et `ps`, contrôle et publie les vidéos finies, puis lance la suite.
 - Travaille par **lots de 3 à 6** : écris les scripts → `setsid nohup bash $K/tools/voices.sh <slug>… > /tmp/voices.log 2>&1 &` (≈ 10 min par voix) → make_story.py de chacun → `setsid nohup bash $K/tools/stills.sh <slug>… > /tmp/stills.log 2>&1 &` (attend la fin des voix), regarde `work/stills/sheet_*.jpg` → `setsid nohup bash $K/tools/queue.sh <slug:partie>… > /tmp/queue.log 2>&1 &` (≈ 1 h 30 par vidéo). Les deux continuent sans Claude ; relancer la même commande reprend où ça en était.
-- Pendant qu'un lot est rendu, écris et prépare le lot suivant (pas de voix en même temps qu'un rendu : elles se ralentissent).
+- Pendant qu'un lot est rendu, écris et prépare le lot suivant (jamais une voix en même temps qu'un rendu : 6 min par passage au lieu de 30 s. S'il faut des voix pendant un rendu : `kill -STOP <pid de blender_render.py>`, voix, puis `kill -CONT <pid>`, le rendu reprend où il était).
 - Créneaux : remplis les créneaux libres **dans l'ordre** (12 h 15, 17 h 15, 19 h 15, puis le jour suivant), jamais plus de 3 par jour. Une suite sort toujours après la partie d'avant.
 - Commence par un lot dès qu'il n'y a plus rien en cours. La qualité passe avant la quantité : pas d'histoire recopiée, chaque vidéo est contrôlée.
 
@@ -32,6 +32,16 @@ Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programm
 | 29/12 | bus P1 ✅ | arbre P1 ✅ | statues-2 P2 ✅ |
 | 30/12 | ascenseur P1 ✅ | ballon P1 ✅ | reves-tele-2 P2 ✅ |
 | 31/12 | voeu P1 (Nouvel An, garder ce jour) | radio P1 | minuit-4 P4 (fin, garder ce jour) |
+| 01/01 | bonheur P1 | annees P1 | voeu-2 P2 (fin, garder ce jour) |
+| 02/01 | colis P1 | peur P1 | cadeau-3 P3 (fin) |
+| 03/01 | doudou P1 (à écrire) | etiquette P1 (à écrire) | miroirs-3 P3 (fin, à écrire) |
+| 04/01 | chaussures P1 (à écrire) | cloche P1 (à écrire) | reves-tele-3 P3 (fin, à écrire) |
+| 05/01 | masque P1 (à écrire) | deux-fois P1 (à écrire) | secrets-2 P2 (à écrire) |
+| 06/01 | lit P1 (à écrire) | cent-mots P1 (à écrire) | statues-3 P3 (fin, à écrire) |
+| 07/01 | couleurs P1 (à écrire) | taille P1 (à écrire) | cle-2 P2 (à écrire, ou la P1 de la semaine la plus vue) |
+
+Idées des histoires à écrire : **doudou** 🧸 le doudou monte la garde la nuit ; le mien est déchiré chaque matin, message « Ne regarde pas sous le lit. Regarde au plafond. » · **etiquette** 🏷️ une étiquette au poignet dit qui tu seras ; la mienne est recousue, dessous « À RENDRE » · **chaussures** 👟 elles savent où tu dois aller ; la nuit, les miennes vont vers une maison où une famille m'attend, avec ma photo · **cloche** 🔔 elle sonne quand quelqu'un pense à toi ; la mienne sonne chaque nuit à 3 h · **masque** 🎭 à dix ans on met un masque et on ne l'enlève plus ; Maman enlève le sien la nuit · **deux-fois** 🔁 chaque jour arrive deux fois, la première ne compte pas ; dans la deuxième, Maman n'est plus la même · **lit** 🛏️ les lits voyagent la nuit et rentrent à 7 h ; ce matin, le mien n'est pas rentré au bon endroit · **cent-mots** 💬 cent mots par jour ; Maman n'en a plus jamais le matin, à qui parle-t-elle la nuit ? · **couleurs** 🎨 la tristesse enlève les couleurs · **taille** 📏 la honte fait rétrécir.
+Titres du lot 1 : ☁️ Ici, le bonheur te fait flotter · ⌛ Ici, on paie avec ses années · 📦 Ici, tout ce que tu perds revient · 👻 Ici, la peur te rend invisible.
 
 
 Défaut vu après le rendu (un seul plan, même durée) : corrige `make_story.py`, relance-le, puis depuis `shorts/<slug>` : `bash $K/tools/patch_shot.sh <n° du plan> <partie>` refait ce plan (~10 min) et le remet dans la vidéo. Regarde toujours les planches (`tools/stills.sh`) AVANT le rendu complet. Mains d'une autre couleur (farine, gants) : `hands` dans CAST.
@@ -54,15 +64,14 @@ Le skill est dans `.claude/skills/blocky-world-shorts/` (lis son SKILL.md et ses
 ## 1. Choisir les 3 épisodes du jour
 **Commence par regarder ce qui marche** : `list_channel_posts` puis `get_insights` (Uplika) sur la chaîne YouTube, vues des vidéos des 14 derniers jours. Mets à jour le tableau ci-dessous s'il a changé.
 
-Ce qui marche (vues YouTube au 2026-12-23) :
+Ce qui marche (vues YouTube au 2026-12-25) :
 | Vidéo | Vues |
 |---|---|
-| Ici, mentir fait pousser une fleur 🌸 (P1) | 6 682 |
+| Ici, mentir fait pousser une fleur 🌸 (P1) | 8 369 |
 | Ici, chaque matin quelqu'un se réveille roi 👑 (P1) | 5 323 |
-| Ici, à dix ans, tu reçois une lettre du futur ✉️ (P1) | 3 757 |
-| Ici, les miroirs montrent demain 🪞 (P1) | 2 771 |
-| Qui est sorti de la porte rouge ? ⏳ (midi, P2) | 2 412 |
-| La plupart des suites (P2, P3, P4) | 900 à 1 400 |
+| Ici, à dix ans, tu reçois une lettre du futur ✉️ (P1) | 3 757 (le 23) |
+| Ici, les miroirs montrent demain 🪞 (P1) | 3 108 |
+| pluie P1 1 571 · minuit P3 1 481 · statues P1 1 288 · cadeau P1 1 254 · pluie P2 1 190 · fleurs P2 1 188 · roi P3 1 048 | 1 000 à 1 600 |
 
 Leurs points communs :
 - une règle **simple, comprise en 2 secondes, qui se voit à l'image** (une fleur sur la tête, une couronne, une lettre, un reflet) ;
