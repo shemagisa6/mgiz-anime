@@ -49,7 +49,7 @@ shot("Dehors Léa arrivait", HM, "NIGHT", [A("lea", [-2.4, -1.4], to=[0.2, -1.4]
 shot("J'ai soufflé", vitre(), "INDOOR_COOL", [A("moi_fete", [0, -1.75], do="reach", face="determined")], PCAM, [BL, F("dust")], [N("pop", "sur la vitre")])
 shot("Et avec mon doigt", vitre(TXT("LES", 0, 0.72, 1.42, 0.24, 0.09, "#ffffff", "#5a8ac8"), TXT("LUNETTES", 0, 0.72, 1.31, 0.3, 0.09, "#ffffff", "#5a8ac8")), "INDOOR_COOL", [A("moi_fete", [0, -2.3], do="point", face="determined")], PCAM, [BL], [N("ding", "Les lunettes")])
 shot("Léa a compris", HM, "INDOOR_WARM", [A("lea", [0, -1.6], do="point_up", face="amazed")], C("close", "lea", yaw=0), [], [N("chime", "a compris")])
-shot("Elle a sorti", R("home", *VERRES, bare=True, night=True, wall="#8a6ab0"), "INDOOR_COOL", [], X([0.4, 1.7, 0.9], [0, 1.4, -1.2], [0.1, 1.5, 0.2], fov=42), [F("sparkles")], [N("ding", "bien propres")])
+shot("Elle a sorti", R("home", *VERRES, bare=True, night=True, wall="#8a6ab0"), "INDOOR_COOL", [], X([0.4, 1.7, 0.9], [0, 1.4, -1.2], [0.1, 1.5, 0.2], fov=42), [F("sparkles")], [N("ding", "Mamie Rose")])
 shot("Et elle les a", HM, "INDOOR_WARM", [A("lea_lun", [0, -1.6], do="hands_hips", face="determined")], C("medium", "lea_lun", yaw=0, angle="low"), [], [N("pop", "sur son nez")])
 shot("Monsieur le maire", HM, "INDOOR_COOL", [A("lea_lun", [-0.55, -1.2], face_to="maire", do="point", face="determined", talk=True), A("maire", [0.6, -2.4], yaw=160)], X([-0.3, 1.7, 2.0], [0.05, 1.35, -1.8], [-0.2, 1.65, 1.5], fov=48), [], [N("boing", "Regardez-moi")])
 shot("Il s'est retourné", HM, "INDOOR_COOL", [A("maire", [0, -2.0], face="smug", events=[E("dans les yeux", face="surprised")])], C("close", "maire", yaw=0), [], [N("heartbeat", "dans les yeux")])
