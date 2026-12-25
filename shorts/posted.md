@@ -69,6 +69,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-29 | 19:15 | Ici, quand il neige, les statues bougent ❄️ (Partie 2) | YT post_2936dc230d2774a2 → E8k1CUskBwY, envoyée le 25/12 (envoi programmé le 25/12 à 08:55 UTC, puis public à l'heure) |
 | 2026-12-30 | 12:15 | Ici, l'ascenseur a un bouton de trop 🛗 (Partie 1) | YT post_ab20036c0a73ebad (envoi programmé le 26/12 à 09:10 UTC, puis public à l'heure ; post_b26f797bd9df7862 a échoué : limite YouTube de la chaîne, ne pas le relancer) |
 | 2026-12-30 | 17:15 | Ici, ne lâche jamais ton ballon 🎈 (Partie 1) | YT post_8179c216216a0c01 (envoi programmé le 26/12 à 09:20 UTC, puis public à l'heure) |
+| 2026-12-30 | 19:15 | Ici, tes rêves passent à la télé 📺 (Partie 2) | YT post_f31d0244d37c0589 (envoi programmé le 26/12 à 09:30 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
