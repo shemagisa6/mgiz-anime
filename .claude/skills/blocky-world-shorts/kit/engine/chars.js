@@ -59,6 +59,7 @@ export function makeCharacter(spec = {}, name = 'x') {
     const hand = new THREE.Group(); hand.position.set(0, -0.1, 0.04); wrist.add(hand);
     if (s.ring && side > 0) wrist.add(box(0.076, 0.03, 0.09, mat('#e8c547'), -0.095, -0.05, 0.07, 0.013), box(0.055, 0.055, 0.04, mat(s.ring, { emissive: s.ring, emissiveIntensity: 0.4 }), -0.095, -0.05, 0.122, 0.017)); // ring on the thumb
     sh.userData.hand = hand;
+    if (s.no_arm && side > 0) { sh.visible = false; up(box(0.1, 0.16, 0.16, mat('#f4f0e6'), 0.27, 1.38, 0, 0.05)); } // lost arm, stuffing showing
     up(sh); arms.push(sh); elbows.push(el); hands.push(wrist);
   }
   // head (a little bigger than life: reads better on a phone)
@@ -127,6 +128,8 @@ function addHat(neck, hat) {
       for (const x of [-0.27, 0.27]) for (const z of [-0.15, 0.1]) add(0.06, 0.12, 0.12, cols[i++ % 6], x, top - 0.08, z);
       if (t.black) { add(0.22, 0.2, 0.1, '#121014', 0.05, top + 0.1, 0.27); add(0.07, 0.07, 0.04, '#8a1a1a', 0.05, top + 0.1, 0.33); }
       break; }
+    case 'bear': for (const x of [-0.19, 0.19]) { if (t.torn && x > 0) { add(0.14, 0.06, 0.1, c || '#a8743c', x, top + 0.02, 0); add(0.09, 0.07, 0.07, '#f4f0e6', x, top + 0.07, 0); continue; } add(0.18, 0.18, 0.1, c || '#a8743c', x, top + 0.07, 0); add(0.1, 0.1, 0.03, t.color2 || '#e8c08a', x, top + 0.07, 0.055); } add(0.24, 0.18, 0.06, t.color2 || '#e8c08a', 0, 0.15, 0.235); add(0.09, 0.06, 0.04, '#1a1210', 0, 0.2, 0.275); break; // teddy: ears, muzzle, nose (torn: one ear ripped)
+    case 'bunny': for (const x of [-0.13, 0.13]) { add(0.13, 0.42, 0.08, c || '#f0eef4', x, top + 0.2, 0); add(0.07, 0.3, 0.03, t.color2 || '#f0a8c0', x, top + 0.2, 0.045); } break;
     case 'headband': add(0.48, 0.06, 0.44, c || '#d23c3c', 0, top - 0.06, 0); break;
     case 'straw': add(0.8, 0.04, 0.76, c || '#d8b45a', 0, top + 0.03, 0); add(0.44, 0.16, 0.42, c || '#d8b45a', 0, top + 0.12, 0); break;
     case 'party': { const cone = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.4, 4), mat(c || '#3fb6e0')); cone.rotation.y = Math.PI / 4; cone.position.set(0, top + 0.22, 0); neck.add(cone); break; }

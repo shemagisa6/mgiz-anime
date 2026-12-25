@@ -193,3 +193,11 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **peur P1** 👻 — Règle : quand tu as peur, tu deviens invisible. Une petite fille vit cachée chez Moi (troisième assiette, traces dans la farine). Fin : elle a peur « de toi ». P2 doit : pourquoi elle a peur de Moi ; qui elle est (sa sœur ?) ; ce que Maman cache.
 - **cadeau-3 P3 (FIN)** 🎁 — Le cadeau se remplit avec ce qu'on donne (canne, pull, bonnet) ; le garçon rentre « dans sa vraie tête », le vieux frère rit. Histoire close.
 
+
+### Lot 2 (écrit le 2026-12-25)
+- **doudou P1** 🧸 — Règle : quand tu dors, ton doudou monte la garde ; ne le regarde jamais la nuit. L'ours Biscuit est blessé chaque matin. Papier : « Ne regarde pas sous le lit / Regarde au plafond ». Fin : au plafond, le même lit à l'envers, avec un garçon (perso « envers », même visage, pull gris) qui ouvre les yeux. P2 doit : qui est le garçon du plafond ; ce que Biscuit combat ; pourquoi Maman tremble.
+- **etiquette P1** 🏷️ — Règle : on naît avec une étiquette au poignet qui dit ce qu'on va devenir. Celle de Moi (« Gentil garçon ») est recousue chaque année par Maman ; dessous : « 4 janvier. À rendre. » Fin : minuit pile, on frappe à la porte. P2 doit : qui vient le chercher ; à qui il faut le « rendre ».
+- **miroirs-3 P3 (FIN)** 🪞 — Le maire n'a pas de demain à lui ; Léa met les lunettes de Mamie Rose, il s'y regarde et disparaît. La petite fille du miroir est la grande sœur de Mamie Rose. Histoire close.
+- **chaussures P1** 👟 — Règle : tes chaussures savent où tu dois aller. Celles de Moi vont la nuit jusqu'à une maison dans la forêt (deux chaises vides, sa photo). La dame : « Vous êtes enfin rentrés. Tous les deux. » Fin : deux séries de traces dans la boue. P2 doit : qui marche à côté de Moi ; qui est cette famille.
+- **cloche P1** 🔔 — Règle : ta cloche sonne quand quelqu'un pense à toi. Celle de Moi sonne à 3 h : « Pardon. » Maman l'enterre ; dessous, la cloche rouillée de Papa : « Arrête de creuser. Elle te regarde. » P2 doit : où est Papa ; ce que Maman a enterré ; pourquoi « Pardon ».
+- **reves-tele-3 P3 (FIN)** 📺 — Maman éteint la télé (règle interdite) : Moi sort du rêve, les deux frères sont ensemble. Histoire close.

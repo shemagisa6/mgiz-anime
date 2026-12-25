@@ -1,0 +1,56 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from lib_story import *
+CAST["mini_boulanger"] = dict(CAST["boulanger"], kid=True, scale=0.55); CAST["mini_boulanger"].pop("mustache")
+CAST["mamie_reine"] = dict(CAST["mamie"], hat={"type": "crown"})
+CAST["moi_fete"] = dict(CAST["moi"], hat={"type": "party", "color": "#ff5aa8"})
+SAL, SALN = R("home"), R("home", night=True)
+def bras(lines, skin="#f2c79b", manche="#2fa4a8", papier="#fbf6e8", c="#2a2a3a", fils=0, bord=False, extra=(), night=False, wall="#d8c8a8", lh=0.3): # gros plan : un avant-bras posé devant la caméra, avec son étiquette
+    y = 1.1; p = [B(0.1, -1.0, 2.6, 0.66, 0.6, y, skin), B(-1.2, -1.0, 1.0, 0.86, 0.78, y - 0.1, manche), B(1.4, -0.98, 0.6, 0.76, 0.66, y - 0.05, skin), B(0.1, -0.68, 1.26, 0.6, 0.03, y + 0.03, papier), B(0.1, -1.0, 0.1, 0.7, 0.64, y - 0.02, papier)]
+    n = len(lines)
+    for i, t in enumerate(lines): p.append(TXT(t, 0.1, -0.65, y + 0.33 + (n - 1) * 0.12 - i * 0.24, 1.12, lh if n == 1 else 0.22, c, papier))
+    k = 7
+    p += [B(-0.47 + i * 0.19, -0.655, 0.035, 0.1, 0.02, yy, "#d8202c") for yy in (y - 0.01, y + 0.57) for i in range(k)][:fils]
+    if bord: p += [B(0.62, -0.62, 0.26, 0.2, 0.02, y + 0.46, "#fffdf4", rot=-35), B(0.6, -0.66, 0.24, 0.16, 0.02, y + 0.47, "#e0c070")]
+    return R("home", *p, *extra, bare=True, night=night, wall=wall)
+BRC = X([0.25, 1.75, 1.35], [0.1, 1.42, -0.9], [0.12, 1.6, 0.85], fov=42)
+CIS = [B(0.62, -0.5, 0.75, 0.07, 0.03, 1.74, "#c8ccd4", rot=8), B(0.62, -0.46, 0.75, 0.07, 0.03, 1.62, "#a8acb8", rot=-8), *[B(1.08, -0.48, 0.24, 0.05, 0.05, yy, "#d23c3c") for yy in (1.56, 1.68, 1.72, 1.84)], *[B(xx, -0.48, 0.05, 0.17, 0.05, yy, "#d23c3c") for xx in (0.98, 1.18) for yy in (1.56, 1.72)]]
+def etq(x, y, z=-2.0): return [B(x, z, 0.66, 0.32, 0.03, y, "#fbf6e8"), TXT("GENTIL GARÇON", x, z + 0.04, y + 0.17, 0.58, 0.13, "#2a2a3a", "#fbf6e8")]
+BOITE = [P("table", 0, -1.4, w=1.7, d=1.0), B(0, -1.4, 1.1, 0.3, 0.7, 0.96, "#8a4a6a"), B(0, -1.4, 0.98, 0.05, 0.58, 1.22, "#3a1a2a"), B(-0.24, -1.35, 0.22, 0.26, 0.22, 1.24, "#d8202c"), *[B(-0.24, -1.35, 0.28, 0.04, 0.28, yy, "#e8c89a") for yy in (1.22, 1.5)], B(0.14, -1.3, 0.2, 0.18, 0.2, 1.24, "#3a6ab8"), B(0.34, -1.5, 0.2, 0.2, 0.2, 1.24, "#e8c547"), B(0, -1.74, 1.1, 0.6, 0.06, 1.26, "#a85a80")]
+BT = R("home", *BOITE, bare=True, wall="#c8b8d0")
+MUR10 = R("home", B(0, -2.1, 1.75, 2.3, 0.06, 0.55, "#8a5a3a"), *[q for i in range(10) for q in etq(-0.4 + 0.8 * (i % 2), 0.68 + 0.43 * (i // 2))], bare=True, wall="#c8b8d0")
+GATO = [P("table", 0, -1.1, w=1.4, d=0.8), B(0, -1.1, 0.8, 0.3, 0.6, 0.96, "#f4d0e0"), B(0, -1.1, 0.82, 0.07, 0.62, 1.22, "#e8508a"), *[B(-0.32 + 0.16 * (i % 5), -1.2 + 0.2 * (i // 5), 0.035, 0.16, 0.035, 1.28, "#f4f0e6") for i in range(10)], *[B(-0.32 + 0.16 * (i % 5), -1.2 + 0.2 * (i // 5), 0.05, 0.06, 0.05, 1.45, "#ffb347", glow=1.0) for i in range(10)]]
+def rue(*p, **k): return dict(type="street", pieces=list(p), **k)
+shot(0, SAL, "INDOOR_WARM", [A("moi", [0, -1.5], do="hold", face="amazed", events=[{"t": 1.6, "face": "worried"}])], C("medium", "moi", yaw=0), [HOOK("TON FUTUR ?", 135)], [N("sting", gain=0.6)])
+shot("Et dessus il y a", bras(["TON MÉTIER"]), "INDOOR_WARM", [], BRC, [], [N("ding", "tu vas devenir")])
+shot("Le boulanger est né", bras(["BOULANGER"], "#e0a878", "#f4f0e6"), "INDOOR_WARM", [], BRC, [], [N("pop", W("Boulanger", W("Le boulanger est né") + 3))])
+shot("À deux ans", R("bakery"), "INDOOR_WARM", [A("mini_boulanger", [0.6, -1.2], do="hold", holds="bread", face="proud")], C("full", "mini_boulanger", yaw=0, dist=1.05), [T("2 ANS", size=140)], [N("boing", "des croissants")])
+shot("Sur celle de Léa", bras(["CHAMPIONNE"], "#f7d8b8", "#e8508a"), "INDOOR_WARM", [], BRC, [], [N("pop", "Championne")])
+shot("Alors Léa court", rue(), "DAY_SUN", [A("lea", [-2.4, 0.3], to=[2.8, 0.3], speed=3.6, do="run", face="determined")], C("full", "lea", yaw=0, dist=1.1), [F("dust", on="lea")], [N("tick", "Tout le temps")])
+shot("Et sur celle de Mamie", bras(["VOLEUSE"], "#f7d8b8", "#7a5aa8"), "INDOOR_COOL", [], BRC, [], [N("sting", "Voleuse")])
+shot("Elle n'a encore rien", rue(), "DAY_SUN", [A("mamie", [0, 0], do="shrug", face="smile")], C("medium", "mamie", yaw=0))
+shot("Enfin c'est ce qu'elle", rue(), "DAY_SUN", [A("mamie_reine", [0, 0], do="idle", face="wink")], C("close", "mamie_reine", yaw=0), [F("sparkles", on="mamie_reine")], [N("boing", "qu'elle dit")])
+shot("Une seule règle", rue(), "OVERCAST", [A("maire", [0, 0], do="headshake", face="angry", talk=True)], C("medium", "maire", yaw=0), [T("JAMAIS !", "coupe jamais", size=150)], [N("thud", "coupe jamais")])
+shot("Sur la mienne", bras(["GENTIL", "GARÇON"]), "INDOOR_WARM", [], BRC, [], [N("ding", "Gentil garçon")])
+shot("C'est tout", SAL, "INDOOR_WARM", [A("moi", [0, -1.5], do="shrug", face="confused")], C("medium", "moi", yaw=0))
+shot("Tout le monde trouve", rue(), "DAY_SUN", [A("moi", [0, 0.4], face="embarrassed"), A("mamie", [-0.8, -0.5], do="idle", face="love"), A("boulanger", [0.8, -0.6], face="love")], C("medium", [0, 0], yaw=0, dist=1.5), [F("hearts")], [N("chime", "mignon")])
+shot("Mais hier il a", rue(), "OVERCAST", [A("moi", [0, 0], do="shiver", face="sad")], C("full", "moi", yaw=0), [F("rain")], [N("tick", "il a plu")])
+shot("Le bord de mon", bras(["GENTIL", "GARÇON"], fils=14, bord=True), "OVERCAST", [], BRC, [], [N("creak", "s'est décollé"), N("sting", "du fil rouge")])
+shot("Quelqu'un l'a", SAL, "INDOOR_COOL", [A("moi", [0, -1.5], do="hold", face="shocked")], C("close", "moi", yaw=0), [], [N("heartbeat", "recousue")])
+SALA = R("home", *[B(0.62 + dx, -1.0 + dz, w, 0.03, d, 0.01, "#f4f4f8", rot=r) for dx, dz, w, d, r in ((-0.1, 0, 0.2, 0.14, 20), (0.12, 0.08, 0.16, 0.2, 60), (0.02, -0.18, 0.22, 0.12, -30), (0.25, -0.1, 0.12, 0.1, 10))])
+shot("Maman pourquoi", SAL, "INDOOR_COOL", [A("moi", [-0.5, -1.6], face_to="maman", do="talk", face="worried", talk=True), A("maman", [0.6, -1.9], yaw=-10, do="hold", face="smile")], C("medium", [0, -1.8], yaw=0, dist=1.35))
+shot("Elle a lâché", SALA, "INDOOR_COOL", [A("maman", [0.5, -1.9], do="scared", face="shocked")], X([0.2, 1.5, 2.2], [0.5, 0.9, -1.6], [0.3, 1.5, 1.6], fov=48), [F("shake", "son assiette", dur=0.3, amount=0.05)], [N("thud", "son assiette")])
+shot("Ne touche pas", SAL, "DARK", [A("maman", [0, -1.8], do="talk", face="angry", talk=True)], C("close", "maman", yaw=0), [], [N("thud", W("Jamais", W("Ne touche pas")))])
+shot("Dans sa boîte", BT, "INDOOR_COOL", [], X([0.3, 2.3, 0.9], [0, 1.25, -1.5], [0.05, 2.1, 0.2], fov=42), [], [N("creak", "boîte à couture"), N("ding", W("fil rouge", W("Dans sa boîte")))])
+shot("Et dix étiquettes", MUR10, "INDOOR_COOL", [], X([0.5, 2.0, 1.2], [0, 1.75, -2.0], [0.2, 1.8, 0.5], fov=44), [], [N("sting", "Toutes pareilles")])
+shot("Une pour chaque", R("home", *GATO, night=True), "INDOOR_WARM", [A("moi_fete", [0, -1.95], face="worried")], X([0.2, 1.8, 1.4], [0, 1.45, -1.7], [0.1, 1.75, 0.9], fov=46), [T("10", "chaque anniversaire", size=180)], [N("heartbeat", "anniversaire")])
+shot("Alors cette nuit", R("home", bare=True, night=True, wall="#7a8ac0"), "NIGHT", [A("moi", [0, -1.5], do="hold", face="determined")], C("medium", "moi", yaw=0), [], [N("click", "les ciseaux")])
+shot("J'ai coupé un fil", bras(["GENTIL", "GARÇON"], fils=14, extra=CIS, night=True, wall="#8a8ab0"), "NIGHT", [], BRC, [], [N("click", "un fil"), N("click", "Puis deux"), N("click", "Puis trois")])
+shot("Et dessous il y en", bras(["?"], papier="#d8b860", c="#6a4a1a", night=True, wall="#8a8ab0"), "INDOOR_COOL", [], BRC, [F("dust")], [N("sting", "une autre")])
+shot("Il n'y avait pas", SALN, "NIGHT", [A("moi", [0, -1.5], do="hold", face="confused")], C("close", "moi", yaw=0))
+shot("Il y avait une date", bras(["4 JANVIER"], papier="#d8b860", c="#4a2a10", night=True, wall="#8a8ab0"), "INDOOR_COOL", [], BRC, [], [N("heartbeat", "Celle de demain")])
+shot("Et deux mots", bras(["4 JANVIER", "À RENDRE"], papier="#d8b860", c="#b01820", night=True, wall="#8a8ab0"), "SPOOKY", [], X([0.15, 1.6, 0.9], [0.1, 1.42, -0.9], [0.1, 1.5, 0.35], fov=42), [], [N("sting", "À rendre")])
+shot("J'ai regardé l'horloge", dict(type="square", hour=12, minute=0), "NIGHT", [], C("wide", [0, -6], move="crane_up"), [T("00:00", "Minuit pile", size=150)], [N("bell", "Minuit pile")])
+shot("On était demain", SALN, "DARK", [A("moi", [0, -1.5], do="scared", face="scared")], C("close", "moi", yaw=0), [], [N("heartbeat", "demain")])
+shot("Et quelqu'un a frappé", R("home", door(0, color="#8a5a3a", glow="#ffd890"), bare=True, night=True), "DARK", [A("moi", [-0.4, -1.2], yaw=180, face="scared")], X([0.5, 1.7, 1.8], [0, 1.3, -4.2], [0.35, 1.6, 0.8], fov=46), [F("shake", "frappé à la porte", dur=0.5, amount=0.04)], [N("thud", "frappé à la porte"), N("thud", "à la porte"), N("thud", "la porte", offset=0.1)])
+shot("Abonne-toi", SALN, "SPOOKY", [A("moi", [0, -1.4], do="scared", face="shocked")], C("close", "moi", yaw=0), [T("PARTIE 2 ?", "Abonne-toi", size=130)], [N("pop", "Abonne-toi")])
+end("Ici, une étiquette dit qui tu seras 🏷️ (Partie 1)", ["étiquette", "devenir", "Boulanger", "croissants", "Championne", "Voleuse", "règle", "jamais", "Gentil", "garçon", "fil", "rouge", "recousue", "étiquettes", "anniversaire", "ciseaux", "date", "demain", "rendre", "Minuit", "frappé", "Abonne-toi"])

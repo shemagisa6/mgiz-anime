@@ -33,7 +33,7 @@ The user's track `kit/audio/fond.mp3` is always used; only `level` matters (0.3 
 - skin examples: `#f7d8b8` `#f2c79b` `#e0a878` `#c68a5a` `#a86a42` `#8d5a3a`
 - shirt_detail: plain, stripes, buttons, vest, overalls, apron, tie, belt, emblem, star, armor, robe, jacket, hoodie, collar, scarf (shirt2 = second colour)
 - hair.style: short, spiky, long, bob, ponytail, pigtails, bun, curly, mohawk, side, bald
-- hat.type: cap, tophat, crown, beanie, wizard, helmet, chef, hood, bow, flower, headband, straw, party
+- hat.type: cap, tophat, crown, beanie, wizard, helmet, chef, hood, bow, flower, headband, straw, party, bear (teddy ears + muzzle; `torn`, `color2`), bunny
 - `sleeves`: "long" (default) or "short" (skin forearms)
 
 ## shot

@@ -219,6 +219,7 @@ export function makeProp(o) {
   else fn(g, o, r);
   if (o.at) g.position.set(o.at[0], o.y_offset ?? 0, o.at[1]);
   if (o.rot) g.rotation.y = o.rot * Math.PI / 180;
+  if (o.flip) g.rotation.z = Math.PI; // hangs from the ceiling (y_offset = ceiling height)
   if (o.scale) g.scale.setScalar(o.scale);
   g.userData.baseY = g.position.y;
   return g;

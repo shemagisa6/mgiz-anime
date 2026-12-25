@@ -346,7 +346,7 @@ function setupFrame(f) { // pose the whole world for frame f (shared by the thre
     if (ch.parent !== scene) scene.add(ch);
     ch.visible = !st.hidden;
     ch.position.set(st.pos[0], st.y, st.pos[1]);
-    const yaw = resolveYaw(st, st.pos); ch.rotation.y = yaw; current.actorYaw[a.who] = yaw;
+    const yaw = resolveYaw(st, st.pos); ch.rotation.y = yaw; ch.rotation.z = a.flip ? Math.PI : 0; current.actorYaw[a.who] = yaw;
     const p = pose(ch, st.clip, t - st.clipT0, t, { speed: st.speed, headYaw: a.head_yaw ? a.head_yaw * D2R : 0,
       prev: st.prev && { clip: st.prev.clip, t: t - st.prev.t0 }, blend: st.prev ? (t - st.prev.at) / 0.28 : 1 });
     let expr = st.face; if (p.face && st.clipT0 >= st.faceT) expr = p.face;

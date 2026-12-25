@@ -5,7 +5,7 @@ CAST["papa"] = {"skin": "#e0b088", "shirt": "#3a6ab8", "shirt_detail": "stripes"
 RUE = dict(type="street", pieces=[])
 GR = "#8a8a92"
 def pierre(x, z, y, s, c=GR): return B(x, z, s, s * 0.75, s * 0.9, y, c)
-FOURN = R("bakery", ceiling=True)
+FOURN = R("bakery")
 ECOLE = dict(type="field", pieces=[B(0, -3.4, 7.0, 4.2, 3.0, 0, "#d88a5a", texture="brick"), B(0, -3.4, 7.4, 0.3, 3.4, 4.2, "#5a4a4a"), B(0, -1.86, 1.2, 2.0, 0.08, 0, "#5a3a22"), TXT("ÉCOLE", 0, -1.8, 3.1, 2.6, 0.7, "#ffe9a0"), *[B(x, -1.86, 1.0, 1.1, 0.06, 1.3, "#9ad0f0") for x in (-2.4, 2.4)]])
 ARBRE = dict(type="field", night=True, pieces=[B(0, -2.4, 0.7, 3.2, 0.7, 0, "#6b4226"), B(0, -2.4, 3.0, 0.7, 2.4, 2.5, "#3a8a3a"), B(-0.95, -2.4, 1.1, 1.2, 2.0, 3.0, "#4a9a44"), B(1.05, -2.5, 1.0, 1.0, 2.0, 3.0, "#358035"), B(0, -3.4, 2.4, 1.6, 0.6, 3.1, "#3f9040")])
 SAL = R("home")
@@ -24,7 +24,7 @@ def papa(**k): return A("papa", [0.9, -6.0], y=12.4, **{"do": "float", "face": "
 PH = lambda f, t, f2, fov=42: X(f, t, f2, fov=fov)
 shot(0, RUE, "DAY_SUN", [A("moi", [0, 0], y=0.9, do="float", face="amazed", events=[{"t": 1.4, "face": "shocked"}])], X([0, 1.2, 3.6], [0, 1.95, 0], [0, 1.0, 3.0], fov=46), [HOOK("ON DÉCOLLE ?", 125), F("sparkles", on="moi")], [N("magic", gain=0.6)])
 shot("Plus tu es heureux", RUE, "DAY_SUN", [A("lea", [-0.8, -0.6], y=1.6, do="float", face="happy"), A("boulanger", [0.9, -1.2], y=0.4, do="float", face="smile"), A("moi", [0.1, 0.4], y=0.0, face="amazed", do="point_up")], X([0, 1.0, 5.2], [0, 1.9, -0.6], [0, 1.2, 4.5], fov=52), [], [N("boing", "plus tu montes")])
-shot("Le boulanger flotte", FOURN, "INDOOR_WARM", [A("boulanger", [-0.2, -2.0], y=0.9, do="float", face="love", holds="bread")], X([0.5, 1.5, 1.8], [-0.2, 1.9, -2.0], [0.3, 1.5, 1.2], fov=48), [F("hearts", on="boulanger")], [N("ding", "est réussi")])
+shot("Le boulanger flotte", FOURN, "INDOOR_WARM", [A("boulanger", [-0.2, -2.0], y=0.9, do="float", face="love", holds="bread")], X([0.5, 1.6, 2.6], [-0.2, 2.1, -2.0], [0.3, 1.6, 2.1], fov=50), [F("hearts", on="boulanger")], [N("ding", "est réussi")])
 shot("Il sert les clients", FOURN, "INDOOR_WARM", [A("boulanger", [-0.35, -1.9], y=2.05, do="give", face="proud", holds="bread"), A("lea", [0.65, -1.7], face_to="boulanger", do="reach", face="amazed")], X([0.4, 1.1, 2.4], [0.1, 2.05, -1.9], [0.3, 1.1, 1.8], fov=56), [], [N("pop", "le plafond")])
 st, cm = letter(["MATHS", "20 / 20", "BRAVO LÉA !"], color="#c8323a")
 shot("Léa a eu vingt", st, "INDOOR_WARM", [], cm, [], [N("ding", "vingt sur vingt")])
