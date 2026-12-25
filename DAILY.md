@@ -30,7 +30,7 @@ Calendrier en cours (scripts tous écrits ; coche ✅ quand YouTube est programm
 | 27/12 | bouton P1 ✅ | fil P1 ✅ | miroirs-2 P2 ✅ |
 | 28/12 | telephone P1 ✅ | livre P1 ✅ | pluie-3 P3 (fin) ✅ |
 | 29/12 | bus P1 ✅ | arbre P1 ✅ | statues-2 P2 ✅ |
-| 30/12 | ascenseur P1 | ballon P1 | reves-tele-2 P2 |
+| 30/12 | ascenseur P1 ✅ | ballon P1 | reves-tele-2 P2 |
 | 31/12 | voeu P1 (Nouvel An, garder ce jour) | radio P1 | minuit-4 P4 (fin, garder ce jour) |
 
 
@@ -120,6 +120,8 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
 - Sans `scheduledAt` (l'envoi part tout de suite ; YouTube rend la vidéo publique à `publishAt`).
 - Si la réponse est `youtube_quota_exhausted` : `update_post` avec `scheduledAt` = `resetsAt` + 5 min
   (et renvoie toutes les options youtube, elles sont remplacées en entier). Ne réessaie pas en boucle.
+- Limite de la chaîne YouTube elle-même (`rate_limited`, « exceeded the number of videos they may upload ») : 11 envois sont passés le 25/12, le 12e a été refusé.
+  Au plus **10 envois par 24 h**. Au-delà, ne pas insister : nouveau post avec `scheduledAt` 24 h après la dernière série, `publishAt` au vrai créneau.
 - Ne supprime jamais un post. Vérifie avec `get_post` à la fin.
 
 ## 5. Garder la mémoire de la série
