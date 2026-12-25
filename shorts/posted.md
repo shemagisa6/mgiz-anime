@@ -65,6 +65,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2026-12-28 | 17:15 | Ici, un livre écrit ta vie tout seul 📖 (Partie 1) | YT post_ebc8900463126391 (envoi programmé le 25/12 à 08:35 UTC, puis public à l'heure) |
 | 2026-12-28 | 19:15 | Ici, quand il pleut, tout le monde oublie ☔ (Partie 3) | YT post_be6bdd63802409e4 (envoi programmé le 25/12 à 08:40 UTC, puis public à l'heure) |
 | 2026-12-29 | 12:15 | Ici, un bus vient te chercher la nuit 🚌 (Partie 1) | YT post_4e82415076a0445a (envoi programmé le 25/12 à 08:45 UTC, puis public à l'heure) |
+| 2026-12-29 | 17:15 | Ici, un arbre pousse quand tu nais 🌳 (Partie 1) | YT post_c3079a6aef239ec0 (envoi programmé le 25/12 à 08:50 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
