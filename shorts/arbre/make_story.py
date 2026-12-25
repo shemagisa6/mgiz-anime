@@ -15,7 +15,7 @@ def jard(*p, **k): return dict(type="field", pieces=list(p), **k)
 MIEN = arbre(0.6, -1.9, 1.35, 0.85, seed=4)
 JM = jard(*MIEN)
 NOIR = "#5c5068"
-def geant(chaines=True):
+def geant(chaines=True, nom=1.75):
     p = [B(0, -5.2, 2.2, 6.2, 1.8, 0, NOIR, texture="planks"), B(-1.7, -5.2, 2.4, 0.5, 0.5, 3.6, NOIR), B(1.8, -5.2, 2.6, 0.55, 0.5, 4.3, NOIR), B(-2.8, -5.2, 0.45, 1.9, 0.45, 3.6, NOIR), B(3.0, -5.2, 0.45, 1.8, 0.45, 4.3, NOIR), B(-3.4, -5.2, 1.2, 0.3, 0.3, 5.0, NOIR), B(3.5, -5.2, 1.2, 0.3, 0.3, 5.5, NOIR), B(0.6, -5.2, 0.5, 2.0, 0.5, 6.0, NOIR)]
     p += [B(sx * 1.35, -4.4 + 0.3 * i, 1.1, 0.3, 0.4, 0, NOIR) for sx in (-1, 1) for i in range(2)] + [B(sx * 0.6, -3.9, 0.36, 0.22, 1.2, 0, NOIR) for sx in (-1, 1)]
     if chaines:
@@ -23,10 +23,10 @@ def geant(chaines=True):
             p += [B(-1.08 + 0.24 * i, -4.24, 0.2, 0.14 if i % 2 else 0.2, 0.1 if i % 2 else 0.06, y + (0.03 if i % 2 else 0) + 0.02 * i, "#9aa0ac") for i in range(10)]
         p += [B(0, -4.2, 0.4, 0.42, 0.14, 0.62, "#c8a83a"), B(0, -4.12, 0.1, 0.16, 0.02, 0.76, "#1a1a1a")]
     for i in range(9): p.append(B(-1.0 + 0.25 * i, -4.32, 0.07 + 0.03 * (i % 3), [1.3, 2.2, 0.9, 1.0, 0.55, 1.0, 1.7, 0.8, 1.9][i], 0.12, [0.2, 0.1, 2.3, 0.15, 2.6, 2.4, 0.1, 0.3, 0.2][i], "#1c1822"))  # stries d'écorce
-    return p + [TXT("MOI", 0, -4.27, 1.75, 1.3, 0.6, "#e8dcc0")]
+    return p + [TXT("MOI", 0, -4.27, nom, 1.3, 0.6, "#e8dcc0")]
 def bois(*p): return dict(type="forest", pine=True, grass="#3f5a3a", night=True, pieces=list(p))
 FG, FG0 = bois(*geant()), bois(*geant(False))
-shot(0, FG, "SPOOKY", [A("moi", [0, -1.9], do="idle", face="shocked", events=[{"t": 1.3, "do": "scared"}])], X([0, 1.7, 1.2], [0, 1.75, -3.0], [0, 1.65, 0.6], fov=48), [HOOK("C'EST LE MIEN", 120, 0.09)], [N("sting", gain=0.6)])
+shot(0, bois(*geant(nom=2.16)), "SPOOKY", [A("moi", [0, -1.9], do="idle", face="shocked", events=[{"t": 1.3, "do": "scared"}])], X([0, 1.7, 1.2], [0, 1.75, -3.0], [0, 1.65, 0.6], fov=48), [HOOK("C'EST LE MIEN", 120, 0.09)], [N("sting", gain=0.6)])
 shot("Quand tu es heureux", jard(*arbre(0.75, -1.0, 1.4, 0.9, seed=6)), "DAY_SUN", [A("lea", [-0.6, -0.5], do="cheer", face="happy")], C("full", [0.05, -0.7], yaw=0, dist=1.25), [F("confetti")], [N("chime", "il fleurit")])
 shot("Quand tu es triste", jard(*arbre(0.75, -1.0, 1.4, 0.9, seed=6, feuilles=3), *sol(0.75, -0.6, 22, PK)), "OVERCAST", [A("lea", [-0.6, -0.5], do="sad", face="sad")], C("full", [0.05, -0.7], yaw=0, dist=1.25), [F("leaves")], [N("thud", "il perd")])
 shot("L'arbre du boulanger", jard(*arbre(0.8, -1.2, 1.5, 0.9, ["#d89a4a", "#e8b46a", "#c8843a"], seed=7)), "GOLDEN", [A("boulanger", [-0.5, -0.6], yaw=30, do="idle", face="love")], C("full", [0.1, -0.8], yaw=0, dist=1.25), [F("hearts", on="boulanger")], [N("ding", "la brioche")])
