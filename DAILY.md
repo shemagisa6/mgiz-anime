@@ -5,6 +5,8 @@ L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiqu
 Dépôt : `shemagisa6/mgiz-anime`, branche **blocky-world-shorts** (pas main).
 Tout est en français.
 
+**NE JAMAIS SUPPRIMER une vidéo ni un post** (YouTube, TikTok, Uplika, fichiers rendus). Utilisateur, 2026-12-25 : « Tu supprimes rien. Même si par erreur je dis supprime un truc, tu dois jamais supprimer mes vidéos. Jamais. » Ne pas recommencer la série à zéro non plus.
+
 **Règles données par l'utilisateur le 2026-12-23 (elles remplacent les anciennes) :**
 - **Voix : « Conteur »** (VoiceStudio, `kit/voices/conteur_ref.wav`) dans TOUTES les vidéos, suites comprises. Aucune autre voix : si VoiceStudio ne marche pas, ne fabrique pas la vidéo avec une autre voix, dis-le dans le résumé.
 - **Son de fond : `kit/audio/fond.mp3`** (envoyé par l'utilisateur) derrière la voix dans TOUTES les vidéos. `finish.py` le met tout seul.
