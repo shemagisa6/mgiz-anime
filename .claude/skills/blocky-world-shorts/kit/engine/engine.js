@@ -89,7 +89,7 @@ function actorState(a, shot, t) {
   const setClip = (c, t0) => { if (c !== st.clip) st.prev = { clip: st.clip, t0: st.clipT0, at: t0 }; st.clip = c; st.clipT0 = t0; };
   const evs = (a.events || []).map((e) => ({ ...e, _t: evTime(e, shot) })).sort((x, y) => x._t - y._t);
   let move = null;
-  if (a.to) evs.unshift({ to: a.to, _t: shot.t0 + (a.move_delay ?? 0), run: a.do === 'run', then: a.then });
+  if (a.to) evs.unshift({ to: a.to, speed: STORY.actor_speed ? a.speed : undefined, _t: shot.t0 + (a.move_delay ?? 0), run: a.do === 'run', then: a.then });
   const finishMove = (until) => {
     if (!move) return;
     const dx = move.to[0] - move.from[0], dz = move.to[1] - move.from[1], dist = Math.hypot(dx, dz) || 0.001;
@@ -349,7 +349,7 @@ function setupFrame(f) { // pose the whole world for frame f (shared by the thre
     const yaw = resolveYaw(st, st.pos); ch.rotation.y = yaw; ch.rotation.z = a.flip ? Math.PI : 0; current.actorYaw[a.who] = yaw;
     const p = pose(ch, st.clip, t - st.clipT0, t, { speed: st.speed, headYaw: a.head_yaw ? a.head_yaw * D2R : 0,
       prev: st.prev && { clip: st.prev.clip, t: t - st.prev.t0 }, blend: st.prev ? (t - st.prev.at) / 0.28 : 1 });
-    let expr = st.face; if (p.face && st.clipT0 >= st.faceT) expr = p.face;
+    let expr = st.face; if (p.face && st.clipT0 >= st.faceT && !(st.clip === 'sleep' && a.face)) expr = p.face; // lying down with an explicit face: awake in bed
     const seed = ch.userData.seed % 97;
     const blink = ((t + seed * 0.13) % 3.6) < 0.11;
     const talk = (st.talk || p.talk) && Math.sin(t * 15 + seed) > -0.1;

@@ -3,11 +3,12 @@ from lib_story import *
 CAST["mini_boulanger"] = dict(CAST["boulanger"], kid=True, scale=0.55); CAST["mini_boulanger"].pop("mustache")
 CAST["mamie_reine"] = dict(CAST["mamie"], hat={"type": "crown"})
 CAST["moi_fete"] = dict(CAST["moi"], hat={"type": "party", "color": "#ff5aa8"})
+HORL = X([5.0, 6.2, -5.4], [9, 8.0, -13], [5.8, 6.8, -7.0], fov=44)
 SAL, SALN = R("home"), R("home", night=True)
 def bras(lines, skin="#f2c79b", manche="#2fa4a8", papier="#fbf6e8", c="#2a2a3a", fils=0, bord=False, extra=(), night=False, wall="#d8c8a8", lh=0.3): # gros plan : un avant-bras posé devant la caméra, avec son étiquette
     y = 1.1; p = [B(0.1, -1.0, 2.6, 0.66, 0.6, y, skin), B(-1.2, -1.0, 1.0, 0.86, 0.78, y - 0.1, manche), B(1.4, -0.98, 0.6, 0.76, 0.66, y - 0.05, skin), B(0.1, -0.68, 1.26, 0.6, 0.03, y + 0.03, papier), B(0.1, -1.0, 0.1, 0.7, 0.64, y - 0.02, papier)]
     n = len(lines)
-    for i, t in enumerate(lines): p.append(TXT(t, 0.1, -0.65, y + 0.33 + (n - 1) * 0.12 - i * 0.24, 1.12, lh if n == 1 else 0.22, c, papier))
+    for i, t in enumerate(lines): p.append(TXT(t, 0.1, -0.65, y + 0.33 + (n - 1) * 0.12 - i * 0.24, 1.0, min(lh if n == 1 else 0.2, 1.75 / len(t)), c, papier))
     k = 7
     p += [B(-0.47 + i * 0.19, -0.655, 0.035, 0.1, 0.02, yy, "#d8202c") for yy in (y - 0.01, y + 0.57) for i in range(k)][:fils]
     if bord: p += [B(0.62, -0.62, 0.26, 0.2, 0.02, y + 0.46, "#fffdf4", rot=-35), B(0.6, -0.66, 0.24, 0.16, 0.02, y + 0.47, "#e0c070")]
@@ -41,15 +42,15 @@ shot("Maman pourquoi", SAL, "INDOOR_COOL", [A("moi", [-0.5, -1.6], face_to="mama
 shot("Elle a lâché", SALA, "INDOOR_COOL", [A("maman", [0.5, -1.9], do="scared", face="shocked")], X([0.2, 1.5, 2.2], [0.5, 0.9, -1.6], [0.3, 1.5, 1.6], fov=48), [F("shake", "son assiette", dur=0.3, amount=0.05)], [N("thud", "son assiette")])
 shot("Ne touche pas", SAL, "DARK", [A("maman", [0, -1.8], do="talk", face="angry", talk=True)], C("close", "maman", yaw=0), [], [N("thud", W("Jamais", W("Ne touche pas")))])
 shot("Dans sa boîte", BT, "INDOOR_COOL", [], X([0.3, 2.3, 0.9], [0, 1.25, -1.5], [0.05, 2.1, 0.2], fov=42), [], [N("creak", "boîte à couture"), N("ding", W("fil rouge", W("Dans sa boîte")))])
-shot("Et dix étiquettes", MUR10, "INDOOR_COOL", [], X([0.5, 2.0, 1.2], [0, 1.75, -2.0], [0.2, 1.8, 0.5], fov=44), [], [N("sting", "Toutes pareilles")])
+shot("Et dix étiquettes", MUR10, "INDOOR_COOL", [], X([0.4, 1.9, 2.1], [0, 1.7, -2.0], [0.15, 1.75, 1.6], fov=44), [], [N("sting", "Toutes pareilles")])
 shot("Une pour chaque", R("home", *GATO, night=True), "INDOOR_WARM", [A("moi_fete", [0, -1.95], face="worried")], X([0.2, 1.8, 1.4], [0, 1.45, -1.7], [0.1, 1.75, 0.9], fov=46), [T("10", "chaque anniversaire", size=180)], [N("heartbeat", "anniversaire")])
 shot("Alors cette nuit", R("home", bare=True, night=True, wall="#7a8ac0"), "NIGHT", [A("moi", [0, -1.5], do="hold", face="determined")], C("medium", "moi", yaw=0), [], [N("click", "les ciseaux")])
 shot("J'ai coupé un fil", bras(["GENTIL", "GARÇON"], fils=14, extra=CIS, night=True, wall="#8a8ab0"), "NIGHT", [], BRC, [], [N("click", "un fil"), N("click", "Puis deux"), N("click", "Puis trois")])
 shot("Et dessous il y en", bras(["?"], papier="#d8b860", c="#6a4a1a", night=True, wall="#8a8ab0"), "INDOOR_COOL", [], BRC, [F("dust")], [N("sting", "une autre")])
 shot("Il n'y avait pas", SALN, "NIGHT", [A("moi", [0, -1.5], do="hold", face="confused")], C("close", "moi", yaw=0))
 shot("Il y avait une date", bras(["4 JANVIER"], papier="#d8b860", c="#4a2a10", night=True, wall="#8a8ab0"), "INDOOR_COOL", [], BRC, [], [N("heartbeat", "Celle de demain")])
-shot("Et deux mots", bras(["4 JANVIER", "À RENDRE"], papier="#d8b860", c="#b01820", night=True, wall="#8a8ab0"), "SPOOKY", [], X([0.15, 1.6, 0.9], [0.1, 1.42, -0.9], [0.1, 1.5, 0.35], fov=42), [], [N("sting", "À rendre")])
-shot("J'ai regardé l'horloge", dict(type="square", hour=12, minute=0), "NIGHT", [], C("wide", [0, -6], move="crane_up"), [T("00:00", "Minuit pile", size=150)], [N("bell", "Minuit pile")])
+shot("Et deux mots", bras(["4 JANVIER", "À RENDRE"], papier="#d8b860", c="#b01820", night=True, wall="#8a8ab0"), "SPOOKY", [], X([0.15, 1.6, 1.0], [0.1, 1.32, -0.9], [0.1, 1.5, 0.6], [0.1, 1.3, -0.9], fov=42), [], [N("sting", "À rendre")])
+shot("J'ai regardé l'horloge", dict(type="square", hour=12, minute=0), "NIGHT", [], HORL, [T("00:00", "Minuit pile", size=150)], [N("bell", "Minuit pile")])
 shot("On était demain", SALN, "DARK", [A("moi", [0, -1.5], do="scared", face="scared")], C("close", "moi", yaw=0), [], [N("heartbeat", "demain")])
 shot("Et quelqu'un a frappé", R("home", door(0, color="#8a5a3a", glow="#ffd890"), bare=True, night=True), "DARK", [A("moi", [-0.4, -1.2], yaw=180, face="scared")], X([0.5, 1.7, 1.8], [0, 1.3, -4.2], [0.35, 1.6, 0.8], fov=46), [F("shake", "frappé à la porte", dur=0.5, amount=0.04)], [N("thud", "frappé à la porte"), N("thud", "à la porte"), N("thud", "la porte", offset=0.1)])
 shot("Abonne-toi", SALN, "SPOOKY", [A("moi", [0, -1.4], do="scared", face="shocked")], C("close", "moi", yaw=0), [T("PARTIE 2 ?", "Abonne-toi", size=130)], [N("pop", "Abonne-toi")])

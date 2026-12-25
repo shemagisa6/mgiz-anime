@@ -115,7 +115,7 @@ export const SETS = {
     const pine = o.pine;
     for (let i = 0; i < 70; i++) { const a = r() * Math.PI * 2, R = 8 + r() * 30; P(g, { type: pine ? 'pine' : (r() < 0.25 ? 'pine' : 'tree'), at: [Math.cos(a) * R, Math.sin(a) * R], seed: i, snow: o.snow }); }
     for (let i = 0; i < 20; i++) { const a = r() * Math.PI * 2, R = 6 + r() * 12; P(g, { type: r() < 0.6 ? 'bush' : 'rock', at: [Math.cos(a) * R, Math.sin(a) * R], seed: i, flowers: r() < 0.3 ? '#f06aa0' : undefined, size: 0.6 + r() * 0.6 }); }
-    for (let i = 0; i < 25; i++) P(g, { type: 'flower', at: [(r() - 0.5) * 14, (r() - 0.5) * 14], color: ['#f06aa0', '#f7d64a', '#ffffff', '#8a6aff'][i % 4] });
+    if (o.flowers !== false) for (let i = 0; i < 25; i++) P(g, { type: 'flower', at: [(r() - 0.5) * 14, (r() - 0.5) * 14], color: ['#f06aa0', '#f7d64a', '#ffffff', '#8a6aff'][i % 4] });
     backdrop(g, r, { hill: '#4f8e3a', mountains: o.mountains });
     return { crowdArea: [[-5, -3], [5, 3]] };
   },

@@ -6,12 +6,12 @@ OR, ROU = "#e8c547", "#8a5236"
 def cloche(x, z, y, s=1.0, c=OR, mot=None, bras=True): # une cloche en blocs ; y = bas de la cloche
     d = lambda dx, dy, w, h, dd, col, dz=0, **k: B(x + dx * s, z + dz * s, w * s, h * s, dd * s, y + dy * s, col, **k)
     k = {"glow": 0.12} if c == OR else {}
-    p = [d(0, 0, 0.7, 0.1, 0.7, c, **k), d(0, 0.09, 0.56, 0.24, 0.56, c, **k), d(0, 0.32, 0.44, 0.2, 0.44, c, **k), d(0, 0.5, 0.26, 0.1, 0.26, c, **k), d(0, 0.6, 0.1, 0.12, 0.1, "#5a4a3a"), d(0, -0.1, 0.14, 0.14, 0.14, "#4a3a2a")]
-    if bras: p += [d(0, 0.72, 0.12, 0.08, 0.9, "#5a3a22", -0.3), d(0, 0.5, 0.12, 0.5, 0.08, "#5a3a22", -0.72)]
-    if mot: p.append(TXT(mot, x, z + 0.3 * s, y + 0.21 * s, 0.5 * s, 0.17 * s, "#ffe9a0", "#3a1a10"))
+    p = [d(0, 0, 0.74, 0.09, 0.74, c, **k), d(0, 0.08, 0.6, 0.1, 0.6, c, **k), d(0, 0.17, 0.5, 0.36, 0.5, c, **k), d(0, 0.52, 0.38, 0.1, 0.38, c, **k), d(0, 0.61, 0.1, 0.1, 0.1, "#5a4a3a"), d(0, -0.06, 0.07, 0.08, 0.07, "#4a3a2a"), d(0, -0.18, 0.18, 0.14, 0.18, "#4a3a2a"), d(0, 0.13, 0.62, 0.025, 0.62, "#c89a2a" if c == OR else "#6a3a22"), d(0, 0.45, 0.52, 0.025, 0.52, "#c89a2a" if c == OR else "#6a3a22")]
+    if bras: p += [d(0, 0.7, 0.9, 0.1, 0.12, "#5a3a22"), d(-0.42, 0.7, 0.1, 0.1, 0.8, "#5a3a22", -0.36), d(0.42, 0.7, 0.1, 0.1, 0.8, "#5a3a22", -0.36)]
+    if mot: p.append(TXT(mot, x, z + 0.27 * s, y + 0.31 * s, 0.44 * s, 0.17 * s, "#ffe9a0", "#3a1a10"))
     return p
 def mur(*p, c=OR, night=False, wall="#e0c890", mot=None): return R("home", *cloche(0, -1.2, 1.1, 1.0, c, mot), *p, bare=True, night=night, wall=wall)
-GC = X([0.35, 1.65, 1.1], [0, 1.42, -1.2], [0.18, 1.55, 0.55], fov=42)
+GC = X([0.35, 1.3, 1.25], [0, 1.4, -1.2], [0.18, 1.25, 0.8], fov=42)
 def ding(w, a=0.03): return F("shake", w, dur=0.35, amount=a)
 CLN = cloche(1.05, -4.1, 1.75, 0.75)
 CH = R("home", P("bed", 0, -2.8), P("shelf", -2.8, -4.2), *CLN, bare=True, night=True, wall="#7a8ac0")
@@ -42,8 +42,8 @@ shot("C'est sûrement Papi", SAL, "INDOOR_WARM", [A("maman", [0, -1.8], do="talk
 shot("Mais Papi à trois", R("home", P("bed", 0, -2.8), bare=True, night=True, wall="#8aa07a"), "NIGHT", [A("papi", [0, -2.8], y=0.55, do="sleep", face="sleepy", talk=True)], X([0.2, 2.5, -1.0], [0, 0.85, -3.1], [0.1, 2.3, -1.4], fov=42), [T("ZZZ…", "il ronfle", size=150)], [N("boing", "il ronfle")])
 MA = R("home", *cloche(0.42, -2.1, 1.15, 0.8), bare=True, night=True, wall="#7a8ac0")
 shot("Alors cette nuit", MA, "NIGHT", [A("moi", [-0.35, -1.75], yaw=50, do="reach", face="determined")], X([0.3, 1.6, 1.0], [0.05, 1.3, -1.9], [0.2, 1.55, 0.5], fov=46), [], [N("bell", "sur la cloche", gain=0.7)])
-shot("Et j'ai entendu", MA, "DARK", [A("moi", [-0.35, -1.75], yaw=30, do="reach", face="shocked")], C("close", "moi", yaw=0), [], [N("heartbeat", "Une voix d'homme")])
-shot("Elle a dit", mur(night=True, wall="#5a6a9a"), "DARK", [], X([0.2, 1.6, 0.6], [0, 1.42, -1.2], [0.1, 1.5, 0.1], fov=42), [T("« PARDON. »", "Pardon", size=120), ding("Pardon")], [N("sting", "Pardon")])
+shot("Et j'ai entendu", MA, "DARK", [A("moi", [-0.35, -1.75], yaw=12, do="idle", face="shocked")], C("close", "moi", yaw=0), [], [N("heartbeat", "Une voix d'homme")])
+shot("Elle a dit", mur(night=True, wall="#5a6a9a"), "DARK", [], X([0.2, 1.3, 1.0], [0, 1.4, -1.2], [0.1, 1.3, 0.6], fov=42), [T("« PARDON. »", "Pardon", size=120), ding("Pardon")], [N("sting", "Pardon")])
 shot("Quand j'ai raconté", SAL, "INDOOR_COOL", [A("moi", [-0.5, -1.6], face_to="maman", do="talk", face="worried", talk=True), A("maman", [0.55, -1.9], face_to="moi", face="shocked")], C("medium", [0, -1.8], yaw=0, dist=1.35), [], [N("thud", "elle a décroché")])
 shot("Et elle l'a enterrée", jardin(*TAS, *PELLE), "NIGHT", [A("maman_nuit", [-0.5, -2.3], yaw=20, do="hands_hips", face="angry")], X([0.8, 2.0, 2.4], [0.1, 0.9, -1.9], [0.6, 1.8, 1.7], fov=48), [F("dust")], [N("thud", "enterrée")])
 shot("La nuit suivante", jardin(*TAS), "NIGHT", [], X([0.8, 1.8, 2.0], [0, 0.3, -1.5], [0.4, 1.3, 0.6], fov=46), [T("3:00", "à trois heures", size=150), ding("elle a sonné", 0.04)], [N("bell", "elle a sonné", gain=0.6), N("sting", "Sous la terre")])

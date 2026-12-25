@@ -15,7 +15,7 @@ SABLE = [B(x, z, w, 0.06, d, 0.0, "#f0d898") for x, z, w, d in ((-0.7, -1.0, 1.0
 CER = [lit(2.4, -3.0, -60), lit(-2.4, -3.0, 60), lit(3.0, -0.8, -100), lit(-3.0, -0.8, 100), lit(0.0, -4.6, 0), lit(-1.6, -4.2, 25), lit(1.6, -4.2, -25)]
 FILE = [lit(x, z, r) for x, z, r in ((-0.9, -1.2, 175), (0.9, -2.6, 185), (-1.0, -4.4, 172), (1.1, -5.8, 184), (-0.8, -7.6, 178), (1.0, -9.2, 182), (-1.0, -11, 176), (2.9, -4.2, 190), (-2.9, -2.6, 168), (-3.0, -6.4, 172), (3.1, -7.8, 186))]
 shot(0, rue(lit()), "NIGHT", [dodo()], X([1.7, 1.9, 2.0], [0, 0.85, -1.7], [1.1, 1.7, 1.4], fov=46), [HOOK("TON LIT VOYAGE", 118)], [N("sting", gain=0.6)])
-shot("Et à sept heures", dict(type="square", hour=7, minute=0), "MORNING", [], C("wide", [0, -6], move="crane_up"), [T("7:00", "sept heures", size=160)], [N("bell", "sept heures pile")])
+shot("Et à sept heures", dict(type="square", hour=7, minute=0), "MORNING", [], HORL, [T("7:00", "sept heures", size=160)], [N("bell", "sept heures pile")])
 shot("Le lit du boulanger", dict(type="beach", pieces=[lit(0, -1.0)]), "NIGHT", [dodo("boulanger", 0, -1.0)], X([1.6, 1.8, 2.4], [0, 0.9, -1.4], [1.2, 1.7, 1.8], fov=50), [], [N("chime", "la mer")])
 shot("Il se réveille toujours", R("home", lit(0, -3.2), *SABLE, bare=True), "MORNING", [A("boulanger", [0, -1.4], do="shrug", face="embarrassed")], C("full", "boulanger", yaw=0), [F("dust")], [N("boing", "du sable")])
 shot("Celui de Léa", dict(type="snow", village=False, mountains=True, pieces=[lit(0, -1.4)]), "NIGHT", [dodo("lea_ski", 0, -1.4)], X([1.5, 1.8, 2.0], [0, 0.9, -1.6], [1.1, 1.7, 1.4], fov=50), [F("snow")], [N("chime", "la montagne")])
@@ -32,7 +32,7 @@ shot("Et devant moi", foret(*FILE), "NIGHT", [], X([0, 2.6, 4.2], [0, 0.6, -3.5]
 shot("Tous vides", foret(*FILE), "DARK", [], X([0.3, 1.7, 1.4], [0.2, 0.6, -2.0], [0.1, 1.6, 0.6], fov=48), [], [N("heartbeat", "Tous vides")])
 shot("Ils se sont arrêtés", foret(*CER), "NIGHT", [A("monsieur", [0, -1.8], do="sit", face="sad")], X([0.5, 2.3, 3.8], [0, 0.7, -2.0], [0.3, 2.0, 2.8], fov=54), [F("fireflies")], [N("thud", "arrêtés")])
 shot("Je suis descendu", foret(*CER), "NIGHT", [A("monsieur", [0, -1.8], do="sit", face="sad", talk=True)], X([0.2, 1.4, 0.8], [0, 0.95, -1.7], [0.1, 1.3, 0.2], fov=44), [T("50 ANS", "cinquante ans", size=150)], [N("sting", "cinquante ans")])
-shot("Et là j'ai entendu", dict(type="square", hour=7, minute=0), "MORNING", [], X([0.6, 2.5, 3.0], [0, 5.5, -14], [0.3, 3.0, 1.0], fov=44), [], [N("bell", "les cloches"), N("bell", "Sept heures")])
+shot("Et là j'ai entendu", dict(type="square", hour=7, minute=0), "MORNING", [], HORL, [], [N("bell", "les cloches"), N("bell", "Sept heures")])
 shot("Mon lit a tremblé", foret(lit()), "NIGHT", [dodo("moi", 0, -1.6, "scared")], top(), [F("shake", dur=1.2, amount=0.06), F("flash", "devenu blanc", dur=0.8)], [N("thud", "a tremblé"), N("magic", "devenu blanc")])
 shot("Et je me suis réveillé", AUTRE(), "MORNING", [A("moi", [0, -2.9], y=0.62, do="sit", face="smile")], X([0.6, 2.0, 1.2], [0, 1.2, -2.9], [0.4, 1.9, 0.5], fov=48), [], [N("chime", "dans ma chambre")])
 shot("Ma lampe Mon étagère", AUTRE(), "MORNING", [], X([1.0, 1.8, -0.8], [1.3, 1.2, -3.6], [-1.2, 1.8, -0.8], [-2.2, 1.3, -4.2]), [], [N("tick", "Ma lampe"), N("tick", "Mon étagère"), N("tick", "Mon tapis"), N("pop", "Ouf")])

@@ -23,7 +23,7 @@ BOUR = [B(0.35, -1.35, 0.1, 0.07, 0.09, 0.95, "#f4f0e6"), B(0.48, -1.5, 0.08, 0.
 TABB = R("home", P("table", 0, -1.6, w=1.3, d=0.8), P("shelf", -2.8, -4.2), *BOUR, bare=True, wall="#c8c0d8")
 # le lit au plafond : le même, à l'envers
 H = 4.0
-PLAF = dict(type="room", style="home", furnish=False, night=True, wall="#7a8ac0", h=H, ceiling=True, pieces=[P("bed", 0, -2.8), P("shelf", -2.8, -4.2), P("bed", 0, -2.8, flip=True, y_offset=H), P("shelf", 2.8, -4.2, flip=True, y_offset=H)])
+PLAF = dict(type="room", style="home", furnish=False, night=True, wall="#7a8ac0", h=H, ceiling=False, pieces=[P("bed", 0, -2.8), P("shelf", -2.8, -4.2), P("bed", 0, -2.8, flip=True, y_offset=H), P("shelf", 2.8, -4.2, flip=True, y_offset=H), *[P("candle", x, z, y_offset=y) for x, z, y in ((-1.5, -3.6, 0.9), (1.5, -3.6, 0.9))], B(-1.5, -3.6, 0.5, 0.9, 0.5, 0, "#6b4226"), B(1.5, -3.6, 0.5, 0.9, 0.5, 0, "#6b4226"), B(0, -2.5, 7.5, 0.08, 4.2, H, "#8a6a4a")])
 shot(0, CH, "NIGHT", [dodo(), A("biscuit", [0.95, -1.3], do="look_around", face="determined")], X([1.5, 1.3, 1.6], [0.5, 0.72, -1.9], [1.3, 1.15, 0.9], fov=44), [HOOK("IL SE RÉVEILLE", 118)], [N("sting", gain=0.6)])
 shot("Et il monte", CH, "NIGHT", [A("biscuit", [0, -1.0], do="hands_hips", face="proud")], C("full", "biscuit", yaw=0, dist=0.8, angle="low"), [], [N("ding", "la garde")])
 shot("Toute la nuit", CH, "NIGHT", [dodo(), A("biscuit", [-1.3, -1.2], to=[1.3, -1.2], speed=0.9, face="determined")], X([0.4, 3.2, 2.0], [0, 0.6, -2.0], [0.2, 2.9, 1.4], fov=48), [F("fireflies")], [N("tick", "autour de ton lit")])
@@ -53,7 +53,7 @@ shot("J'ai entendu Biscuit", CH, "DARK", [dodo(), A("biscuit2", [1.3, -1.0], to=
 shot("J'ai ouvert un œil", CH, "NIGHT", [A("moi", [0, -2.8], y=0.55, do="sleep", face="wink")], TOP, [], [N("tick", "un œil")])
 shot("Biscuit était debout", CH, "NIGHT", [A("moi", [0, -2.8], y=0.55, do="sleep", face="surprised"), A("biscuit2", [1.0, -2.3], do="idle", face="shocked", events=[E("Et il regardait", do="point_up", face="scared")])], X([1.5, 1.6, 0.6], [0.5, 0.85, -2.6], [1.4, 1.5, 0.1], fov=46), [], [N("sting", "en l'air")])
 shot("Alors tout doucement", CH, "DARK", [A("moi", [0, -2.8], y=0.55, do="sleep", face="scared")], TOP, [], [N("heartbeat", "levé les yeux")])
-shot("Au plafond il y", PLAF, "NIGHT", [A("moi", [0, -2.8], y=0.55, do="sleep", face="scared"), A("envers", [0, -2.8], y=H - 0.55, do="sleep", face="sleepy", flip=True)], X([0.3, 1.9, 3.6], [0, 1.9, -3.0], [0.2, 2.3, 2.2], [0, 2.5, -3.0], fov=62), [], [N("sting", "un lit"), N("thud", "À l'envers")])
+shot("Au plafond il y", PLAF, "INDOOR_COOL", [A("moi", [0, -2.8], y=0.55, do="sleep", face="scared"), A("envers", [0, -2.8], y=H - 0.55, do="sleep", face="sleepy", flip=True)], X([0.3, 1.9, 3.6], [0, 1.9, -3.0], [0.2, 2.3, 1.6], [0, 2.7, -3.0], fov=62), [], [N("sting", "un lit"), N("thud", "À l'envers")])
 shot("Et dedans un garçon", ch(P("shelf", -2.8, -4.2)), "SPOOKY", [A("envers", [0, -2.8], y=0.55, do="sleep", face="sleepy", events=[E("d'ouvrir les yeux", face="shocked")])], dict(TOP, roll=180), [F("shake", "les yeux", dur=0.3, amount=0.03)], [N("sting", "d'ouvrir les yeux")])
 shot("Abonne-toi", CH, "SPOOKY", [A("moi", [0, -2.8], y=0.55, do="sleep", face="scared")], TOP, [T("PARTIE 2 ?", "Abonne-toi", size=130)], [N("pop", "Abonne-toi")])
 end("Ici, ton doudou monte la garde 🧸 (Partie 1)", ["doudou", "garde", "nuit", "lapin", "tiroir", "cauchemar", "règle", "ours", "Biscuit", "bouton", "oreille", "bras", "bat", "papier", "lit", "plafond", "œil", "garçon", "yeux", "Abonne-toi"])

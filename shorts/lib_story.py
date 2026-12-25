@@ -31,7 +31,7 @@ CAST = {
  "maire": {"skin": "#c68a5a", "shirt": "#2a2a3a", "shirt_detail": "tie", "shirt2": "#c8323a", "pants": "#2a2a3a", "hair": {"style": "side", "color": "#1a1a1a"}, "hat": {"type": "tophat", "color": "#1a1a22"}, "mustache": "#1a1a1a", "scarf": "#c8a83a"},
 }
 def save(title, shots, cast_names, highlight, music, path="story.json", end_hold=1.6):
-    story = {"title": title, "fps": 30, "end_hold": end_hold, "captions": {"style": "word", "highlight": highlight},
+    story = {"title": title, "fps": 30, "end_hold": end_hold, "actor_speed": True, "captions": {"style": "word", "highlight": highlight},
              "music": music, "vignette": 0.3, "cast": {k: CAST[k] for k in cast_names}, "shots": shots}
     json.dump(story, open(path, "w"), ensure_ascii=False, indent=1); print(len(shots), "shots")
 
@@ -81,3 +81,4 @@ def TXT(t, x, z, y, w=1.0, h=0.3, c="#ffffff", stroke=None): return dict(type="t
 def P(kind, x, z, **k): return dict(type=kind, at=[x, z], **k)
 def CROWD(n=10, at=(0, -2), w=6, d=1.8, do=("idle",), face=("neutral",), **k): return dict(n=n, at=list(at), w=w, d=d, do=list(do), face=list(face), kids="mixed", **k)
 def end(title, highlight): save(title, S, sorted({a["who"] for s in S for a in s["actors"]}), highlight, {"level": 0.3})
+HORL = X([5.0, 6.2, -5.4], [9, 8.0, -13], [5.8, 6.8, -7.0], fov=44)  # the town clock, close: dict(type="square", hour=, minute=)

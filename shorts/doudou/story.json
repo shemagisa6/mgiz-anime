@@ -2,6 +2,7 @@
  "title": "Ici, ton doudou monte la garde 🧸 (Partie 1)",
  "fps": 30,
  "end_hold": 1.6,
+ "actor_speed": true,
  "captions": {
   "style": "word",
   "highlight": [
@@ -2847,7 +2848,7 @@
     "night": true,
     "wall": "#7a8ac0",
     "h": 4.0,
-    "ceiling": true,
+    "ceiling": false,
     "pieces": [
      {
       "type": "bed",
@@ -2880,10 +2881,62 @@
       ],
       "flip": true,
       "y_offset": 4.0
+     },
+     {
+      "type": "candle",
+      "at": [
+       -1.5,
+       -3.6
+      ],
+      "y_offset": 0.9
+     },
+     {
+      "type": "candle",
+      "at": [
+       1.5,
+       -3.6
+      ],
+      "y_offset": 0.9
+     },
+     {
+      "type": "box",
+      "at": [
+       -1.5,
+       -3.6
+      ],
+      "w": 0.5,
+      "h": 0.9,
+      "d": 0.5,
+      "y": 0,
+      "color": "#6b4226"
+     },
+     {
+      "type": "box",
+      "at": [
+       1.5,
+       -3.6
+      ],
+      "w": 0.5,
+      "h": 0.9,
+      "d": 0.5,
+      "y": 0,
+      "color": "#6b4226"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -2.5
+      ],
+      "w": 7.5,
+      "h": 0.08,
+      "d": 4.2,
+      "y": 4.0,
+      "color": "#8a6a4a"
      }
     ]
    },
-   "look": "NIGHT",
+   "look": "INDOOR_COOL",
    "actors": [
     {
      "who": "moi",
@@ -2923,11 +2976,11 @@
      "from": [
       0.2,
       2.3,
-      2.2
+      1.6
      ],
      "to": [
       0,
-      2.5,
+      2.7,
       -3.0
      ],
      "fov": 62

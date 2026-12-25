@@ -2,6 +2,7 @@
  "title": "Ici, tes chaussures décident où tu vas 👟 (Partie 1)",
  "fps": 30,
  "end_hold": 1.6,
+ "actor_speed": true,
  "captions": {
   "style": "word",
   "highlight": [
@@ -139,41 +140,41 @@
     {
      "who": "moi",
      "at": [
-      -0.9,
+      -1.1,
       0
      ],
      "to": [
-      1.4,
+      1.1,
       0
      ],
-     "speed": 1.1,
+     "speed": 0.75,
      "face": "scared"
     }
    ],
    "cam": {
     "from": [
-     0.2,
-     0.55,
-     2.0
+     -0.2,
+     0.95,
+     3.0
     ],
     "to": [
-     0,
-     0.45,
+     -0.75,
+     0.95,
      0
     ],
-    "fov": 46,
+    "fov": 50,
     "end": {
      "from": [
-      0.7,
-      0.55,
-      1.7
+      1.0,
+      0.95,
+      2.8
      ],
      "to": [
-      0.6,
-      0.45,
+      0.75,
+      0.95,
       0
      ],
-     "fov": 46
+     "fov": 50
     }
    },
    "fx": [
@@ -1122,14 +1123,14 @@
     {
      "who": "moi",
      "at": [
-      -1.2,
+      -1.0,
       0
      ],
      "to": [
-      0.9,
+      0.5,
       0
      ],
-     "speed": 1.2,
+     "speed": 0.6,
      "face": "smile"
     }
    ],
@@ -1844,11 +1845,11 @@
     {
      "who": "moi",
      "at": [
-      -0.9,
+      -0.55,
       0
      ],
      "to": [
-      0.9,
+      1.2,
       0
      ],
      "speed": 1.1
@@ -3302,9 +3303,10 @@
       "y": 0.012,
       "color": "#1e120a"
      }
-    ]
+    ],
+    "flowers": false
    },
-   "look": "NIGHT",
+   "look": "INDOOR_COOL",
    "actors": [],
    "cam": {
     "from": [
@@ -3646,9 +3648,10 @@
       "y": 0.012,
       "color": "#1e120a"
      }
-    ]
+    ],
+    "flowers": false
    },
-   "look": "SPOOKY",
+   "look": "INDOOR_COOL",
    "actors": [],
    "cam": {
     "from": [

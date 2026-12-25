@@ -2,6 +2,7 @@
  "title": "Ici, tes rêves passent à la télé 📺 (Partie 3)",
  "fps": 30,
  "end_hold": 1.6,
+ "actor_speed": true,
  "captions": {
   "style": "word",
   "highlight": [
@@ -734,20 +735,20 @@
     {
      "who": "maman_sb",
      "at": [
-      0.35,
-      -1.5
+      0.42,
+      -1.7
      ],
-     "yaw": -30,
-     "do": "reach",
+     "yaw": -20,
+     "do": "idle",
      "face": "love"
     },
     {
      "who": "double",
      "at": [
-      -0.35,
+      -0.42,
       -1.2
      ],
-     "yaw": 30,
+     "yaw": 15,
      "face": "smile"
     }
    ],
@@ -1602,9 +1603,9 @@
        0,
        -4.08
       ],
-      "y": 1.95,
-      "w": 2.9,
-      "h": 0.6,
+      "y": 2.42,
+      "w": 2.3,
+      "h": 0.5,
       "color": "#ffffff"
      },
      {
@@ -1710,10 +1711,11 @@
     {
      "who": "moi_roi",
      "at": [
-      0,
-      -2.2
+      -0.55,
+      -2.4
      ],
-     "do": "point_up",
+     "yaw": 20,
+     "do": "idle",
      "face": "determined"
     }
    ],
@@ -2768,7 +2770,7 @@
     {
      "who": "maman_sb",
      "at": [
-      -0.75,
+      -0.72,
       -1.5
      ],
      "yaw": 70,
@@ -2778,28 +2780,28 @@
    ],
    "cam": {
     "from": [
-     0.5,
+     0.4,
      1.5,
-     1.5
+     2.0
     ],
     "to": [
-     0,
-     1.15,
+     -0.12,
+     0.85,
      -1.9
     ],
-    "fov": 46,
+    "fov": 48,
     "end": {
      "from": [
-      0.25,
+      0.2,
       1.35,
-      0.8
+      1.4
      ],
      "to": [
-      0,
-      1.15,
+      -0.05,
+      0.75,
       -1.9
      ],
-     "fov": 46
+     "fov": 48
     }
    },
    "fx": [],
@@ -3038,10 +3040,11 @@
     }
    ],
    "cam": {
-    "size": "medium",
+    "size": "full",
     "on": "moi_roi",
     "move": "push_in",
-    "yaw": 0
+    "yaw": 0,
+    "dist": 0.95
    },
    "fx": [
     {
