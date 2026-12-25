@@ -1,7 +1,7 @@
 // Props and set pieces. makeProp({type, ...opts}) -> THREE.Group (origin on the ground, front = +z).
 // Animated pieces put a function in group.userData.update(g) (g = seconds).
 import * as THREE from './lib/three.module.min.js';
-import { surfaceTex, textTex, clockTex, bannerTex, shade, rng, hashStr } from './textures.js';
+import { surfaceTex, textTex, clockTex, bannerTex, shade, rng, hashStr, STYLE } from './textures.js';
 
 const geoCache = new Map();
 const bg = (w, h, d) => { const k = `${w},${h},${d}`; if (!geoCache.has(k)) geoCache.set(k, new THREE.BoxGeometry(w, h, d)); return geoCache.get(k); };
@@ -47,15 +47,15 @@ export const PROPS = {
       B(g, 0.8, 0.8, 0.1, wm, sx * w * 0.28, 1.3 + row * 1.5 + (row === 0 ? 0.2 : 0), d / 2 + 0.03, { cast: false });
       B(g, 1.0, 0.1, 0.18, shade(wall, 0.6), sx * w * 0.28, 0.85 + row * 1.5 + (row === 0 ? 0.2 : 0), d / 2 + 0.06);
     }
-    if (o.text) { const s = new THREE.Mesh(new THREE.PlaneGeometry(Math.min(w - 0.4, 2.8), 0.8), new THREE.MeshLambertMaterial({ map: textTex(o.text, { bg: o.sign_bg }) })); s.position.set(0, 2.45, d / 2 + 0.08); g.add(s); }
+    if (o.text) { const s = new THREE.Mesh(new THREE.PlaneGeometry(Math.min(w - 0.4, 2.8), 0.8), new THREE.MeshLambertMaterial({ map: textTex(o.text, { bg: o.sign_bg }) })); s.position.set(0, o.sign_y ?? 2.45, d / 2 + 0.08); g.add(s); }
     if (o.chimney !== false && r() < 0.6) B(g, 0.5, 1.4, 0.5, TM('brick', '#9c5a46'), w * 0.3, h + 1.0, -0.5);
   },
   shop(g, o, r) {
-    PROPS.house(g, { ...o, text: o.text ?? 'BOUTIQUE' }, r);
+    PROPS.house(g, { ...o, sign_y: STYLE.plastic ? 3.0 : undefined, text: o.text ?? (STYLE.plastic ? 'SHOP' : 'BOUTIQUE') }, r);
     const w = o.w ?? 4, d = o.d ?? 4;
     const aw = new THREE.Group(); const c = o.awning ?? ['#d23c3c', '#2f8f6f', '#3d7be0'][Math.floor(r() * 3)];
     for (let i = 0; i < 6; i++) B(aw, w / 6, 0.08, 1.1, i % 2 ? '#f4f0e6' : c, -w / 2 + w / 12 + i * w / 6, 0, 0);
-    aw.position.set(0, 2.0, d / 2 + 0.55); aw.rotation.x = 0.35; g.add(aw);
+    aw.position.set(0, STYLE.plastic ? 2.5 : 2.0, d / 2 + 0.55); aw.rotation.x = 0.35; g.add(aw);
   },
   tower(g, o, r) {
     const w = o.w ?? 3, h = o.h ?? 9, c = o.color ?? '#b9b2a4';
