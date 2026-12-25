@@ -117,6 +117,116 @@
    },
    "kid": true,
    "scarf": "#c8504a"
+  },
+  "moi_x0": {
+   "skin": "#f2c79b",
+   "shirt": "#c85a5a",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "short",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x1": {
+   "skin": "#f2c79b",
+   "shirt": "#d8a83a",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x2": {
+   "skin": "#f2c79b",
+   "shirt": "#4a6ab8",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "side",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x3": {
+   "skin": "#f2c79b",
+   "shirt": "#3a8a7a",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x4": {
+   "skin": "#f2c79b",
+   "shirt": "#b86a9a",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "bald",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x5": {
+   "skin": "#f2c79b",
+   "shirt": "#7a9a3a",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "short",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x6": {
+   "skin": "#f2c79b",
+   "shirt": "#d87a3a",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x7": {
+   "skin": "#f2c79b",
+   "shirt": "#5a4a8a",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "side",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x8": {
+   "skin": "#f2c79b",
+   "shirt": "#8ab8c8",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3820"
+   },
+   "kid": true
+  },
+  "moi_x9": {
+   "skin": "#f2c79b",
+   "shirt": "#a83a4a",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "bald",
+    "color": "#5a3820"
+   },
+   "kid": true
   }
  },
  "shots": [
@@ -174,7 +284,7 @@
     ],
     "move": "push_in",
     "yaw": 0,
-    "dist": 1.25,
+    "dist": 1.42,
     "angle": "straight"
    },
    "fx": [
@@ -431,7 +541,7 @@
     ],
     "move": "push_in",
     "yaw": 0,
-    "dist": 1.5
+    "dist": 1.95
    },
    "fx": [],
    "sfx": [
@@ -594,7 +704,7 @@
    ]
   },
   {
-   "w": 54,
+   "w": 61,
    "set": {
     "type": "room",
     "style": "cave",
@@ -640,7 +750,7 @@
    "sfx": []
   },
   {
-   "w": 57,
+   "w": 64,
    "set": {
     "type": "room",
     "style": "cave",
@@ -686,12 +796,12 @@
    "sfx": [
     {
      "kind": "thud",
-     "w": 57
+     "w": 64
     }
    ]
   },
   {
-   "w": 60,
+   "w": 67,
    "set": {
     "type": "room",
     "style": "cave",
@@ -754,7 +864,7 @@
    "fx": [
     {
      "type": "shake",
-     "w": 67,
+     "w": 74,
      "dur": 0.3,
      "amount": 0.04
     }
@@ -762,12 +872,12 @@
    "sfx": [
     {
      "kind": "thud",
-     "w": 67
+     "w": 74
     }
    ]
   },
   {
-   "w": 70,
+   "w": 77,
    "set": {
     "type": "room",
     "style": "home",
@@ -870,12 +980,12 @@
    "sfx": [
     {
      "kind": "chime",
-     "w": 76
+     "w": 83
     }
    ]
   },
   {
-   "w": 79,
+   "w": 86,
    "set": {
     "type": "room",
     "style": "home",
@@ -939,7 +1049,7 @@
      ],
      "yaw": -35,
      "face": "love",
-     "do": "reach"
+     "do": "idle"
     },
     {
      "who": "moi",
@@ -969,16 +1079,16 @@
    "sfx": [
     {
      "kind": "tick",
-     "w": 82
+     "w": 89
     },
     {
      "kind": "heartbeat",
-     "w": 85
+     "w": 92
     }
    ]
   },
   {
-   "w": 87,
+   "w": 94,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1043,12 +1153,12 @@
    "sfx": [
     {
      "kind": "thud",
-     "w": 92
+     "w": 99
     }
    ]
   },
   {
-   "w": 93,
+   "w": 100,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1109,13 +1219,13 @@
    "sfx": [
     {
      "kind": "sting",
-     "w": 100,
+     "w": 107,
      "gain": 0.6
     }
    ]
   },
   {
-   "w": 103,
+   "w": 110,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1168,16 +1278,16 @@
    "sfx": [
     {
      "kind": "pop",
-     "w": 108
+     "w": 115
     },
     {
      "kind": "boing",
-     "w": 113
+     "w": 124
     }
    ]
   },
   {
-   "w": 115,
+   "w": 126,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1223,12 +1333,12 @@
    "sfx": [
     {
      "kind": "heartbeat",
-     "w": 117
+     "w": 128
     }
    ]
   },
   {
-   "w": 119,
+   "w": 130,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1286,8 +1396,8 @@
     {
      "who": "maman",
      "at": [
-      0.95,
-      -2.7
+      0.72,
+      -2.8
      ],
      "face_to": [
       0,
@@ -1327,12 +1437,12 @@
    "sfx": [
     {
      "kind": "tick",
-     "w": 124
+     "w": 135
     }
    ]
   },
   {
-   "w": 127,
+   "w": 138,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1462,22 +1572,22 @@
      "text": "1 SEULE FOIS",
      "y": 0.13,
      "size": 115,
-     "w": 139
+     "w": 150
     }
    ],
    "sfx": [
     {
      "kind": "ding",
-     "w": 129
+     "w": 140
     },
     {
      "kind": "thud",
-     "w": 139
+     "w": 150
     }
    ]
   },
   {
-   "w": 142,
+   "w": 153,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1523,7 +1633,7 @@
    "sfx": []
   },
   {
-   "w": 146,
+   "w": 157,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1584,18 +1694,18 @@
     ],
     "move": "push_in",
     "yaw": 0,
-    "dist": 1.5
+    "dist": 1.95
    },
    "fx": [],
    "sfx": [
     {
      "kind": "heartbeat",
-     "w": 146
+     "w": 157
     }
    ]
   },
   {
-   "w": 149,
+   "w": 160,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1658,7 +1768,7 @@
    "fx": [
     {
      "type": "shake",
-     "w": 157,
+     "w": 168,
      "dur": 0.4,
      "amount": 0.03
     }
@@ -1666,16 +1776,16 @@
    "sfx": [
     {
      "kind": "thud",
-     "w": 156
+     "w": 167
     },
     {
      "kind": "thud",
-     "w": 157
+     "w": 168
     }
    ]
   },
   {
-   "w": 159,
+   "w": 170,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1724,23 +1834,23 @@
    "fx": [
     {
      "type": "flash",
-     "w": 166,
+     "w": 177,
      "dur": 0.3
     }
    ],
    "sfx": [
     {
      "kind": "click",
-     "w": 161
+     "w": 172
     },
     {
      "kind": "creak",
-     "w": 166
+     "w": 177
     }
    ]
   },
   {
-   "w": 168,
+   "w": 179,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1786,12 +1896,12 @@
    "sfx": [
     {
      "kind": "heartbeat",
-     "w": 171
+     "w": 182
     }
    ]
   },
   {
-   "w": 173,
+   "w": 184,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1819,8 +1929,8 @@
     {
      "who": "moi_5",
      "at": [
-      -1.2000000000000002,
-      -1.9
+      -0.9299999999999999,
+      -1.3
      ],
      "face": "worried",
      "do": "idle"
@@ -1828,8 +1938,8 @@
     {
      "who": "moi_1",
      "at": [
-      -0.4,
-      -2.15
+      -0.31,
+      -1.55
      ],
      "face": "worried",
      "do": "idle"
@@ -1837,8 +1947,8 @@
     {
      "who": "moi",
      "at": [
-      0.4,
-      -1.9
+      0.31,
+      -1.3
      ],
      "face": "worried",
      "do": "idle"
@@ -1846,8 +1956,8 @@
     {
      "who": "moi_9",
      "at": [
-      1.2000000000000002,
-      -2.15
+      0.9299999999999999,
+      -1.55
      ],
      "face": "worried",
      "do": "idle"
@@ -1855,8 +1965,26 @@
     {
      "who": "moi_3",
      "at": [
-      -0.65,
-      -3.1
+      -1.125,
+      -2.15
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x0",
+     "at": [
+      -0.375,
+      -2.4
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x1",
+     "at": [
+      0.375,
+      -2.15
      ],
      "face": "worried",
      "do": "idle"
@@ -1864,8 +1992,80 @@
     {
      "who": "moi_7",
      "at": [
-      0.65,
-      -3.35
+      1.125,
+      -2.4
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x2",
+     "at": [
+      -1.32,
+      -3.0
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x3",
+     "at": [
+      -0.44,
+      -3.25
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x4",
+     "at": [
+      0.44,
+      -3.0
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x5",
+     "at": [
+      1.32,
+      -3.25
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x6",
+     "at": [
+      -1.5150000000000001,
+      -3.8499999999999996
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x7",
+     "at": [
+      -0.505,
+      -4.1
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x8",
+     "at": [
+      0.505,
+      -3.8499999999999996
+     ],
+     "face": "worried",
+     "do": "idle"
+    },
+    {
+     "who": "moi_x9",
+     "at": [
+      1.5150000000000001,
+      -4.1
      ],
      "face": "worried",
      "do": "idle"
@@ -1874,27 +2074,27 @@
    "cam": {
     "from": [
      0.2,
-     2.1,
-     2.0
+     2.9,
+     2.9
     ],
     "to": [
      0,
-     1.2,
+     0.95,
      -2.2
     ],
-    "fov": 54,
+    "fov": 52,
     "end": {
      "from": [
       0.1,
-      2.0,
-      1.4
+      2.8,
+      2.4
      ],
      "to": [
       0,
-      1.2,
+      0.95,
       -2.2
      ],
-     "fov": 54
+     "fov": 52
     }
    },
    "fx": [
@@ -1903,18 +2103,18 @@
      "text": "16",
      "y": 0.13,
      "size": 200,
-     "w": 177
+     "w": 188
     }
    ],
    "sfx": [
     {
      "kind": "tick",
-     "w": 177
+     "w": 188
     }
    ]
   },
   {
-   "w": 179,
+   "w": 190,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1956,12 +2156,12 @@
    "sfx": [
     {
      "kind": "sting",
-     "w": 189
+     "w": 200
     }
    ]
   },
   {
-   "w": 191,
+   "w": 202,
    "set": {
     "type": "room",
     "style": "cave",
@@ -1996,22 +2196,22 @@
     }
    ],
    "cam": {
-    "size": "extreme",
+    "size": "close",
     "on": "moi",
     "move": "push_in",
     "yaw": 0,
-    "angle": "straight"
+    "dist": 0.72
    },
    "fx": [],
    "sfx": [
     {
      "kind": "heartbeat",
-     "w": 196
+     "w": 207
     }
    ]
   },
   {
-   "w": 198,
+   "w": 209,
    "set": {
     "type": "room",
     "style": "cave",
@@ -2039,8 +2239,8 @@
     {
      "who": "moi_5",
      "at": [
-      -1.2000000000000002,
-      -1.9
+      -0.9299999999999999,
+      -1.3
      ],
      "face": "determined",
      "do": "hold_up",
@@ -2049,8 +2249,8 @@
     {
      "who": "moi_1",
      "at": [
-      -0.4,
-      -2.15
+      -0.31,
+      -1.55
      ],
      "face": "determined",
      "do": "hold_up",
@@ -2059,8 +2259,8 @@
     {
      "who": "moi",
      "at": [
-      0.4,
-      -1.9
+      0.31,
+      -1.3
      ],
      "face": "determined",
      "do": "hold_up",
@@ -2069,8 +2269,8 @@
     {
      "who": "moi_9",
      "at": [
-      1.2000000000000002,
-      -2.15
+      0.9299999999999999,
+      -1.55
      ],
      "face": "determined",
      "do": "hold_up",
@@ -2079,8 +2279,28 @@
     {
      "who": "moi_3",
      "at": [
-      -0.65,
-      -3.1
+      -1.125,
+      -2.15
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x0",
+     "at": [
+      -0.375,
+      -2.4
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x1",
+     "at": [
+      0.375,
+      -2.15
      ],
      "face": "determined",
      "do": "hold_up",
@@ -2089,8 +2309,88 @@
     {
      "who": "moi_7",
      "at": [
-      0.65,
-      -3.35
+      1.125,
+      -2.4
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x2",
+     "at": [
+      -1.32,
+      -3.0
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x3",
+     "at": [
+      -0.44,
+      -3.25
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x4",
+     "at": [
+      0.44,
+      -3.0
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x5",
+     "at": [
+      1.32,
+      -3.25
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x6",
+     "at": [
+      -1.5150000000000001,
+      -3.8499999999999996
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x7",
+     "at": [
+      -0.505,
+      -4.1
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x8",
+     "at": [
+      0.505,
+      -3.8499999999999996
+     ],
+     "face": "determined",
+     "do": "hold_up",
+     "talk": true
+    },
+    {
+     "who": "moi_x9",
+     "at": [
+      1.5150000000000001,
+      -4.1
      ],
      "face": "determined",
      "do": "hold_up",
@@ -2100,43 +2400,43 @@
    "cam": {
     "from": [
      0.2,
-     2.1,
-     2.2
+     2.9,
+     3.0
     ],
     "to": [
      0,
-     1.4,
+     1.05,
      -2.2
     ],
-    "fov": 54,
+    "fov": 52,
     "end": {
      "from": [
       0.1,
-      2.0,
-      1.7
+      2.8,
+      2.5
      ],
      "to": [
       0,
-      1.4,
+      1.05,
       -2.2
      ],
-     "fov": 54
+     "fov": 52
     }
    },
    "fx": [],
    "sfx": [
     {
      "kind": "sting",
-     "w": 202
+     "w": 213
     },
     {
      "kind": "thud",
-     "w": 205
+     "w": 216
     }
    ]
   },
   {
-   "w": 206,
+   "w": 217,
    "set": {
     "type": "room",
     "style": "cave",
@@ -2183,13 +2483,13 @@
      "text": "PARTIE 3 ?",
      "y": 0.13,
      "size": 130,
-     "w": 206
+     "w": 217
     }
    ],
    "sfx": [
     {
      "kind": "pop",
-     "w": 206
+     "w": 217
     }
    ]
   }

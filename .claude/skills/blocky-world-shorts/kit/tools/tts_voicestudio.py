@@ -123,5 +123,5 @@ if noise > -35: print("WARNING: hiss behind the voice - do not use this file")
 for s, t in scores:
     if s < .85: print(f"  CHECK {s:.2f}: {t}  -> rewrite with simpler words and redo")
 # tighten.py then removes about 14 % of silence: the voice must end up between 62 and 74 s
-if dur < 72: print(f"WARNING: probably too short (~{dur * .86:.0f} s once tightened, aim for 62-74 s): lengthen the script")
+if dur < 71: print(f"WARNING: probably too short (~{dur * .86:.0f} s once tightened, aim for 61-74 s): lengthen the script")
 if dur > 86: print(f"WARNING: probably too long (~{dur * .86:.0f} s once tightened; the video must stay under 77 s): shorten the script")

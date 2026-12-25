@@ -3183,14 +3183,16 @@
       0
      ],
      "face": "smug",
-     "do": "wave"
+     "do": "idle"
     }
    ],
    "cam": {
-    "size": "close",
+    "size": "medium",
     "on": "lea_m",
     "move": "push_in",
-    "yaw": 0
+    "yaw": 0,
+    "dist": 0.95,
+    "aim_y": 0.3
    },
    "fx": [],
    "sfx": [
@@ -5515,12 +5517,12 @@
        0,
        -4.3
       ],
-      "color": "#7a2a2a"
+      "color": "#a83a3a"
      }
     ],
     "wall": "#5a6a9a"
    },
-   "look": "DARK",
+   "look": "INDOOR_COOL",
    "actors": [],
    "cam": {
     "from": [
