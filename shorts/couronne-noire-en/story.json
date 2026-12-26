@@ -154,6 +154,18 @@
    "beard": "#e8e4d8",
    "glasses": true
   },
+  "papi_nu": {
+   "skin": "#e0a878",
+   "shirt": "#4a7a3a",
+   "shirt_detail": "vest",
+   "shirt2": "#5a3a22",
+   "pants": "#4a4a4a",
+   "hair": {
+    "style": "bald"
+   },
+   "beard": "#e8e4d8",
+   "glasses": false
+  },
   "inconnu": {
    "skin": "#2a2a30",
    "shirt": "#1c1a22",
@@ -1422,7 +1434,7 @@
    "look": "DARK",
    "actors": [
     {
-     "who": "papi",
+     "who": "papi_nu",
      "at": [
       0,
       -2.2
@@ -1434,7 +1446,7 @@
    ],
    "cam": {
     "size": "medium",
-    "on": "papi",
+    "on": "papi_nu",
     "angle": "low",
     "move": "push_in"
    },

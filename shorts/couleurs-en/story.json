@@ -1462,7 +1462,7 @@
      }
     ]
    },
-   "look": "DARK",
+   "look": "INDOOR_COOL",
    "actors": [
     {
      "who": "moi_g",
@@ -2343,7 +2343,7 @@
     ],
     "night": false
    },
-   "look": "DARK",
+   "look": "INDOOR_COOL",
    "actors": [
     {
      "who": "moi_g",
@@ -2596,7 +2596,7 @@
     ],
     "night": false
    },
-   "look": "GOLDEN",
+   "look": "INDOOR_COOL",
    "actors": [
     {
      "who": "maman",

@@ -2,7 +2,7 @@ import sys, copy; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(
 from lib_story import *
 def crowned(name, color="#f2c230"):
     c = copy.deepcopy(CAST[name]); c["hat"] = {"type": "crown", "color": color}; return c
-CAST.update({"boulanger_roi": crowned("boulanger"), "mamie_reine": crowned("mamie"), "lea_reine": crowned("lea"),
+CAST.update({"papi_nu": dict(CAST["papi"], glasses=False), "boulanger_roi": crowned("boulanger"), "mamie_reine": crowned("mamie"), "lea_reine": crowned("lea"),
              "moi_noire": crowned("moi", "#1c1820"),
              "inconnu": {"skin": "#2a2a30", "shirt": "#1c1a22", "shirt_detail": "robe", "shirt2": "#3a2a4a", "pants": "#1c1a22", "hat": {"type": "hood", "color": "#1c1a22"}, "cape": "#2a1a3a"}})
 S = []
@@ -60,7 +60,7 @@ shot(149, set="street", look="OVERCAST", actors=[A("lea", [0, -0.4], face_to="mo
 # Papi
 shot(153, set=room("home", wall="#d8c8a0"), look="INDOOR_WARM", actors=[A("papi", [0, -2.2], do="think", face="shocked")], cam={"size": "close", "on": "papi", "move": "push_in"})
 shot(161, set=room("home", wall="#d8c8a0", night=True, pieces=[dict(type="candle", at=[0.7, -1.6], y_offset=0.9)]), look="DARK",
-     actors=[A("papi", [0, -2.2], do="talk", face="worried", talk=True)], cam={"size": "medium", "on": "papi", "angle": "low", "move": "push_in"}, sfx=[{"w": 163, "kind": "heartbeat", "gain": 0.6}])
+     actors=[A("papi_nu", [0, -2.2], do="talk", face="worried", talk=True)], cam={"size": "medium", "on": "papi_nu", "angle": "low", "move": "push_in"}, sfx=[{"w": 163, "kind": "heartbeat", "gain": 0.6}])
 shot(170, set=dict(type="castle", gate_open=0), look="OVERCAST", cam={"size": "establishing", "on": [0, -10], "move": "crane_up"}, sfx=[{"w": 176, "kind": "sting", "gain": 0.7}])
 shot(177, set=CASTLE_D, look="OVERCAST", actors=[A("moi_noire", [0.6, 2], yaw=180, face="worried")], cam={"from": [1.2, 1.6, 7.5], "to": [0, 4.5, -10], "fov": 46, "end": {"from": [1.0, 1.6, 6.0], "to": [0, 4.5, -10], "fov": 44}},
      fx=[{"type": "title", "w": 184, "text": "100 ANS", "y": 0.14, "size": 150}], sfx=[{"w": 183, "kind": "creak"}])
@@ -76,6 +76,6 @@ shot(222, set=CASTLE_N, look="NIGHT", actors=[A("inconnu", [0, -13.4], y=12, fac
      cam={"from": [0, 13.4, -9.4], "to": [0, 13.3, -13.4], "fov": 40, "end": {"from": [0, 13.4, -10.4], "to": [0, 13.3, -13.4], "fov": 38}}, sfx=[{"w": 227, "kind": "sting"}])
 shot(228, set=CASTLE_N, look="NIGHT", actors=[A("moi_noire", [0.6, 3], yaw=180, do="scared", face="scared"), A("inconnu", [0, -13.4], y=12, face_to="moi_noire", do="wave")], cam={"from": [1.3, 1.5, 8], "to": [0, 6, -10], "fov": 50, "end": {"from": [1.2, 1.5, 7], "to": [0, 6, -10], "fov": 48}},
      fx=[{"type": "title", "w": 228, "text": "PARTIE 2 ?", "y": 0.2, "size": 130}], sfx=[{"w": 228, "kind": "pop"}])
-save("Ici, chaque matin quelqu'un se réveille roi 👑 (Partie 1)", S, ["boulanger_roi", "mamie_reine", "lea_reine", "moi", "moi_noire", "lea", "maire", "papi", "inconnu"],
+save("Ici, chaque matin quelqu'un se réveille roi 👑 (Partie 1)", S, ["boulanger_roi", "mamie_reine", "lea_reine", "moi", "moi_noire", "lea", "maire", "papi", "papi_nu", "inconnu"],
      ["couronne", "couronne.", "roi.", "Léa.", "Léa", "Papi", "Mamie", "Rose.", "noire.", "noire…", "château.", "dorée.", "Abonne-toi", "deux", "boulanger."],
      {"mood": "mystery", "stop_at_word": 200, "level": 0.5})
