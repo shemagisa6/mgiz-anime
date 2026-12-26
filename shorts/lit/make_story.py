@@ -3,7 +3,7 @@ from lib_story import *
 CAST["lea_ski"] = dict(CAST["lea"], hat={"type": "beanie", "color": "#3d7be0"}, hands="#3d7be0", scarf="#ffd84a")
 CAST["mamie_para"] = dict(CAST["mamie"], backpack="#f08030")
 CAST["monsieur"] = {"skin": "#d8b090", "shirt": "#8ab0c8", "shirt_detail": "stripes", "shirt2": "#e8f0f4", "pants": "#8ab0c8", "hair": {"style": "long", "color": "#d8d4cc"}, "beard": "#d8d4cc"}
-CAST["dame"] = {"skin": "#e0b088", "shirt": "#e8c03a", "shirt_detail": "apron", "shirt2": "#ffffff", "pants": "#5a4a6a", "hair": {"style": "bob", "color": "#1a1a22"}}
+CAST["dame"] = {"skin": "#f7d8c0", "shirt": "#e8c03a", "shirt_detail": "apron", "shirt2": "#ffffff", "pants": "#5a4a6a", "hair": {"style": "long", "color": "#d0522a"}, "freckles": True}
 def lit(x=0, z=-1.6, rot=0, **k): return P("bed", x, z, rot=rot, **k)
 def dodo(w="moi", x=0, z=-1.6, face="sleepy", **k): return A(w, [x, z], y=0.55, do="sleep", face=face, **k)
 def rue(*p, **k): return dict(type="street", pieces=list(p), **k)

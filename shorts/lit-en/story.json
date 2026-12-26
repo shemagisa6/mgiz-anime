@@ -47,15 +47,16 @@
    "mustache": true
   },
   "dame": {
-   "skin": "#e0b088",
+   "skin": "#f7d8c0",
    "shirt": "#e8c03a",
    "shirt_detail": "apron",
    "shirt2": "#ffffff",
    "pants": "#5a4a6a",
    "hair": {
-    "style": "bob",
-    "color": "#1a1a22"
-   }
+    "style": "long",
+    "color": "#d0522a"
+   },
+   "freckles": true
   },
   "lea_ski": {
    "skin": "#f7d8b8",
