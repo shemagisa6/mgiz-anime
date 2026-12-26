@@ -2,7 +2,7 @@
 shorts/<slug>-en/make_story.py calls run(slug, PHR, TEXTS, title, highlight).
 PHR: French phrase used by W(...) -> English phrase, or (phrase, phrase after which to look for it).
 TEXTS: every text shown in the picture, French -> English."""
-import json, os, runpy, sys
+import json, os, re, runpy, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import lib_story as L
 # One hero per story (user, 2026-12-25: game-avatar characters, never the same main character twice). Same hero in all parts of a story.
@@ -19,11 +19,19 @@ HERO = {
  "cent-mots": {"skin": "#6a4028", "shirt": "#12a0a0", "shirt_detail": "open", "shirt2": "#fff0d0", "sleeve": "#f0f0f0", "pants": "#26303c", "shoes": "#f0a020", "hair": {"style": "locs", "color": "#1c1410", "color2": "#4a2c18"}},
  "couleurs": {"skin": "#e8c49c", "shirt": "#2a6ae0", "shirt_detail": "star", "shirt2": "#9ad0ff", "pants": "#30508a", "shoes": "#1a3a8a", "hair": {"style": "swoop", "color": "#6a4020", "color2": "#8a5a30"}},
  "taille": {"skin": "#f2cca4", "shirt": "#26262e", "shirt_detail": "bolt", "shirt2": "#ffd02a", "pants": "#6a7a4a", "shoes": "#f4f4f4", "hair": {"style": "waves", "color": "#d8c070", "color2": "#f0dc96"}, "hat": {"type": "cap", "color": "#26262e", "color2": "#ffd02a"}},
+ "fleurs": {"skin": "#6e4428", "shirt": "#7a3ad0", "shirt_detail": "hoodie", "pants": "#d8c49a", "shoes": "#f07a28", "hair": {"style": "afro", "color": "#17110e"}},
+ "couronne-noire": {"skin": "#f6d2ae", "shirt": "#f4f4f4", "shirt_detail": "star", "shirt2": "#e02a3a", "sleeve": "#e02a3a", "pants": "#22242c", "shoes": "#e02a3a", "hair": {"style": "swoop", "color": "#a8281c", "color2": "#d04a2c"}},
+ "lettre-du-futur": {"skin": "#d8a070", "shirt": "#e0a020", "shirt_detail": "stripes", "shirt2": "#5a3a1a", "pants": "#2a3a5a", "shoes": "#f4f4f4", "hair": {"style": "waves", "color": "#241812", "color2": "#3a281c"}, "glasses": True, "hat": {"type": "cap_back", "color": "#1a9a9a"}},
+ "miroirs": {"skin": "#fadcc0", "shirt": "#2fa4a8", "shirt_detail": "hoodie", "pants": "#2a2a36", "shoes": "#f4f4f4", "hair": {"style": "anime", "color": "#1a1a26", "color2": "#3a5ae0"}},
+ "pluie": {"skin": "#8a5634", "shirt": "#f2c81e", "shirt_detail": "open", "shirt2": "#2a6a8a", "pants": "#2a4a6a", "shoes": "#d83a2a", "hair": {"style": "locs", "color": "#2a1a10", "color2": "#c89040"}},
+ "statues": {"skin": "#eec09a", "shirt": "#c8323a", "shirt_detail": "open", "shirt2": "#f0e8d8", "pants": "#3a4a3a", "shoes": "#5a3a22", "hair": {"style": "messy", "color": "#3a2416", "color2": "#5a3a24"}, "hat": {"type": "beanie", "color": "#2a5ad0", "color2": "#f4f4f4"}, "scarf": "#f0c030"},
+ "reves-tele": {"skin": "#fbd9bd", "shirt": "#38a858", "shirt_detail": "number", "shirt2": "#f4f4f4", "pants": "#3a3a5a", "shoes": "#f4f4f4", "hair": {"style": "curly", "color": "#c8501c", "color2": "#e87830"}, "freckles": True, "glasses": True},
 }
 MOMS = [("#5a3820", "long", "#d8563a"), ("#17120f", "bun", "#2a9a8a"), ("#d8a840", "ponytail", "#7a5ad0"), ("#1c1c26", "bob", "#e0a020"), ("#c8602a", "long", "#3a8a5a"), ("#2a1810", "curly", "#d04a8a"),
         ("#b8c0d8", "ponytail", "#4a4a5a"), ("#1a1210", "curly", "#e8a030"), ("#1c1c26", "long", "#5a9ad8"), ("#1c1410", "ponytail", "#c84848"), ("#6a4020", "bob", "#8a6ad0"), ("#e0c878", "long", "#48a070")]
+MOMS2 = [("#17110e", "afro", "#e06a3a"), ("#a8281c", "long", "#3a8ab0"), ("#241812", "bun", "#c84a8a"), ("#1a1a26", "bob", "#e8b030"), ("#2a1a10", "curly", "#7a4ac0"), ("#3a2416", "ponytail", "#2a8a6a"), ("#c8501c", "long", "#4a6ad8")]
 def dress(slug):  # new cast for this story
-    i = list(HERO).index(slug); h = dict(HERO[slug], kid=True); hc, st, sh = MOMS[i]; L.CAST["moi"] = h
+    i = list(HERO).index(slug); h = dict(HERO[slug], kid=True); hc, st, sh = MOMS[i % len(MOMS)] if i < 12 else MOMS2[i - 12]; L.CAST["moi"] = h; L.CAST["moi_grand"] = dict({k: v for k, v in h.items() if k != "kid"}, beard=h["hair"]["color"])
     L.CAST["maman"] = {"skin": h["skin"], "shirt": sh, "shirt_detail": ["buttons", "collar", "open", "emblem"][i % 4], "shirt2": "#f6ecd8", "pants": ["#3a3a5a", "#5a4a3a", "#2a4a6a"][i % 3], "hair": {"style": st, "color": hc}}
     L.CAST["boulanger"] = dict(L.CAST["boulanger"], skin=["#e0a878", "#8a5634", "#f4cda8"][i % 3], pants=["#5a5a6a", "#3a5a8a", "#6a3a2a"][i % 3])
     L.CAST["mamie"] = dict(L.CAST["mamie"], shirt_detail=["scarf", "buttons", "collar"][i % 3])
@@ -49,6 +57,53 @@ def run(slug, phr, texts, title, highlight):
         shots = walk(shots); ws = [s["w"] for s in shots]
         if miss or mt: print("MISSING", json.dumps(dict(phrases=miss, texts=sorted(set(mt))), ensure_ascii=False, indent=1)); raise SystemExit(1)
         bad = [(i, a, b) for i, (a, b) in enumerate(zip(ws, ws[1:])) if b <= a]
+        if bad: raise SystemExit(f"shots out of order: {bad}")
+        save0(title, shots, cast, highlight, music, **k)
+        d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
+    L.W, L.save = tw, save
+    runpy.run_path(os.path.join(HERE, slug, "make_story.py"))
+
+# --- automatic version: French and English scripts have the same sentences, line by line, so every French word index is moved to the same place in the English sentence
+def sentences(path):
+    out, n = [], 0  # [(line, first word index, number of words)]
+    for l, line in enumerate(x for x in open(path, encoding="utf-8") if x.strip()):
+        cur = 0
+        for t in re.sub(r"\[[^\]]+\]", " ", line).split():
+            if any(c.isalnum() for c in t): cur += 1
+            if re.search(r"[.!?…:][»\"”]?$", t) and cur: out.append((l, n, cur)); n += cur; cur = 0
+        if cur: out.append((l, n, cur)); n += cur
+    return out
+def auto(slug, phr, texts, title, highlight):
+    fr = sentences(os.path.join(HERE, slug, "script.txt")); en = sentences("script.txt")
+    a, b = [s[0] for s in fr], [s[0] for s in en]
+    if a != b: raise SystemExit("different sentences: " + ", ".join(f"line {l + 1}: {a.count(l)} FR / {b.count(l)} EN" for l in sorted(set(a + b)) if a.count(l) != b.count(l)))
+    def m(i):
+        for (_, f, n), (_, e, k) in zip(fr, en):
+            if i < f + n: return e + min(k - 1, round((i - f) * k / n))
+        return en[-1][1] + en[-1][2] - 1
+    words = [L._norm(t) for t in re.sub(r"\[[^\]]+\]", " ", open(os.path.join(HERE, slug, "script.txt"), encoding="utf-8").read()).split() if any(c.isalnum() for c in t)]
+    dress(slug); w0, save0, back, numeric = L.W, L.save, {}, [True]
+    def tw(p, after=0, path="work/words.json"):
+        numeric[0] = False
+        q = [L._norm(x) for x in p.split() if L._norm(x)]
+        i = next((i for i in range(back.get(after, 0), len(words) - len(q) + 1) if words[i:i + len(q)] == q), None)
+        if i is None: raise SystemExit(f"French phrase not found: {p!r}")
+        r = m(i)
+        if p in phr: r = w0(phr[p], max(0, next(e for (_, f, n), (_, e, k) in zip(fr, en) if i < f + n)))  # search from the start of the same sentence
+        back[r] = i; return r
+    mt = []
+    def walk(o, tm=False):
+        if isinstance(o, dict): return {k: (tr(v) if k == "text" and isinstance(v, str) else m(v) if tm and k == "w" and isinstance(v, int) else v if k in ("cam", "crowd") else walk(v, tm and k != "set")) for k, v in o.items()}
+        return [walk(v, tm) for v in o] if isinstance(o, (list, tuple)) else o
+    def tr(t):
+        if t in texts: return texts[t]
+        if any(c.isalpha() for c in t): mt.append(t)
+        return t
+    def save(t, shots, cast, hl, music, **k):
+        shots = walk(shots, numeric[0]); music = dict(music)
+        if numeric[0] and "stop_at_word" in music: music["stop_at_word"] = m(music["stop_at_word"])
+        if mt: raise SystemExit("MISSING texts: " + " | ".join(sorted(set(mt))))
+        bad = [(i + 1, x["w"], y["w"]) for i, (x, y) in enumerate(zip(shots, shots[1:])) if y["w"] <= x["w"]]
         if bad: raise SystemExit(f"shots out of order: {bad}")
         save0(title, shots, cast, highlight, music, **k)
         d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
