@@ -30,7 +30,7 @@ HOT = [dict(type="tv", at=[0, -3.6])]
 w = W
 # --- accroche
 shot(0, set=place("#ff6ad0"), look="MORNING", crowd={"n": 12, "w": 7, "d": 3, "at": [0, -2.4], "yaw": 180, "do": ["cheer", "idle", "point"], "kids": "mixed"}, actors=[A("moi", [0, 0.6], yaw=0, do="idle", face="shocked", events=[{"t": 1.2, "do": "scared"}])],
-     cam={"size": "medium", "on": "moi", "angle": "straight", "move": "push_in"}, fx=[{"type": "title", "t": 0, "dur": 2.4, "text": "NE DORS PAS", "y": 0.13, "size": 140}], sfx=[{"w": 0, "kind": "sting", "gain": 0.6}])
+     cam={"size": "medium", "on": "moi", "angle": "straight", "move": "push_in", "aim_y": 0.45}, fx=[{"type": "title", "t": 0, "dur": 2.4, "text": "NE DORS PAS", "y": 0.13, "size": 140}], sfx=[{"w": 0, "kind": "sting", "gain": 0.6}])
 shot(w("Chaque matin"), set=place("#5ab4ff", "7 H 00"), look="MORNING", crowd={"n": 18, "w": 9, "d": 4, "at": [0, -1.6], "yaw": 180, "do": ["cheer", "idle", "hop", "point"], "kids": "mixed"}, cam={"from": [2.6, 4.2, 6.5], "to": [0, 2.4, -5], "fov": 46, "end": {"from": [0.4, 3.0, 4.2], "to": [0, 3.0, -6]}}, sfx=[{"w": w("à sept heures"), "kind": "bell", "gain": 0.6}])
 # --- exemples
 shot(w("Le boulanger"), set=room("bakery"), look="DREAM", actors=[A("boulanger", [0, 0.6], do="dance", holds="bread", face="love")], cam={"size": "full", "on": "boulanger", "move": "orbit_left"}, fx=[{"type": "hearts", "on": "boulanger"}], sfx=[{"w": w("dansait"), "kind": "boing"}])

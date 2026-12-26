@@ -5,7 +5,7 @@ CAST["gris2"] = dict(CAST["gris"], skin="#c68a5a")
 S = []
 def shot(w, **k): S.append(dict(w=w, **k))
 RAIN = [{"type": "rain"}]
-NOTE = lambda t, x, y, c="#fff2a0": [dict(type="box", at=[x, -4.25], w=1.3, h=0.42, d=0.02, y=y, color=c), dict(type="text", text=t, at=[x, -4.22], y=y, w=1.2, h=0.32, color="#2a2a3a")]
+NOTE = lambda t, x, y, c="#fff2a0": [dict(type="box", at=[x, -4.25], w=1.3, h=0.42, d=0.02, y=y, color=c), dict(type="text", text=t, at=[x, -4.22], y=y + 0.2, w=1.2, h=0.32, color="#2a2a3a")]
 MAMIE = room("home", pieces=NOTE("TU AS UN CHAT", 0.6, 2.15) + NOTE("IL S'APPELLE BISCUIT", 0.6, 1.65) + NOTE("CLÉS = TIROIR", 2.4, 2.0) + NOTE("ÉTEINS LE FOUR", 2.4, 1.45, "#ffc8d8"))
 SCHOOL = room("school")
 # hook
@@ -20,8 +20,8 @@ shot(W("Les parapluies"), set=dict(type="street"), look="OVERCAST", actors=[A("p
      sfx=[{"w": W("Les fenêtres"), "kind": "thud"}])
 shot(W("Et chacun écrit"), set=room("home"), look="INDOOR_WARM", actors=[A("maman", [0, -2.0], do="hold", holds="book", face="worried", look=0.6)], cam={"size": "medium", "on": "maman", "move": "push_in"})
 shot(W("Le boulanger note"), set=room("bakery"), look="INDOOR_WARM", actors=[A("boulanger", [0, -2.2], do="think", face="confused")], cam={"size": "medium", "on": "boulanger", "move": "orbit_right"})
-shot(W("Mamie Rose a collé"), set=MAMIE, look="INDOOR_WARM", actors=[A("mamie", [0.2, -2.6], yaw=0, face="confused", do="look_around")], cam={"size": "wide", "on": [0, -3.4], "move": "push_in"})
-shot(W("Sur son frigo"), set=MAMIE, look="INDOOR_WARM", cam={"from": [1.5, 1.85, -0.3], "to": [1.5, 1.8, -4.3], "fov": 46, "end": {"from": [1.5, 1.85, -1.0], "to": [1.5, 1.8, -4.3], "fov": 44}}, sfx=[{"w": W("Biscuit"), "kind": "ding"}])
+shot(W("Mamie Rose a collé"), set=MAMIE, look="INDOOR_WARM", actors=[A("mamie", [-0.55, -2.6], yaw=0, face="confused", do="look_around")], cam={"size": "wide", "on": [0, -3.4], "move": "push_in"})
+shot(W("Sur son frigo"), set=MAMIE, look="INDOOR_WARM", cam={"from": [0.6, 1.9, -0.8], "to": [0.6, 1.8, -4.3], "fov": 46, "end": {"from": [0.6, 1.9, -1.2], "to": [0.6, 1.8, -4.3], "fov": 45}}, sfx=[{"w": W("Biscuit"), "kind": "ding"}])
 # le secret
 shot(W("Moi j'ai un secret"), set=room("home", night=True), look="NIGHT", actors=[A("moi", [0, -2.0], do="hold", holds="book", face="determined")], cam={"size": "close", "on": "moi", "move": "push_in"},
      sfx=[{"w": W("Je n'oublie jamais"), "kind": "magic"}], fx=[{"type": "sparkles"}])

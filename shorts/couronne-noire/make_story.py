@@ -14,8 +14,8 @@ CASTLE_D = dict(type="castle", gate_open=0, pieces=[TOWER])
 SLEEP_CAM = {"from": [-2.5, 1.8, -2.0], "to": [-3.6, 0.85, -3.9], "fov": 40, "end": {"from": [-2.8, 1.6, -2.6], "to": [-3.6, 0.85, -3.9], "fov": 36}}
 def SCHOOL(): return room("school", furnish=False, pieces=[dict(type="box", at=[0, -4.3], w=5, h=2, d=0.1, y=1.2, color="#2f4a3a"), dict(type="table", at=[-3.2, -0.6], w=1.6, d=0.9), dict(type="table", at=[3.2, -0.6], w=1.6, d=0.9)])
 # règle
-shot(0, set=room("home"), look="MORNING", actors=[A("boulanger_roi", [-3.6, -3.4], y=0.62, do="sleep")],
-     cam=SLEEP_CAM, sfx=[{"w": 10, "kind": "magic"}],
+shot(0, set=room("home"), look="MORNING", actors=[A("boulanger_roi", [-3.6, -2.95], y=0.62, do="sleep")],
+     cam={"from": [-2.7, 2.5, -2.3], "to": [-3.6, 0.9, -3.65], "fov": 44, "end": {"from": [-2.9, 2.3, -2.6], "to": [-3.6, 0.9, -3.7], "fov": 40}}, sfx=[{"w": 10, "kind": "magic"}],
      fx=[{"type": "sparkles", "on": "boulanger_roi"}])
 shot(14, set=dict(type="castle"), look="DAY_SUN", actors=[A("boulanger_roi", [0, 0], do="cheer", face="proud")],
      crowd={"n": 14, "w": 8, "d": 3, "at": [0, -3.2], "face_to": "boulanger_roi", "do": ["cheer", "bow", "idle"], "face": ["happy", "amazed"], "kids": "mixed"},
@@ -43,8 +43,8 @@ shot(80, set="square", look="GOLDEN", actors=[A("lea_reine", [0, 0], do="idle", 
 shot(92, set=room("home"), look="INDOOR_COOL", actors=[A("moi", [0, -2.0], do="sad", face="sad")], cam={"size": "close", "on": "moi", "move": "push_in"})
 shot(99, set=room("home"), look="INDOOR_COOL", actors=[A("moi", [0, -2.0], do="shrug", face="bored")], cam={"size": "medium", "on": "moi", "move": "orbit_right"},
      fx=[{"type": "title", "w": 103, "text": "10 ANS", "y": 0.14, "size": 150}], sfx=[{"w": 103, "kind": "tick"}])
-shot(106, set=room("home"), look="MORNING", actors=[A("moi_noire", [-3.6, -3.4], y=0.62, do="sleep")],
-     cam=SLEEP_CAM)
+shot(106, set=room("home"), look="MORNING", actors=[A("moi_noire", [-3.6, -2.95], y=0.62, do="sleep")],
+     cam={"from": [-2.7, 2.5, -2.3], "to": [-3.6, 0.9, -3.65], "fov": 44, "end": {"from": [-2.9, 2.3, -2.6], "to": [-3.6, 0.9, -3.7], "fov": 40}})
 shot(109, set=room("home"), look="MORNING", actors=[A("moi_noire", [0, -2.0], do="look_around", face="confused", events=[{"w": 122, "do": "cheer", "face": "happy"}])],
      cam={"size": "medium", "on": "moi_noire", "move": "push_in", "aim_y": 0.3}, sfx=[{"w": 123, "kind": "ding"}])
 shot(124, set=room("home"), look="INDOOR_COOL", actors=[A("moi_noire", [0, -2.0], face="shocked", do="scared")],

@@ -232,7 +232,7 @@
    "look": "DARK",
    "actors": [
     {
-     "who": "moi",
+     "who": "moi_fleur",
      "at": [
       0,
       -2.0
@@ -243,8 +243,10 @@
    ],
    "cam": {
     "size": "close",
-    "on": "moi",
-    "move": "push_in"
+    "on": "moi_fleur",
+    "move": "push_in",
+    "dist": 1.4,
+    "aim_y": 0.25
    },
    "fx": [
     {
@@ -277,14 +279,14 @@
       0
      ],
      "face": "embarrassed",
-     "do": "facepalm"
+     "look": 0.4
     }
    ],
    "cam": {
     "size": "medium",
     "on": "moi_fleur",
-    "angle": "high",
-    "move": "push_in"
+    "move": "push_in",
+    "aim_y": 0.42
    },
    "fx": [
     {
@@ -440,7 +442,8 @@
     "size": "medium",
     "on": "eleve",
     "angle": "high",
-    "move": "push_in"
+    "move": "push_in",
+    "aim_y": 0.2
    },
    "sfx": [
     {
@@ -617,13 +620,21 @@
     ]
    },
    "look": "INDOOR_COOL",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      -2.4
+     ],
+     "do": "look_around",
+     "face": "worried"
+    }
+   ],
    "cam": {
-    "size": "wide",
-    "on": [
-     0,
-     -2.5
-    ],
-    "move": "creep"
+    "size": "full",
+    "on": "moi",
+    "move": "push_in"
    },
    "sfx": [
     {
@@ -883,6 +894,7 @@
       -0.6,
       -2.8
      ],
+     "y": 0.55,
      "do": "sleep",
      "face": "sleepy"
     }
@@ -891,8 +903,10 @@
     "size": "full",
     "on": [
      -0.6,
-     -2.8
+     -2.4
     ],
+    "el": 28,
+    "yaw": 20,
     "move": "creep"
    }
   },
@@ -974,9 +988,13 @@
     }
    ],
    "cam": {
-    "size": "medium",
-    "on": "moi",
-    "move": "push_in"
+    "size": "full",
+    "on": [
+     0,
+     -1.9
+    ],
+    "move": "push_in",
+    "dist": 0.9
    }
   },
   {
@@ -1297,6 +1315,7 @@
       -0.6,
       -2.8
      ],
+     "y": 0.55,
      "do": "sleep",
      "face": "sleepy"
     },
@@ -1526,6 +1545,8 @@
     "size": "medium",
     "on": "maman_fleurs",
     "angle": "high",
+    "aim_y": 0.3,
+    "dist": 1.1,
     "move": "push_in"
    },
    "fx": [
@@ -1635,6 +1656,8 @@
     "size": "medium",
     "on": "maman_fleurs",
     "angle": "high",
+    "aim_y": 0.3,
+    "dist": 1.1,
     "move": "orbit_left"
    },
    "fx": [
@@ -1946,6 +1969,8 @@
     "size": "medium",
     "on": "maman_fleurs",
     "angle": "high",
+    "aim_y": 0.3,
+    "dist": 1.1,
     "move": "push_in"
    }
   },
