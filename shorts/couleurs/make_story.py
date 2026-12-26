@@ -8,7 +8,7 @@ def gr(v): # la même couleur, sans couleur
 for n in ("moi", "boulanger", "lea", "maman"): CAST[n + "_g"] = gr(CAST[n])
 CAST["boulanger_g"]["mustache"] = "#4a4a50"
 CAST["moi_chau"] = dict(CAST["moi"], shoes="#8a8a90", pants="#50525a")
-CAST["moi_pull"] = dict(CAST["moi_chau"], shirt="#8c8e94", hands="#f2c79b")
+CAST["moi_pull"] = dict(CAST["moi_chau"], shirt="#8c8e94", hands="#e8c49c")
 CAST["mamie_v"] = dict(CAST["mamie"], shirt="#8a3ac8", dress="#8a3ac8", shirt2="#d8a0ff", hair={"style": "bun", "color": "#b070e8"}, shoes="#5a1a8a")
 CAST["lea_v"] = dict(CAST["lea"], hair={"style": "pigtails", "color": "#5ad05a"})
 CAST["moi_coule"] = dict(CAST["moi_g"], hair=CAST["moi"]["hair"])
