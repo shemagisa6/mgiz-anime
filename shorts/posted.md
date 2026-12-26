@@ -78,6 +78,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-01 | 19:15 | Here, everything you lose comes back 📦 (Part 1) | YT post_7ea322d631320cfc (envoi programmé le 26/12 à 10:30 UTC, puis public à l'heure) — déjà sur YouTube (kQwDgaSRkP4) même si Uplika affiche « publishing » : NE PAS relancer ; vérifier le 01/01 à 19:15 qu'elle est publique |
 | 2027-01-02 | 12:15 | Here, fear makes you invisible 👻 (Part 1) | YT post_dd96b26c2ddb6985 (envoi programmé le 26/12 à 10:40 UTC, puis public à l'heure) |
 | 2027-01-02 | 17:15 | Here, your teddy stands guard 🧸 (Part 1) | YT post_63c99457ec94585c (envoi programmé le 27/12 à 10:50 UTC, puis public à l'heure) |
+| 2027-01-02 | 19:15 | Here, a tag says who you'll be 🏷️ (Part 1) | YT post_cbead6f30f9d9644 (envoi programmé le 27/12 à 11:00 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.

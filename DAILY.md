@@ -50,7 +50,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 30/12 | ascenseur P1 ✅ | ballon P1 ✅ | reves-tele-2 P2 ✅ |
 | 31/12 | voeu P1 ✅ (Nouvel An, garder ce jour) | radio P1 ✅ | minuit-4 P4 ✅ (fin, garder ce jour) |
 | 01/01 | bonheur P1 ✅ | annees P1 ✅ | colis-en P1 ✅ |
-| 02/01 | peur-en P1 ✅ | doudou-en P1 ✅ | etiquette-en P1 |
+| 02/01 | peur-en P1 ✅ | doudou-en P1 ✅ | etiquette-en P1 ✅ |
 | 03/01 | chaussures-en P1 | cloche-en P1 | masque-en P1 |
 | 04/01 | deux-fois-en P1 | lit-en P1 | cent-mots-en P1 |
 | 05/01 | couleurs-en P1 | taille-en P1 | fleurs-en P1 |
