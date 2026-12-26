@@ -7,7 +7,8 @@ for s in "$@"; do
   mkdir -p work out; l=$(cat lang 2>/dev/null || echo fr)
   python3 $K/tools/tts_voicestudio.py script.txt voice.mp3 --lang $l > tts.log 2>&1 && ! grep -qE "CHECK|WARNING" tts.log &&
   python3 $K/tools/align.py voice.mp3 --script script.txt --lang $l --out work >> tts.log 2>&1 &&
-  python3 $K/tools/tighten.py voice.mp3 work/words.json >> tts.log 2>&1 && touch work/voice.ok
+  python3 $K/tools/tighten.py voice.mp3 work/words.json $([ $l = en ] && echo --max $(awk -v d="$(ffprobe -v error -show_entries format=duration -of csv=p=0 voice.mp3)" 'BEGIN{print (d > 72 ? 0.36 : 0.5)}') --min-total 45) >> tts.log 2>&1 &&
+  { [ $l = fr ] || python3 $K/tools/breathe.py voice.mp3 work/words.json >> tts.log 2>&1; } && touch work/voice.ok
   echo "$s: $([ -f work/voice.ok ] && echo ok || echo FAILED) $(ffprobe -v error -show_entries format=duration -of csv=p=0 voice.mp3) s"
 done
 voicestudio stop; echo "voices done"

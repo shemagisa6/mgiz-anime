@@ -128,6 +128,7 @@ print(f"background noise: {noise:.0f} dB under the voice")
 if noise > -35: print("WARNING: hiss behind the voice - do not use this file")
 for s, t in scores:
     if s < .85: print(f"  CHECK {s:.2f}: {t}  -> rewrite with simpler words and redo")
-# tighten.py then removes about 14 % of silence: the voice must end up between 62 and 74 s
-if dur < 71: print(f"WARNING: probably too short (~{dur * .86:.0f} s once tightened, aim for 61-74 s): lengthen the script")
-if dur > 86: print(f"WARNING: probably too long (~{dur * .86:.0f} s once tightened; the video must stay under 77 s): shorten the script")
+# French: tighten.py then removes about 14 % of silence. English (faster voice, 3.75 words/s): almost nothing to cut, breathe.py adds pauses up to 61 s
+k, lo, hi = (.86, 71, 86) if a.lang == "fr" else (.95, 50, 79)
+if dur < lo: print(f"WARNING: probably too short (~{dur * k:.0f} s once tightened, aim for 61-74 s): lengthen the script")
+if dur > hi: print(f"WARNING: probably too long (~{dur * k:.0f} s once tightened; the video must stay under 77 s): shorten the script")
