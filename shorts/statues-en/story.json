@@ -23,7 +23,7 @@
  },
  "music": {
   "mood": "mystery",
-  "stop_at_word": 90,
+  "stop_at_word": 85,
   "level": 0.5
  },
  "vignette": 0.3,
@@ -462,7 +462,7 @@
    ]
   },
   {
-   "w": 42,
+   "w": 40,
    "set": {
     "type": "square",
     "road": "#e3e7ec",
@@ -527,7 +527,7 @@
    }
   },
   {
-   "w": 52,
+   "w": 47,
    "set": {
     "type": "square",
     "road": "#e3e7ec",
@@ -592,7 +592,7 @@
    }
   },
   {
-   "w": 59,
+   "w": 54,
    "set": {
     "type": "square",
     "road": "#e3e7ec",
@@ -640,7 +640,7 @@
    "fx": [
     {
      "type": "title",
-     "w": 68,
+     "w": 63,
      "text": "3 LAPS",
      "y": 0.16,
      "size": 150
@@ -648,13 +648,13 @@
    ],
    "sfx": [
     {
-     "w": 68,
+     "w": 63,
      "kind": "tick"
     }
    ]
   },
   {
-   "w": 70,
+   "w": 65,
    "set": {
     "type": "room",
     "style": "bakery",
@@ -728,7 +728,7 @@
    }
   },
   {
-   "w": 77,
+   "w": 72,
    "set": {
     "type": "room",
     "style": "home",
@@ -807,7 +807,7 @@
    }
   },
   {
-   "w": 84,
+   "w": 79,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -832,7 +832,7 @@
    }
   },
   {
-   "w": 90,
+   "w": 85,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -861,14 +861,14 @@
    ],
    "sfx": [
     {
-     "w": 90,
+     "w": 85,
      "kind": "sting",
      "gain": 0.6
     }
    ]
   },
   {
-   "w": 93,
+   "w": 88,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -890,7 +890,7 @@
    ]
   },
   {
-   "w": 97,
+   "w": 92,
    "set": {
     "type": "square",
     "road": "#e3e7ec",
@@ -958,13 +958,13 @@
    ],
    "sfx": [
     {
-     "w": 100,
+     "w": 95,
      "kind": "sting"
     }
    ]
   },
   {
-   "w": 105,
+   "w": 100,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -1002,13 +1002,13 @@
    ],
    "sfx": [
     {
-     "w": 113,
+     "w": 105,
      "kind": "heartbeat"
     }
    ]
   },
   {
-   "w": 115,
+   "w": 107,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -1064,13 +1064,13 @@
    ],
    "sfx": [
     {
-     "w": 123,
+     "w": 115,
      "kind": "sting"
     }
    ]
   },
   {
-   "w": 127,
+   "w": 119,
    "set": {
     "type": "room",
     "style": "home",
@@ -1139,7 +1139,7 @@
      "do": "reach",
      "events": [
       {
-       "w": 132,
+       "w": 124,
        "face_to": [
         0,
         3
@@ -1164,7 +1164,7 @@
    ]
   },
   {
-   "w": 142,
+   "w": 133,
    "set": {
     "type": "room",
     "style": "school",
@@ -1190,7 +1190,7 @@
    }
   },
   {
-   "w": 152,
+   "w": 143,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -1234,13 +1234,13 @@
    ],
    "sfx": [
     {
-     "w": 155,
+     "w": 146,
      "kind": "boing"
     }
    ]
   },
   {
-   "w": 160,
+   "w": 151,
    "set": {
     "type": "room",
     "style": "school",
@@ -1264,7 +1264,7 @@
    }
   },
   {
-   "w": 166,
+   "w": 155,
    "set": {
     "type": "room",
     "style": "home",
@@ -1340,7 +1340,7 @@
    }
   },
   {
-   "w": 174,
+   "w": 163,
    "set": {
     "type": "room",
     "style": "home",
@@ -1414,7 +1414,7 @@
    }
   },
   {
-   "w": 191,
+   "w": 179,
    "set": {
     "type": "room",
     "style": "home",
@@ -1488,7 +1488,7 @@
    }
   },
   {
-   "w": 194,
+   "w": 182,
    "set": {
     "type": "room",
     "style": "home",
@@ -1562,7 +1562,7 @@
    }
   },
   {
-   "w": 205,
+   "w": 193,
    "set": {
     "type": "square",
     "road": "#e3e7ec",
@@ -1657,13 +1657,13 @@
    ],
    "sfx": [
     {
-     "w": 211,
+     "w": 199,
      "kind": "sting"
     }
    ]
   },
   {
-   "w": 214,
+   "w": 202,
    "set": {
     "type": "room",
     "style": "home",
@@ -1736,7 +1736,7 @@
    }
   },
   {
-   "w": 219,
+   "w": 207,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -1759,7 +1759,7 @@
    ]
   },
   {
-   "w": 227,
+   "w": 215,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -1795,21 +1795,21 @@
    ],
    "sfx": [
     {
-     "w": 236,
+     "w": 224,
      "kind": "thud"
     },
     {
-     "w": 238,
+     "w": 226,
      "kind": "thud"
     },
     {
-     "w": 238,
+     "w": 226,
      "kind": "thud"
     }
    ]
   },
   {
-   "w": 242,
+   "w": 228,
    "set": {
     "type": "room",
     "style": "home",
@@ -1904,7 +1904,7 @@
    }
   },
   {
-   "w": 254,
+   "w": 240,
    "set": {
     "type": "room",
     "style": "home",
@@ -1979,21 +1979,21 @@
    "fx": [
     {
      "type": "title",
-     "w": 254,
-     "text": "112",
+     "w": 240,
+     "text": "100+",
      "y": 0.16,
      "size": 170
     }
    ],
    "sfx": [
     {
-     "w": 254,
+     "w": 240,
      "kind": "thud"
     }
    ]
   },
   {
-   "w": 261,
+   "w": 246,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -2016,7 +2016,7 @@
    ]
   },
   {
-   "w": 262,
+   "w": 247,
    "set": {
     "type": "room",
     "style": "home",
@@ -2109,28 +2109,28 @@
    "fx": [
     {
      "type": "shake",
-     "w": 265,
+     "w": 250,
      "dur": 0.3,
      "amount": 0.02
     }
    ],
    "sfx": [
     {
-     "w": 265,
+     "w": 250,
      "kind": "thud"
     },
     {
-     "w": 267,
+     "w": 252,
      "kind": "thud"
     },
     {
-     "w": 268,
+     "w": 253,
      "kind": "thud"
     }
    ]
   },
   {
-   "w": 269,
+   "w": 253,
    "set": {
     "type": "room",
     "style": "home",
@@ -2224,7 +2224,7 @@
    }
   },
   {
-   "w": 274,
+   "w": 258,
    "set": {
     "type": "room",
     "style": "home",
@@ -2310,7 +2310,7 @@
    }
   },
   {
-   "w": 277,
+   "w": 261,
    "set": {
     "type": "room",
     "style": "home",
@@ -2401,7 +2401,7 @@
    ]
   },
   {
-   "w": 288,
+   "w": 270,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -2476,13 +2476,13 @@
    ],
    "sfx": [
     {
-     "w": 288,
+     "w": 270,
      "kind": "sting"
     }
    ]
   },
   {
-   "w": 298,
+   "w": 280,
    "set": {
     "type": "street",
     "grass": "#eef2f6",
@@ -2552,7 +2552,7 @@
     },
     {
      "type": "title",
-     "w": 307,
+     "w": 289,
      "text": "MY NAME",
      "y": 0.16,
      "size": 150
@@ -2560,13 +2560,13 @@
    ],
    "sfx": [
     {
-     "w": 307,
+     "w": 289,
      "kind": "sting"
     }
    ]
   },
   {
-   "w": 308,
+   "w": 290,
    "set": {
     "type": "room",
     "style": "home",
@@ -2640,7 +2640,7 @@
    "fx": [
     {
      "type": "title",
-     "w": 308,
+     "w": 290,
      "text": "PART 2?",
      "y": 0.2,
      "size": 120
@@ -2648,7 +2648,7 @@
    ],
    "sfx": [
     {
-     "w": 308,
+     "w": 290,
      "kind": "pop"
     }
    ]

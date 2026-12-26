@@ -22,7 +22,7 @@
  },
  "music": {
   "mood": "mystery",
-  "stop_at_word": 100,
+  "stop_at_word": 87,
   "level": 0.5
  },
  "vignette": 0.3,
@@ -674,14 +674,14 @@
    ],
    "sfx": [
     {
-     "w": 36,
+     "w": 35,
      "kind": "splash",
      "gain": 0.5
     }
    ]
   },
   {
-   "w": 37,
+   "w": 36,
    "set": {
     "type": "room",
     "style": "school",
@@ -720,7 +720,7 @@
    ]
   },
   {
-   "w": 46,
+   "w": 44,
    "set": {
     "type": "room",
     "style": "home",
@@ -794,7 +794,7 @@
    }
   },
   {
-   "w": 51,
+   "w": 47,
    "set": {
     "type": "room",
     "style": "home",
@@ -902,7 +902,7 @@
    "fx": [
     {
      "type": "title",
-     "w": 56,
+     "w": 51,
      "text": "NEVER COVER IT",
      "y": 0.16,
      "size": 110
@@ -910,13 +910,13 @@
    ],
    "sfx": [
     {
-     "w": 58,
+     "w": 53,
      "kind": "thud"
     }
    ]
   },
   {
-   "w": 62,
+   "w": 56,
    "set": "square",
    "look": "OVERCAST",
    "actors": [
@@ -939,14 +939,14 @@
    },
    "sfx": [
     {
-     "w": 72,
+     "w": 66,
      "kind": "sting",
      "gain": 0.6
     }
    ]
   },
   {
-   "w": 73,
+   "w": 67,
    "set": {
     "type": "room",
     "style": "home",
@@ -1068,7 +1068,7 @@
    }
   },
   {
-   "w": 81,
+   "w": 75,
    "set": {
     "type": "room",
     "style": "home",
@@ -1164,7 +1164,7 @@
    ]
   },
   {
-   "w": 91,
+   "w": 82,
    "set": {
     "type": "room",
     "style": "home",
@@ -1229,7 +1229,7 @@
      "do": "sleep",
      "events": [
       {
-       "w": 94,
+       "w": 84,
        "face": "sleepy"
       }
      ]
@@ -1263,7 +1263,7 @@
    }
   },
   {
-   "w": 98,
+   "w": 86,
    "set": {
     "type": "room",
     "style": "home",
@@ -1385,7 +1385,7 @@
    }
   },
   {
-   "w": 100,
+   "w": 87,
    "set": {
     "type": "room",
     "style": "home",
@@ -1481,13 +1481,13 @@
    ],
    "sfx": [
     {
-     "w": 100,
+     "w": 87,
      "kind": "sting"
     }
    ]
   },
   {
-   "w": 104,
+   "w": 91,
    "set": {
     "type": "room",
     "style": "home",
@@ -1583,7 +1583,7 @@
    ]
   },
   {
-   "w": 115,
+   "w": 102,
    "set": {
     "type": "room",
     "style": "home",
@@ -1705,13 +1705,13 @@
    },
    "sfx": [
     {
-     "w": 115,
+     "w": 102,
      "kind": "heartbeat"
     }
    ]
   },
   {
-   "w": 118,
+   "w": 105,
    "set": {
     "type": "room",
     "style": "home",
@@ -1813,13 +1813,13 @@
    },
    "sfx": [
     {
-     "w": 120,
+     "w": 107,
      "kind": "ding"
     }
    ]
   },
   {
-   "w": 122,
+   "w": 109,
    "set": {
     "type": "room",
     "style": "home",
@@ -1916,13 +1916,13 @@
    ],
    "sfx": [
     {
-     "w": 124,
+     "w": 111,
      "kind": "ding"
     }
    ]
   },
   {
-   "w": 126,
+   "w": 113,
    "set": {
     "type": "room",
     "style": "home",
@@ -2004,7 +2004,7 @@
    ]
   },
   {
-   "w": 130,
+   "w": 117,
    "set": {
     "type": "room",
     "style": "home",
@@ -2137,7 +2137,7 @@
    }
   },
   {
-   "w": 138,
+   "w": 125,
    "set": {
     "type": "room",
     "style": "home",
@@ -2227,14 +2227,14 @@
    ],
    "sfx": [
     {
-     "w": 151,
+     "w": 138,
      "kind": "sting",
      "gain": 0.6
     }
    ]
   },
   {
-   "w": 155,
+   "w": 139,
    "set": {
     "type": "room",
     "style": "home",
@@ -2374,7 +2374,7 @@
    ]
   },
   {
-   "w": 165,
+   "w": 149,
    "set": {
     "type": "room",
     "style": "home",
@@ -2484,7 +2484,7 @@
    }
   },
   {
-   "w": 173,
+   "w": 156,
    "set": "street",
    "look": "MORNING",
    "actors": [
@@ -2509,13 +2509,13 @@
    },
    "sfx": [
     {
-     "w": 178,
+     "w": 161,
      "kind": "whoosh"
     }
    ]
   },
   {
-   "w": 181,
+   "w": 164,
    "set": {
     "type": "square",
     "pieces": [
@@ -2568,7 +2568,7 @@
    ]
   },
   {
-   "w": 192,
+   "w": 174,
    "set": {
     "type": "room",
     "style": "home",
@@ -2722,7 +2722,7 @@
    ]
   },
   {
-   "w": 206,
+   "w": 186,
    "set": "street",
    "look": "SUNSET",
    "actors": [
@@ -2744,7 +2744,7 @@
    "fx": [
     {
      "type": "title",
-     "w": 209,
+     "w": 189,
      "text": "24 HOURS",
      "y": 0.16,
      "size": 150
@@ -2752,13 +2752,13 @@
    ],
    "sfx": [
     {
-     "w": 209,
+     "w": 189,
      "kind": "tick"
     }
    ]
   },
   {
-   "w": 215,
+   "w": 195,
    "set": {
     "type": "room",
     "style": "home",
@@ -2832,7 +2832,7 @@
    }
   },
   {
-   "w": 222,
+   "w": 202,
    "set": {
     "type": "room",
     "style": "hall",
@@ -2945,7 +2945,7 @@
    ]
   },
   {
-   "w": 236,
+   "w": 216,
    "set": {
     "type": "room",
     "style": "hall",
@@ -3050,13 +3050,13 @@
    },
    "sfx": [
     {
-     "w": 236,
+     "w": 216,
      "kind": "creak"
     }
    ]
   },
   {
-   "w": 240,
+   "w": 220,
    "set": {
     "type": "room",
     "style": "hall",
@@ -3175,13 +3175,13 @@
    ],
    "sfx": [
     {
-     "w": 240,
+     "w": 220,
      "kind": "whoosh"
     }
    ]
   },
   {
-   "w": 245,
+   "w": 225,
    "set": "square",
    "look": "OVERCAST",
    "cam": {
@@ -3211,13 +3211,13 @@
    ],
    "sfx": [
     {
-     "w": 252,
+     "w": 232,
      "kind": "sting"
     }
    ]
   },
   {
-   "w": 257,
+   "w": 236,
    "set": "street",
    "look": "OVERCAST",
    "cam": {
@@ -3250,7 +3250,7 @@
    ]
   },
   {
-   "w": 265,
+   "w": 244,
    "set": "square",
    "look": "OVERCAST",
    "actors": [
@@ -3288,7 +3288,7 @@
    ]
   },
   {
-   "w": 275,
+   "w": 254,
    "set": "square",
    "look": "OVERCAST",
    "actors": [
@@ -3329,13 +3329,13 @@
    ],
    "sfx": [
     {
-     "w": 277,
+     "w": 256,
      "kind": "heartbeat"
     }
    ]
   },
   {
-   "w": 281,
+   "w": 260,
    "set": "square",
    "look": "OVERCAST",
    "actors": [
@@ -3380,13 +3380,13 @@
    ],
    "sfx": [
     {
-     "w": 281,
+     "w": 260,
      "kind": "whoosh"
     }
    ]
   },
   {
-   "w": 291,
+   "w": 268,
    "set": "square",
    "look": "OVERCAST",
    "actors": [
@@ -3424,7 +3424,7 @@
    ]
   },
   {
-   "w": 294,
+   "w": 271,
    "set": "square",
    "look": "OVERCAST",
    "actors": [
@@ -3469,13 +3469,13 @@
    ],
    "sfx": [
     {
-     "w": 294,
+     "w": 271,
      "kind": "sting"
     }
    ]
   },
   {
-   "w": 299,
+   "w": 276,
    "set": {
     "type": "room",
     "style": "hall",
@@ -3562,7 +3562,7 @@
    "fx": [
     {
      "type": "title",
-     "w": 299,
+     "w": 276,
      "text": "PART 2?",
      "y": 0.2,
      "size": 120
@@ -3570,7 +3570,7 @@
    ],
    "sfx": [
     {
-     "w": 299,
+     "w": 276,
      "kind": "pop"
     }
    ]
