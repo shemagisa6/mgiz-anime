@@ -42,9 +42,11 @@
    "mustache": "#97948a",
    "hat": {
     "type": "tophat",
-    "color": "#97948a"
+    "color": "#97948a",
+    "band": "#97948a"
    },
-   "scale": 1.35
+   "scale": 1.35,
+   "shoes": "#97948a"
   },
   "petit": {
    "skin": "#a9a69c",
@@ -55,7 +57,8 @@
     "style": "spiky",
     "color": "#97948a"
    },
-   "scale": 0.85
+   "scale": 0.85,
+   "shoes": "#97948a"
   },
   "moi": {
    "skin": "#eec09a",

@@ -105,6 +105,8 @@ def auto(slug, phr, texts, title, highlight):
         if mt: raise SystemExit("MISSING texts: " + " | ".join(sorted(set(mt))))
         bad = [(i + 1, x["w"], y["w"]) for i, (x, y) in enumerate(zip(shots, shots[1:])) if y["w"] <= x["w"]]
         if bad: raise SystemExit(f"shots out of order: {bad}")
+        for c in L.CAST.values():  # stone characters: stone shoes and hat band too
+            if c["skin"] == c["shirt"]: c.update(shoes=c["pants"], **({"hat": dict(c["hat"], band=c["pants"])} if c.get("hat") else {}))
         save0(title, shots, cast, highlight, music, **k)
         d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
     L.W, L.save = tw, save

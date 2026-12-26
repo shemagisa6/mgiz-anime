@@ -53,11 +53,11 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 02/01 | peur-en P1 | doudou-en P1 | etiquette-en P1 |
 | 03/01 | chaussures-en P1 | cloche-en P1 | masque-en P1 |
 | 04/01 | deux-fois-en P1 | lit-en P1 | cent-mots-en P1 |
-| 05/01 | couleurs-en P1 | taille-en P1 | (à choisir 1) |
-| 06/01 | (à choisir 2) | (à choisir 3) | (à choisir 4) |
-| 07/01 | (à choisir 5) | (à choisir 6) | (à choisir 7) |
+| 05/01 | couleurs-en P1 | taille-en P1 | fleurs-en P1 |
+| 06/01 | miroirs-en P1 | couronne-noire-en P1 | pluie-en P1 |
+| 07/01 | statues-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
 
-Les 7 cases « à choisir » : les suites françaises prévues (voeu-2, cadeau-3, miroirs-3, reves-tele-3, secrets-2, statues-3, cle-2) n'ont pas de partie 1 en anglais. Proposé à Miguel : refaire en anglais les parties 1 qui ont le mieux marché (fleurs, couronne-noire, lettre-du-futur, miroirs, puis pluie, statues, reves-tele). Vérifier sa réponse dans la conversation.
+Les 7 dernières cases (choisi par Claude le 26/12, Miguel dormait et a dit de décider) : les 7 parties 1 françaises qui ont le mieux marché, refaites en anglais avec un nouveau héros chacune. Leurs storyboards viennent du français par `lib_en.auto` (les phrases des deux scripts se suivent une par une).
 
 Histoires du 03 au 07/01 : toutes écrites (scripts et storyboards dans `shorts/<nom>`, suites notées dans `shorts/series.md`). Rien après le 07/01.
 Titres du lot 2 (écrit le 25/12) : 🧸 Ici, ton doudou monte la garde · 🏷️ Ici, une étiquette dit qui tu seras · 👟 Ici, tes chaussures décident où tu vas · 🔔 Ici, une cloche sonne si on pense à toi.

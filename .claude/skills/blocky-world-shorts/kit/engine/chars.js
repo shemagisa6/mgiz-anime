@@ -120,6 +120,11 @@ function makePlastic(s, name) {
     const el = new THREE.Group(); el.position.set(0, -0.27, 0); sh.add(el); el.add(box(0.28, 0.3, 0.298, long ? sleeveM : skinM, 0, -0.09, 0, R));
     const wrist = new THREE.Group(); wrist.position.set(0, -0.22, 0); el.add(wrist); wrist.add(box(0.274, 0.15, 0.292, handM, 0, -0.065, 0, R));
     const hand = new THREE.Group(); hand.position.set(0, -0.11, 0.05); wrist.add(hand);
+    if (s.ring && side > 0) { // ring: a gold band round the block hand, with a big glowing stone in front and on the outer side
+      const gem = mat(s.ring, { emissive: s.ring, emissiveIntensity: 0.4 }), gold = mat('#e8c547');
+      wrist.add(box(0.29, 0.034, 0.308, gold, 0, -0.08, 0, 0.008));
+      for (const [x, z, w, d] of [[0, 0.158, 0.085, 0.045], [0.149, 0, 0.045, 0.085], [-0.149, 0, 0.045, 0.085]]) wrist.add(box(w, 0.075, d, gem, x, -0.08, z, 0.018));
+    }
     sh.userData.hand = hand;
     if (s.no_arm && side > 0) { sh.visible = false; up(box(0.1, 0.16, 0.16, mat('#f4f0e6'), 0.34, 1.38, 0, 0.05)); }
     up(sh); arms.push(sh); elbows.push(el); hands.push(wrist);
@@ -206,7 +211,7 @@ function addHat(neck, hat) {
   const top = 0.44;
   switch (t.type) {
     case 'cap': add(0.52, 0.14, 0.48, c || '#d23c3c', 0, top + 0.06, 0); add(0.46, 0.04, 0.2, c || '#d23c3c', 0, top + 0.0, 0.3); break;
-    case 'tophat': add(0.6, 0.04, 0.56, c || '#222', 0, top + 0.02, 0); add(0.4, 0.38, 0.38, c || '#222', 0, top + 0.22, 0); add(0.41, 0.06, 0.39, '#b8323f', 0, top + 0.07, 0); break;
+    case 'tophat': add(0.6, 0.04, 0.56, c || '#222', 0, top + 0.02, 0); add(0.4, 0.38, 0.38, c || '#222', 0, top + 0.22, 0); add(0.41, 0.06, 0.39, t.band || '#b8323f', 0, top + 0.07, 0); break;
     case 'crown': for (const [x, z] of [[-0.18, 0], [0.18, 0], [0, 0.18], [0, -0.18]]) add(x ? 0.06 : 0.42, 0.14, z ? 0.06 : 0.42, c || '#e8c547', x, top + 0.07, z); for (const x of [-0.18, 0, 0.18]) add(0.06, 0.1, 0.06, c || '#e8c547', x, top + 0.18, 0.18); break;
     case 'beanie': add(0.52, 0.2, 0.48, c || '#2f8f6f', 0, top + 0.06, 0); add(0.54, 0.06, 0.5, shade(c || '#2f8f6f', 0.8), 0, top - 0.04, 0); break;
     case 'wizard': { add(0.62, 0.04, 0.58, c || '#4b3a9c', 0, top + 0.02, 0); const cone = new THREE.Mesh(new THREE.ConeGeometry(0.28, 0.6, 4), mat(c || '#4b3a9c')); cone.rotation.y = Math.PI / 4; cone.position.set(0, top + 0.32, 0); cone.castShadow = true; neck.add(cone); break; }
