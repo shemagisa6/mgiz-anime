@@ -122,13 +122,13 @@
    "kid": true
   },
   "petite": {
-   "skin": "#f2c79b",
+   "skin": "#7a4a2c",
    "shirt": "#f0e8f4",
    "shirt_detail": "collar",
    "dress": "#c8b0e0",
    "hair": {
     "style": "long",
-    "color": "#5a3820"
+    "color": "#17120f"
    },
    "kid": true,
    "scale": 0.72

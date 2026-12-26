@@ -1,6 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from lib_story import *
-CAST["petite"] = {"skin": "#f2c79b", "shirt": "#f0e8f4", "shirt_detail": "collar", "dress": "#c8b0e0", "hair": {"style": "long", "color": "#5a3820"}, "kid": True, "scale": 0.72}
+CAST["petite"] = {"skin": "#7a4a2c", "shirt": "#f0e8f4", "shirt_detail": "collar", "dress": "#c8b0e0", "hair": {"style": "long", "color": "#17120f"}, "kid": True, "scale": 0.72}
 SAL, SALN = R("home"), R("home", night=True)
 def araignee(x, z, y): return [B(x, z, 0.16, 0.12, 0.18, y, "#1a1a1a"), B(x, z + 0.1, 0.1, 0.09, 0.08, y + 0.01, "#2a2a2a"), B(x - 0.025, z + 0.145, 0.025, 0.025, 0.01, y + 0.05, "#ff4a4a"), B(x + 0.025, z + 0.145, 0.025, 0.025, 0.01, y + 0.05, "#ff4a4a"), *[B(x + sx * 0.16, z - 0.07 + 0.05 * i, 0.18, 0.03, 0.025, y + 0.06, "#1a1a1a") for sx in (-1, 1) for i in range(4)]]
 CLASSE = R("school", *[q for x in (-1.6, 0, 1.6) for z in (-2.6, -1.2) for q in (P("table", x, z, w=1.0, d=0.6, scale=0.85), B(x, z, 0.4, 0.02, 0.28, 0.84, "#f8f4ea"), B(x + 0.28, z, 0.03, 0.02, 0.2, 0.84, "#e8c547"))], bare=True)
