@@ -9,7 +9,7 @@ TEXTS = {
  'MARDI.': 'TUESDAY.',
  'COURAGE.': 'COURAGE.',
  'CHER MOA,': 'DEER ME,',
- 'SA VA ?': 'HOW R YOO ?',
+ 'SA VA ?': 'HOW R YOO?',
  "C'EST TOA.": 'ITS YOO.',
  'NE FAIS CONFIANCE': "DON'T TRUST",
  'À PERSONNE.': 'ANYONE.',
