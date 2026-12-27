@@ -97,6 +97,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-07 | 12:15 | Here, your secrets show on your head 🔢 (Part 1) | YT post_4e1ed89e8079ad06 (envoi programmé le 28/12 à 13:40 UTC, puis public à l'heure) |
 | 2027-01-08 | 12:15 | Here, statues move when it snows ❄️ (Part 1) | YT post_acd50180b69d52f7 (envoi programmé le 28/12 à 13:50 UTC, puis public à l'heure) |
 | 2027-01-08 | 17:15 | Here, every house has a forbidden door 🚪 (Part 1) | YT post_19726c60c6036ee5 (envoi programmé le 28/12 à 14:00 UTC, puis public à l'heure) |
+| 2027-01-09 | 12:15 | Here, your secrets show on your head 🔢 (Part 2) | YT post_a032f7f40a41b283 (envoi programmé le 29/12 à 12:35 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
