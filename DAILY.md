@@ -57,6 +57,22 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 05/01 | couleurs-en P1 ✅ | taille-en P1 ✅ | fleurs-en P1 ✅ |
 | 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 | pluie-en P1 |
 | 07/01 | secrets-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
+| 08/01 | statues-en P1 | porte-interdite-en P1 | miroirs-2 P2 (français, laisse sa place du 27/12 à secrets-2) |
+| 09/01 | secrets-2-en P2 | nouvelle A P1 | cle-en P1 |
+| 10/01 | minuit-en P1 | fil-en P1 | nouvelle B P1 |
+| 11/01 | photos-en P1 | arbre-en P1 | bouton-en P1 |
+| 12/01 | nouvelle C P1 | telephone-en P1 | annees-en P1 |
+| 13/01 | livre-en P1 | secrets-3-en P3 (fin) | ballon-en P1 |
+| 14/01 | nouvelle D P1 | bus-en P1 | bonheur-en P1 |
+| 15/01 | ascenseur-en P1 | radio-en P1 | nouvelle E P1 |
+
+**Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
+- Chaque histoire garde les règles anglaises ci-dessus : héros nouveau dans `HERO`, voix « Narrator US », `lib_en.auto` à partir du storyboard français.
+- Nouvelles A à E : à écrire directement en anglais, sur la recette de « Secrets » (quelque chose s'affiche SUR toi, tout le monde le voit, la famille cache pourquoi le tien est différent). Pistes : une batterie sur le front qui dit ce qu'il te reste ; un prix au-dessus de ta tête ; ton ombre qui montre ce que tu vas faire ; ton cœur que tout le monde entend ; un minuteur jusqu'à ta rencontre la plus importante.
+- `voeu` (Nouvel An) et `cadeau` (Noël) ne se refont pas en janvier.
+- Date visée pour tout avoir programmé : le 13/01.
+
+**secrets-2 le 27/12 à 19 h 15, à faire dès que le rendu est contrôlé :** les 10 envois YouTube du 27/12 sont déjà pris (10:50 → 12:20 UTC). Donc : déplacer l'envoi de taille-en (post_7efb63a5edef41a0, publique le 05/01) au 28/12 12:50 UTC, envoyer secrets-2 le 27/12 à 12:20 UTC avec publishAt 2026-12-27T19:15:00-05:00, puis passer miroirs-2 (déjà sur YouTube) à publishAt 2027-01-08T19:15:00-05:00. Rien à supprimer. Couronne-noire-en passe alors au 28/12 13:00 UTC, pluie-en 13:10, et ainsi de suite.
 
 Les 7 dernières cases (choisi par Claude le 26/12, Miguel dormait et a dit de décider) : les 7 parties 1 françaises qui ont le mieux marché, refaites en anglais avec un nouveau héros chacune. Leurs storyboards viennent du français par `lib_en.auto` (les phrases des deux scripts se suivent une par une).
 
