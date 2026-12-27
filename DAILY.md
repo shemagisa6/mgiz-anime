@@ -57,7 +57,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 05/01 | couleurs-en P1 ✅ | taille-en P1 ✅ | fleurs-en P1 ✅ |
 | 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 ✅ | pluie-en P1 ✅ |
 | 07/01 | secrets-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
-| 08/01 | statues-en P1 | porte-interdite-en P1 | miroirs-2 P2 (français, laisse sa place du 27/12 à secrets-2) |
+| 08/01 | statues-en P1 | porte-interdite-en P1 | miroirs-2 P2 (français, laisse sa place du 27/12 à secrets-2) ✅ |
 | 09/01 | secrets-2-en P2 | batterie-en P1 | cle-en P1 |
 | 10/01 | minuit-en P1 | fil-en P1 | prix-en P1 |
 | 11/01 | photos-en P1 | arbre-en P1 | bouton-en P1 |
@@ -74,7 +74,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 - Date visée pour tout avoir programmé : le 13/01.
 
 **secrets-2 : ✅ programmée le 27/12** (post_003bba83026dd118, envoi 12:20 UTC, publique le 27/12 à 19:15). taille-en est déplacée au 28/12 12:50 UTC, couronne-noire-en au 28/12 13:00 UTC (pluie-en 13:10, et ainsi de suite).
-**🔴 À FAIRE au premier réveil après 08:00 UTC le 27/12, et avant 23:00 UTC :** décaler miroirs-2. `update_post` sur post_3005e8095c27156f avec options.youtube {privacyStatus "private", publishAt "2027-01-08T19:15:00-05:00"} et wait true. Refusé une première fois à 06:13 UTC (quota YouTube d'Uplika épuisé jusqu'à 08:00 UTC), même si Uplika affiche déjà la nouvelle date. C'est fait seulement quand la réponse n'a plus ni `errorCode` ni l'avertissement. Sinon deux vidéos sortent ce soir à 19:15. Ensuite remplacer cette ligne par ✅ et corriger posted.md.
+**✅ Fait le 27/12 à 08:01 UTC :** miroirs-2 (post_3005e8095c27156f) décalée sur YouTube au 08/01 à 19:15 Toronto, réponse sans erreur ni avertissement. À vérifier le 27/12 au soir : seule secrets-2 sort à 19:15.
 
 Les 7 dernières cases (choisi par Claude le 26/12, Miguel dormait et a dit de décider) : les 7 parties 1 françaises qui ont le mieux marché, refaites en anglais avec un nouveau héros chacune. Leurs storyboards viennent du français par `lib_en.auto` (les phrases des deux scripts se suivent une par une).
 
