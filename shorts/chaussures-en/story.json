@@ -393,7 +393,9 @@
     "size": "medium",
     "on": "lea_plage",
     "move": "push_in",
-    "yaw": 0
+    "yaw": 0,
+    "aim_y": 0.5,
+    "dist": 1.25
    },
    "fx": [],
    "sfx": [

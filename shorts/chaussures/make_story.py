@@ -31,7 +31,7 @@ shot(0, rue(), "DAY_SUN", [A("moi", [-1.1, 0], to=[1.1, 0], speed=0.75, face="sc
 shot("Et elles t'emmènent", rue(), "DAY_SUN", [A("moi", [-1.8, 0], to=[1.8, 0], speed=3.0, do="run", face="shocked")], C("full", "moi", yaw=0, dist=1.05), [F("dust", on="moi")], [N("boing", "tu ne veux pas")])
 shot("Le boulanger voulait", rue(night=True), "NIGHT", [A("boul_pyj", [-0.9, 0], to=[0.9, 0], speed=0.9, face="sleepy")], C("full", "boul_pyj", yaw=0), [], [N("tick", "voulait dormir")])
 shot("En pyjama", R("bakery"), "INDOOR_WARM", [A("boul_pyj", [0.5, -1.4], do="shrug", face="embarrassed")], C("medium", "boul_pyj", yaw=0), [], [N("boing", "En pyjama")])
-shot("Léa voulait aller", dict(type="beach"), "DAY_SUN", [A("lea_plage", [0, 0], do="cheer", face="happy", holds="ball")], C("medium", "lea_plage", yaw=0), [], [N("pop", "à la plage")])
+shot("Léa voulait aller", dict(type="beach"), "DAY_SUN", [A("lea_plage", [0, 0], do="cheer", face="happy", holds="ball")], C("medium", "lea_plage", yaw=0, aim_y=0.5, dist=1.25), [], [N("pop", "à la plage")])
 DENT = R("lab", B(0, -4.15, 2.6, 0.7, 0.08, 2.5, "#4ab0a0"), TXT("DENTISTE", 0, -4.08, 2.85, 2.3, 0.5, "#ffffff"), B(1.3, -2.8, 0.6, 1.0, 0.5, 0, "#d8e4ea"), bare=True)
 shot("Ses chaussures l'ont emmenée", DENT, "INDOOR_COOL", [A("lea_plage", [-0.5, -1.6], face="shocked", do="scared"), A("dentiste", [0.6, -2.2], face="happy", do="wave")], C("medium", [0, -1.9], yaw=0, dist=1.5), [], [N("sting", "chez le dentiste", gain=0.7)])
 shot("Et Mamie Rose a", rue(*bus(1.6, -2.6)), "DAY_SUN", [A("mamie", [-0.5, 0.2], yaw=40, do="wave", face="worried")], C("full", [0, 0], yaw=0, dist=1.15), [], [N("pop", "son bus")])

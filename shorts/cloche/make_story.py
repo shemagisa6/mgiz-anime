@@ -35,7 +35,7 @@ shot("Mais elle est toute", CLA, "INDOOR_WARM", [A("lea_rouge", [0, -1.9], do="i
 MAM = R("home", *cloche(0.95, -4.1, 1.9, 0.75), wall="#c8b8d0")
 shot("Et celle de Mamie", MAM, "INDOOR_COOL", [A("mamie", [0, -1.9], do="sad", face="sad")], C("medium", [0.2, -1.9], yaw=0, dist=1.1), [], [N("heartbeat", "plus jamais")])
 shot("Alors avec Léa", dict(type="street"), "GOLDEN", [A("moi", [-0.42, 0], do="think", face="smile"), A("lea", [0.42, 0], do="think", face="smile")], C("medium", [0, 0], yaw=0, dist=1.25), [F("hearts")], [N("tick", "on pense à elle")])
-shot("tous les dimanches", MAM, "GOLDEN", [A("mamie", [0, -1.9], do="cheer", face="happy")], C("medium", [0.2, -1.9], yaw=0, dist=1.1), [F("sparkles")], [N("bell", "tous les dimanches", gain=0.7)])
+shot("tous les dimanches", MAM, "GOLDEN", [A("mamie", [0, -1.9], do="cheer", face="happy")], C("medium", [0.2, -1.9], yaw=0, dist=1.25, aim_y=0.45), [F("sparkles")], [N("bell", "tous les dimanches", gain=0.7)])
 shot("Une seule règle", R("hall", *cloche(0.95, -4.1, 1.9, 0.75)), "INDOOR_COOL", [A("maire", [0, -1.9], do="point_up", face="determined", talk=True)], C("medium", "maire", yaw=0), [T("NE TOUCHE PAS", "ne la touche", size=110)], [N("thud", "ne la touche")])
 shot("La mienne sonne", CH, "NIGHT", [A("moi", [0, -2.8], y=0.55, do="sleep", face="worried")], X([0.9, 2.4, 1.6], [0.2, 1.25, -3.0], [0.7, 2.2, 0.8], fov=48), [T("3:00", "À trois heures", size=170)], [N("bell", "Un seul coup", gain=0.8)])
 shot("C'est sûrement Papi", SAL, "INDOOR_WARM", [A("maman", [0, -1.8], do="talk", face="smile", talk=True)], C("medium", "maman", yaw=0))

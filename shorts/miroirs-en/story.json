@@ -1137,7 +1137,9 @@
    "cam": {
     "size": "medium",
     "on": "moi_fete",
-    "move": "push_in"
+    "move": "push_in",
+    "aim_y": 0.5,
+    "dist": 1.25
    },
    "fx": [
     {

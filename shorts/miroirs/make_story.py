@@ -41,7 +41,7 @@ shot(W("Le maire dit que"), set="square", look="OVERCAST", actors=[A("maire", [0
      sfx=[{"w": W("disparaissent"), "kind": "sting", "gain": 0.6}])
 # Moi
 shot(W("Moi j'adore mon miroir"), set=ROOM_M, look="MORNING", actors=[at_mirror("moi", "happy")], cam=SIDE("moi", 0.4, 1.3))
-shot(W("Hier je me suis vu"), set=room("home"), look="DREAM", actors=[A("moi_fete", [0, -2.0], do="cheer", holds="cake", face="happy")], cam={"size": "medium", "on": "moi_fete", "move": "push_in"},
+shot(W("Hier je me suis vu"), set=room("home"), look="DREAM", actors=[A("moi_fete", [0, -2.0], do="cheer", holds="cake", face="happy")], cam={"size": "medium", "on": "moi_fete", "move": "push_in", "aim_y": 0.5, "dist": 1.25},
      fx=tom({"type": "confetti"}), sfx=[{"w": W("dix bougies"), "kind": "pop"}])
 shot(W("Mais ce matin"), set=room("home"), look="MORNING", actors=[A("moi", [-3.6, -3.4], y=0.62, do="sleep", events=[{"w": W("quand je me suis levé"), "face": "sleepy"}])],
      cam={"from": [-2.5, 1.8, -2.0], "to": [-3.6, 0.85, -3.9], "fov": 40, "end": {"from": [-2.8, 1.6, -2.6], "to": [-3.6, 0.85, -3.9], "fov": 36}})

@@ -89,6 +89,8 @@ Défaut vu après le rendu (un seul plan, même durée) : corrige `make_story.py
 Rends dans l'ordre du calendrier. Continue jusqu'au 15/01 (voir « ON CONTINUE JUSQU'À LA FIN DE L'ABONNEMENT »).
 Titres : 🔢 Ici, tes secrets s'affichent sur ta tête · 📸 Ici, les photos bougent la nuit · 🔑 Ici, tout le monde naît avec une clé · 🔴 Ici, chaque maison a un bouton rouge · 🧵 Ici, un fil rouge sort de ton poignet · 📞 Ici, les téléphones appellent hier · 📖 Ici, un livre écrit ta vie tout seul · 🚌 Ici, un bus vient te chercher la nuit · 🌳 Ici, un arbre pousse quand tu nais · 🛗 Ici, l'ascenseur a un bouton de trop · 🎈 Ici, ne lâche jamais ton ballon · 🎆 Ici, le feu d'artifice écrit ton nom · 📻 Ici, la radio dit ce qui va arriver (emoji après le titre, puis « (Partie N) »).
 
+**Visage qui clignote (trouvé et corrigé le 27/12)** : en style avatar, le visage rentrait dans la tête quand le personnage retombe d'un saut (`cheer`). Corrigé dans `chars.js`. Plans refaits : couronne-noire-en 2, 8, 14 ; chaussures-en 5 ; cloche-en 10 ; deux-fois-en 7, 13 ; cent-mots-en 5 ; couleurs-en 7 ; miroirs-en 12. Il faut ensuite renvoyer le nouveau fichier à Uplika (`update_post` avec le nouveau mediaIds) AVANT l'heure d'envoi de chaque post (posted.md). À chaque contrôle, regarder les plans de saut image par image, pas seulement les planches.
+
 ## 0. Préparer la machine
 ```bash
 bash .claude/skills/blocky-world-shorts/kit/tools/setup.sh

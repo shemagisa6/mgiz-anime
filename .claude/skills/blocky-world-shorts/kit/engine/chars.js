@@ -132,7 +132,7 @@ function makePlastic(s, name) {
   const neck = new THREE.Group(); neck.position.set(0, 1.54, 0); neck.scale.setScalar(1.1); up(neck);
   const faceMat = new THREE.MeshLambertMaterial({ map: null });
   const head = mesh(pg('head', () => barrel(0.25, 0.46, 0.055)), skinM); neck.add(head);
-  neck.add(mesh(pg('face', () => smooth(new THREE.CylinderGeometry(0.2503, 0.2503, 0.334, 24, 1, true, -0.72, 1.44))), s.mask ? skinM : faceMat, 0, 0.23, 0));
+  neck.add(mesh(pg('face', () => smooth(new THREE.CylinderGeometry(0.2508, 0.2508, 0.334, 24, 1, true, -0.72, 1.44).translate(0, 0.23, 0))), s.mask ? skinM : faceMat, 0, 0, 0)); // same origin as the head: Blender drops the shear of a squashed body, a shifted origin sank the face into the head
   if (s.mask) { const mm = mat(s.mask); neck.add(box(0.5, 0.48, 0.05, [mm, mm, mm, mm, faceMat, mm], 0, 0.225, 0.265, 0.02)); neck.add(mesh(pg('strap', () => smooth(new THREE.CylinderGeometry(0.256, 0.256, 0.05, 32, 1, true))), mat('#2a2a30'), 0, 0.27, 0)); }
   const dangle = new THREE.Group(); dangle.position.set(0, 0.36, 0); neck.add(dangle);
   const hats = (Array.isArray(s.hat) ? s.hat : [s.hat]).filter(Boolean).map((h) => typeof h === 'string' ? { type: h } : h);
