@@ -21,7 +21,7 @@ BT = R("home", *BOITE, bare=True, wall="#c8b8d0")
 MUR10 = R("home", B(0, -2.1, 1.75, 2.3, 0.06, 0.55, "#8a5a3a"), *[q for i in range(10) for q in etq(-0.4 + 0.8 * (i % 2), 0.68 + 0.43 * (i // 2))], bare=True, wall="#c8b8d0")
 GATO = [P("table", 0, -1.1, w=1.4, d=0.8), B(0, -1.1, 0.8, 0.3, 0.6, 0.96, "#f4d0e0"), B(0, -1.1, 0.82, 0.07, 0.62, 1.22, "#e8508a"), *[B(-0.32 + 0.16 * (i % 5), -1.2 + 0.2 * (i // 5), 0.035, 0.16, 0.035, 1.28, "#f4f0e6") for i in range(10)], *[B(-0.32 + 0.16 * (i % 5), -1.2 + 0.2 * (i // 5), 0.05, 0.06, 0.05, 1.45, "#ffb347", glow=1.0) for i in range(10)]]
 def rue(*p, **k): return dict(type="street", pieces=list(p), **k)
-shot(0, SAL, "INDOOR_WARM", [A("moi", [0, -1.5], do="hold", face="amazed", events=[{"t": 1.6, "face": "worried"}])], C("medium", "moi", yaw=0), [HOOK("TON FUTUR ?", 135)], [N("sting", gain=0.6)])
+shot(0, SAL, "INDOOR_WARM", [A("moi", [0, -1.5], do="hold", face="amazed", events=[{"t": 1.6, "face": "worried"}])], C("medium", "moi", dist=1.45, yaw=0), [HOOK("TON FUTUR ?", 135)], [N("sting", gain=0.6)])
 shot("Et dessus il y a", bras(["TON MÉTIER"]), "INDOOR_WARM", [], BRC, [], [N("ding", "tu vas devenir")])
 shot("Le boulanger est né", bras(["BOULANGER"], "#e0a878", "#f4f0e6"), "INDOOR_WARM", [], BRC, [], [N("pop", W("Boulanger", W("Le boulanger est né") + 3))])
 shot("À deux ans", R("bakery"), "INDOOR_WARM", [A("mini_boulanger", [0.6, -1.2], do="hold", holds="bread", face="proud")], C("full", "mini_boulanger", yaw=0, dist=1.05), [T("2 ANS", size=140)], [N("boing", "des croissants")])

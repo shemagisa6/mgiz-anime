@@ -9,7 +9,7 @@ NOTE = lambda t, x, y, c="#fff2a0": [dict(type="box", at=[x, -4.25], w=1.3, h=0.
 MAMIE = room("home", pieces=NOTE("TU AS UN CHAT", 0.6, 2.15) + NOTE("IL S'APPELLE BISCUIT", 0.6, 1.65) + NOTE("CLÉS = TIROIR", 2.4, 2.0) + NOTE("ÉTEINS LE FOUR", 2.4, 1.45, "#ffc8d8"))
 SCHOOL = room("school")
 # hook
-shot(0, set=dict(type="street"), look="OVERCAST", actors=[A("moi", [0, 0], face="scared", look=0.5, do="look_around")], cam={"size": "close", "on": "moi", "move": "push_in"},
+shot(0, set=dict(type="street"), look="OVERCAST", actors=[A("moi", [0, 0], face="scared", look=0.5, do="look_around")], cam={"size": "close", "on": "moi", "move": "push_in", "dist": 1.6},
      fx=RAIN + [{"type": "title", "t": 0, "dur": 2.4, "text": "IL VA PLEUVOIR", "y": 0.16, "size": 130}], sfx=[{"w": 0, "kind": "splash", "gain": 0.6}])
 shot(W("Tout La journée"), set=dict(type="street"), look="OVERCAST", cam={"size": "establishing", "on": [0, -6], "move": "crane_up"}, fx=RAIN + [{"type": "fade_out", "w": W("existé"), "dur": 0.5}],
      sfx=[{"w": W("s'efface"), "kind": "whoosh"}])

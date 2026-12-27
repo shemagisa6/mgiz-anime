@@ -29,7 +29,7 @@ LAV = [B(0, -4.0, 1.4, 0.24, 0.8, 0.86, "#f4f8fa"), B(0, -4.0, 0.4, 0.86, 0.4, 0
 SDB = lambda *p, **k: R("shop", *LAV, *p, bare=True, night=True, wall=CAR, window_x=30, **k)
 MIR = dict(type="room", style="shop", furnish=False, night=True, wall=CAR, window_x=30, pieces=pframe(wood="#c8ccd4", mat="#eef6fa"))
 COUL = lambda o: R("home", door(0, open=o, color="#8a5a3a", glow="#ffe0a0"), bare=True, night=True, wall="#5a6a9a")
-shot(0, MAG, "INDOOR_WARM", [A("moi", [0, -1.6], face="shocked", do="look_around")], C("medium", "moi", yaw=0), [HOOK("CHOISIS TON VISAGE", 98)], [N("sting", gain=0.6)])
+shot(0, MAG, "INDOOR_WARM", [A("moi", [0, -1.6], face="shocked", do="look_around")], C("medium", "moi", dist=1.45, yaw=0), [HOOK("CHOISIS TON VISAGE", 98)], [N("sting", gain=0.6)])
 shot("Et tu le gardes", MAG, "INDOOR_COOL", [], X([-1.2, 1.9, -1.2], [-1.0, 1.7, -4.3], [1.0, 1.9, -1.4], [0.9, 1.7, -4.3]), [], [N("thud", "toute ta vie")])
 shot("Le boulanger a choisi", R("bakery"), "INDOOR_WARM", [A("boul_m", [0, -1.7], do="hands_hips", face="laugh")], C("medium", "boul_m", yaw=0), [], [N("ding", "un sourire")])
 shot("Même quand il s'est", R("bakery"), "INDOOR_COOL", [A("boul_m", [0.3, -1.7], do="hop", face="laugh")], C("full", "boul_m", yaw=0), [T("AÏE !", "cassé le pied", size=150)], [N("thud", "cassé le pied"), N("boing", "il souriait")])

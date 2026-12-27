@@ -178,7 +178,8 @@
    "cam": {
     "size": "close",
     "on": "moi",
-    "move": "push_in"
+    "move": "push_in",
+    "dist": 1.6
    },
    "fx": [
     {
