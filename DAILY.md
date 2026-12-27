@@ -45,7 +45,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 |---|---|---|---|
 | 25/12 | reves-tele P1 ✅ | secrets P1 ✅ | fleurs-3 P3 (fin) ✅ |
 | 26/12 | cadeau-2 P2 ✅ | cle P1 ✅ | photos P1 ✅ |
-| 27/12 | bouton P1 ✅ | fil P1 ✅ | miroirs-2 P2 ✅ |
+| 27/12 | bouton P1 ✅ | fil P1 ✅ | secrets-2 P2 ✅ (miroirs-2 passe au 08/01) |
 | 28/12 | telephone P1 ✅ | livre P1 ✅ | pluie-3 P3 (fin) ✅ |
 | 29/12 | bus P1 ✅ | arbre P1 ✅ | statues-2 P2 ✅ |
 | 30/12 | ascenseur P1 ✅ | ballon P1 ✅ | reves-tele-2 P2 ✅ |
