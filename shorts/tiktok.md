@@ -31,5 +31,6 @@ En ligne avant ce jour : cadeau P1, pluie P2. Les 18 autres posts du 18 au 23/12
 | 05/01 | porte-interdite-4 P4 | lettre-du-futur-4 P4 | telephone P1 |
 | 06/01 | livre P1 | bus P1 | arbre P1 |
 | 07/01 | ascenseur P1 | ballon P1 | radio P1 |
+| 08/01 | secrets-2 P2 (français) | colis-en P1 | peur-en P1 |
 
-À partir du 08/01 : les vidéos de janvier déjà faites, dans l'ordre du calendrier YouTube (DAILY.md), jusqu'à la dernière. Garder les fichiers `shorts/*/out/*.mp4` tant qu'ils ne sont pas en ligne sur TikTok.
+À partir du 09/01 : les vidéos de janvier déjà faites, dans l'ordre du calendrier YouTube (DAILY.md), jusqu'à la dernière. Garder les fichiers `shorts/*/out/*.mp4` tant qu'ils ne sont pas en ligne sur TikTok.
