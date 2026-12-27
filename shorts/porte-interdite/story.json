@@ -2,26 +2,24 @@
  "title": "Ici, chaque maison a une porte interdite 🚪 (Partie 1)",
  "fps": 30,
  "end_hold": 1.6,
+ "actor_speed": true,
  "captions": {
   "style": "word",
   "highlight": [
    "porte",
-   "porte.",
    "portes",
-   "interdite.",
-   "Jamais.",
-   "Léa,",
-   "Papi.",
+   "interdite",
+   "Jamais",
+   "Léa",
    "Papi",
    "Mamie",
-   "Rose,",
+   "Rose",
    "clé",
-   "dorée.",
-   "prénom.",
+   "dorée",
+   "prénom",
    "Abonne-toi",
    "deux",
-   "toc,",
-   "toc."
+   "toc"
   ]
  },
  "music": {
@@ -31,16 +29,20 @@
  },
  "vignette": 0.3,
  "cast": {
-  "moi": {
-   "skin": "#f2c79b",
-   "shirt": "#2fa4a8",
-   "shirt_detail": "hoodie",
-   "pants": "#33415c",
+  "boulanger": {
+   "skin": "#e0a878",
+   "shirt": "#f4f0e6",
+   "shirt_detail": "apron",
+   "shirt2": "#ffffff",
+   "pants": "#5a5a6a",
    "hair": {
-    "style": "spiky",
-    "color": "#5a3820"
+    "style": "short",
+    "color": "#2a1a10"
    },
-   "kid": true
+   "hat": {
+    "type": "chef"
+   },
+   "mustache": true
   },
   "lea": {
    "skin": "#f7d8b8",
@@ -58,20 +60,33 @@
     "color": "#ffd84a"
    }
   },
-  "boulanger": {
-   "skin": "#e0a878",
-   "shirt": "#f4f0e6",
-   "shirt_detail": "apron",
-   "shirt2": "#ffffff",
-   "pants": "#5a5a6a",
+  "maire": {
+   "skin": "#c68a5a",
+   "shirt": "#2a2a3a",
+   "shirt_detail": "tie",
+   "shirt2": "#c8323a",
+   "pants": "#2a2a3a",
    "hair": {
-    "style": "short",
-    "color": "#2a1a10"
+    "style": "side",
+    "color": "#1a1a1a"
    },
    "hat": {
-    "type": "chef"
+    "type": "tophat",
+    "color": "#1a1a22"
    },
-   "mustache": true
+   "mustache": "#1a1a1a",
+   "scarf": "#c8a83a"
+  },
+  "maman": {
+   "skin": "#f2c79b",
+   "shirt": "#d8563a",
+   "shirt_detail": "buttons",
+   "shirt2": "#f4e0c0",
+   "pants": "#3a3a5a",
+   "hair": {
+    "style": "long",
+    "color": "#5a3820"
+   }
   },
   "mamie": {
    "skin": "#f7d8b8",
@@ -84,6 +99,17 @@
     "color": "#e8e8ee"
    },
    "glasses": true
+  },
+  "moi": {
+   "skin": "#f2c79b",
+   "shirt": "#2fa4a8",
+   "shirt_detail": "hoodie",
+   "pants": "#33415c",
+   "hair": {
+    "style": "spiky",
+    "color": "#5a3820"
+   },
+   "kid": true
   },
   "papi": {
    "skin": "#e0a878",
@@ -109,34 +135,6 @@
    },
    "glasses": true,
    "kid": true
-  },
-  "maman": {
-   "skin": "#f2c79b",
-   "shirt": "#d8563a",
-   "shirt_detail": "buttons",
-   "shirt2": "#f4e0c0",
-   "pants": "#3a3a5a",
-   "hair": {
-    "style": "long",
-    "color": "#5a3820"
-   }
-  },
-  "maire": {
-   "skin": "#c68a5a",
-   "shirt": "#2a2a3a",
-   "shirt_detail": "tie",
-   "shirt2": "#c8323a",
-   "pants": "#2a2a3a",
-   "hair": {
-    "style": "side",
-    "color": "#1a1a1a"
-   },
-   "hat": {
-    "type": "tophat",
-    "color": "#1a1a22"
-   },
-   "mustache": "#1a1a1a",
-   "scarf": "#c8a83a"
   }
  },
  "shots": [
@@ -1133,21 +1131,6 @@
       ],
       "y": 4.2,
       "color": "#5a2a5a"
-     },
-     {
-      "type": "candle",
-      "at": [
-       -1.6,
-       -4.0
-      ],
-      "y_offset": 0.0
-     },
-     {
-      "type": "candle",
-      "at": [
-       1.6,
-       -4.0
-      ]
      },
      {
       "type": "door",

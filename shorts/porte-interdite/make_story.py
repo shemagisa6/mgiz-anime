@@ -1,25 +1,6 @@
-import json
-DZ = -4.3  # door against back wall of a room
-def door(x=0.3, z=DZ, **k): return dict(type="door", at=[x, z], **k)
-def text(t, x=0.3, z=DZ + 0.12, y=1.55, w=1.3, h=0.42, color="#ff4a4a"): return dict(type="text", text=t, at=[x, z], y=y, w=w, h=h, color=color)
-def A(who, at, **k): return dict(who=who, at=at, **k)
-HOME = [dict(type="bed", at=[-3.8, -3.0]), dict(type="table", at=[3.2, -1.4]), dict(type="chair", at=[2.4, -0.8], rot=180), dict(type="shelf", at=[-2.3, -4.2], w=1.6), dict(type="rug", at=[0, 0.6]), dict(type="candle", at=[3.2, -1.4], y_offset=0.96)]
-BAKERY = [dict(type="oven", at=[-3.6, -3.4]), dict(type="counter", at=[-1.6, -0.6], w=2.4), dict(type="shelf", at=[3.8, -4.2])] + [dict(type="bread", at=[-2.4 + i * 0.8, -0.6], y_offset=1.15) for i in range(3)]
-HALL = [dict(type="banner", at=[-3, -4.3], y=4.2, color="#5a2a5a"), dict(type="banner", at=[3, -4.3], y=4.2, color="#5a2a5a"), dict(type="candle", at=[-1.6, -4.0], y_offset=0.0), dict(type="candle", at=[1.6, -4.0])]
-def room(style="home", pieces=(), **k):
-    base = {"home": HOME, "bakery": BAKERY, "hall": HALL}.get(style)
-    if base is None: return dict(type="room", style=style, pieces=list(pieces), **k)
-    return dict(type="room", style=style, furnish=False, pieces=base + list(pieces), **k)
-cast = {
- "moi": {"skin": "#f2c79b", "shirt": "#2fa4a8", "shirt_detail": "hoodie", "pants": "#33415c", "hair": {"style": "spiky", "color": "#5a3820"}, "kid": True},
- "lea": {"skin": "#f7d8b8", "shirt": "#e8508a", "shirt_detail": "collar", "pants": "#2b2b2b", "hair": {"style": "pigtails", "color": "#c8602a"}, "kid": True, "freckles": True, "hat": {"type": "bow", "color": "#ffd84a"}},
- "boulanger": {"skin": "#e0a878", "shirt": "#f4f0e6", "shirt_detail": "apron", "shirt2": "#ffffff", "pants": "#5a5a6a", "hair": {"style": "short", "color": "#2a1a10"}, "hat": {"type": "chef"}, "mustache": True},
- "mamie": {"skin": "#f7d8b8", "shirt": "#7a5aa8", "shirt_detail": "scarf", "shirt2": "#e8e4f0", "dress": "#7a5aa8", "hair": {"style": "bun", "color": "#e8e8ee"}, "glasses": True},
- "papi": {"skin": "#e0a878", "shirt": "#4a7a3a", "shirt_detail": "vest", "shirt2": "#5a3a22", "pants": "#4a4a4a", "hair": {"style": "bald"}, "beard": "#e8e4d8", "glasses": True},
- "petitpapi": {"skin": "#e0a878", "shirt": "#4a7a3a", "shirt_detail": "vest", "shirt2": "#5a3a22", "pants": "#4a4a4a", "hair": {"style": "short", "color": "#3a2a1a"}, "glasses": True, "kid": True},
- "maman": {"skin": "#f2c79b", "shirt": "#d8563a", "shirt_detail": "buttons", "shirt2": "#f4e0c0", "pants": "#3a3a5a", "hair": {"style": "long", "color": "#5a3820"}},
- "maire": {"skin": "#c68a5a", "shirt": "#2a2a3a", "shirt_detail": "tie", "shirt2": "#c8323a", "pants": "#2a2a3a", "hair": {"style": "side", "color": "#1a1a1a"}, "hat": {"type": "tophat", "color": "#1a1a22"}, "mustache": "#1a1a1a", "scarf": "#c8a83a"},
-}
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from lib_story import *
+CAST["petitpapi"] = {"skin": "#e0a878", "shirt": "#4a7a3a", "shirt_detail": "vest", "shirt2": "#5a3a22", "pants": "#4a4a4a", "hair": {"style": "short", "color": "#3a2a1a"}, "glasses": True, "kid": True}
 FORBID = dict(lock=True, color="#5a2a2a")
 S = []
 def shot(w, **k): S.append(dict(w=w, **k))
@@ -137,8 +118,5 @@ shot(254, set=room("home", night=True, pieces=[door(**OPEN, open=0.75)]), look="
 shot(260, set=room("home", night=True, pieces=[door(**OPEN, open=0.9)]), look="DARK", actors=[A("moi", [-0.45, -2.7], yaw=170, do="scared", face="scared", holds="key")],
      cam={"from": [-1.1, 1.25, 0.6], "to": [0.15, 1.0, -4.3], "fov": 42, "end": {"from": [-0.85, 1.2, -0.1], "to": [0.15, 1.0, -4.3], "fov": 40}},
      fx=[{"type": "title", "w": 260, "text": "PARTIE 2 ?", "y": 0.2, "size": 130}, {"type": "sparkles"}], sfx=[{"w": 260, "kind": "pop"}])
-story = {"title": "Ici, chaque maison a une porte interdite 🚪 (Partie 1)", "fps": 30, "end_hold": 1.6,
- "captions": {"style": "word", "highlight": ["porte", "porte.", "portes", "interdite.", "Jamais.", "Léa,", "Papi.", "Papi", "Mamie", "Rose,", "clé", "dorée.", "prénom.", "Abonne-toi", "deux", "toc,", "toc."]},
- "music": {"mood": "mystery", "stop_at_word": 244, "level": 0.5}, "vignette": 0.3, "cast": cast, "shots": S}
-json.dump(story, open("story.json", "w"), ensure_ascii=False, indent=1)
-print(len(S), "shots")
+save("Ici, chaque maison a une porte interdite 🚪 (Partie 1)", S, sorted({a["who"] for s in S for a in s.get("actors", [])}),
+     ["porte", "portes", "interdite", "Jamais", "Léa", "Papi", "Mamie", "Rose", "clé", "dorée", "prénom", "Abonne-toi", "deux", "toc"], {"mood": "mystery", "stop_at_word": 244, "level": 0.5})
