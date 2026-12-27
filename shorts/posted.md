@@ -87,6 +87,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-04 | 19:15 | Here, you get 100 words a day 💬 (Part 1) | YT post_d633695b1d5dc96c (envoi programmé le 27/12 à 12:00 UTC, puis public à l'heure) |
 | 2027-01-05 | 12:15 | Here, sadness takes your colors 🎨 (Part 1) | YT post_cb57f362faed5e87 (envoi programmé le 27/12 à 12:10 UTC, puis public à l'heure) |
 | 2027-01-05 | 17:15 | Here, shame makes you shrink 📏 (Part 1) | YT post_7efb63a5edef41a0 (envoi programmé le 27/12 à 12:20 UTC, puis public à l'heure) |
+| 2027-01-05 | 19:15 | Here, lying grows a flower on your head 🌸 (Part 1) | YT post_afabf258b03187c3 (envoi programmé le 28/12 à 12:30 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
