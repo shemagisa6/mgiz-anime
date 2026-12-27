@@ -63,7 +63,17 @@ from faster_whisper import WhisperModel
 asr = WhisperModel("/opt/voicestudio/models/whisper-small", device="cpu", compute_type="int8")
 NUM = ("zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf vingt" if a.lang == "fr" else
        "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty").split()
+TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+def spell(n):  # English number in words (Whisper writes « 99 », the script says « ninety-nine »)
+    if n <= 20: return NUM[n]
+    if n < 100: return TENS[n // 10 - 2] + (NUM[n % 10] if n % 10 else "")
+    if n < 1000: return NUM[n // 100] + "hundred" + (spell(n % 100) if n % 100 else "")
+    return spell(n // 1000) + "thousand" + (spell(n % 1000) if n % 1000 else "")
 def norm(t):
+    if a.lang == "en":
+        t = re.sub(r"(\d),(\d{3})\b", r"\1\2", t).replace("%", " percent")
+        t = re.sub(r"\$(\d+)", r"\1 dollars", t)
+        t = re.sub(r"\d{1,6}", lambda m: spell(int(m[0])), t)
     if a.lang == "fr": t = re.sub(r"\b(\d{1,2}) ?h\b", r"\1 heures", t)      # Whisper writes « 7h »
     t = re.sub(r"\b(\d{1,2})\b", lambda m: NUM[int(m[1])] if int(m[1]) <= 20 else m[1], t.lower())
     return re.sub(r"[^a-zàâäçéèêëîïôöûùüÿœæ]", "", t.replace("œ", "oe"))
