@@ -406,6 +406,7 @@
    "cam": {
     "size": "medium",
     "on": "boulanger_roi",
+    "aim_y": 0.45,
     "move": "push_in"
    }
   },
@@ -480,6 +481,7 @@
    "cam": {
     "size": "medium",
     "on": "mamie_reine",
+    "aim_y": 0.45,
     "move": "push_in"
    }
   },
@@ -577,6 +579,7 @@
    "cam": {
     "size": "medium",
     "on": "lea_reine",
+    "aim_y": 0.45,
     "move": "push_in"
    }
   },
@@ -1145,7 +1148,7 @@
     "size": "close",
     "on": "moi_noire",
     "move": "push_in",
-    "aim_y": 0.25
+    "aim_y": 0.3
    },
    "fx": [
     {
@@ -1579,6 +1582,7 @@
    "cam": {
     "size": "medium",
     "on": "moi_noire",
+    "aim_y": 0.45,
     "move": "push_in"
    },
    "fx": [
@@ -1865,28 +1869,28 @@
    "look": "NIGHT",
    "cam": {
     "from": [
-     0,
-     3,
-     18
+     -7.6,
+     3.2,
+     1.5
     ],
     "to": [
-     0,
-     6,
-     -10
+     -8.2,
+     3.9,
+     -9.1
     ],
-    "fov": 46,
+    "fov": 52,
     "end": {
      "from": [
-      0,
-      4.5,
-      15
+      -4.5,
+      3.2,
+      1.5
      ],
      "to": [
-      0,
-      6.5,
-      -10
+      -5.2,
+      3.9,
+      -9.1
      ],
-     "fov": 44
+     "fov": 52
     }
    }
   },

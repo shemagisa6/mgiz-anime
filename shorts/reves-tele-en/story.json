@@ -2882,7 +2882,8 @@
     "size": "medium",
     "on": "double",
     "angle": "straight",
-    "move": "push_in"
+    "move": "push_in",
+    "aim_y": 0.5
    },
    "fx": [
     {

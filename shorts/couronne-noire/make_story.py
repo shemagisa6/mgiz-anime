@@ -21,16 +21,16 @@ shot(14, set=dict(type="castle"), look="DAY_SUN", actors=[A("boulanger_roi", [0,
      crowd={"n": 14, "w": 8, "d": 3, "at": [0, -3.2], "face_to": "boulanger_roi", "do": ["cheer", "bow", "idle"], "face": ["happy", "amazed"], "kids": "mixed"},
      cam={"size": "full", "on": "boulanger_roi", "angle": "low", "move": "push_in"}, sfx=[{"w": 21, "kind": "bell"}])
 shot(22, set=room("bakery"), look="GOLDEN", actors=[A("boulanger_roi", [0.6, -2.6], do="point_up", face="happy", talk=True)],
-     cam={"size": "medium", "on": "boulanger_roi", "move": "push_in"})
+     cam={"size": "medium", "on": "boulanger_roi", "aim_y": 0.45, "move": "push_in"})
 shot(29, set="square", look="DAY_SUN", actors=[A("boulanger_roi", [0, -0.5], do="give", holds="bread", face="laugh")],
      crowd={"n": 10, "w": 6, "d": 2, "at": [0, -2.4], "face_to": "boulanger_roi", "do": ["cheer", "eat"], "face": ["happy", "love"], "kids": "mixed"},
      cam={"size": "full", "on": "boulanger_roi", "move": "orbit_left"}, fx=[{"type": "confetti"}], sfx=[{"w": 30, "kind": "pop"}])
 shot(35, set="square", look="MORNING", actors=[A("mamie_reine", [0, 0], do="point", face="determined", talk=True)],
-     cam={"size": "medium", "on": "mamie_reine", "move": "push_in"})
+     cam={"size": "medium", "on": "mamie_reine", "aim_y": 0.45, "move": "push_in"})
 shot(44, set=dict(type="street", night=False), look="MORNING", crowd={"n": 10, "w": 8, "d": 3, "at": [0, 0], "do": ["sleep"], "face": ["sleepy"], "kids": "mixed"},
      cam={"size": "wide", "on": [0, 0], "angle": "high", "move": "crane_up"}, sfx=[{"w": 48, "kind": "boing", "gain": 0.6}])
 shot(51, set=SCHOOL(), look="INDOOR_WARM", actors=[A("lea_reine", [0, -2.6], do="hands_hips", face="smug")],
-     cam={"size": "medium", "on": "lea_reine", "move": "push_in"})
+     cam={"size": "medium", "on": "lea_reine", "aim_y": 0.45, "move": "push_in"})
 shot(56, set=SCHOOL(), look="INDOOR_WARM", actors=[A("lea_reine", [0, -1.2], do="cheer", face="happy")],
      crowd={"n": 10, "w": 6, "d": 1.4, "at": [0, -3.2], "face_to": "lea_reine", "kids": "kids", "do": ["cheer", "jump"], "face": ["happy", "laugh"]},
      cam={"size": "full", "on": [0, -2.0], "move": "push_in"}, fx=[{"type": "confetti"}], sfx=[{"w": 59, "kind": "ding"}])
@@ -48,7 +48,7 @@ shot(106, set=room("home"), look="MORNING", actors=[A("moi_noire", [-3.6, -2.95]
 shot(109, set=room("home"), look="MORNING", actors=[A("moi_noire", [0, -2.0], do="look_around", face="confused", events=[{"w": 122, "do": "cheer", "face": "happy"}])],
      cam={"size": "medium", "on": "moi_noire", "move": "push_in", "aim_y": 0.3}, sfx=[{"w": 123, "kind": "ding"}])
 shot(124, set=room("home"), look="INDOOR_COOL", actors=[A("moi_noire", [0, -2.0], face="shocked", do="scared")],
-     cam={"size": "close", "on": "moi_noire", "move": "push_in", "aim_y": 0.25}, fx=[{"type": "flash", "w": 131, "dur": 0.25}], sfx=[{"w": 131, "kind": "sting"}])
+     cam={"size": "close", "on": "moi_noire", "move": "push_in", "aim_y": 0.3}, fx=[{"type": "flash", "w": 131, "dur": 0.25}], sfx=[{"w": 131, "kind": "sting"}])
 # la rue
 shot(132, set="street", look="OVERCAST", actors=[A("moi_noire", [0, 1.0], yaw=180, do="idle", face="worried")],
      crowd={"n": 14, "w": 8, "d": 3, "at": [0, -2], "face_to": "moi_noire", "do": ["scared", "idle"], "face": ["scared", "worried", "shocked"], "kids": "mixed"},
@@ -66,10 +66,10 @@ shot(177, set=CASTLE_D, look="OVERCAST", actors=[A("moi_noire", [0.6, 2], yaw=18
      fx=[{"type": "title", "w": 184, "text": "100 ANS", "y": 0.14, "size": 150}], sfx=[{"w": 183, "kind": "creak"}])
 # coucher du soleil
 shot(186, set="street", look="SUNSET", actors=[A("moi_noire", [0, 0], do="reach", face="determined", events=[{"w": 195, "do": "shiver", "face": "scared"}])],
-     cam={"size": "medium", "on": "moi_noire", "move": "push_in"}, fx=[{"type": "shake", "w": 195, "dur": 0.4, "amount": 0.03}], sfx=[{"w": 195, "kind": "thud"}])
+     cam={"size": "medium", "on": "moi_noire", "aim_y": 0.45, "move": "push_in"}, fx=[{"type": "shake", "w": 195, "dur": 0.4, "amount": 0.03}], sfx=[{"w": 195, "kind": "thud"}])
 shot(200, set=CASTLE_N, look="NIGHT", actors=[A("moi_noire", [0.6, 3], yaw=180, face="scared")], cam={"from": [1.2, 1.5, 9], "to": [0, 5, -10], "fov": 48, "end": {"from": [1.1, 1.5, 7.5], "to": [0, 5, -10], "fov": 46}},
      fx=[{"type": "flash", "w": 202, "dur": 0.2}], sfx=[{"w": 202, "kind": "magic"}, {"w": 210, "kind": "ding"}, {"w": 211, "kind": "ding"}, {"w": 212, "kind": "ding"}])
-shot(210, set=CASTLE_N, look="NIGHT", cam={"from": [0, 3, 18], "to": [0, 6, -10], "fov": 46, "end": {"from": [0, 4.5, 15], "to": [0, 6.5, -10], "fov": 44}})
+shot(210, set=CASTLE_N, look="NIGHT", cam={"from": [-7.6, 3.2, 1.5], "to": [-8.2, 3.9, -9.1], "fov": 52, "end": {"from": [-4.5, 3.2, 1.5], "to": [-5.2, 3.9, -9.1], "fov": 52}})
 shot(213, set=CASTLE_N, look="NIGHT", actors=[A("inconnu", [0, -13.4], y=12, face_to="moi_noire", do="wave"), A("moi_noire", [0, 3], hidden=True)],
      cam={"from": [0, 1.6, 6], "to": [0, 11, -13.4], "fov": 40, "end": {"from": [0, 1.6, 5], "to": [0, 12.8, -13.4], "fov": 22}}, sfx=[{"w": 222, "kind": "heartbeat"}])
 shot(222, set=CASTLE_N, look="NIGHT", actors=[A("inconnu", [0, -13.4], y=12, face_to="moi_noire", do="wave", face="smile"), A("moi_noire", [0, 3], hidden=True)],

@@ -136,7 +136,7 @@ function makePlastic(s, name) {
   if (s.mask) { const mm = mat(s.mask); neck.add(box(0.5, 0.48, 0.05, [mm, mm, mm, mm, faceMat, mm], 0, 0.225, 0.265, 0.02)); neck.add(mesh(pg('strap', () => smooth(new THREE.CylinderGeometry(0.256, 0.256, 0.05, 32, 1, true))), mat('#2a2a30'), 0, 0.27, 0)); }
   const dangle = new THREE.Group(); dangle.position.set(0, 0.36, 0); neck.add(dangle);
   const hats = (Array.isArray(s.hat) ? s.hat : [s.hat]).filter(Boolean).map((h) => typeof h === 'string' ? { type: h } : h);
-  plasticHair(neck, dangle, s.hair, hats.some((h) => ['cap', 'cap_back', 'beanie', 'tophat', 'chef', 'crown', 'straw', 'helmet', 'hood'].includes(h.type)));
+  plasticHair(neck, dangle, s.hair, hats.some((h) => ['cap', 'cap_back', 'beanie', 'tophat', 'chef', 'straw', 'helmet', 'hood'].includes(h.type)));
   for (const h of hats) plasticHat(neck, h, s.hair?.style);
   if (s.beard) { const bm = mat(s.beard === true ? (s.hair?.color || '#ddd') : s.beard); neck.add(mesh(pg('beard', () => smooth(new THREE.CylinderGeometry(0.272, 0.25, 0.13, 28, 1, false, -1.45, 2.9))), bm, 0, 0.045, 0), box(0.26, 0.12, 0.09, bm, 0, -0.03, 0.215, 0.04)); }
   let cape = null;
@@ -184,6 +184,9 @@ function plasticHat(neck, t, hairStyle) {
       g.add(box(0.045, 0.2, 0.045, mat('#4aa84a'), 0, 0.06, 0, 0.018), box(0.13, 0.05, 0.05, mat('#5cc05c'), 0.07, 0.06, 0, 0.02));
       for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2; const b = box(0.15, 0.15, 0.08, m, Math.sin(a) * 0.115, 0.27 + Math.cos(a) * 0.115, 0, 0.035); b.rotation.z = -a; g.add(b); }
       g.add(box(0.12, 0.12, 0.11, mat('#f7d64a'), 0, 0.27, 0.01, 0.045)); neck.add(g); break; }
+    case 'crown': { // worn on top of the real hair, never on a bare skull
+      const g = new THREE.Group(), bare = !hairStyle || hairStyle === 'bald'; g.scale.setScalar(bare ? 1 : 1.12); g.position.y = bare ? 0 : hairStyle === 'afro' ? 0.28 : ['swoop', 'side', 'messy', 'spiky', 'anime', 'curly', 'waves'].includes(hairStyle) ? 0.07 : 0;
+      addHat(g, t); neck.add(g); break; }
     default: addHat(neck, t);
   }
 }
