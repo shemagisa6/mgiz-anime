@@ -54,7 +54,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 03/01 | chaussures-en P1 ✅ | cloche-en P1 ✅ | masque-en P1 ✅ |
 | 04/01 | deux-fois-en P1 ✅ | lit-en P1 ✅ | cent-mots-en P1 ✅ |
 | 05/01 | couleurs-en P1 ✅ | taille-en P1 ✅ | fleurs-en P1 ✅ |
-| 06/01 | miroirs-en P1 | couronne-noire-en P1 | pluie-en P1 |
+| 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 | pluie-en P1 |
 | 07/01 | statues-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
 
 Les 7 dernières cases (choisi par Claude le 26/12, Miguel dormait et a dit de décider) : les 7 parties 1 françaises qui ont le mieux marché, refaites en anglais avec un nouveau héros chacune. Leurs storyboards viennent du français par `lib_en.auto` (les phrases des deux scripts se suivent une par une).
