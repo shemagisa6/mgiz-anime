@@ -3,13 +3,13 @@ from lib_story import *
 Y = {"kid": 1.88, "adult": 2.22, "chef": 2.75, "bun": 2.42, "hat": 2.85}
 def num(n, x, z, h="adult", color="#ffd84a", s=1.0): return TXT(str(n), x, z, Y[h], 0.5 * s, 0.5 * s, color)
 CAST["moi_f"] = dict(CAST["moi"], skin="#d8d0d8", shirt="#7ab8c0", hands="#d8d0d8")
-CAST["bebe"] = {"skin": "#f2c79b", "shirt": "#2fa4a8", "pants": "#33415c", "hair": {"style": "spiky", "color": "#5a3820"}, "kid": True, "scale": 0.5}
+CAST["bebe"] = dict({k: v for k, v in CAST["moi"].items() if k != "shirt_detail"}, scale=0.5)
 def rue(*p, **k): return dict(type="street", pieces=list(p), **k)
 CHL = lambda *p: R("home", *p, bare=True, wall="#f0c8d8")
 MAI = lambda *p, **k: R("hall", *p, **k)
 LIVRE = [P("table", 0, -1.4, w=1.7, d=1.0), B(0, -1.4, 1.3, 0.12, 0.8, 0.96, "#7a2a2a"), *[B(sx * 0.32, -1.4, 0.6, 0.06, 0.72, 1.07, "#f4ecd8") for sx in (-1, 1)], *[B(sx * 0.32, -1.66 + 0.1 * i, 0.44, 0.012, 0.03, 1.13, "#5a5a6a") for sx in (-1, 1) for i in range(6)]]
 LP = [B(0, -1.0, 1.9, 2.0, 0.05, 0.45, "#f4ecd8"), B(0, -0.97, 0.03, 2.0, 0.03, 0.45, "#c8b890"), *[TXT(t, x, -0.95, y, 0.6, 0.18, "#2a2a3a", "#f4ecd8") for t, x, y in (("LÉA", -0.36, 2.1), ("THOMAS", 0.36, 2.1), ("INÈS", -0.36, 1.76), ("LUCAS", 0.36, 1.76), ("ZOÉ", -0.36, 1.42), ("ADAM", 0.36, 1.42), ("JADE", -0.36, 1.08))], B(0.36, -0.955, 0.6, 0.03, 0.01, 1.0, "#c8202c")]
-DESS = [B(0, -1.0, 1.5, 1.9, 0.04, 0.5, "#fbf6e8"), B(0, -0.97, 0.34, 0.34, 0.02, 1.72, "#f2c79b"), B(0, -0.97, 0.38, 0.12, 0.03, 2.02, "#5a3820"), *[B(sx * 0.08, -0.955, 0.05, 0.06, 0.01, 1.88, "#1a1a22") for sx in (-1, 1)], B(0, -0.955, 0.14, 0.025, 0.01, 1.78, "#1a1a22"), B(0, -0.97, 0.44, 0.52, 0.02, 1.18, "#2fa4a8"), *[B(sx * 0.12, -0.97, 0.17, 0.42, 0.02, 0.74, "#33415c") for sx in (-1, 1)], *[B(sx * 0.3, -0.97, 0.12, 0.44, 0.02, 1.24, "#2fa4a8") for sx in (-1, 1)]]
+DESS = [B(0, -1.0, 1.5, 1.9, 0.04, 0.5, "#fbf6e8"), B(0, -0.97, 0.34, 0.34, 0.02, 1.72, CAST["moi"]["skin"]), B(0, -0.97, 0.38, 0.12, 0.03, 2.02, CAST["moi"]["hair"]["color"]), *[B(sx * 0.08, -0.955, 0.05, 0.06, 0.01, 1.88, "#1a1a22") for sx in (-1, 1)], B(0, -0.955, 0.14, 0.025, 0.01, 1.78, "#1a1a22"), B(0, -0.97, 0.44, 0.52, 0.02, 1.18, CAST["moi"]["shirt"]), *[B(sx * 0.12, -0.97, 0.17, 0.42, 0.02, 0.74, CAST["moi"]["pants"]) for sx in (-1, 1)], *[B(sx * 0.3, -0.97, 0.12, 0.44, 0.02, 1.24, CAST["moi"]["shirt"]) for sx in (-1, 1)]]
 shot(0, rue(num(2, -1.25, -0.9), num(1, 1.25, -0.9, "bun")), "MORNING", [A("moi", [0, 0.6], do="scared", face="scared"), A("papi", [-1.25, -0.9], face_to="moi", face="worried"), A("mamie", [1.25, -0.9], face_to="moi", face="worried")], C("medium", "moi", yaw=0, angle="straight", dist=1.15, aim_y=0.15), [HOOK("JE N'EXISTE PAS ?", 108)], [N("sting", gain=0.6)])
 shot("Et sur la mienne", R("home"), "INDOOR_COOL", [A("moi", [0, -1.7], do="point_up", face="worried")], C("medium", "moi", yaw=0, aim_y=0.2), [], [N("thud", "il n'y a rien")])
 shot("J'ai touché mon", R("home"), "INDOOR_COOL", [A("moi", [0, -1.7], do="hold", face="confused")], C("close", "moi", yaw=0), [], [N("tick", "mon nez"), N("tick", "mes bras"), N("pop", "bien là")])

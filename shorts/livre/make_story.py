@@ -36,7 +36,7 @@ shot("Je me suis retourné", BIBN, "SPOOKY", [A("moi", [0, -1.2], yaw=150, face=
 ENCRE = [B(dx, -0.955, w, h, 0.012, 0.92 + dy, "#15152a") for dx, dy, w, h in ((-0.2, 0.2, 0.2, 0.16), (-0.12, 0.08, 0.06, 0.14), (0.15, 0.3, 0.12, 0.1), (0.05, 0.12, 0.05, 0.05))]
 st, cm = page("IL TOUCHE", "LA PAGE.", "", "")
 shot("Alors j'ai touché", dict(st, pieces=st["pieces"] + ENCRE), "INDOOR_COOL", [], cm, [], [N("sting", "encore mouillée")])
-MB = [B(0.0, -1.28, 0.26, 0.26, 0.24, 1.1, "#f2c79b"), *[B(dx, -1.17, 0.05, 0.15, 0.06, 1.33, "#15152a") for dx in (-0.08, 0, 0.08)]]
+MB = [B(0.0, -1.28, 0.26, 0.26, 0.24, 1.1, CAST["moi"]["skin"]), *[B(dx, -1.17, 0.05, 0.15, 0.06, 1.33, "#15152a") for dx in (-0.08, 0, 0.08)]]
 shot("Tous les livres s'écrivent", BIB, "INDOOR_WARM", [], X([-1.0, 2.2, 0.6], [0.6, 2.2, -4.2], [0.8, 2.0, -0.6]), [F("sparkles")], [N("magic", "tout seuls")])
 PLUME = [B(0, -1.0, 1.25, 1.1, 0.03, 0.9, "#f4ecd8"), *[B(-0.05 - 0.03 * i, -0.95, 0.9 - 0.2 * (i % 2), 0.035, 0.012, 1.75 - 0.16 * i, "#2a2a3a") for i in range(4)], *[B(0.42 + 0.05 * i, -0.86, 0.09, 0.14, 0.05, 1.16 + 0.12 * i, "#ffffff" if i else "#e8c547") for i in range(5)]]
 shot("Pas le mien", R("shop", *PLUME, night=True, bare=True, wall="#5a4634"), "DARK", [], X([0.3, 1.6, 1.4], [0, 1.45, -1.0], [0.15, 1.55, 0.7]), [], [N("sting", "à la main")])

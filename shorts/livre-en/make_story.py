@@ -1,0 +1,48 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import lib_en
+# French words -> English words by sentence (lib_en.auto); PHR only where the word order differs
+PHR = {
+ 'la bibliothèque': 'the library',
+ 'pain chaud': 'warm bread',
+ 'douze tomes': 'twelve volumes',
+ 'pas fini': 'not done',
+ 'bêtises': 'trouble',
+ 'la dernière page': 'the last page',
+ 'jamais': 'never',
+ 'pas de livre': "don't have a book",
+ 'de sujet': 'the subject',
+ 'la dernière étagère': 'the last shelf',
+ 'turquoise': 'turquoise',
+ 'mon nom': 'my name',
+ 'ouvert': 'opened',
+ 'encore mouillée': 'still wet',
+ 'tout seuls': 'themselves',
+ 'à la main': 'by hand',
+ "taches d'encre": 'ink stains',
+ 'une petite porte': 'a little door',
+ 'de la lumière': 'light',
+ "l'a inventé": 'made him up',
+ 'la poignée': 'the doorknob',
+}
+TEXTS = {
+ 'PARTIE 2 ?': 'PART 2?',
+ 'IL OUVRE': 'HE OPENS',
+ '12 TOMES': '12 VOLUMES',
+ 'DERRIÈRE LUI.': 'BEHIND HIM.',
+ 'FIN ?': 'THE END?',
+ 'IL A PEUR.': 'HE IS SCARED.',
+ 'CELUI QUI': 'THE ONE WHO',
+ 'NE LIS PAS LA FIN': "DON'T READ THE END",
+ 'JAMAIS': 'NEVER',
+ 'LE LIVRE.': 'THE BOOK.',
+ 'LA PAGE.': 'THE PAGE.',
+ 'IL ENTEND': 'HE HEARS',
+ 'ET IL RENCONTRE': 'AND HE MEETS',
+ 'IL OUVRE LA PORTE,': 'HE OPENS THE DOOR,',
+ 'IL TOUCHE': 'HE TOUCHES',
+ 'UN BRUIT': 'A NOISE',
+ "L'A INVENTÉ.": 'MADE HIM UP.',
+ 'MOI': 'ME',
+}
+lib_en.auto('livre', PHR, TEXTS, 'Here, a book writes your life by itself 📖 (Part 1)',
+            ['life', 'book', 'books', 'never', 'last', 'lost', 'turquoise', 'name', 'scared', 'true', 'noise', 'ink', 'wet', 'hand', 'door', 'made', 'Subscribe'])

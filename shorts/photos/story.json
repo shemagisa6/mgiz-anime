@@ -2,6 +2,7 @@
  "title": "Ici, les photos bougent la nuit 📸 (Partie 1)",
  "fps": 30,
  "end_hold": 1.6,
+ "actor_speed": true,
  "captions": {
   "style": "word",
   "highlight": [

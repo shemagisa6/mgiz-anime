@@ -2,6 +2,7 @@
  "title": "Ici, un livre écrit ta vie tout seul 📖 (Partie 1)",
  "fps": 30,
  "end_hold": 1.6,
+ "actor_speed": true,
  "captions": {
   "style": "word",
   "highlight": [

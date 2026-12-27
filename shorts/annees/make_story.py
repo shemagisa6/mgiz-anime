@@ -15,7 +15,7 @@ SAL, SALN = R("home"), R("home", night=True)
 BUR = [P("table", 0, -2.6, w=1.8, d=0.9, color="#6a4a2e"), B(0, -2.1, 0.8, 0.22, 0.06, 0.66, "#8a5a32"), B(0, -2.05, 0.12, 0.05, 0.04, 0.75, "#e8c547")]
 CH = lambda *p, **k: R("home", P("bed", -1.6, -3.2), P("table", 1.4, -3.4, w=0.9, d=0.7), P("candle", 1.6, -3.4, y_offset=0.96), *p, bare=True, night=True, wall="#7a86a8", **k)
 LITM = lambda *p: R("home", P("bed", 0, -2.6), *p, bare=True, night=True, wall="#7a86a8")
-CADRE = [B(1.2, -3.2, 0.34, 0.4, 0.04, 0.98, "#7a4a2a"), B(1.2, -3.17, 0.28, 0.34, 0.02, 1.01, "#e8d8b0"), *[B(1.2 + dx, -3.15, 0.09, 0.12, 0.02, 1.05, "#2fa4a8") for dx in (-0.06, 0.06)], *[B(1.2 + dx, -3.15, 0.09, 0.09, 0.02, 1.18, "#f2c79b") for dx in (-0.06, 0.06)]]
+CADRE = [B(1.2, -3.2, 0.34, 0.4, 0.04, 0.98, "#7a4a2a"), B(1.2, -3.17, 0.28, 0.34, 0.02, 1.01, "#e8d8b0"), *[B(1.2 + dx, -3.15, 0.09, 0.12, 0.02, 1.05, CAST["moi"]["shirt"]) for dx in (-0.06, 0.06)], *[B(1.2 + dx, -3.15, 0.09, 0.09, 0.02, 1.18, CAST["moi"]["skin"]) for dx in (-0.06, 0.06)]]
 def ph(*p, **k): return dict(type="snow", village=False, pieces=pframe() + list(p), **k)
 CHATEAU = dict(type="castle", carpet_color="#7a5aa8")
 shot(0, MARCHE, "DAY_SUN", [A("moi", [0, 0.2], do="shrug", face="shocked", events=[{"t": 1.6, "face": "worried"}])], C("medium", "moi", yaw=0, angle="straight"), [HOOK("TU PAIES EN ANNÉES", 100)], [N("sting", gain=0.6)])
