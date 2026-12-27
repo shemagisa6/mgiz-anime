@@ -7,13 +7,13 @@ PHR = {
  'éteint la lumière': 'turns off',
  'même debout': 'standing up',
  'trois réveils': 'three alarms',
- 'Onze heures': 'eleven thirty',
  'à clé': 'lock',
  'se déverrouiller': 'unlock',
  'ont ouvert les yeux': 'opened their eyes',
  'Je suis sorti': 'I went outside',
 }
 TEXTS = {
+ 'NE TE RÉVEILLE PAS': "DON'T WAKE UP",
  '23:59': '11:59 PM',
  '00:00': '12:00',
  'PARTIE 2 ?': 'PART 2?',

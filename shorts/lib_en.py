@@ -81,7 +81,7 @@ def run(slug, phr, texts, title, highlight):
         bad = [(i, a, b) for i, (a, b) in enumerate(zip(ws, ws[1:])) if b <= a]
         if bad: raise SystemExit(f"shots out of order: {bad}")
         save0(title, shots, cast, highlight, music, **k)
-        d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
+        retime()
     L.W, L.save = tw, save
     runpy.run_path(os.path.join(HERE, slug, "make_story.py"))
 
@@ -95,6 +95,18 @@ def sentences(path):
             if re.search(r"[.!?…:][»\"”]?$", t) and cur: out.append((l, n, cur)); n += cur; cur = 0
         if cur: out.append((l, n, cur)); n += cur
     return out
+def retime(path="story.json"):
+    """An effect, title or event anchored on an earlier occurrence of its word (before its shot) moves to the occurrence inside the shot."""
+    d = json.load(open(path)); ws = [L._norm(x["w"]) for x in json.load(open("work/words.json"))["words"]]; S = d["shots"]
+    for i, s in enumerate(S):
+        end = S[i + 1]["w"] if i + 1 < len(S) else len(ws)
+        for o in s.get("fx", []) + s.get("sfx", []) + [e for a in s.get("actors", []) for e in a.get("events", [])]:
+            w = o.get("w")
+            if isinstance(w, int) and w < s["w"] - 3:
+                j = next((j for j in range(s["w"], end) if ws[j] == ws[w]), None)
+                if j is not None: print(f"shot {i + 1}: {o.get('kind') or o.get('type') or 'event'} {ws[w]!r} moved {w} -> {j}"); o["w"] = j
+    d["style"] = "plastic"; json.dump(d, open(path, "w"), ensure_ascii=False, indent=1)
+
 def auto(slug, phr, texts, title, highlight):
     fr = sentences(os.path.join(HERE, slug, "script.txt")); en = sentences("script.txt")
     a, b = [s[0] for s in fr], [s[0] for s in en]
@@ -130,7 +142,7 @@ def auto(slug, phr, texts, title, highlight):
         for c in L.CAST.values():  # stone characters: stone shoes and hat band too
             if c["skin"] == c["shirt"]: c.update(shoes=c["pants"], **({"hat": dict(c["hat"], band=c["pants"])} if c.get("hat") else {}))
         save0(title, shots, cast, highlight, music, **k)
-        d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
+        retime()
     L.W, L.save = tw, save
     runpy.run_path(os.path.join(HERE, slug, "make_story.py"))
 
@@ -140,4 +152,4 @@ def done(title, highlight):
     ws = [x["w"] for x in L.S]; bad = [(i + 1, a, b) for i, (a, b) in enumerate(zip(ws, ws[1:])) if b <= a]
     if bad: raise SystemExit(f"shots out of order: {bad}")
     L.end(title, highlight)
-    d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
+    retime()

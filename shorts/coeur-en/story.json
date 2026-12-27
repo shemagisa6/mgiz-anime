@@ -1432,11 +1432,11 @@
    "sfx": [
     {
      "kind": "heartbeat",
-     "w": 15
+     "w": 85
     },
     {
      "kind": "heartbeat",
-     "w": 16
+     "w": 86
     },
     {
      "kind": "heartbeat",

@@ -14,8 +14,10 @@ def ring(face="sleepy", face_to="lea", do="idle", r=2.3, cx=0.0, cz=-1.5):
         out.append(A(who, [round(cx + r * math.cos(a), 2), round(cz + r * math.sin(a), 2)], face_to=face_to, face=face, do=do))
     return out
 # la règle
-shot(0, set=dict(type="square", night=True, hour=0, minute=0), look="NIGHT", cam={"size": "establishing", "on": [0, -3], "move": "crane_up"}, fx=[{"type": "fireflies"}, {"type": "title", "w": W("À minuit pile"), "text": "00:00", "y": 0.3, "size": 150}],
-     sfx=[{"w": W("À minuit pile"), "kind": "bell"}])
+shot(0, set=dict(type="square", night=True, hour=0, minute=0), look="NIGHT", actors=[A("moi", [0, 0.2], do="idle", face="shocked", events=[{"t": 1.0, "do": "scared", "face": "scared"}]),
+     A("maman", [-1.0, -2.6], face="sleepy", do="idle"), A("maire", [1.0, -2.7], face="sleepy", do="idle"), A("boulanger", [-2.5, -3.2], face="sleepy", do="idle"), A("mamie", [2.5, -3.2], face="sleepy", do="idle")],
+     cam={"size": "medium", "on": "moi", "angle": "straight", "move": "push_in", "dist": 1.45}, fx=[{"type": "title", "t": 0, "dur": 2.4, "text": "NE TE RÉVEILLE PAS", "y": 0.1, "size": 125}],
+     sfx=[{"w": 0, "kind": "sting", "gain": 0.6}, {"w": W("À minuit pile"), "kind": "bell"}])
 shot(W("Tout le monde", after=W("doit dormir")), set=room("home", night=True), look="DARK", actors=[A("moi", [-3.8, -3.6], y=0.62, do="sleep", face="sleepy")],
      cam={"from": [-2.2, 2.6, -0.8], "to": [-3.8, 0.7, -3.4], "fov": 40, "end": {"from": [-2.6, 2.3, -1.6], "to": [-3.8, 0.7, -3.4], "fov": 36}})
 shot(W("Pas de film"), set=room("home"), look="INDOOR_WARM", actors=[A("moi", [0, -2.0], do="headshake", face="sad")], cam={"size": "medium", "on": "moi", "move": "push_in"})
@@ -37,7 +39,7 @@ shot(W("Le maire dit juste"), set="square", look="OVERCAST", actors=[A("maire", 
 shot(W("Moi je me suis toujours"), set=room("home"), look="INDOOR_WARM", actors=[A("moi", [0, -2.0], do="think", face="confused")], cam={"size": "medium", "on": "moi", "move": "orbit_right"})
 shot(W("Alors hier soir"), set=room("home", night=True), look="DARK", actors=[A("moi", [-3.8, -3.6], y=0.62, do="sleep", face="sleepy")],
      cam={"from": [-2.2, 2.6, -0.8], "to": [-3.8, 0.7, -3.4], "fov": 40, "end": {"from": [-2.6, 2.3, -1.6], "to": [-3.8, 0.7, -3.4], "fov": 36}}, sfx=[{"w": W("Le cœur qui cognait"), "kind": "heartbeat"}])
-shot(W("Onze heures cinquante-neuf"), set=dict(type="square", night=True, hour=23, minute=59), look="NIGHT", cam={"size": "establishing", "on": [0, -3], "move": "push_in"}, fx=[{"type": "title", "w": W("Onze heures"), "text": "23:59", "y": 0.3, "size": 150}], sfx=[{"w": W("Onze heures"), "kind": "tick"}])
+shot(W("Onze heures cinquante-neuf"), set=dict(type="square", night=True, hour=23, minute=59), look="NIGHT", cam={"size": "establishing", "on": [0, -3], "move": "push_in"}, fx=[{"type": "title", "w": W("Onze heures cinquante-neuf"), "text": "23:59", "y": 0.3, "size": 150}], sfx=[{"w": W("Onze heures cinquante-neuf"), "kind": "tick"}])
 shot(W("Toute la maison est devenue"), set=dict(type="street", night=True), look="NIGHT", cam={"size": "wide", "on": [0, -6], "move": "creep"}, fx=[{"type": "fireflies"}])
 shot(W("Minuit Rien"), set=dict(type="square", night=True, hour=0, minute=0), look="NIGHT", cam={"size": "establishing", "on": [0, -3], "move": "push_in"}, fx=[{"type": "title", "w": W("Minuit Rien"), "text": "00:00", "y": 0.3, "size": 150}], sfx=[{"w": W("Minuit Rien"), "kind": "bell"}])
 shot(W("Minuit et une J'ai entendu"), set=room("home", night=True, pieces=[door(lock=True, color="#6b4226", open=0.06)]), look="NIGHT",

@@ -167,27 +167,83 @@
     "minute": 0
    },
    "look": "NIGHT",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      0.2
+     ],
+     "do": "idle",
+     "face": "shocked",
+     "events": [
+      {
+       "t": 1.0,
+       "do": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "who": "maman",
+     "at": [
+      -1.0,
+      -2.6
+     ],
+     "face": "sleepy",
+     "do": "idle"
+    },
+    {
+     "who": "maire",
+     "at": [
+      1.0,
+      -2.7
+     ],
+     "face": "sleepy",
+     "do": "idle"
+    },
+    {
+     "who": "boulanger",
+     "at": [
+      -2.5,
+      -3.2
+     ],
+     "face": "sleepy",
+     "do": "idle"
+    },
+    {
+     "who": "mamie",
+     "at": [
+      2.5,
+      -3.2
+     ],
+     "face": "sleepy",
+     "do": "idle"
+    }
+   ],
    "cam": {
-    "size": "establishing",
-    "on": [
-     0,
-     -3
-    ],
-    "move": "crane_up"
+    "size": "medium",
+    "on": "moi",
+    "angle": "straight",
+    "move": "push_in",
+    "dist": 1.45
    },
    "fx": [
     {
-     "type": "fireflies"
-    },
-    {
      "type": "title",
-     "w": 8,
-     "text": "12:00",
-     "y": 0.3,
-     "size": 150
+     "t": 0,
+     "dur": 2.4,
+     "text": "DON'T WAKE UP",
+     "y": 0.1,
+     "size": 125
     }
    ],
    "sfx": [
+    {
+     "w": 0,
+     "kind": "sting",
+     "gain": 0.6
+    },
     {
      "w": 8,
      "kind": "bell"
@@ -1000,7 +1056,7 @@
    "fx": [
     {
      "type": "title",
-     "w": 70,
+     "w": 111,
      "text": "11:59 PM",
      "y": 0.3,
      "size": 150
@@ -1008,7 +1064,7 @@
    ],
    "sfx": [
     {
-     "w": 70,
+     "w": 111,
      "kind": "tick"
     }
    ]
