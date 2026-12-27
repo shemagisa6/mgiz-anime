@@ -242,6 +242,7 @@
     "size": "medium",
     "on": "moi",
     "move": "push_in",
+    "dist": 1.4,
     "yaw": 0,
     "angle": "straight"
    },

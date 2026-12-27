@@ -18,7 +18,7 @@ LITM = lambda *p: R("home", P("bed", 0, -2.6), *p, bare=True, night=True, wall="
 CADRE = [B(1.2, -3.2, 0.34, 0.4, 0.04, 0.98, "#7a4a2a"), B(1.2, -3.17, 0.28, 0.34, 0.02, 1.01, "#e8d8b0"), *[B(1.2 + dx, -3.15, 0.09, 0.12, 0.02, 1.05, CAST["moi"]["shirt"]) for dx in (-0.06, 0.06)], *[B(1.2 + dx, -3.15, 0.09, 0.09, 0.02, 1.18, CAST["moi"]["skin"]) for dx in (-0.06, 0.06)]]
 def ph(*p, **k): return dict(type="snow", village=False, pieces=pframe() + list(p), **k)
 CHATEAU = dict(type="castle", carpet_color="#7a5aa8")
-shot(0, MARCHE, "DAY_SUN", [A("moi", [0, 0.2], do="shrug", face="shocked", events=[{"t": 1.6, "face": "worried"}])], C("medium", "moi", yaw=0, angle="straight"), [HOOK("TU PAIES EN ANNÉES", 100)], [N("sting", gain=0.6)])
+shot(0, MARCHE, "DAY_SUN", [A("moi", [0, 0.2], do="shrug", face="shocked", events=[{"t": 1.6, "face": "worried"}])], C("medium", "moi", yaw=0, angle="straight", dist=1.35), [HOOK("TU PAIES EN ANNÉES", 100)], [N("sting", gain=0.6)])
 shot("On paie avec", R("home", P("table", 0, -1.15, w=1.6, d=0.9), *SAB, bare=True, night=True, wall="#5a4a6a"), "INDOOR_WARM", [], X([0.4, 1.7, 1.2], [0, 1.35, -1.15], [0.25, 1.6, 0.6]), [F("sparkles")], [N("tick", "ses années")])
 shot("Un croissant", prix("1 HEURE", *CRO), "INDOOR_WARM", [], PX, [], [N("ding", "une heure")])
 shot("Un vélo", prix("1 SEMAINE", *VELO), "INDOOR_WARM", [], PX, [], [N("ding", "une semaine")])
@@ -39,7 +39,9 @@ shot("L'hiver dernier j'ai", LITM(), "NIGHT", [A("moi", [0, -2.6], y=0.55, do="s
 shot("Et un matin", R("home", P("bed", 0, -3.4), bare=True), "MORNING", [A("moi", [0, -1.7], do="cheer", face="happy")], C("medium", "moi", yaw=0), [F("sparkles", on="moi")], [N("chime", "j'étais guéri")])
 shot("Personne ne m'a", SAL, "INDOOR_COOL", [A("moi", [0, -1.6], do="think", face="confused")], C("close", "moi", yaw=0))
 SIG = [B(0, -1.0, 1.25, 1.2, 0.03, 0.85, "#f4ecd8"), *[B(-0.1 * (i % 2), -0.97, 0.8, 0.03, 0.012, 1.9 - 0.14 * i, "#2a2a3a") for i in range(2)], B(0, -0.97, 0.95, 0.02, 0.012, 1.1, "#6a6a7a")]
-for i, (dx, dy, w, h) in enumerate([(-0.36, 1.2, 0.04, 0.26), (-0.28, 1.34, 0.04, 0.12), (-0.2, 1.2, 0.04, 0.26), (-0.05, 1.18, 0.16, 0.04), (-0.05, 1.32, 0.16, 0.04), (-0.12, 1.18, 0.04, 0.18), (0.02, 1.2, 0.04, 0.16), (0.16, 1.16, 0.04, 0.24), (0.16, 1.46, 0.05, 0.05), (0.3, 1.2, 0.2, 0.04), (0.36, 1.28, 0.16, 0.04)]): SIG.append(B(dx, -0.96, w, h, 0.014, dy, "#2a5ad8"))
+MOI = [(-0.36, 1.2, 0.04, 0.26), (-0.28, 1.34, 0.04, 0.12), (-0.2, 1.2, 0.04, 0.26), (-0.05, 1.18, 0.16, 0.04), (-0.05, 1.32, 0.16, 0.04), (-0.12, 1.18, 0.04, 0.18), (0.02, 1.2, 0.04, 0.16), (0.16, 1.16, 0.04, 0.24), (0.16, 1.46, 0.05, 0.05), (0.3, 1.2, 0.2, 0.04), (0.36, 1.28, 0.16, 0.04)]
+ME = [(-0.22, 1.2, 0.04, 0.26), (-0.14, 1.34, 0.04, 0.12), (-0.06, 1.2, 0.04, 0.26), (0.14, 1.18, 0.2, 0.04), (0.14, 1.27, 0.2, 0.04), (0.14, 1.36, 0.2, 0.04), (0.06, 1.18, 0.04, 0.22), (0.22, 1.27, 0.04, 0.13)]
+for i, (dx, dy, w, h) in enumerate(ME if os.getcwd().endswith("-en") else MOI): SIG.append(B(dx, -0.96, w, h, 0.014, dy, "#2a5ad8"))
 shot("En bas du papier", R("home", *SIG, bare=True, night=True), "INDOOR_COOL", [], X([0.15, 1.5, 1.7], [0, 1.4, -1.0], [0.05, 1.4, 1.0]), [], [N("tick", "Une écriture d'enfant")])
 shot("Et là j'ai pensé", SALN, "NIGHT", [A("moi", [0, -1.6], face="worried", events=[E("Papi qui est arrivé", face="shocked")])], C("close", "moi", yaw=0), [], [N("heartbeat", "pensé à Papi")])
 shot("Papi qui est arrivé", dict(type="snow", pieces=[]), "OVERCAST", [A("papi", [0, 0], do="wave", face="smile")], C("medium", "papi", yaw=0), [F("snow")], [N("tick", "l'hiver dernier")])

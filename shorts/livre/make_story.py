@@ -10,7 +10,7 @@ BIB, BIBN = bib(), bib(night=True)
 TB = [P("table", 0, -2.6, w=1.7, d=0.9, color="#6a4a2e")]
 def gros(x, z, y, c, w=0.9, h=1.2): return [B(x, z, w, h, 0.18, y, c), B(x + 0.03, z, w - 0.03, h - 0.08, 0.13, y + 0.04, "#f4ecd8"), B(x, z + 0.1, w * 0.7, 0.06, 0.01, y + h * 0.72, "#e8c547"), B(x, z + 0.1, w * 0.7, 0.06, 0.01, y + h * 0.18, "#e8c547")]
 def page(*l, c="#2a2a3a"): return letter(list(l), color=c, night=True)
-shot(0, BIBN, "NIGHT", [A("moi", [0, -1.8], do="hold", holds=LIV, face="shocked", events=[{"t": 1.4, "face": "scared"}])], C("medium", "moi", yaw=0, angle="straight"), [HOOK("NE LIS PAS LA FIN", 105)], [N("sting", gain=0.6)])
+shot(0, BIBN, "NIGHT", [A("moi", [0, -1.8], do="hold", holds=LIV, face="shocked", events=[{"t": 1.4, "face": "scared"}])], C("medium", "moi", dist=1.4, yaw=0, angle="straight"), [HOOK("NE LIS PAS LA FIN", 105)], [N("sting", gain=0.6)])
 shot("Et tous les livres", BIB, "INDOOR_WARM", [], X([2.6, 1.6, 3.2], [0, 2.4, -4.2], [-0.6, 2.2, 2.0], fov=52), [F("dust")], [N("chime", "la bibliothèque")])
 shot("Celui du boulanger", bib(*TB, *gros(0.55, -2.6, 0.96, "#c88a4a", 0.6, 0.8), P("bread", 0.0, -2.5, y_offset=1.05)), "INDOOR_WARM", [A("boulanger", [-0.2, -3.4], do="idle", face="love")], X([0.3, 1.9, 1.5], [0.1, 1.5, -3.0], [0.2, 1.8, 0.9]), [F("hearts", on="boulanger")], [N("ding", "pain chaud")])
 PILE = [B(0.85 + 0.03 * (i % 3), -2.5, 0.62, 0.15, 0.46, 0.0 + i * 0.16, ["#7a4a9c", "#b8323f", "#e8c547", "#2f8f6f"][i % 4]) for i in range(12)]

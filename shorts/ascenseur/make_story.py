@@ -24,7 +24,7 @@ CHZ = R("home", P("bed", -2.6, -3.0), P("candle", 1.4, -3.2), night=True, bare=T
 TAPIS = B(0, -0.9, 3.0, 0.02, 1.8, 0.005, "#7a3a8c")
 def chez(*p, night=False, **k): return R("home", TAPIS, P("table", 0, -2.5, w=1.7, d=0.9), P("chair", -1.5, -2.5, rot=90), P("chair", 1.5, -2.5, rot=-90), *p, bare=True, night=night, **k)
 GATO = [B(0, -2.5, 0.62, 0.3, 0.62, 0.96, "#f4d0e0"), B(0, -2.5, 0.64, 0.07, 0.64, 1.22, "#e8508a"), *[q for i in range(5) for q in (B(-0.22 + 0.11 * i, -2.4, 0.035, 0.16, 0.035, 1.28, "#f4f0e6"), B(-0.22 + 0.11 * i, -2.4, 0.04, 0.06, 0.04, 1.44, "#ffb347", glow=1.0))]]
-shot(0, couloir(*asc(0.0, etage="?")), "DARK", [A("moi", [0, -2.4], face="shocked", events=[{"t": 1.3, "do": "scared"}])], C("medium", "moi", yaw=0, angle="straight"), [HOOK("6 BOUTONS ?", 130)], [N("sting", gain=0.6)])
+shot(0, couloir(*asc(0.0, etage="?")), "DARK", [A("moi", [0, -2.4], face="shocked", events=[{"t": 1.3, "do": "scared"}])], C("medium", "moi", dist=1.45, yaw=0, angle="straight"), [HOOK("6 BOUTONS ?", 130)], [N("sting", gain=0.6)])
 shot("Il n'a pas de numéro", panneau(), "INDOOR_COOL", [], PCZ, [T("INTERDIT", "Et on n'appuie", size=130)], [N("thud", "jamais dessus")])
 IMM = dict(type="street", pieces=[B(0, -5.0, 4.6, 8.4, 3, 0, "#c87a5a", texture="brick"), B(0, -5.0, 4.9, 0.3, 3.3, 8.4, "#5a4a4a"), *[B(dx, -3.47, 0.8, 0.9, 0.05, 0.55 + 1.6 * i, "#9ad0f0") for i in range(5) for dx in (-1.4, 0, 1.4)], *[TXT(str(i + 1), -2.0, -3.42, 1.0 + 1.6 * i, 0.4, 0.4, "#ffd84a") for i in range(5)]])
 shot("Dans notre immeuble", IMM, "DAY_SUN", [], X([1.6, 1.6, 8.4], [0, 4.0, -4.0], [1.0, 2.2, 7.4], fov=56), [], [N("tick", "cinq étages")])

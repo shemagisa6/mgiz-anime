@@ -11,7 +11,7 @@ JARD = dict(type="field", pieces=[PUITS, fz(-1.7, 6, 0.6, 0.02), fy(0.6, -1.68, 
 JN = dict(JARD, night=True)
 CHA = R("home", P("bed", 1.2, -3.1), P("rug", 0, -0.8), fx_(-6, 0.95, -2.0, 0.02), night=True, bare=True, wall="#8a9ac0", window_x=-2.6)
 H, HK = 0.78, 0.62   # hauteur des poignets : adulte, enfant
-shot(0, R("home", fx_(0.27, 6, -1.56, 0.93), night=True), "DARK", [A("moi", [0, -1.9], do="hold", face="shocked", events=[{"t": 1.4, "face": "scared"}])], C("medium", "moi", yaw=0, angle="straight"), [HOOK("NE TIRE PAS", 135)], [N("sting", gain=0.6)])
+shot(0, R("home", fx_(0.27, 6, -1.56, 0.93), night=True), "DARK", [A("moi", [0, -1.9], do="hold", face="shocked", events=[{"t": 1.4, "face": "scared"}])], C("medium", "moi", dist=1.45, yaw=0, angle="straight"), [HOOK("NE TIRE PAS", 135)], [N("sting", gain=0.6)])
 shot("Et au bout du fil", dict(type="street", pieces=[fx_(-0.3, 0.32, 0.05, 0.72)]), "GOLDEN", [A("maman", [-0.65, 0], yaw=15, face="smile"), A("moi", [0.65, 0], yaw=-15, face="happy")], C("full", [0, 0], yaw=0, dist=1.3), [F("hearts")], [N("chime", "qui compte")])
 shot("Le fil du boulanger", dict(type="street", pieces=[fx_(-0.3, 0.3, 0.05, H)]), "DAY_SUN", [A("boulanger", [-0.66, 0], yaw=20, do="idle", face="love"), A("mamie", [0.66, 0], yaw=25, do="idle", face="embarrassed")], C("full", [0, 0], yaw=0, dist=1.35), [], [N("ding", "Mamie Rose")])
 shot("Elle fait semblant", SET("street"), "DAY_SUN", [A("mamie", [0, 0], do="shrug", face="embarrassed", look=0.8)], C("close", "mamie"), [], [N("boing", "ne pas le savoir")])
