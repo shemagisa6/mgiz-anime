@@ -21,8 +21,8 @@ En ligne avant ce jour : cadeau P1, pluie P2. Les 18 autres posts du 18 au 23/12
 | 26/12 | cadeau-2 P2 🟢 post_caee324af8f6b087 | fleurs-2 P2 🟢 post_e1f131e3a020c5f5 | statues P1 🟢 post_15ad572da20c3f04 |
 | 27/12 | fleurs-3 P3 ✅ post_8256126d03778c09 | minuit P1 ✅ post_0fc098c9857f32f4 | pluie-3 P3 ✅ post_2abf5ea41393163b |
 | 28/12 | miroirs-2 P2 ✅ post_0dc01421e92cd4ee | minuit-2 P2 ✅ post_18a49a5190e7bd49 | couronne-noire P1 ✅ post_1e596ef766f8bd84 |
-| 29/12 | reves-tele P1 (brouillon Uplika post_dadc09572dc3ea83) | minuit-3 P3 | statues-2 P2 |
-| 30/12 | secrets P1 (brouillon Uplika post_f60bb496ae9b27a3) | couronne-noire-2 P2 | reves-tele-2 P2 |
+| 29/12 | secrets P1 (brouillon Uplika post_f60bb496ae9b27a3) | minuit-3 P3 | statues-2 P2 |
+| 30/12 | reves-tele P1 (brouillon Uplika post_dadc09572dc3ea83) | couronne-noire-2 P2 | reves-tele-2 P2 |
 | 31/12 | voeu P1 | photos P1 (brouillon Uplika post_735464253586d7bb) | minuit-4 P4 |
 | 01/01 | bonheur P1 (à la place de voeu-2, jamais rendue) | couronne-noire-3 P3 | annees P1 (à la place de cadeau-3, jamais rendue) |
 | 02/01 | porte-interdite P1 | lettre-du-futur P1 | cle P1 (brouillon Uplika post_6d638e0991685772) |
@@ -32,4 +32,4 @@ En ligne avant ce jour : cadeau P1, pluie P2. Les 18 autres posts du 18 au 23/12
 | 06/01 | livre P1 | bus P1 | arbre P1 |
 | 07/01 | ascenseur P1 | ballon P1 | radio P1 |
 
-À partir du 08/01 : les vidéos de janvier déjà faites, dans l'ordre du calendrier YouTube (DAILY.md), jusqu'à la dernière (vers le 15/01), puis plus rien. Garder les fichiers `shorts/*/out/*.mp4` tant qu'ils ne sont pas en ligne sur TikTok.
+À partir du 08/01 : les vidéos de janvier déjà faites, dans l'ordre du calendrier YouTube (DAILY.md), jusqu'à la dernière. Garder les fichiers `shorts/*/out/*.mp4` tant qu'ils ne sont pas en ligne sur TikTok.

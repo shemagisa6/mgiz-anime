@@ -26,10 +26,11 @@ HERO = {
  "pluie": {"skin": "#8a5634", "shirt": "#f2c81e", "shirt_detail": "open", "shirt2": "#2a6a8a", "pants": "#2a4a6a", "shoes": "#d83a2a", "hair": {"style": "locs", "color": "#2a1a10", "color2": "#c89040"}},
  "statues": {"skin": "#eec09a", "shirt": "#c8323a", "shirt_detail": "open", "shirt2": "#f0e8d8", "pants": "#3a4a3a", "shoes": "#5a3a22", "hair": {"style": "messy", "color": "#3a2416", "color2": "#5a3a24"}, "hat": {"type": "beanie", "color": "#2a5ad0", "color2": "#f4f4f4"}, "scarf": "#f0c030"},
  "reves-tele": {"skin": "#fbd9bd", "shirt": "#38a858", "shirt_detail": "number", "shirt2": "#f4f4f4", "pants": "#3a3a5a", "shoes": "#f4f4f4", "hair": {"style": "curly", "color": "#c8501c", "color2": "#e87830"}, "freckles": True, "glasses": True},
+ "secrets": {"skin": "#c08a5c", "shirt": "#86c82a", "shirt_detail": "hoodie", "pants": "#4a3a6a", "shoes": "#f4f4f4", "hair": {"style": "side", "color": "#15151c", "color2": "#2c2c3a"}},
 }
 MOMS = [("#5a3820", "long", "#d8563a"), ("#17120f", "bun", "#2a9a8a"), ("#d8a840", "ponytail", "#7a5ad0"), ("#1c1c26", "bob", "#e0a020"), ("#c8602a", "long", "#3a8a5a"), ("#2a1810", "curly", "#d04a8a"),
         ("#b8c0d8", "ponytail", "#4a4a5a"), ("#1a1210", "curly", "#e8a030"), ("#1c1c26", "long", "#5a9ad8"), ("#1c1410", "ponytail", "#c84848"), ("#6a4020", "bob", "#8a6ad0"), ("#e0c878", "long", "#48a070")]
-MOMS2 = [("#17110e", "afro", "#e06a3a"), ("#a8281c", "long", "#3a8ab0"), ("#241812", "bun", "#c84a8a"), ("#1a1a26", "bob", "#e8b030"), ("#2a1a10", "curly", "#7a4ac0"), ("#3a2416", "ponytail", "#2a8a6a"), ("#c8501c", "long", "#4a6ad8")]
+MOMS2 = [("#17110e", "afro", "#e06a3a"), ("#a8281c", "long", "#3a8ab0"), ("#241812", "bun", "#c84a8a"), ("#1a1a26", "bob", "#e8b030"), ("#2a1a10", "curly", "#7a4ac0"), ("#3a2416", "ponytail", "#2a8a6a"), ("#c8501c", "long", "#4a6ad8"), ("#15151c", "bob", "#e05a9a")]
 def dress(slug):  # new cast for this story
     i = list(HERO).index(slug); h = dict(HERO[slug], kid=True); hc, st, sh = MOMS[i % len(MOMS)] if i < 12 else MOMS2[i - 12]; L.CAST["moi"] = h; L.CAST["moi_grand"] = dict({k: v for k, v in h.items() if k != "kid"}, beard=h["hair"]["color"])
     L.CAST["maman"] = {"skin": h["skin"], "shirt": sh, "shirt_detail": ["buttons", "collar", "open", "emblem"][i % 4], "shirt2": "#f6ecd8", "pants": ["#3a3a5a", "#5a4a3a", "#2a4a6a"][i % 3], "hair": {"style": st, "color": hc}}

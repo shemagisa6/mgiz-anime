@@ -23,15 +23,16 @@ Tout est en français.
 - Créneaux : remplis les créneaux libres **dans l'ordre** (12 h 15, 17 h 15, 19 h 15, puis le jour suivant), jamais plus de 3 par jour. Une suite sort toujours après la partie d'avant.
 - Quand il n'y a plus rien en cours et que le calendrier n'est pas fini, relance la file ; s'il est fini, arrête. La qualité passe avant la quantité : pas d'histoire recopiée, chaque vidéo est contrôlée.
 
-### FIN DE LA SÉRIE LE 07/01/2027 (utilisateur, 2026-12-25 : « continue à faire les vidéos jusqu'au 7 janvier. Après, arrivé le 7 janvier, t'arrêtes. Et on reprend sur une nouvelle niche. »)
-- Finir et programmer toutes les vidéos du calendrier ci-dessous, jusqu'au 07/01 inclus. **N'écrire et ne rendre AUCUNE vidéo « Dans ce monde… » au-delà.** Pas de nouveaux formats de test non plus : Miguel a préféré finir la série.
-- Une fois le calendrier fini : ne plus produire. Les réveils servent seulement à vérifier les publications et à continuer le rattrapage TikTok des vidéos déjà faites (`shorts/tiktok.md`).
-- La nouvelle niche se choisit AVEC Miguel : ne rien lancer dessus sans sa réponse.
-- **EXCEPTION (utilisateur, 2026-12-25 : « si on voit que les vidéos commencent à percer, on va continuer avec le même plan ») :** relever les vues (`get_insights`) régulièrement et faire le bilan le 06/01. Si ça perce (repère proposé par Claude : au moins 3 vidéos sorties depuis le 26/12 au-dessus de 3 000 vues ; avant, presque tout s'arrêtait entre 1 000 et 1 600), la série CONTINUE après le 07/01 avec le même plan, 3 par jour, surtout des Parties 1. Sinon, arrêt et nouvelle niche. Dire le bilan à Miguel dans les deux cas. Point de départ : `shorts/analyse_2026-12-25.md`.
+### ON CONTINUE JUSQU'À LA FIN DE L'ABONNEMENT (utilisateur, 2026-12-26 au soir : « je veux tu continues a produire des videos jusqu'a la fin de l'abonnement claude pro »)
+- Remplace l'arrêt au 07/01 et la condition « seulement si ça perce ». Claude Pro est payé jusqu'au **15/01/2027** (il se renouvelle tout seul, sauf annulation ; si Miguel dit qu'il continue, on continue aussi).
+- Donc 3 vidéos par jour, sans trou, jusqu'au 15/01 inclus : 24 vidéos de plus (08/01 → 15/01). Tout doit être rendu et programmé AVANT le 15/01, de préférence le 13/01.
+- Miser sur ce qui marche : « Secrets » P1 (sortie le 25/12 à 17 h 15) a fait 8 883 vues et 263 j'aime en 29 h, 3 % de j'aime (Miguel voit 10 000 et 300 dans l'appli). Recette : quelque chose s'affiche SUR TOI et tout le monde le voit, puis on comprend que le secret, c'est toi. Les suites d'une vidéo qui perce passent en premier ; pas de suite pour les autres.
+- Relever les vues (`get_insights`) à chaque réveil ; bilan à Miguel le 06/01.
+- Une nouvelle niche se choisit AVEC Miguel : ne rien lancer dessus sans sa réponse.
 
 ### LES VIDÉOS RESTANTES : EN ANGLAIS, STYLE ROBLOX (utilisateur, 2026-12-25)
 « le 20 qui reste, tu les fais tout en anglais » · « Fais-moi un vrai accent anglais » (pas l'accent français de Conteur) · « je veux que ça soit des personnages Roblox, A à Z » · « le personnage principal, c'est toujours le même modèle. Moi, j'aime pas ça. »
-- **Ne plus rendre les versions françaises qui restaient** (dossiers sans `-en`). On les garde, on n'efface rien. Ce qui est déjà publié ou programmé en français reste.
+- **Ne plus rendre les versions françaises qui restaient** (dossiers sans `-en`), sauf `secrets-2`. On les garde, on n'efface rien. Ce qui est déjà publié ou programmé en français reste.
 - Dossiers `shorts/<nom>-en` : `script.txt` (anglais), `lang` (= en), `make_story.py` (traduction des repères et des textes à l'image ; il rejoue le storyboard français avec `shorts/lib_en.py`).
 - **Voix** : `kit/voices/narrator_us_ref.wav` (homme afro-américain, accent US, créée par description dans VoiceStudio, aucune vraie personne). `voices.sh` la prend tout seul quand `lang` = en.
 - **Personnages** : `"style": "plastic"` dans story.json (corps d'avatar de jeu : torse, bras et jambes en blocs, tête ronde, sol à plots). **Un héros différent par histoire** (`HERO` dans `lib_en.py`), le même dans toutes les parties d'une même histoire. Jamais le logo ni le nom Roblox dans l'image ou le titre.
@@ -55,18 +56,20 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 04/01 | deux-fois-en P1 ✅ | lit-en P1 ✅ | cent-mots-en P1 ✅ |
 | 05/01 | couleurs-en P1 ✅ | taille-en P1 ✅ | fleurs-en P1 ✅ |
 | 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 | pluie-en P1 |
-| 07/01 | statues-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
+| 07/01 | secrets-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
 
 Les 7 dernières cases (choisi par Claude le 26/12, Miguel dormait et a dit de décider) : les 7 parties 1 françaises qui ont le mieux marché, refaites en anglais avec un nouveau héros chacune. Leurs storyboards viennent du français par `lib_en.auto` (les phrases des deux scripts se suivent une par une).
 
-Histoires du 03 au 07/01 : toutes écrites (scripts et storyboards dans `shorts/<nom>`, suites notées dans `shorts/series.md`). Rien après le 07/01.
+Histoires du 03 au 07/01 : toutes écrites (scripts et storyboards dans `shorts/<nom>`, suites notées dans `shorts/series.md`).
+
+**Changements du 26/12 au soir :** `secrets-en` prend la case de `statues-en` (Secrets marche 7 fois mieux) ; `statues-en` reste prête, pour le 08/01 ou après. `secrets-2` (partie 2 en français, texte et voix déjà prêts) passe en tête de la file de rendu.
 Titres du lot 2 (écrit le 25/12) : 🧸 Ici, ton doudou monte la garde · 🏷️ Ici, une étiquette dit qui tu seras · 👟 Ici, tes chaussures décident où tu vas · 🔔 Ici, une cloche sonne si on pense à toi.
 Titres du lot 1 : ☁️ Ici, le bonheur te fait flotter · ⌛ Ici, on paie avec ses années · 📦 Ici, tout ce que tu perds revient · 👻 Ici, la peur te rend invisible.
 
 
 Défaut vu après le rendu (un seul plan, même durée) : corrige `make_story.py`, relance-le, puis depuis `shorts/<slug>` : `bash $K/tools/patch_shot.sh <n° du plan> <partie>` refait ce plan (~10 min) et le remet dans la vidéo. Regarde toujours les planches (`tools/stills.sh`) AVANT le rendu complet. Mains d'une autre couleur (farine, gants) : `hands` dans CAST.
 
-Rends dans l'ordre du calendrier. Quand tout est programmé jusqu'au 07/01, arrête la production (voir « FIN DE LA SÉRIE »).
+Rends dans l'ordre du calendrier. Continue jusqu'au 15/01 (voir « ON CONTINUE JUSQU'À LA FIN DE L'ABONNEMENT »).
 Titres : 🔢 Ici, tes secrets s'affichent sur ta tête · 📸 Ici, les photos bougent la nuit · 🔑 Ici, tout le monde naît avec une clé · 🔴 Ici, chaque maison a un bouton rouge · 🧵 Ici, un fil rouge sort de ton poignet · 📞 Ici, les téléphones appellent hier · 📖 Ici, un livre écrit ta vie tout seul · 🚌 Ici, un bus vient te chercher la nuit · 🌳 Ici, un arbre pousse quand tu nais · 🛗 Ici, l'ascenseur a un bouton de trop · 🎈 Ici, ne lâche jamais ton ballon · 🎆 Ici, le feu d'artifice écrit ton nom · 📻 Ici, la radio dit ce qui va arriver (emoji après le titre, puis « (Partie N) »).
 
 ## 0. Préparer la machine
