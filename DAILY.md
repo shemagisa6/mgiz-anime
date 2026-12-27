@@ -55,7 +55,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 03/01 | chaussures-en P1 ✅ | cloche-en P1 ✅ | masque-en P1 ✅ |
 | 04/01 | deux-fois-en P1 ✅ | lit-en P1 ✅ | cent-mots-en P1 ✅ |
 | 05/01 | couleurs-en P1 ✅ | taille-en P1 ✅ | fleurs-en P1 ✅ |
-| 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 | pluie-en P1 |
+| 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 ✅ | pluie-en P1 |
 | 07/01 | secrets-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
 | 08/01 | statues-en P1 | porte-interdite-en P1 | miroirs-2 P2 (français, laisse sa place du 27/12 à secrets-2) |
 | 09/01 | secrets-2-en P2 | nouvelle A P1 | cle-en P1 |
@@ -73,7 +73,8 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 - **Avancement (27/12)** : scripts et découpages anglais écrits pour secrets, secrets-2, porte-interdite, cle, minuit, fil, photos, arbre, bouton, telephone, annees, livre (`-en`). Leurs voix se font après la file de rendu en cours. Ensuite, pour chacune : `python3 make_story.py`, regarder les planches (`render.mjs stills`), puis `queue.sh`. Restent à écrire : bus, ballon, bonheur, ascenseur, radio, secrets-3 et les nouvelles A à E.
 - Date visée pour tout avoir programmé : le 13/01.
 
-**secrets-2 le 27/12 à 19 h 15, à faire dès que le rendu est contrôlé :** les 10 envois YouTube du 27/12 sont déjà pris (10:50 → 12:20 UTC). Donc : déplacer l'envoi de taille-en (post_7efb63a5edef41a0, publique le 05/01) au 28/12 12:50 UTC, envoyer secrets-2 le 27/12 à 12:20 UTC avec publishAt 2026-12-27T19:15:00-05:00, puis passer miroirs-2 (déjà sur YouTube) à publishAt 2027-01-08T19:15:00-05:00. Rien à supprimer. Couronne-noire-en passe alors au 28/12 13:00 UTC, pluie-en 13:10, et ainsi de suite.
+**secrets-2 : ✅ programmée le 27/12** (post_003bba83026dd118, envoi 12:20 UTC, publique le 27/12 à 19:15). taille-en est déplacée au 28/12 12:50 UTC, couronne-noire-en au 28/12 13:00 UTC (pluie-en 13:10, et ainsi de suite).
+**🔴 À FAIRE au premier réveil après 08:00 UTC le 27/12, et avant 23:00 UTC :** décaler miroirs-2. `update_post` sur post_3005e8095c27156f avec options.youtube {privacyStatus "private", publishAt "2027-01-08T19:15:00-05:00"} et wait true. Refusé une première fois à 06:13 UTC (quota YouTube d'Uplika épuisé jusqu'à 08:00 UTC), même si Uplika affiche déjà la nouvelle date. C'est fait seulement quand la réponse n'a plus ni `errorCode` ni l'avertissement. Sinon deux vidéos sortent ce soir à 19:15. Ensuite remplacer cette ligne par ✅ et corriger posted.md.
 
 Les 7 dernières cases (choisi par Claude le 26/12, Miguel dormait et a dit de décider) : les 7 parties 1 françaises qui ont le mieux marché, refaites en anglais avec un nouveau héros chacune. Leurs storyboards viennent du français par `lib_en.auto` (les phrases des deux scripts se suivent une par une).
 
@@ -89,7 +90,7 @@ Défaut vu après le rendu (un seul plan, même durée) : corrige `make_story.py
 Rends dans l'ordre du calendrier. Continue jusqu'au 15/01 (voir « ON CONTINUE JUSQU'À LA FIN DE L'ABONNEMENT »).
 Titres : 🔢 Ici, tes secrets s'affichent sur ta tête · 📸 Ici, les photos bougent la nuit · 🔑 Ici, tout le monde naît avec une clé · 🔴 Ici, chaque maison a un bouton rouge · 🧵 Ici, un fil rouge sort de ton poignet · 📞 Ici, les téléphones appellent hier · 📖 Ici, un livre écrit ta vie tout seul · 🚌 Ici, un bus vient te chercher la nuit · 🌳 Ici, un arbre pousse quand tu nais · 🛗 Ici, l'ascenseur a un bouton de trop · 🎈 Ici, ne lâche jamais ton ballon · 🎆 Ici, le feu d'artifice écrit ton nom · 📻 Ici, la radio dit ce qui va arriver (emoji après le titre, puis « (Partie N) »).
 
-**Visage qui clignote (trouvé et corrigé le 27/12)** : en style avatar, le visage rentrait dans la tête quand le personnage retombe d'un saut (`cheer`). Corrigé dans `chars.js`. Plans refaits : couronne-noire-en 2, 8, 14 ; chaussures-en 5 ; cloche-en 10 ; deux-fois-en 7, 13 ; cent-mots-en 5 ; couleurs-en 7 ; miroirs-en 12. Il faut ensuite renvoyer le nouveau fichier à Uplika (`update_post` avec le nouveau mediaIds) AVANT l'heure d'envoi de chaque post (posted.md). À chaque contrôle, regarder les plans de saut image par image, pas seulement les planches.
+**Visage qui clignote (trouvé et corrigé le 27/12)** : en style avatar, le visage rentrait dans la tête quand le personnage retombe d'un saut (`cheer`). Corrigé dans `chars.js`. Plans refaits : couronne-noire-en 2, 8, 14 ; chaussures-en 5 ; cloche-en 10 ; deux-fois-en 7, 13 ; cent-mots-en 5 ; couleurs-en 7 ; miroirs-en 12. ✅ Nouveaux fichiers envoyés à Uplika et remplacés dans les posts le 27/12 à 06:13 UTC. À chaque contrôle, regarder les plans de saut image par image, pas seulement les planches.
 
 ## 0. Préparer la machine
 ```bash
