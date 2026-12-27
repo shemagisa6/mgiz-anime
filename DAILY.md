@@ -58,19 +58,19 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 ✅ | pluie-en P1 ✅ |
 | 07/01 | secrets-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
 | 08/01 | statues-en P1 | porte-interdite-en P1 | miroirs-2 P2 (français, laisse sa place du 27/12 à secrets-2) |
-| 09/01 | secrets-2-en P2 | nouvelle A P1 | cle-en P1 |
-| 10/01 | minuit-en P1 | fil-en P1 | nouvelle B P1 |
+| 09/01 | secrets-2-en P2 | batterie-en P1 | cle-en P1 |
+| 10/01 | minuit-en P1 | fil-en P1 | prix-en P1 |
 | 11/01 | photos-en P1 | arbre-en P1 | bouton-en P1 |
-| 12/01 | nouvelle C P1 | telephone-en P1 | annees-en P1 |
+| 12/01 | ombre-en P1 | telephone-en P1 | annees-en P1 |
 | 13/01 | livre-en P1 | secrets-3-en P3 (fin) | ballon-en P1 |
-| 14/01 | nouvelle D P1 | bus-en P1 | bonheur-en P1 |
-| 15/01 | ascenseur-en P1 | radio-en P1 | nouvelle E P1 |
+| 14/01 | coeur-en P1 | bus-en P1 | bonheur-en P1 |
+| 15/01 | ascenseur-en P1 | radio-en P1 | minuteur-en P1 |
 
 **Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
 - Chaque histoire garde les règles anglaises ci-dessus : héros nouveau dans `HERO`, voix « Narrator US », `lib_en.auto` à partir du storyboard français.
 - Nouvelles A à E : à écrire directement en anglais, sur la recette de « Secrets » (quelque chose s'affiche SUR toi, tout le monde le voit, la famille cache pourquoi le tien est différent). Pistes : une batterie sur le front qui dit ce qu'il te reste ; un prix au-dessus de ta tête ; ton ombre qui montre ce que tu vas faire ; ton cœur que tout le monde entend ; un minuteur jusqu'à ta rencontre la plus importante.
 - `voeu` (Nouvel An) et `cadeau` (Noël) ne se refont pas en janvier.
-- **Avancement (27/12)** : scripts et découpages anglais écrits pour secrets, secrets-2, porte-interdite, cle, minuit, fil, photos, arbre, bouton, telephone, annees, livre (`-en`). Leurs voix se font après la file de rendu en cours. Ensuite, pour chacune : `python3 make_story.py`, regarder les planches (`render.mjs stills`), puis `queue.sh`. Restent à écrire : bus, ballon, bonheur, ascenseur, radio, secrets-3 et les nouvelles A à E.
+- **Avancement (27/12)** : TOUS les scripts et découpages anglais jusqu'au 15/01 sont écrits (`shorts/<nom>-en`), y compris la fin de Secrets (secrets-3-en) et les 5 nouvelles histoires écrites directement en anglais (batterie, prix, ombre, coeur, minuteur : `lib_en.new()` / `lib_en.done()`). Leurs voix se font toutes seules après la file de rendu en cours. Ensuite, pour chacune : `python3 make_story.py`, regarder les planches (`render.mjs stills`), puis `queue.sh` dans l'ordre du calendrier. Règle des ombres vivantes : personnage tout noir (`noir()` dans ombre-en), pas des formes plates.
 - Date visée pour tout avoir programmé : le 13/01.
 
 **secrets-2 : ✅ programmée le 27/12** (post_003bba83026dd118, envoi 12:20 UTC, publique le 27/12 à 19:15). taille-en est déplacée au 28/12 12:50 UTC, couronne-noire-en au 28/12 13:00 UTC (pluie-en 13:10, et ainsi de suite).
