@@ -22,6 +22,10 @@ PHR = {
  'trois petits coups': 'three little knocks',
 }
 TEXTS = {
+ '20:00': '8:00',
+ '20:10': '8:10',
+ '21:00': '9:00',
+ '00:00': '12:00',
  'PARTIE 2 ?': 'PART 2?',
  'NE RÉPONDS PAS': "DON'T ANSWER",
  "AUJOURD'HUI": 'TODAY',

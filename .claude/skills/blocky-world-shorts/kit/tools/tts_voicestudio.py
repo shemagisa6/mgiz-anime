@@ -69,8 +69,9 @@ def spell(n):  # English number in words (Whisper writes « 99 », the script sa
     if n < 100: return TENS[n // 10 - 2] + (NUM[n % 10] if n % 10 else "")
     if n < 1000: return NUM[n // 100] + "hundred" + (spell(n % 100) if n % 100 else "")
     return spell(n // 1000) + "thousand" + (spell(n % 1000) if n % 1000 else "")
-def norm(t):
+def norm(t, clock=False):  # clock: read « 1159 » as a time or a year, « eleven fifty-nine »
     if a.lang == "en":
+        if clock: t = re.sub(r"\b(\d{1,2})(\d{2})\b", r"\1 \2", t)
         t = re.sub(r"(\d),(\d{3})\b", r"\1\2", t).replace("%", " percent")
         t = re.sub(r"\$(\d+)", r"\1 dollars", t)
         t = re.sub(r"\d{1,6}", lambda m: spell(int(m[0])), t)
@@ -87,7 +88,7 @@ def synth(text):
         x, SR = gen(text, a.seed + 1000 * k)
         tmp = tempfile.mktemp(suffix=".wav"); sf.write(tmp, x, SR)
         h = " ".join(s.text for s in asr.transcribe(tmp, language=a.lang, condition_on_previous_text=False)[0]); os.remove(tmp)
-        s = SequenceMatcher(None, norm(text), norm(h), autojunk=False).ratio()
+        s = max(SequenceMatcher(None, norm(text), norm(h, c), autojunk=False).ratio() for c in (False, True))
         if not .5 * want - .3 <= len(x) / SR <= 1.7 * want + .8: s -= .3
         if s > bs: best, bs = x, s
         if s >= .92: break

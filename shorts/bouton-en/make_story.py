@@ -23,6 +23,7 @@ PHR = {
  'un seul bruit': 'a single sound',
 }
 TEXTS = {
+ '00:07': '12:07',
  'PARTIE 2 ?': 'PART 2?',
  'ILS DISPARAISSENT.': 'THEY DISAPPEAR.',
  'APPUIE': 'PRESS IT',

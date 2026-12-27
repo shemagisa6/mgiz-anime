@@ -14,6 +14,8 @@ PHR = {
  'Je suis sorti': 'I went outside',
 }
 TEXTS = {
+ '23:59': '11:59 PM',
+ '00:00': '12:00',
  'PARTIE 2 ?': 'PART 2?',
 }
 lib_en.auto('minuit', PHR, TEXTS, 'Here, everyone must sleep at midnight 🌙 (Part 1)',
