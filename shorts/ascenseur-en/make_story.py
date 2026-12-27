@@ -1,0 +1,47 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import lib_en
+# French words -> English words by sentence (lib_en.auto); PHR only where the word order differs
+PHR = {
+ 'jamais dessus': 'never press',
+ "Et on n'appuie": 'And you never',
+ 'cinq étages': 'five floors',
+ 'six boutons': 'six buttons',
+ 'du pain': 'bread',
+ 'ses courses': 'her groceries',
+ 'personne ne bougeait': 'nobody was moving',
+ 'marcher au-dessus': 'footsteps above',
+ "j'entends marcher": 'hearing footsteps',
+ 'que le toit': 'only the roof',
+ 'Mardi': 'Tuesday',
+ 'Mercredi': 'Wednesday',
+ 'de la musique': 'music',
+ 'des rires': 'laughter',
+ 'mon nom': 'my name',
+ 'Tu as rêvé': 'You were dreaming',
+ "débranché l'ascenseur": 'unplugged',
+ 'rallumé': 'turned back on',
+ 'tout seul': 'by itself',
+ 'ouvertes': 'opened',
+ 'brillait': 'glowing',
+ "Mais j'ai appuyé": 'But I',
+ 'appuyé': 'pressed',
+ 'Trois': 'Three',
+ 'Quatre': 'Four',
+ 'Et il montait': 'And it',
+ 'avec un gâteau': 'with a cake',
+ 'me souriaient': 'smiling at me',
+ 'Et derrière moi': 'And behind me',
+ 'refermées': 'closed',
+ 'très loin': 'very far',
+ "j'ai entendu la vraie": 'I heard my real',
+ 'crier mon nom': 'screaming my name',
+}
+TEXTS = {
+ '6 BOUTONS ?': '6 BUTTONS?',
+ 'INTERDIT': 'FORBIDDEN',
+ 'MARDI': 'TUESDAY',
+ 'MERCREDI': 'WEDNESDAY',
+ 'PARTIE 2 ?': 'PART 2?',
+}
+lib_en.auto('ascenseur', PHR, TEXTS, 'Here, every elevator has a secret button 🛗 (Part 1)',
+            ['elevator', 'button', 'buttons', 'six', 'roof', 'music', 'laughter', 'name', 'pressed', 'Five', 'cake', 'real', 'mom', 'Subscribe'])

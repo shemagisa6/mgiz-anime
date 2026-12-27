@@ -55,7 +55,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 03/01 | chaussures-en P1 ✅ | cloche-en P1 ✅ | masque-en P1 ✅ |
 | 04/01 | deux-fois-en P1 ✅ | lit-en P1 ✅ | cent-mots-en P1 ✅ |
 | 05/01 | couleurs-en P1 ✅ | taille-en P1 ✅ | fleurs-en P1 ✅ |
-| 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 ✅ | pluie-en P1 |
+| 06/01 | miroirs-en P1 ✅ | couronne-noire-en P1 ✅ | pluie-en P1 ✅ |
 | 07/01 | secrets-en P1 | lettre-du-futur-en P1 | reves-tele-en P1 |
 | 08/01 | statues-en P1 | porte-interdite-en P1 | miroirs-2 P2 (français, laisse sa place du 27/12 à secrets-2) |
 | 09/01 | secrets-2-en P2 | nouvelle A P1 | cle-en P1 |

@@ -1,0 +1,47 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import lib_en
+# French words -> English words by sentence (lib_en.auto); PHR only where the word order differs
+PHR = {
+ 'plus tu montes': 'the higher',
+ 'est réussi': 'comes out right',
+ 'le plafond': 'the ceiling',
+ 'vingt sur vingt': 'A plus',
+ 'sur le toit': 'the school roof',
+ 'dans un arbre': 'in a tree',
+ 'trop heureux': 'too happy',
+ 'te chercher': 'get you',
+ 'un petit peu': 'a little bit',
+ 'des frites': 'fries',
+ 'jamais décollé': 'never left',
+ 'Pas une seule': 'Not even once',
+ 'un gâteau': 'a cake',
+ 'Elle a même': 'She even',
+ 'pleuré de joie': 'happy tears',
+ 'par terre': 'on the floor',
+ 'ses chaussures': 'her shoes',
+ 'des pierres': 'rocks',
+ 'aussi': 'too',
+ 'des jumelles': 'binoculars',
+ 'la lune': 'the moon',
+ 'avec des bras': 'with arms',
+ 'ton père': 'your father',
+ 'Dix ans': 'Ten years',
+ 'tout seul': 'all alone',
+ 'la main': 'waved',
+ 'levé le bras': 'raised his arm',
+ 'Il montrait': 'He was pointing',
+ 'Juste derrière': 'Right behind',
+}
+TEXTS = {
+ 'ON DÉCOLLE ?': 'WE FLOAT?',
+ 'ÉCOLE': 'SCHOOL',
+ 'MATHS': 'MATH',
+ '20 / 20': 'A+',
+ 'BRAVO LÉA !': 'GREAT JOB, LILY!',
+ 'PAS TROP !': 'NOT TOO MUCH!',
+ 'JAMAIS': 'NEVER',
+ '10 ANS': '10 YEARS',
+ 'PARTIE 2 ?': 'PART 2?',
+}
+lib_en.auto('bonheur', PHR, TEXTS, 'Here, being happy makes you float ☁️ (Part 1)',
+            ['happy', 'float', 'higher', 'ceiling', 'roof', 'tree', 'rule', 'fries', 'mom', 'never', 'cake', 'rocks', 'binoculars', 'moon', 'arms', 'father', 'Ten', 'Dad', 'behind', 'Subscribe'])

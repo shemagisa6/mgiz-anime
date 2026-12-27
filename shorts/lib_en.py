@@ -37,10 +37,20 @@ HERO = {
  "telephone": {"skin": "#ecc29a", "shirt": "#f0b820", "shirt_detail": "hoodie", "pants": "#3a4a6a", "shoes": "#f4f4f4", "hair": {"style": "bob", "color": "#1c1c26", "color2": "#32324a"}, "glasses": True},
  "annees": {"skin": "#e0a878", "shirt": "#c8323a", "shirt_detail": "stripes", "shirt2": "#f6ecd8", "pants": "#4a4a4a", "shoes": "#3a2a1a", "hair": {"style": "side", "color": "#4a2c18", "color2": "#6a4226"}},
  "livre": {"skin": "#a86a40", "shirt": "#2fb4b0", "shirt_detail": "vest", "shirt2": "#f4ecd8", "pants": "#3a3a5a", "shoes": "#7a4a2a", "hair": {"style": "locs", "color": "#1c1410", "color2": "#3a2a1c"}, "glasses": True},
+ "bus": {"skin": "#f6d2ae", "shirt": "#e8642a", "shirt_detail": "collar", "shirt2": "#f4f4f4", "pants": "#2a3a5a", "shoes": "#5a3a22", "hair": {"style": "messy", "color": "#1a1410", "color2": "#30241c"}, "scarf": "#2a8ac0"},
+ "ballon": {"skin": "#8a5634", "shirt": "#3a9ae0", "shirt_detail": "stripes", "shirt2": "#f4f4f4", "pants": "#c8a878", "shoes": "#d83a2a", "hair": {"style": "curly", "color": "#17110e", "color2": "#2c1c14"}, "hat": {"type": "cap", "color": "#f0c030", "color2": "#d83a2a"}},
+ "bonheur": {"skin": "#fbd9bd", "shirt": "#f0c030", "shirt_detail": "star", "shirt2": "#f4f4f4", "pants": "#3a6ab8", "shoes": "#f4f4f4", "hair": {"style": "swoop", "color": "#c8601c", "color2": "#e88a3a"}, "freckles": True},
+ "ascenseur": {"skin": "#a86a40", "shirt": "#8a3ad0", "shirt_detail": "number", "shirt2": "#f4f4f4", "pants": "#26262e", "shoes": "#8a3ad0", "hair": {"style": "fade", "color": "#14100e"}, "glasses": True},
+ "radio": {"skin": "#ecc29a", "shirt": "#2f8a6a", "shirt_detail": "vest", "shirt2": "#f6ecd8", "pants": "#5a3a2a", "shoes": "#2a1a10", "hair": {"style": "bob", "color": "#7a3c1c", "color2": "#9a5228"}, "hat": {"type": "beanie", "color": "#c8323a", "color2": "#f4ecd8"}},
+ "batterie": {"skin": "#f2c8a0", "shirt": "#2ac07a", "shirt_detail": "bolt", "shirt2": "#fff07a", "pants": "#2a3040", "shoes": "#2ac07a", "hair": {"style": "spiky", "color": "#e8c040", "color2": "#f8dc70"}},
+ "prix": {"skin": "#8a5634", "shirt": "#5a6474", "shirt_detail": "hoodie", "pants": "#3a2a4a", "shoes": "#f4f4f4", "hair": {"style": "fade", "color": "#17110e"}},
+ "ombre": {"skin": "#f4dcc8", "shirt": "#f4f4f4", "shirt_detail": "stripes", "shirt2": "#22242c", "pants": "#22242c", "shoes": "#d8323c", "hair": {"style": "bob", "color": "#15151c", "color2": "#2c2c3a"}},
+ "coeur": {"skin": "#c08a5c", "shirt": "#d8323c", "shirt_detail": "half", "shirt2": "#f4e8d8", "pants": "#2a3a5a", "shoes": "#f4f4f4", "hair": {"style": "waves", "color": "#1c1410", "color2": "#38281c"}, "freckles": True},
+ "minuteur": {"skin": "#fadcc0", "shirt": "#1a6ad0", "shirt_detail": "vest", "shirt2": "#f4f4f4", "pants": "#5a4632", "shoes": "#3a2a1a", "hair": {"style": "messy", "color": "#a8401c", "color2": "#c85a2c"}, "glasses": True},
 }
 MOMS = [("#5a3820", "long", "#d8563a"), ("#17120f", "bun", "#2a9a8a"), ("#d8a840", "ponytail", "#7a5ad0"), ("#1c1c26", "bob", "#e0a020"), ("#c8602a", "long", "#3a8a5a"), ("#2a1810", "curly", "#d04a8a"),
         ("#b8c0d8", "ponytail", "#4a4a5a"), ("#1a1210", "curly", "#e8a030"), ("#1c1c26", "long", "#5a9ad8"), ("#1c1410", "ponytail", "#c84848"), ("#6a4020", "bob", "#8a6ad0"), ("#e0c878", "long", "#48a070")]
-MOMS2 = [("#17110e", "afro", "#e06a3a"), ("#a8281c", "long", "#3a8ab0"), ("#241812", "bun", "#c84a8a"), ("#1a1a26", "bob", "#e8b030"), ("#2a1a10", "curly", "#7a4ac0"), ("#3a2416", "ponytail", "#2a8a6a"), ("#c8501c", "long", "#4a6ad8"), ("#15151c", "bob", "#e05a9a"), ("#1c120c", "afro", "#3a9ab0"), ("#8a4a20", "ponytail", "#c84a5a"), ("#1a1a26", "long", "#e8a0b8"), ("#14100e", "curly", "#d8a020"), ("#e0b048", "bun", "#b04a7a"), ("#3a2214", "ponytail", "#4a8ad0"), ("#17110e", "bun", "#e8b030"), ("#1c1c26", "long", "#7a4ac0"), ("#4a2c18", "bob", "#3a8a6a"), ("#1c1410", "curly", "#e06a3a")]
+MOMS2 = [("#17110e", "afro", "#e06a3a"), ("#a8281c", "long", "#3a8ab0"), ("#241812", "bun", "#c84a8a"), ("#1a1a26", "bob", "#e8b030"), ("#2a1a10", "curly", "#7a4ac0"), ("#3a2416", "ponytail", "#2a8a6a"), ("#c8501c", "long", "#4a6ad8"), ("#15151c", "bob", "#e05a9a"), ("#1c120c", "afro", "#3a9ab0"), ("#8a4a20", "ponytail", "#c84a5a"), ("#1a1a26", "long", "#e8a0b8"), ("#14100e", "curly", "#d8a020"), ("#e0b048", "bun", "#b04a7a"), ("#3a2214", "ponytail", "#4a8ad0"), ("#17110e", "bun", "#e8b030"), ("#1c1c26", "long", "#7a4ac0"), ("#4a2c18", "bob", "#3a8a6a"), ("#1c1410", "curly", "#e06a3a"), ("#1a1410", "ponytail", "#3aa0a8"), ("#17110e", "afro", "#e8508a"), ("#c8601c", "bun", "#4a7ad8"), ("#14100e", "long", "#e8a030"), ("#7a3c1c", "curly", "#5a6ad0"), ("#d8b038", "long", "#d86a3a"), ("#17110e", "ponytail", "#e0a030"), ("#15151c", "long", "#c84a6a"), ("#1c1410", "bun", "#3a9a8a"), ("#a8401c", "bob", "#7a5ac0")]
 def dress(slug):  # new cast for this story
     slug = slug if slug in HERO else re.sub(r"-\d+$", "", slug)  # parts of one story share the hero
     i = list(HERO).index(slug); h = dict(HERO[slug], kid=True); hc, st, sh = MOMS[i % len(MOMS)] if i < 12 else MOMS2[i - 12]; L.CAST["moi"] = h; L.CAST["moi_grand"] = dict({k: v for k, v in h.items() if k != "kid"}, beard=h["hair"]["color"])
@@ -123,3 +133,11 @@ def auto(slug, phr, texts, title, highlight):
         d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
     L.W, L.save = tw, save
     runpy.run_path(os.path.join(HERE, slug, "make_story.py"))
+
+# --- stories written directly in English (no French storyboard): lib_en.new(slug); from lib_story import *; ...; lib_en.done(title, highlight)
+def new(slug): dress(slug)
+def done(title, highlight):
+    ws = [x["w"] for x in L.S]; bad = [(i + 1, a, b) for i, (a, b) in enumerate(zip(ws, ws[1:])) if b <= a]
+    if bad: raise SystemExit(f"shots out of order: {bad}")
+    L.end(title, highlight)
+    d = json.load(open("story.json")); d["style"] = "plastic"; json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)

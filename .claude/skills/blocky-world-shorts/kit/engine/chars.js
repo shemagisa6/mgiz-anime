@@ -107,7 +107,7 @@ function makePlastic(s, name) {
   for (const side of [-1, 1]) {
     const hip = new THREE.Group(); hip.position.set(side * 0.156, 0.8, 0); hip.add(box(0.302, 0.42, 0.3, pantsM, 0, -0.2, 0, R));
     const knee = new THREE.Group(); knee.position.set(0, -0.4, 0); hip.add(knee);
-    knee.add(box(0.3, 0.3, 0.298, s.shorts ? skinM : pantsM, 0, -0.13, 0, R), box(0.308, 0.13, 0.31, shoeM, 0, -0.335, 0.003, R), box(0.312, 0.035, 0.316, mat('#f4f4f4'), 0, -0.383, 0.003, 0.01));
+    knee.add(box(0.3, 0.3, 0.298, s.shorts ? skinM : pantsM, 0, -0.13, 0, R), box(0.308, 0.13, 0.31, shoeM, 0, -0.335, 0.003, R), box(0.312, 0.035, 0.316, mat(s.sole || '#f4f4f4'), 0, -0.383, 0.003, 0.01));
     body.add(hip); legs.push(hip); knees.push(knee);
   }
   if (s.dress) body.add(box(0.66, 0.5, 0.36, mat(s.dress === true ? (s.shirt2 || s.shirt) : s.dress), 0, 0.6, 0, 0.04));
