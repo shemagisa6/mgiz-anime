@@ -66,6 +66,9 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 14/01 | coeur-en P1 | bus-en P1 | bonheur-en P1 |
 | 15/01 | ascenseur-en P1 | radio-en P1 | minuteur-en P1 |
 
+**Envois YouTube du 30/12 (10 max par jour, le 28 et le 29 sont pleins) :** le fichier envoyé à Uplika expire 48 h après `media_presign`, donc faire le `media_presign` de ces vidéos seulement APRÈS le 28/12 12:30 UTC (réveil de 13:11 UTC). Ordre, toutes les 10 min : 12:30 telephone-en, 12:40 annees-en, 12:50 livre-en, 13:00 secrets-3-en, 13:10 ballon-en, puis la suite du calendrier.
+- telephone-en : rendue et contrôlée le 28/12 (33 812 618 octets, 62,125 s, -14 LUFS), prête à programmer pour le 12/01 à 17:15.
+
 **Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
 - Chaque histoire garde les règles anglaises ci-dessus : héros nouveau dans `HERO`, voix « Narrator US », `lib_en.auto` à partir du storyboard français.
 - Nouvelles A à E : à écrire directement en anglais, sur la recette de « Secrets » (quelque chose s'affiche SUR toi, tout le monde le voit, la famille cache pourquoi le tien est différent). Pistes : une batterie sur le front qui dit ce qu'il te reste ; un prix au-dessus de ta tête ; ton ombre qui montre ce que tu vas faire ; ton cœur que tout le monde entend ; un minuteur jusqu'à ta rencontre la plus importante.
