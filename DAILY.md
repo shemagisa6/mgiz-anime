@@ -77,6 +77,7 @@ Prêtes à programmer :
 - ballon-en : 36 099 175 octets, 62,125 s, -14 LUFS, pour le 13/01 à 19:15.
 - coeur-en : 35 824 956 octets, 62,125 s, -14,1 LUFS, pour le 14/01 à 12:15.
 - bus-en : 35 545 949 octets, 62,125 s, -14,0 LUFS, pour le 14/01 à 17:15.
+- bonheur-en : 43 971 268 octets, 62,125 s, -14,0 LUFS, pour le 14/01 à 19:15 (plans 1, 2 et 27 refaits : lampadaire derrière le héros, père coupé). Dans la rue, un personnage en x = 0 a un lampadaire pile derrière lui : le mettre en x = 4 quand il flotte.
 
 **Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
 - Chaque histoire garde les règles anglaises ci-dessus : héros nouveau dans `HERO`, voix « Narrator US », `lib_en.auto` à partir du storyboard français.
