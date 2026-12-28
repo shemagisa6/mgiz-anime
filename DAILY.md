@@ -71,6 +71,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 - annees-en : rendue le 28/12 (63,8 s) ; plans 6 et 7 (boulanger) refaits et recontrôlés (43 562 359 octets, 63,792 s, -14 LUFS), prête à programmer pour le 12/01 à 19:15.
 - livre-en : rendue et contrôlée le 28/12 (35 148 022 octets, 62,125 s, -14 LUFS), prête à programmer pour le 13/01 à 12:15.
 - secrets-3-en (P3, fin) : rendue et contrôlée le 28/12 (45 689 224 octets, 65,708 s, -14 LUFS), prête à programmer pour le 13/01 à 17:15.
+- ballon-en : rendue et contrôlée le 28/12 (36 099 175 octets, 62,125 s, -14 LUFS), prête à programmer pour le 13/01 à 19:15.
 
 **Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
 - Chaque histoire garde les règles anglaises ci-dessus : héros nouveau dans `HERO`, voix « Narrator US », `lib_en.auto` à partir du storyboard français.
