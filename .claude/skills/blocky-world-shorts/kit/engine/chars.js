@@ -156,7 +156,7 @@ function plasticHair(neck, dangle, hair, hat) { // hat: only what shows under a 
   if (!hat && !['mohawk', 'afro', 'fade'].includes(st)) neck.add(mesh(domeG(0.272, 0.17, 0.05), m, 0, 0.4, 0));
   const back = (h, d = 0.08) => ring(9, 1.35, 2 * Math.PI - 1.35, (a, i) => lock(0.17, h, d, Math.sin(a) * 0.262, 0.44 - h / 2, Math.cos(a) * 0.262, 0, a, 0, i % 2 ? m2 : m)); // sides and back of the head
   switch (st) {
-    case 'fade': neck.add(mesh(domeG(0.258, 0.08, 0.13), m, 0, 0.41, 0)); break;
+    case 'fade': neck.add(mesh(domeG(0.258, 0.08, 0.09), m, 0, 0.45, 0)); break;
     case 'afro': if (!hat) neck.add(mesh(pg('afro', () => smooth(new THREE.SphereGeometry(0.36, 28, 20))), m, 0, 0.5, -0.07)); back(0.26, 0.14); break;
     case 'mohawk': neck.add(mesh(domeG(0.257, 0.075, 0.1), mat(shade(hair.color || '#333', 0.7)), 0, 0.41, 0)); if (!hat) for (let i = 0; i < 6; i++) lock(0.1, 0.24, 0.12, 0, 0.55 - Math.abs(i - 2) * 0.02, 0.2 - i * 0.09, -0.35 + i * 0.17, 0, 0, i % 2 ? m2 : m); break;
     case 'locs': ring(13, 1.0, 2 * Math.PI - 1.0, (a, i) => lock(0.075, 0.42, 0.075, Math.sin(a) * 0.275, 0.21 - (i % 3) * 0.02, Math.cos(a) * 0.275, 0, a, 0, i % 2 ? m2 : m)); if (!hat) ring(5, -0.75, 0.75, (a, i) => lock(0.08, 0.17, 0.08, Math.sin(a) * 0.26, 0.42, Math.cos(a) * 0.26, -0.15, a, a * 0.3, i % 2 ? m2 : m)); break;
