@@ -913,7 +913,7 @@
     }
    ],
    "cam": {
-    "size": "medium",
+    "size": "full",
     "on": "jeune",
     "move": "push_in",
     "yaw": 0
@@ -1010,7 +1010,7 @@
     }
    ],
    "cam": {
-    "size": "medium",
+    "size": "full",
     "on": "boulanger",
     "move": "push_in",
     "yaw": 0
