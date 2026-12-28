@@ -61,17 +61,21 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 09/01 | secrets-2-en P2 ✅ | batterie-en P1 ✅ | cle-en P1 ✅ |
 | 10/01 | minuit-en P1 ✅ | fil-en P1 ✅ | prix-en P1 ✅ |
 | 11/01 | photos-en P1 ✅ | arbre-en P1 ✅ | bouton-en P1 ✅ |
-| 12/01 | ombre-en P1 ✅ | telephone-en P1 | annees-en P1 |
-| 13/01 | livre-en P1 | secrets-3-en P3 (fin) | ballon-en P1 |
+| 12/01 | ombre-en P1 ✅ | telephone-en P1 ✅ | annees-en P1 ✅ |
+| 13/01 | livre-en P1 ✅ | secrets-3-en P3 (fin) ✅ | ballon-en P1 |
 | 14/01 | coeur-en P1 | bus-en P1 | bonheur-en P1 |
 | 15/01 | ascenseur-en P1 | radio-en P1 | minuteur-en P1 |
 
-**Envois YouTube du 30/12 (10 max par jour, le 28 et le 29 sont pleins) :** le fichier envoyé à Uplika expire 48 h après `media_presign`, donc faire le `media_presign` de ces vidéos seulement APRÈS le 28/12 12:30 UTC (réveil de 13:11 UTC). Ordre, toutes les 10 min : 12:30 telephone-en, 12:40 annees-en, 12:50 livre-en, 13:00 secrets-3-en, 13:10 ballon-en, puis la suite du calendrier.
-- telephone-en : rendue et contrôlée le 28/12 (33 812 618 octets, 62,125 s, -14 LUFS), prête à programmer pour le 12/01 à 17:15.
-- annees-en : rendue le 28/12 (63,8 s) ; plans 6 et 7 (boulanger) refaits et recontrôlés (43 562 359 octets, 63,792 s, -14 LUFS), prête à programmer pour le 12/01 à 19:15.
-- livre-en : rendue et contrôlée le 28/12 (35 148 022 octets, 62,125 s, -14 LUFS), prête à programmer pour le 13/01 à 12:15.
-- secrets-3-en (P3, fin) : rendue et contrôlée le 28/12 (45 689 224 octets, 65,708 s, -14 LUFS), prête à programmer pour le 13/01 à 17:15.
-- ballon-en : rendue et contrôlée le 28/12 (36 099 175 octets, 62,125 s, -14 LUFS), prête à programmer pour le 13/01 à 19:15.
+**Envois YouTube, nouveau plan du 28/12.** Le quota d'envoi YouTube d'Uplika est partagé entre tous ses clients ; le 28/12 il était épuisé à 12:30 UTC et 4 envois ont échoué (`youtube_daily_cap`). Il se remplit à 08:00 UTC : **toujours programmer les envois juste après 08:00 UTC, jamais l'après-midi**, 10 par 24 h au maximum. Le fichier envoyé à Uplika expire 48 h après `media_presign`.
+- 29/12 : 08:03 lettre-du-futur-en, 08:06 reves-tele-en, 08:09 secrets-en, 08:12 statues-en, 08:15 porte-interdite-en, 08:18 taille-en, 08:20 fleurs-en, 08:23 miroirs-en, 08:26 pluie-en, 08:29 couronne-noire-en. ✅
+- 30/12 : 08:40 secrets-2-en, 08:43 batterie-en, 08:46 cle-en, 08:49 minuit-en, 08:52 fil-en, 08:55 prix-en, 09:00 telephone-en, 09:03 annees-en, 09:06 livre-en, 09:09 secrets-3-en. ✅
+- 31/12 : 08:50 photos-en, 08:53 arbre-en, 08:56 bouton-en, 08:59 ombre-en (posts déjà programmés, mais leur fichier expire avant : **au réveil du 29/12 13:11 UTC, refaire `media_presign` + envoi + `media_complete`, puis `update_post` avec le nouveau mediaIds**) ; puis nouveaux posts à créer ce jour-là : 09:15 ballon-en, 09:18 coeur-en, 09:21 bus-en, 09:24 bonheur-en, 09:27 ascenseur-en, 09:30 radio-en.
+- 01/01 : 09:40 minuteur-en (`media_presign` après le 30/12 09:40 UTC).
+- Les 4 posts en échec du 28/12 (post_7efb63a5edef41a0, post_afabf258b03187c3, post_91ebb39c8e92b812, post_93b3a45ebe9d76f7) sont remplacés : ne pas les relancer (doublons), ne pas les supprimer.
+
+Prêtes à programmer :
+- ballon-en : 36 099 175 octets, 62,125 s, -14 LUFS, pour le 13/01 à 19:15.
+- coeur-en : 35 824 956 octets, 62,125 s, -14,1 LUFS, pour le 14/01 à 12:15.
 
 **Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
 - Chaque histoire garde les règles anglaises ci-dessus : héros nouveau dans `HERO`, voix « Narrator US », `lib_en.auto` à partir du storyboard français.
@@ -177,7 +181,7 @@ Puis `publish` sur `["conn_414b7099261e63ec"]` avec :
   `containsSyntheticMedia: false`, `defaultLanguage: "fr"`, `categoryId: "24"`, `tags`.
 - Créneaux (America/Toronto) : **12 h 15, 17 h 15, 19 h 15** (vidéo 1, 2, 3), sur le **premier créneau libre** dans `shorts/posted.md` (ordre chronologique, au moins 1 h dans le futur). Jamais plus de 3 vidéos le même jour.
 - Sans `scheduledAt` (l'envoi part tout de suite ; YouTube rend la vidéo publique à `publishAt`).
-- Si la réponse est `youtube_quota_exhausted` : `update_post` avec `scheduledAt` = `resetsAt` + 5 min
+- Si la réponse est `youtube_quota_exhausted` : (ou `youtube_daily_cap`) : `update_post` avec `scheduledAt` = `resetsAt` + 5 min, ou un nouveau post si l'envoi a déjà échoué
   (et renvoie toutes les options youtube, elles sont remplacées en entier). Ne réessaie pas en boucle.
 - Limite de la chaîne YouTube elle-même (`rate_limited`, « exceeded the number of videos they may upload ») : 11 envois sont passés le 25/12, le 12e a été refusé.
   Au plus **10 envois par 24 h**. Au-delà, ne pas insister : nouveau post avec `scheduledAt` 24 h après la dernière série, `publishAt` au vrai créneau.

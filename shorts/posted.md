@@ -86,27 +86,31 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-04 | 17:15 | Here, beds travel at night 🛏️ (Part 1) | YT post_dabecd83433d6100 (envoi programmé le 27/12 à 11:50 UTC, puis public à l'heure) |
 | 2027-01-04 | 19:15 | Here, you get 100 words a day 💬 (Part 1) | YT post_d633695b1d5dc96c (envoi programmé le 27/12 à 12:00 UTC, puis public à l'heure) |
 | 2027-01-05 | 12:15 | Here, sadness takes your colors 🎨 (Part 1) | YT post_cb57f362faed5e87 (envoi programmé le 27/12 à 12:10 UTC, puis public à l'heure) |
-| 2027-01-05 | 17:15 | Here, shame makes you shrink 📏 (Part 1) | YT post_7efb63a5edef41a0 (envoi programmé le 28/12 à 12:50 UTC, puis public à l'heure) |
-| 2027-01-05 | 19:15 | Here, lying grows a flower on your head 🌸 (Part 1) | YT post_afabf258b03187c3 (envoi programmé le 28/12 à 12:30 UTC, puis public à l'heure) |
-| 2027-01-06 | 12:15 | Here, mirrors show tomorrow 🪞 (Part 1) | YT post_91ebb39c8e92b812 (envoi programmé le 28/12 à 12:40 UTC, puis public à l'heure) |
-| 2027-01-06 | 17:15 | Here, someone wakes up king every morning 👑 (Part 1) | YT post_93b3a45ebe9d76f7 (envoi programmé le 28/12 à 13:00 UTC, puis public à l'heure) |
+| 2027-01-05 | 17:15 | Here, shame makes you shrink 📏 (Part 1) | YT post_7232f7f8db5f147f (envoi programmé le 29/12 à 08:18 UTC, puis public à l'heure) ; remplace post_7efb63a5edef41a0, refusé par le quota Uplika le 28/12 |
+| 2027-01-05 | 19:15 | Here, lying grows a flower on your head 🌸 (Part 1) | YT post_8fe12cf35c1d6d75 (envoi programmé le 29/12 à 08:20 UTC, puis public à l'heure) ; remplace post_afabf258b03187c3, refusé par le quota Uplika le 28/12 |
+| 2027-01-06 | 12:15 | Here, mirrors show tomorrow 🪞 (Part 1) | YT post_90b1238d6a5cc4f8 (envoi programmé le 29/12 à 08:23 UTC, puis public à l'heure) ; remplace post_91ebb39c8e92b812, refusé par le quota Uplika le 28/12 |
+| 2027-01-06 | 17:15 | Here, someone wakes up king every morning 👑 (Part 1) | YT post_8366e46ca95d46f9 (envoi programmé le 29/12 à 08:29 UTC, puis public à l'heure) ; remplace post_93b3a45ebe9d76f7, refusé par le quota Uplika le 28/12 |
 | 2026-12-27 | 19:15 | Ici, tes secrets s'affichent sur ta tête 🔢 (Partie 2) | YT post_003bba83026dd118 (envoi programmé le 27/12 à 12:20 UTC, puis public à l'heure) |
-| 2027-01-06 | 19:15 | Here, everyone forgets when it rains ☔ (Part 1) | YT post_61fdd03eea938286 (envoi programmé le 28/12 à 13:10 UTC, puis public à l'heure) |
-| 2027-01-07 | 17:15 | Here, you get a letter from the future ✉️ (Part 1) | YT post_282b8f1aba45e4ac (envoi programmé le 28/12 à 13:20 UTC, puis public à l'heure) |
-| 2027-01-07 | 19:15 | Here, your dreams are on TV 📺 (Part 1) | YT post_d06980c51d0a4bd8 (envoi programmé le 28/12 à 13:30 UTC, puis public à l'heure) |
-| 2027-01-07 | 12:15 | Here, your secrets show on your head 🔢 (Part 1) | YT post_4e1ed89e8079ad06 (envoi programmé le 28/12 à 13:40 UTC, puis public à l'heure) |
-| 2027-01-08 | 12:15 | Here, statues move when it snows ❄️ (Part 1) | YT post_acd50180b69d52f7 (envoi programmé le 28/12 à 13:50 UTC, puis public à l'heure) |
-| 2027-01-08 | 17:15 | Here, every house has a forbidden door 🚪 (Part 1) | YT post_19726c60c6036ee5 (envoi programmé le 28/12 à 14:00 UTC, puis public à l'heure) |
-| 2027-01-09 | 12:15 | Here, your secrets show on your head 🔢 (Part 2) | YT post_a032f7f40a41b283 (envoi programmé le 29/12 à 12:35 UTC, puis public à l'heure) |
-| 2027-01-09 | 17:15 | Here, everyone has a battery above their head 🔋 (Part 1) | YT post_a62d53c7835ada5a (envoi programmé le 29/12 à 12:45 UTC, puis public à l'heure) |
-| 2027-01-09 | 19:15 | Here, everyone is born with a key 🔑 (Part 1) | YT post_70176de24694f4b0 (envoi programmé le 29/12 à 12:55 UTC, puis public à l'heure) |
-| 2027-01-10 | 12:15 | Here, everyone must sleep at midnight 🌙 (Part 1) | YT post_f9efa1cb413b03b4 (envoi programmé le 29/12 à 13:05 UTC, puis public à l'heure) |
-| 2027-01-10 | 17:15 | Here, a red thread ties you to someone 🧵 (Part 1) | YT post_5be45f8f52aa07aa (envoi programmé le 29/12 à 13:15 UTC, puis public à l'heure) |
-| 2027-01-10 | 19:15 | Here, everyone has a price above their head 💰 (Part 1) | YT post_31d7bdf682d7dff8 (envoi programmé le 29/12 à 13:25 UTC, puis public à l'heure) |
-| 2027-01-11 | 12:15 | Here, photos move at night 📸 (Part 1) | YT post_a3636927bf8c0b9f (envoi programmé le 29/12 à 13:35 UTC, puis public à l'heure) |
-| 2027-01-11 | 17:15 | Here, a tree grows when you're born 🌳 (Part 1) | YT post_a5f730b5a4c48366 (envoi programmé le 29/12 à 13:45 UTC, puis public à l'heure) |
-| 2027-01-11 | 19:15 | Here, every house has a red button 🔴 (Part 1) | YT post_38b6bba9fc33f794 (envoi programmé le 29/12 à 13:55 UTC, puis public à l'heure) |
-| 2027-01-12 | 12:15 | Here, your shadow moves before you do 👤 (Part 1) | YT post_295d017dd5ccbabe (envoi programmé le 29/12 à 14:05 UTC, puis public à l'heure) |
+| 2027-01-06 | 19:15 | Here, everyone forgets when it rains ☔ (Part 1) | YT post_61fdd03eea938286 (envoi programmé le 29/12 à 08:26 UTC, puis public à l'heure) |
+| 2027-01-07 | 17:15 | Here, you get a letter from the future ✉️ (Part 1) | YT post_282b8f1aba45e4ac (envoi programmé le 29/12 à 08:03 UTC, puis public à l'heure) |
+| 2027-01-07 | 19:15 | Here, your dreams are on TV 📺 (Part 1) | YT post_d06980c51d0a4bd8 (envoi programmé le 29/12 à 08:06 UTC, puis public à l'heure) |
+| 2027-01-07 | 12:15 | Here, your secrets show on your head 🔢 (Part 1) | YT post_4e1ed89e8079ad06 (envoi programmé le 29/12 à 08:09 UTC, puis public à l'heure) |
+| 2027-01-08 | 12:15 | Here, statues move when it snows ❄️ (Part 1) | YT post_acd50180b69d52f7 (envoi programmé le 29/12 à 08:12 UTC, puis public à l'heure) |
+| 2027-01-08 | 17:15 | Here, every house has a forbidden door 🚪 (Part 1) | YT post_19726c60c6036ee5 (envoi programmé le 29/12 à 08:15 UTC, puis public à l'heure) |
+| 2027-01-09 | 12:15 | Here, your secrets show on your head 🔢 (Part 2) | YT post_a032f7f40a41b283 (envoi programmé le 30/12 à 08:40 UTC, puis public à l'heure) |
+| 2027-01-09 | 17:15 | Here, everyone has a battery above their head 🔋 (Part 1) | YT post_a62d53c7835ada5a (envoi programmé le 30/12 à 08:43 UTC, puis public à l'heure) |
+| 2027-01-09 | 19:15 | Here, everyone is born with a key 🔑 (Part 1) | YT post_70176de24694f4b0 (envoi programmé le 30/12 à 08:46 UTC, puis public à l'heure) |
+| 2027-01-10 | 12:15 | Here, everyone must sleep at midnight 🌙 (Part 1) | YT post_f9efa1cb413b03b4 (envoi programmé le 30/12 à 08:49 UTC, puis public à l'heure) |
+| 2027-01-10 | 17:15 | Here, a red thread ties you to someone 🧵 (Part 1) | YT post_5be45f8f52aa07aa (envoi programmé le 30/12 à 08:52 UTC, puis public à l'heure) |
+| 2027-01-10 | 19:15 | Here, everyone has a price above their head 💰 (Part 1) | YT post_31d7bdf682d7dff8 (envoi programmé le 30/12 à 08:55 UTC, puis public à l'heure) |
+| 2027-01-11 | 12:15 | Here, photos move at night 📸 (Part 1) | YT post_a3636927bf8c0b9f (envoi programmé le 31/12 à 08:50 UTC, puis public à l'heure) |
+| 2027-01-11 | 17:15 | Here, a tree grows when you're born 🌳 (Part 1) | YT post_a5f730b5a4c48366 (envoi programmé le 31/12 à 08:53 UTC, puis public à l'heure) |
+| 2027-01-11 | 19:15 | Here, every house has a red button 🔴 (Part 1) | YT post_38b6bba9fc33f794 (envoi programmé le 31/12 à 08:56 UTC, puis public à l'heure) |
+| 2027-01-12 | 12:15 | Here, your shadow moves before you do 👤 (Part 1) | YT post_295d017dd5ccbabe (envoi programmé le 31/12 à 08:59 UTC, puis public à l'heure) |
+| 2027-01-12 | 17:15 | Here, phones call yesterday 📞 (Part 1) | YT post_7bbbb5c1813a19a0 (envoi programmé le 30/12 à 09:00 UTC, puis public à l'heure) |
+| 2027-01-12 | 19:15 | Here, you pay with years of your life ⌛ (Part 1) | YT post_aef3c79a83a205c8 (envoi programmé le 30/12 à 09:03 UTC, puis public à l'heure) |
+| 2027-01-13 | 12:15 | Here, a book writes your life by itself 📖 (Part 1) | YT post_6811a2b7337cba3e (envoi programmé le 30/12 à 09:06 UTC, puis public à l'heure) |
+| 2027-01-13 | 17:15 | Here, your secrets show on your head 🔢 (Part 3) | YT post_4a4e081b5c0c3129 (envoi programmé le 30/12 à 09:09 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
