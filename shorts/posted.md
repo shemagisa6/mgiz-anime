@@ -103,6 +103,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-10 | 12:15 | Here, everyone must sleep at midnight 🌙 (Part 1) | YT post_f9efa1cb413b03b4 (envoi programmé le 29/12 à 13:05 UTC, puis public à l'heure) |
 | 2027-01-10 | 17:15 | Here, a red thread ties you to someone 🧵 (Part 1) | YT post_5be45f8f52aa07aa (envoi programmé le 29/12 à 13:15 UTC, puis public à l'heure) |
 | 2027-01-10 | 19:15 | Here, everyone has a price above their head 💰 (Part 1) | YT post_31d7bdf682d7dff8 (envoi programmé le 29/12 à 13:25 UTC, puis public à l'heure) |
+| 2027-01-11 | 12:15 | Here, photos move at night 📸 (Part 1) | YT post_a3636927bf8c0b9f (envoi programmé le 29/12 à 13:35 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
