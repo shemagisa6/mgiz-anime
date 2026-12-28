@@ -36,7 +36,8 @@ Tout est en français.
 - Dossiers `shorts/<nom>-en` : `script.txt` (anglais), `lang` (= en), `make_story.py` (traduction des repères et des textes à l'image ; il rejoue le storyboard français avec `shorts/lib_en.py`).
 - **Voix** : `kit/voices/narrator_us_ref.wav` (homme afro-américain, accent US, créée par description dans VoiceStudio, aucune vraie personne). `voices.sh` la prend tout seul quand `lang` = en.
 - **Personnages** : `"style": "plastic"` dans story.json (corps d'avatar de jeu : torse, bras et jambes en blocs, tête ronde, sol à plots). **Un héros différent par histoire** (`HERO` dans `lib_en.py`), le même dans toutes les parties d'une même histoire. Jamais le logo ni le nom Roblox dans l'image ou le titre.
-- Dernière phrase : « Subscribe for part two! ». Titres « Here, … <emoji> (Part N) », description et mots-clés en anglais (`#shorts #story #mystery #animation #inthisworld`), `defaultLanguage: en`.
+- **Première phrase : « In this town, … »**, jamais « In this world » (utilisateur, 2026-12-28 au soir : « tu commences les video en disant IN THIS TOWN »). Vaut pour ballon-en, coeur-en, bus-en, bonheur-en, ascenseur-en, radio-en, minuteur-en (ouverture refaite le 28/12) et pour toute nouvelle vidéo. Description : « In this town, … », `#inthistown`, mot-clé « in this town ». Les vidéos déjà programmées avant gardent « In this world ».
+- Dernière phrase : « Subscribe for part two! ». Titres « Here, … <emoji> (Part N) », description et mots-clés en anglais (`#shorts #story #mystery #animation #inthistown`), `defaultLanguage: en`.
 - Rendu : `tools/queue.sh colis-en:1 peur-en:1 …` → `shorts/<nom>-en/out/<nom>-en-partie-1.mp4`.
 
 ### Calendrier (une semaine d'avance)
