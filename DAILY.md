@@ -61,7 +61,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 09/01 | secrets-2-en P2 ✅ | batterie-en P1 ✅ | cle-en P1 ✅ |
 | 10/01 | minuit-en P1 ✅ | fil-en P1 ✅ | prix-en P1 ✅ |
 | 11/01 | photos-en P1 ✅ | arbre-en P1 ✅ | bouton-en P1 ✅ |
-| 12/01 | ombre-en P1 | telephone-en P1 | annees-en P1 |
+| 12/01 | ombre-en P1 ✅ | telephone-en P1 | annees-en P1 |
 | 13/01 | livre-en P1 | secrets-3-en P3 (fin) | ballon-en P1 |
 | 14/01 | coeur-en P1 | bus-en P1 | bonheur-en P1 |
 | 15/01 | ascenseur-en P1 | radio-en P1 | minuteur-en P1 |
