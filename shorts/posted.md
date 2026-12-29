@@ -86,17 +86,17 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-04 | 17:15 | Here, beds travel at night 🛏️ (Part 1) | YT post_dabecd83433d6100 (envoi programmé le 27/12 à 11:50 UTC, puis public à l'heure) |
 | 2027-01-04 | 19:15 | Here, you get 100 words a day 💬 (Part 1) | YT post_d633695b1d5dc96c (envoi programmé le 27/12 à 12:00 UTC, puis public à l'heure) |
 | 2027-01-05 | 12:15 | Here, sadness takes your colors 🎨 (Part 1) | YT post_cb57f362faed5e87 (envoi programmé le 27/12 à 12:10 UTC, puis public à l'heure) |
-| 2027-01-05 | 17:15 | Here, shame makes you shrink 📏 (Part 1) | YT post_7232f7f8db5f147f (envoi programmé le 29/12 à 08:18 UTC, puis public à l'heure) ; remplace post_7efb63a5edef41a0, refusé par le quota Uplika le 28/12 |
-| 2027-01-05 | 19:15 | Here, lying grows a flower on your head 🌸 (Part 1) | YT post_8fe12cf35c1d6d75 (envoi programmé le 29/12 à 08:20 UTC, puis public à l'heure) ; remplace post_afabf258b03187c3, refusé par le quota Uplika le 28/12 |
-| 2027-01-06 | 12:15 | Here, mirrors show tomorrow 🪞 (Part 1) | YT post_90b1238d6a5cc4f8 (envoi programmé le 29/12 à 08:23 UTC, puis public à l'heure) ; remplace post_91ebb39c8e92b812, refusé par le quota Uplika le 28/12 |
+| 2027-01-05 | 17:15 | Here, shame makes you shrink 📏 (Part 1) | YT post_7232f7f8db5f147f → V_IMJtnrTYA, envoyée (envoi programmé le 29/12 à 08:18 UTC, puis public à l'heure) ; remplace post_7efb63a5edef41a0, refusé par le quota Uplika le 28/12 |
+| 2027-01-05 | 19:15 | Here, lying grows a flower on your head 🌸 (Part 1) | YT post_8fe12cf35c1d6d75 → RMp2gwnK71I, envoyée (envoi programmé le 29/12 à 08:20 UTC, puis public à l'heure) ; remplace post_afabf258b03187c3, refusé par le quota Uplika le 28/12 |
+| 2027-01-06 | 12:15 | Here, mirrors show tomorrow 🪞 (Part 1) | YT post_90b1238d6a5cc4f8 → -Clr6freF2I, envoyée (envoi programmé le 29/12 à 08:23 UTC, puis public à l'heure) ; remplace post_91ebb39c8e92b812, refusé par le quota Uplika le 28/12 |
 | 2027-01-06 | 17:15 | Here, someone wakes up king every morning 👑 (Part 1) | YT post_8366e46ca95d46f9 (envoi programmé le 29/12 à 08:29 UTC, puis public à l'heure) ; remplace post_93b3a45ebe9d76f7, refusé par le quota Uplika le 28/12 |
 | 2026-12-27 | 19:15 | Ici, tes secrets s'affichent sur ta tête 🔢 (Partie 2) | YT post_003bba83026dd118 (envoi programmé le 27/12 à 12:20 UTC, puis public à l'heure) |
-| 2027-01-06 | 19:15 | Here, everyone forgets when it rains ☔ (Part 1) | YT post_61fdd03eea938286 (envoi programmé le 29/12 à 08:26 UTC, puis public à l'heure) |
-| 2027-01-07 | 17:15 | Here, you get a letter from the future ✉️ (Part 1) | YT post_282b8f1aba45e4ac (envoi programmé le 29/12 à 08:03 UTC, puis public à l'heure) |
-| 2027-01-07 | 19:15 | Here, your dreams are on TV 📺 (Part 1) | YT post_d06980c51d0a4bd8 (envoi programmé le 29/12 à 08:06 UTC, puis public à l'heure) |
-| 2027-01-07 | 12:15 | Here, your secrets show on your head 🔢 (Part 1) | YT post_4e1ed89e8079ad06 (envoi programmé le 29/12 à 08:09 UTC, puis public à l'heure) |
-| 2027-01-08 | 12:15 | Here, statues move when it snows ❄️ (Part 1) | YT post_acd50180b69d52f7 (envoi programmé le 29/12 à 08:12 UTC, puis public à l'heure) |
-| 2027-01-08 | 17:15 | Here, every house has a forbidden door 🚪 (Part 1) | YT post_19726c60c6036ee5 (envoi programmé le 29/12 à 08:15 UTC, puis public à l'heure) |
+| 2027-01-06 | 19:15 | Here, everyone forgets when it rains ☔ (Part 1) | YT post_61fdd03eea938286 → R8CafTVeF2U, envoyée (envoi programmé le 29/12 à 08:26 UTC, puis public à l'heure) |
+| 2027-01-07 | 17:15 | Here, you get a letter from the future ✉️ (Part 1) | YT post_282b8f1aba45e4ac → dLlK45G9Rkg, envoyée (envoi programmé le 29/12 à 08:03 UTC, puis public à l'heure) |
+| 2027-01-07 | 19:15 | Here, your dreams are on TV 📺 (Part 1) | YT post_d06980c51d0a4bd8 → iyJpEuQcSOc, envoyée (envoi programmé le 29/12 à 08:06 UTC, puis public à l'heure) |
+| 2027-01-07 | 12:15 | Here, your secrets show on your head 🔢 (Part 1) | YT post_4e1ed89e8079ad06 → -V4i5XiZJOw, envoyée (envoi programmé le 29/12 à 08:09 UTC, puis public à l'heure) |
+| 2027-01-08 | 12:15 | Here, statues move when it snows ❄️ (Part 1) | YT post_acd50180b69d52f7 → dqNY-u4zUe8, envoyée (envoi programmé le 29/12 à 08:12 UTC, puis public à l'heure) |
+| 2027-01-08 | 17:15 | Here, every house has a forbidden door 🚪 (Part 1) | YT post_19726c60c6036ee5 → QtCG-oYvjLA, envoyée (envoi programmé le 29/12 à 08:15 UTC, puis public à l'heure) |
 | 2027-01-09 | 12:15 | Here, your secrets show on your head 🔢 (Part 2) | YT post_a032f7f40a41b283 (envoi programmé le 30/12 à 08:40 UTC, puis public à l'heure) |
 | 2027-01-09 | 17:15 | Here, everyone has a battery above their head 🔋 (Part 1) | YT post_a62d53c7835ada5a (envoi programmé le 30/12 à 08:43 UTC, puis public à l'heure) |
 | 2027-01-09 | 19:15 | Here, everyone is born with a key 🔑 (Part 1) | YT post_70176de24694f4b0 (envoi programmé le 30/12 à 08:46 UTC, puis public à l'heure) |
