@@ -114,6 +114,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-13 | 19:15 | Here, never let go of your balloon 🎈 (Part 1) | YT post_18d3e53961c3d139 (envoi programmé le 31/12 à 09:15 UTC, puis public à l'heure) |
 | 2027-01-14 | 12:15 | Here, everyone can hear your heart ❤️ (Part 1) | YT post_c7f18ac4cf2de228 (envoi programmé le 31/12 à 09:18 UTC, puis public à l'heure) |
 | 2027-01-14 | 17:15 | Here, a bus comes for you at night 🚌 (Part 1) | YT post_93bacea96518298f (envoi programmé le 31/12 à 09:21 UTC, puis public à l'heure) |
+| 2027-01-14 | 19:15 | Here, being happy makes you float ☁️ (Part 1) | YT post_536755afd676031b (envoi programmé le 31/12 à 09:24 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
