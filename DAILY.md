@@ -75,13 +75,13 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 - Les 4 posts en échec du 28/12 (post_7efb63a5edef41a0, post_afabf258b03187c3, post_91ebb39c8e92b812, post_93b3a45ebe9d76f7) sont remplacés : ne pas les relancer (doublons), ne pas les supprimer.
 
 Prêtes à programmer :
-- ballon-en : 41 650 114 octets (ouverture « In this town »), 62,125 s, -14 LUFS, pour le 13/01 à 19:15.
-- coeur-en : 41 887 611 octets (ouverture « In this town »), 62,125 s, -14,1 LUFS, pour le 14/01 à 12:15.
-- bus-en : 41 991 125 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 14/01 à 17:15.
-- bonheur-en : 43 996 000 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 14/01 à 19:15 (plans 1, 2 et 27 refaits : lampadaire derrière le héros, père coupé). Dans la rue, un personnage en x = 0 a un lampadaire pile derrière lui : le mettre en x = 4 quand il flotte.
-- ascenseur-en : 34 512 746 octets (ouverture « In this town »), 62,625 s, -14,0 LUFS, pour le 15/01 à 12:15.
-- radio-en : 36 869 883 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 15/01 à 17:15.
-- minuteur-en : 44 008 671 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 15/01 à 19:15. DERNIÈRE du calendrier : tout est rendu jusqu'au 15/01, il ne reste que les envois.
+- ballon-en : 42 085 243 octets (ouverture « In this town »), 62,125 s, -14 LUFS, pour le 13/01 à 19:15.
+- coeur-en : 42 332 932 octets (ouverture « In this town »), 62,125 s, -14,1 LUFS, pour le 14/01 à 12:15.
+- bus-en : 42 431 787 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 14/01 à 17:15.
+- bonheur-en : 44 442 233 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 14/01 à 19:15 (plans 1, 2 et 27 refaits : lampadaire derrière le héros, père coupé). Dans la rue, un personnage en x = 0 a un lampadaire pile derrière lui : le mettre en x = 4 quand il flotte.
+- ascenseur-en : 34 951 476 octets (ouverture « In this town »), 62,625 s, -14,0 LUFS, pour le 15/01 à 12:15.
+- radio-en : 37 316 658 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 15/01 à 17:15.
+- minuteur-en : 44 461 265 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 15/01 à 19:15. DERNIÈRE du calendrier : tout est rendu jusqu'au 15/01, il ne reste que les envois.
 
 **Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
 - Chaque histoire garde les règles anglaises ci-dessus : héros nouveau dans `HERO`, voix « Narrator US », `lib_en.auto` à partir du storyboard français.

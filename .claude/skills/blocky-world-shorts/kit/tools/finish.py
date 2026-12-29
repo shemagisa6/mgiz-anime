@@ -207,7 +207,7 @@ def main():
     gain = -14.0 - float(j['input_i'])
     ln = f"lowpass=f=15500,volume={gain:.2f}dB,alimiter=limit=0.708:attack=2:release=80:level=0,aresample=48000"
     os.makedirs(os.path.dirname(os.path.abspath(outP)), exist_ok=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', videoP, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln, '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest', outP], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', videoP, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln, '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-shortest', outP], check=True)
     print(f"loudness in {j['input_i']} LUFS, true peak {j['input_tp']} dBTP -> gain {gain:+.2f} dB to -14 LUFS, limiter -3 dBFS")
     print('final ->', outP)
 
