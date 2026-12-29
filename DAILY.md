@@ -70,15 +70,11 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 **Envois YouTube, nouveau plan du 28/12.** Le quota d'envoi YouTube d'Uplika est partagé entre tous ses clients ; le 28/12 il était épuisé à 12:30 UTC et 4 envois ont échoué (`youtube_daily_cap`). Il se remplit à 08:00 UTC : **toujours programmer les envois juste après 08:00 UTC, jamais l'après-midi**, 10 par 24 h au maximum. Le fichier envoyé à Uplika expire 48 h après `media_presign`.
 - 29/12 : 08:03 lettre-du-futur-en, 08:06 reves-tele-en, 08:09 secrets-en, 08:12 statues-en, 08:15 porte-interdite-en, 08:18 taille-en, 08:20 fleurs-en, 08:23 miroirs-en, 08:26 pluie-en, 08:29 couronne-noire-en. ✅ (10 arrivées et vérifiées)
 - 30/12 : 08:40 secrets-2-en, 08:43 batterie-en, 08:46 cle-en, 08:49 minuit-en, 08:52 fil-en, 08:55 prix-en, 09:00 telephone-en, 09:03 annees-en, 09:06 livre-en, 09:09 secrets-3-en. ✅
-- 31/12 : 08:50 photos-en, 08:53 arbre-en, 08:56 bouton-en, 08:59 ombre-en ✅ (fichiers renvoyés le 29/12 13:12 UTC, valables jusqu'au 31/12 13:11) ; 09:15 ballon-en ✅, 09:18 coeur-en ✅ ; **posts à créer** (fichiers déjà chez Uplika, valables jusqu'au 31/12 13:12) : 09:21 bus-en med_f836a6f045b4903d (14/01 17:15), 09:24 bonheur-en med_b5cc499dfa5656cd (14/01 19:15), 09:27 ascenseur-en med_04cdac6d28a909aa (15/01 12:15), 09:30 radio-en med_343feb26acacd511 (15/01 17:15). Le 29/12, `publish` s'est mis à demander une autorisation : les appeler un par un, vérifier avec `list_posts` avant de recommencer (doublons).
+- 31/12 : 08:50 photos-en, 08:53 arbre-en, 08:56 bouton-en, 08:59 ombre-en ✅ (fichiers renvoyés le 29/12 13:12 UTC, valables jusqu'au 31/12 13:11) ; 09:15 ballon-en, 09:18 coeur-en, 09:21 bus-en, 09:24 bonheur-en, 09:27 ascenseur-en, 09:30 radio-en ✅ tout programmé. Si la session redémarre pendant un `publish`, vérifier avec `list_posts` avant de recommencer (doublons).
 - 01/01 : 09:40 minuteur-en (`media_presign` après le 30/12 09:40 UTC).
 - Les 4 posts en échec du 28/12 (post_7efb63a5edef41a0, post_afabf258b03187c3, post_91ebb39c8e92b812, post_93b3a45ebe9d76f7) sont remplacés : ne pas les relancer (doublons), ne pas les supprimer.
 
 Prêtes à programmer :
-- bus-en : 42 431 787 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 14/01 à 17:15.
-- bonheur-en : 44 442 233 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 14/01 à 19:15 (plans 1, 2 et 27 refaits : lampadaire derrière le héros, père coupé). Dans la rue, un personnage en x = 0 a un lampadaire pile derrière lui : le mettre en x = 4 quand il flotte.
-- ascenseur-en : 34 951 476 octets (ouverture « In this town »), 62,625 s, -14,0 LUFS, pour le 15/01 à 12:15.
-- radio-en : 37 316 658 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 15/01 à 17:15.
 - minuteur-en : 44 461 265 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 15/01 à 19:15. DERNIÈRE du calendrier : tout est rendu jusqu'au 15/01, il ne reste que les envois.
 
 **Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
