@@ -65,7 +65,7 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 12/01 | ombre-en P1 ✅ | telephone-en P1 ✅ | annees-en P1 ✅ |
 | 13/01 | livre-en P1 ✅ | secrets-3-en P3 (fin) ✅ | ballon-en P1 ✅ |
 | 14/01 | coeur-en P1 ✅ | bus-en P1 ✅ | bonheur-en P1 ✅ |
-| 15/01 | ascenseur-en P1 | radio-en P1 | minuteur-en P1 |
+| 15/01 | ascenseur-en P1 ✅ | radio-en P1 | minuteur-en P1 |
 
 **Envois YouTube, nouveau plan du 28/12.** Le quota d'envoi YouTube d'Uplika est partagé entre tous ses clients ; le 28/12 il était épuisé à 12:30 UTC et 4 envois ont échoué (`youtube_daily_cap`). Il se remplit à 08:00 UTC : **toujours programmer les envois juste après 08:00 UTC, jamais l'après-midi**, 10 par 24 h au maximum. Le fichier envoyé à Uplika expire 48 h après `media_presign`.
 - 29/12 : 08:03 lettre-du-futur-en, 08:06 reves-tele-en, 08:09 secrets-en, 08:12 statues-en, 08:15 porte-interdite-en, 08:18 taille-en, 08:20 fleurs-en, 08:23 miroirs-en, 08:26 pluie-en, 08:29 couronne-noire-en. ✅ (10 arrivées et vérifiées)
