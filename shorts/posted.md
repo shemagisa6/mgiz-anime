@@ -112,6 +112,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-13 | 12:15 | Here, a book writes your life by itself 📖 (Part 1) | YT post_6811a2b7337cba3e (envoi programmé le 30/12 à 09:06 UTC, puis public à l'heure) |
 | 2027-01-13 | 17:15 | Here, your secrets show on your head 🔢 (Part 3) | YT post_4a4e081b5c0c3129 (envoi programmé le 30/12 à 09:09 UTC, puis public à l'heure) |
 | 2027-01-13 | 19:15 | Here, never let go of your balloon 🎈 (Part 1) | YT post_18d3e53961c3d139 (envoi programmé le 31/12 à 09:15 UTC, puis public à l'heure) |
+| 2027-01-14 | 12:15 | Here, everyone can hear your heart ❤️ (Part 1) | YT post_c7f18ac4cf2de228 (envoi programmé le 31/12 à 09:18 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
