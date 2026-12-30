@@ -55,6 +55,7 @@ Tout est en français.
 | costume (8) | drôle/touchant : une nuit par an le costume devient vrai ; un monstre est venu déguisé en garçon normal ; « great costume! » |
 | fog (8) | horreur/drôle : le brouillard vient du lac, on tient la main de quelqu’un… la mauvaise sœur est trop gentille ; seules les insultes prouvent que c’est la vraie |
 | candy (8) | comédie policière : les bonbons sont interdits ; contrebande, mot de passe « broccoli », et le mot « Half? » dans l’emballage |
+| watch (8) | horreur : il faut toujours surveiller l’homme sur la colline… il ne nous menaçait pas, il montait la garde contre la chose derrière nous |
 | knock (8) | comédie/mystère : ça cogne sous le plancher, compte à rebours ; ce sont les voisins du dessous qui demandent le silence et tiennent la ville |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
