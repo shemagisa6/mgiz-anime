@@ -65,17 +65,16 @@ Calendrier en cours (coche ✅ quand YouTube est programmé) :
 | 12/01 | ombre-en P1 ✅ | telephone-en P1 ✅ | annees-en P1 ✅ |
 | 13/01 | livre-en P1 ✅ | secrets-3-en P3 (fin) ✅ | ballon-en P1 ✅ |
 | 14/01 | coeur-en P1 ✅ | bus-en P1 ✅ | bonheur-en P1 ✅ |
-| 15/01 | ascenseur-en P1 ✅ | radio-en P1 ✅ | minuteur-en P1 |
+| 15/01 | ascenseur-en P1 ✅ | radio-en P1 ✅ | minuteur-en P1 ✅ |
 
 **Envois YouTube, nouveau plan du 28/12.** Le quota d'envoi YouTube d'Uplika est partagé entre tous ses clients ; le 28/12 il était épuisé à 12:30 UTC et 4 envois ont échoué (`youtube_daily_cap`). Il se remplit à 08:00 UTC : **toujours programmer les envois juste après 08:00 UTC, jamais l'après-midi**, 10 par 24 h au maximum. Le fichier envoyé à Uplika expire 48 h après `media_presign`.
 - 29/12 : 08:03 lettre-du-futur-en, 08:06 reves-tele-en, 08:09 secrets-en, 08:12 statues-en, 08:15 porte-interdite-en, 08:18 taille-en, 08:20 fleurs-en, 08:23 miroirs-en, 08:26 pluie-en, 08:29 couronne-noire-en. ✅ (10 arrivées et vérifiées)
-- 30/12 : 08:40 secrets-2-en, 08:43 batterie-en, 08:46 cle-en, 08:49 minuit-en, 08:52 fil-en, 08:55 prix-en, 09:00 telephone-en, 09:03 annees-en, 09:06 livre-en, 09:09 secrets-3-en. ✅
+- 30/12 : 08:40 secrets-2-en, 08:43 batterie-en, 08:46 cle-en, 08:49 minuit-en, 08:52 fil-en, 08:55 prix-en, 09:00 telephone-en, 09:03 annees-en, 09:06 livre-en, 09:09 secrets-3-en. ✅ (10 envois vérifiés)
 - 31/12 : 08:50 photos-en, 08:53 arbre-en, 08:56 bouton-en, 08:59 ombre-en ✅ (fichiers renvoyés le 29/12 13:12 UTC, valables jusqu'au 31/12 13:11) ; 09:15 ballon-en, 09:18 coeur-en, 09:21 bus-en, 09:24 bonheur-en, 09:27 ascenseur-en, 09:30 radio-en ✅ tout programmé. Si la session redémarre pendant un `publish`, vérifier avec `list_posts` avant de recommencer (doublons).
-- 01/01 : 09:40 minuteur-en (`media_presign` après le 30/12 09:40 UTC).
+- 01/01 : 09:00 minuteur-en ✅ programmé (post_83f261762ecf5d91, fichier valable jusqu'à 09:22 UTC le 01/01).
 - Les 4 posts en échec du 28/12 (post_7efb63a5edef41a0, post_afabf258b03187c3, post_91ebb39c8e92b812, post_93b3a45ebe9d76f7) sont remplacés : ne pas les relancer (doublons), ne pas les supprimer.
 
-Prêtes à programmer :
-- minuteur-en : 44 461 265 octets (ouverture « In this town »), 62,125 s, -14,0 LUFS, pour le 15/01 à 19:15. DERNIÈRE du calendrier : tout est rendu jusqu'au 15/01, il ne reste que les envois.
+Prêtes à programmer : plus rien, tout le calendrier YouTube jusqu'au 15/01 est programmé (30/12).
 
 **Du 08 au 15/01 : TOUT EN ANGLAIS** (utilisateur, 2026-12-26 au soir : « Tout en anglais »). Calendrier choisi par Claude, à réordonner selon les vues.
 - Chaque histoire garde les règles anglaises ci-dessus : héros nouveau dans `HERO`, voix « Narrator US », `lib_en.auto` à partir du storyboard français.
