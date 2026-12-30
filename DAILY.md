@@ -45,6 +45,7 @@ Tout est en français.
 | august (8) | le 31 août se répète depuis 412 jours ; quelqu'un garde les jours dans un bocal pour ne pas partir |
 | show (8) | jeu télé du samedi : trois portes, ce que tu as perdu ; on gagne seulement en jouant pour quelqu'un d'autre |
 | light (8) | horreur : le phare regarde la ville, pas la mer ; il cherche ce qui mange les souvenirs, le gentil marchand de rideaux |
+| room (8) | à chaque anniversaire la maison pousse une pièce remplie de ce dont tu auras besoin ; la mienne est vide (c'est moi qui l'ai remplie) |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
 | monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
