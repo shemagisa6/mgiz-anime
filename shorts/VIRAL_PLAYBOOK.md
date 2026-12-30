@@ -55,6 +55,8 @@ Nos vidéos sont françaises jusqu'au 1er janvier. Le passage à l'anglais chang
 
 Gravité qui s'arrête, cheveux qui poussent, lampe au-dessus de la tête, ville au miroir géant, porte entre deux pays, ville aux tombes, signal du micro-ondes, statue qui avance d'un centimètre. Encore possibles, mais seulement avec une fin vraiment différente.
 
+Déjà faites chez nous (ne pas refaire sans un vrai changement) : retour des parents au magasin, frère ou sœur oublié, mémoire effacée, chose sous le sol, monstre qui se sent seul, liste de règles (marché, baby-sitter), porte à ne pas ouvrir.
+
 ## 6. Vidéos analysées
 
 | Date | Vidéo | Vues ce jour-là | Leçon principale |
@@ -73,3 +75,4 @@ Gravité qui s'arrête, cheveux qui poussent, lampe au-dessus de la tête, ville
 ## 8. Journal des changements
 
 - **30/12/2026 :** création. Première recommandation, « utiliser de vraies villes étonnantes », abandonnée le jour même : ces sujets sont déjà très copiés.
+- **30/12/2026, soir :** formule des films longs, une hypothèse à vérifier avec nos chiffres, pas encore une règle : 1) la règle étrange dans la première phrase ; 2) le danger qu'on croit comprendre ; 3) au milieu, on découvre qu'on s'était trompé (l'homme sur la colline nous protégeait) ; 4) une solution qui vient d'un détail drôle posé au début (« tu sens le jambon ») ; 5) une dernière image qui relance la peur ou le rire ; 6) une question facile à répondre. Miniature : 2 à 4 mots, un visage effrayé à droite, la menace derrière. À comparer sur : taux de clic, durée moyenne, commentaires, après les 10 premiers films.
