@@ -148,6 +148,10 @@ def sfx(kind):
     if kind == 'bell': return tone(midi(55), 3.0, 'bell', 1.0)
     if kind == 'tick': t = n(0.05); return np.sin(2 * np.pi * 2000 * t) * np.exp(-t * 120)
     if kind == 'heartbeat': b = np.sin(2 * np.pi * 55 * n(0.15)) * np.exp(-n(0.15) * 25); return place(b, 0, 0.9) + place(b, 0.25, 0.9) * 0.7
+    if kind == 'boom': t = n(1.6); return 1.5 * np.sin(2 * np.pi * (38 * t + 2.2 * (1 - np.exp(-t * 14)))) * np.exp(-t * 3.2) + 0.5 * np.sin(2 * np.pi * 95 * t) * np.exp(-t * 16)  # something huge lands
+    if kind == 'rumble': t = n(2.6); return (np.sin(2 * np.pi * 47 * t + 3 * np.sin(2 * np.pi * 5.3 * t)) + 0.6 * np.sin(2 * np.pi * 71 * t + 2 * np.sin(2 * np.pi * 7.1 * t))) * 0.5 * np.sin(np.pi * t / 2.6) ** 1.5  # stone grinding, no hiss
+    if kind == 'plates': return sum(place(np.sin(2 * np.pi * f * n(0.5)) * np.exp(-n(0.5) * 16) * 0.45, d, 1.1) for f, d in [(2350, 0), (3120, 0.07), (2710, 0.13), (3480, 0.24), (2050, 0.3), (2930, 0.42)])
+    if kind == 'drip': t = n(0.22); return np.sin(2 * np.pi * (620 * t + 1500 * t * t)) * np.exp(-t * 22) * 0.9
     return np.zeros(10)
 
 
@@ -178,6 +182,8 @@ def main():
         mbed = load_audio(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'audio', 'fond.mp3'))[:total].copy()
         fo = min(int(0.8 * SR), len(mbed)); mbed[-fo:] *= np.linspace(1, 0, fo)
     mbed = np.pad(mbed, (0, max(0, total - len(mbed))))[:total]
+    for t0, t1, g in mus_cfg.get('duck', []):  # a held breath: the background almost stops between t0 and t1 (seconds)
+        tt = np.arange(total) / SR; mbed *= 1 - (1 - g) * np.clip(np.minimum((tt - t0) / 0.12, (t1 - tt) / 0.12 + 1), 0, 1)
     fx = np.zeros(total)
     for shot in story['shots']:
         for e in shot.get('sfx', []):

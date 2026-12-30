@@ -319,6 +319,9 @@ export const CLIPS = {
   stomp(t, g, r) { const s = Math.max(0, Math.sin(g * 10)); return { legs: [-s * 30 * D, 0], arms: [[10 * D, 20 * D], [10 * D, -20 * D]], face: 'angry', head: [10 * D, 0, 0], knees: [s * 60 * D, 0], elbows: [-40 * D, -40 * D] }; },
   sweep(t, g, r) { const s = Math.sin(g * 5); return { arms: [[-50 * D, -20 * D + s * 10 * D], [-55 * D, 20 * D + s * 10 * D]], lean: 14 * D, head: [16 * D, 0, 0], roll: s * 3 * D, elbows: [-30 * D, -40 * D], twist: s * 14 * D }; },
   eat(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms[1] = [-58 * D, 14 * D]; p.talk = Math.sin(g * 14) > 0; Object.assign(p, { elbows: [-30 * D, (-118 + Math.max(0, Math.sin(g * 6)) * 45) * D] }); return p; },
+  climb(t, g, r) { const s = Math.sin(g * 7), c = Math.cos(g * 7); return { arms: [[(-150 + s * 24) * D, 6 * D], [(-150 - s * 24) * D, -6 * D]], elbows: [(-30 - s * 26) * D, (-30 + s * 26) * D], legs: [(-34 - s * 28) * D, (-34 + s * 28) * D], knees: [(58 + s * 30) * D, (58 - s * 30) * D], head: [-22 * D, 0, 0], bob: Math.abs(c) * 0.06, roll: s * 5 * D }; },
+  dangle(t, g, r) { const s = Math.sin(g * 5); return { arms: [[-172 * D, 8 * D], [-172 * D, -8 * D]], elbows: [-4 * D, -4 * D], legs: [(-10 + s * 26) * D, (-10 - s * 26) * D], knees: [(24 - s * 20) * D, (24 + s * 20) * D], head: [-18 * D, 0, 0], roll: s * 6 * D, face: 'scared' }; },
+  hug(t, g, r) { const b = Math.sin(g * 1.6); return { arms: [[-86 * D, 34 * D], [-86 * D, -34 * D]], elbows: [-26 * D, -26 * D], elbowsZ: [-34 * D, 34 * D], head: [6 * D, 16 * D, 6 * D], lean: 7 * D, bob: b * 0.01 }; },
   float(t, g, r) { const s = Math.sin(g * 2); return { bob: 0.4 + s * 0.15, arms: [[0, 40 * D], [0, -40 * D]], legs: [10 * D, -5 * D], head: [-5 * D, 0, s * 4 * D], knees: [(25 + s * 10) * D, (35 - s * 10) * D], elbows: [-20 * D, -20 * D] }; },
 };
 

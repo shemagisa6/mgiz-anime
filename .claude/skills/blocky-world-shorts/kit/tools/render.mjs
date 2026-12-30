@@ -153,7 +153,7 @@ async function main() {
     if (one) console.log(`shot ${only}: frames ${one.f0}-${one.f1} of ${info.frames}`, JSON.stringify(one));
     const list = stills ? (one ? [one] : info.shots).map((s) => Math.round((s.f0 + s.f1) / 2)) : one ? Array.from({ length: one.f1 - one.f0 + 1 }, (_, i) => one.f0 + i) : Array.from({ length: info.frames }, (_, i) => i);
     // a changed story or engine must not reuse old pictures
-    const key = createHash('sha1').update(JSON.stringify([story, words, fps, size, samples, stills, ...(only ? [only] : [])])).update(['engine.js', 'chars.js', 'props.js', 'sets.js', 'textures.js'].map((f) => readFileSync(join(ENGINE, f))).join('')).update(readFileSync(join(ENGINE, '..', 'tools', 'blender_render.py'))).digest('hex');
+    const key = createHash('sha1').update(JSON.stringify([story, words, fps, size, samples, stills, ...(only ? [only] : [])])).update(['engine.js', 'giant.js', 'chars.js', 'props.js', 'sets.js', 'textures.js'].map((f) => readFileSync(join(ENGINE, f))).join('')).update(readFileSync(join(ENGINE, '..', 'tools', 'blender_render.py'))).digest('hex');
     const kf = join(tmp, 'key'); if (!existsSync(kf) || readFileSync(kf, 'utf8') !== key) { rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true }); writeFileSync(kf, key); }
     const sp = join(tmp, 'scene.jsonl');
     const t0 = Date.now(); const ws = createWriteStream(sp);

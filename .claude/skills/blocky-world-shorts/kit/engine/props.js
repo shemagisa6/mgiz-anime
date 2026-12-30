@@ -189,6 +189,22 @@ export const PROPS = {
   sun(g, o, r) { const m = new THREE.Mesh(bg(12, 12, 1), new THREE.MeshBasicMaterial({ color: o.color ?? '#fff1b0', fog: false })); g.add(m); },
   crowd(g, o, r) { g.userData.crowd = { n: o.n ?? 10, w: o.w ?? 8, d: o.d ?? 3, seed: o.seed ?? 7, clip: o.do ?? 'idle', face: o.face ?? 'smile', kids: o.kids }; },
 
+  hen(g, o) { const w = M(o.color ?? '#ffffff'); B(g, 0.42, 0.4, 0.6, w, 0, 0.42, 0); B(g, 0.26, 0.36, 0.26, w, 0, 0.76, 0.26); B(g, 0.08, 0.14, 0.2, '#e03030', 0, 0.99, 0.26); B(g, 0.1, 0.08, 0.14, '#f0a020', 0, 0.76, 0.45); B(g, 0.3, 0.26, 0.12, w, 0, 0.62, -0.34); for (const s of [-1, 1]) { B(g, 0.05, 0.24, 0.05, '#f0a020', s * 0.1, 0.12, 0); B(g, 0.05, 0.05, 0.02, '#1c1c22', s * 0.08, 0.82, 0.395); B(g, 0.08, 0.26, 0.42, shade(o.color ?? '#ffffff', 0.92), s * 0.24, 0.44, -0.02); } },
+  pancake(g, o) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.07, 18), M('#e8a94a')); m.castShadow = true; g.add(m); const t = new THREE.Mesh(new THREE.CylinderGeometry(0.21, 0.21, 0.075, 18), M('#b8702a')); t.position.y = 0.004; g.add(t); },
+  plate(g, o) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.16, 0.06, 20), M(o.color ?? '#ffffff')); m.castShadow = true; g.add(m); },
+  cannon(g, o) { // points at +z
+    const c = new THREE.Group(); c.position.y = 1.15; c.rotation.x = -(o.tilt ?? 0.18); g.add(c); const br = M(o.color ?? '#c8873a'), dk = M('#8a5a24');
+    const cyl = (a, b, h, m, z) => { const x = new THREE.Mesh(new THREE.CylinderGeometry(a, b, h, 24), m); x.rotation.x = Math.PI / 2; x.position.z = z; x.castShadow = x.receiveShadow = true; c.add(x); };
+    cyl(0.56, 0.78, 3.4, br, 0.6); cyl(0.7, 0.7, 0.36, dk, 2.3); cyl(0.84, 0.84, 0.3, dk, -0.9); cyl(0.42, 0.42, 0.05, M('#0a0808'), 2.49); cyl(0.2, 0.2, 0.5, dk, -1.35);
+    for (const s of [-1, 1]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.85, 0.85, 0.26, 20), M('#7a4a28')); w.rotation.z = Math.PI / 2; w.position.set(s * 1.0, 0.85, -0.2); w.castShadow = true; g.add(w); const h = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.34, 12), dk); h.rotation.z = Math.PI / 2; h.position.set(s * 1.0, 0.85, -0.2); g.add(h); }
+    B(g, 1.6, 0.35, 2.4, '#7a4a28', 0, 0.75, -0.9);
+  },
+  mural(g, o) { // the scary giant the mayor shows to everybody
+    B(g, 8.4, 6.4, 0.3, '#6b4226', 0, 3.7, -0.1); B(g, 7.9, 5.9, 0.1, '#e8d4a4', 0, 3.7, 0.08); for (const s of [-1, 1]) B(g, 0.4, 1.2, 0.4, '#5a3a22', s * 3.4, 0.4, -0.1);
+    const k = '#4a3f4a', z = 0.17; B(g, 4.4, 2.2, 0.08, k, 0, 2.0, z); B(g, 3.0, 2.6, 0.1, '#5a4c5a', 0, 4.4, z); for (const s of [-1, 1]) { B(g, 1.0, 2.6, 0.08, k, s * 2.7, 2.6, z, { rz: s * 0.35 }); B(g, 0.8, 0.42, 0.06, '#ff3020', s * 0.72, 4.85, z + 0.07, { rz: s * 0.35 }); B(g, 0.5, 0.9, 0.06, '#5a4c5a', s * 1.2, 5.95, z, { rz: -s * 0.3 }); }
+    B(g, 2.2, 0.8, 0.06, '#1a1014', 0, 3.75, z + 0.07); for (let i = 0; i < 6; i++) { const t = i % 2; B(g, 0.24, 0.3, 0.05, '#fff6e0', -0.85 + i * 0.34, t ? 3.52 : 3.98, z + 0.12); }
+    for (let i = 0; i < 3; i++) { B(g, 0.6, 0.5, 0.06, '#f4e8c8', -1 + i, 1.5, z + 0.09); B(g, 0.7, 0.2, 0.06, ['#d8483a', '#3f9a5a', '#7a52b8'][i], -1 + i, 1.85, z + 0.09); }
+  },
   // ---------- small hand props (sized for a hand; also placeable) ----------
   key(g, o) { const c = o.color ?? '#e8c547'; const m = o.glow ? glowMat(c, 0.6) : M(c); B(g, 0.06, 0.3, 0.04, m, 0, -0.12, 0); B(g, 0.16, 0.16, 0.04, m, 0, 0.08, 0); B(g, 0.08, 0.05, 0.04, m, 0.05, -0.22, 0); B(g, 0.06, 0.05, 0.04, m, 0.04, -0.15, 0); },
   bread(g, o) { B(g, 0.4, 0.16, 0.2, '#d49a4a', 0, 0, 0.05); B(g, 0.3, 0.06, 0.16, '#e8b46a', 0, 0.09, 0.05); },

@@ -3,6 +3,7 @@
 import * as THREE from './lib/three.module.min.js';
 import { makeProp, M, TM } from './props.js';
 import { surfaceTex, rng, hashStr } from './textures.js';
+import { giantSet } from './giant.js';
 
 function ground(g, kind, color, size = 400, rep = 100) {
   const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshLambertMaterial({ map: surfaceTex(kind, color, [rep, rep]) }));
@@ -143,6 +144,7 @@ export const SETS = {
     backdrop(g, r, { hill: '#d8b878', clouds: false });
     return { crowdArea: [[-6, -4], [6, 4]] };
   },
+  giant(g, o, r) { return giantSet(g, o); },
   sky(g, o, r) { // islands in the clouds
     const isl = makeProp({ type: 'box', w: 16, h: 3, d: 16, color: '#6fae4a' }); isl.position.y = -3; g.add(isl);
     const dirt = makeProp({ type: 'box', w: 14, h: 4, d: 14, texture: 'dirt', color: '#8a6a44' }); dirt.position.y = -7; g.add(dirt);

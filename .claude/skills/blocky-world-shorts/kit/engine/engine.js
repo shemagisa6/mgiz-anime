@@ -2,6 +2,7 @@
 import * as THREE from './lib/three.module.min.js';
 import { makeCharacter, setFace, setHeld, pose, CLIPS } from './chars.js';
 import { buildSet } from './sets.js';
+import { floatY } from './giant.js';
 import { faceTex, EXPRESSIONS, rng, hashStr, STYLE } from './textures.js';
 
 const WIDE = new URLSearchParams(location.search).has('wide'); // long videos: 1920x1080 (story.wide)
@@ -13,7 +14,7 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure
 const out = document.getElementById('out'); out.width = W; out.height = H; const ctx = out.getContext('2d');
 
 const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 600);
+const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 3000);
 const hemi = new THREE.HemisphereLight('#cfe6ff', '#6a5a40', 1.2); scene.add(hemi);
 const sun = new THREE.DirectionalLight('#fff4dc', 2.6); sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.02;
@@ -45,8 +46,14 @@ export const LOOKS = {
   DARK: { top: '#08080c', bottom: '#14141c', fog: ['#0c0c12', 8, 45], hemi: ['#7a7ab0', '#181818', 0.7], sun: ['#a0a8ff', 0.5], el: 70, az: 10, amb: 0.16, exp: 1.2, fill: ['#ffd090', 9] },
   DREAM: { top: '#b49aff', bottom: '#ffd0f0', fog: ['#f0d0ff', 30, 160], hemi: ['#ffe0ff', '#7a6aa0', 1.4], sun: ['#fff0ff', 2.0], el: 50, az: 30, amb: 0.35, exp: 1.05 },
 };
-function applyLook(name, center, indoor) {
-  const L = LOOKS[name] || LOOKS.DAY_SUN;
+// shot.look_mix: [other look, t0, t1] (seconds): the light changes during the shot
+function lookAt(name, mx, t) {
+  const A = LOOKS[name] || LOOKS.DAY_SUN; if (!mx) return A; const B = LOOKS[mx[0]], k = smooth((t - mx[1]) / (mx[2] - mx[1]));
+  if (k <= 0) return A; if (k >= 1) return B;
+  const m = (a, b) => (typeof a === 'number' ? a + ((b ?? a) - a) * k : typeof a === 'string' ? '#' + new THREE.Color(a).lerp(new THREE.Color(b), k).getHexString() : Array.isArray(a) ? a.map((x, i) => m(x, (b || a)[i])) : a);
+  const o = {}; for (const f in A) o[f] = m(A[f], B[f]); return o;
+}
+function applyLook(L, center, indoor) {
   skyMat.uniforms.top.value.set(L.top); skyMat.uniforms.bottom.value.set(L.bottom);
   scene.fog = new THREE.Fog(L.fog[0], L.fog[1], L.fog[2]);
   hemi.color.set(L.hemi[0]); hemi.groundColor.set(L.hemi[1]); hemi.intensity = L.hemi[2];
@@ -70,6 +77,7 @@ function evTime(ev, shot) { if (ev.t != null) return shot.t0 + ev.t; if (ev.w !=
 
 window.loadStory = (story, words) => {
   STYLE.plastic = story.style === 'plastic';
+  Object.assign(LOOKS, story.looks || {});
   STORY = story; WORDS = (words && words.words) || words || []; FPS = story.fps || 30;
   const voiceEnd = WORDS.length ? WORDS[WORDS.length - 1].e : 5;
   DURATION = story.duration || (voiceEnd + (story.end_hold ?? 0.8));
@@ -120,6 +128,10 @@ function actorState(a, shot, t) {
   if (moving) st.faceTo = undefined;
   return st;
 }
+function pathAt(K, t, lin) { // [[t, x, y, z], ...] eased between points
+  if (t <= K[0][0]) return K[0].slice(1); for (let i = 0; i + 1 < K.length; i++) if (t < K[i + 1][0]) { const k0 = (t - K[i][0]) / (K[i + 1][0] - K[i][0]), k = lin ? k0 : smooth(k0); return K[i].slice(1).map((v, j) => v + (K[i + 1][j + 1] - v) * k); }
+  return K[K.length - 1].slice(1);
+}
 function resolveYaw(st, selfPos) {
   if (st.faceTo == null) return st.yaw * Math.PI / 180;
   let target = null;
@@ -136,7 +148,7 @@ function getExtra(i, seed, kids) {
     const pick = (a) => a[Math.floor(r() * a.length)];
     const spec = {
       skin: pick(['#f2c79b', '#e0a878', '#c68a5a', '#8d5a3a', '#f7d8b8', '#a86a42']),
-      shirt: pick(['#d23c3c', '#3d7be0', '#2f8f6f', '#e8a33d', '#7a4a9c', '#e8508a', '#4ab8c8', '#f4f0e6', '#5a5a6a']),
+      shirt: pick(STORY.crowd_shirts || ['#d23c3c', '#3d7be0', '#2f8f6f', '#e8a33d', '#7a4a9c', '#e8508a', '#4ab8c8', '#f4f0e6', '#5a5a6a']),
       pants: pick(['#33415c', '#5a3a22', '#2b2b2b', '#4a5a3a', '#6a6a7a']),
       shirt_detail: pick(['plain', 'plain', 'stripes', 'buttons', 'vest', 'belt', 'collar']),
       shirt2: pick(['#f4f0e6', '#2b2b2b', '#e8c547', '#b8323f']),
@@ -171,6 +183,14 @@ function subjectsOf(on) {
 function cameraAt(spec, shot, t) {
   const u = (t - shot.t0) / Math.max(0.001, shot.t1 - shot.t0), k = smooth(u);
   const fovV = spec.fov ?? 40;
+  if (spec.path) { // [[t (absolute s), [x,y,z], [target], fov], ...]: one smooth flight through every point
+    const K = spec.path, n = K.length, val = (i) => [...K[i][1], ...K[i][2], K[i][3] ?? fovV];
+    let i = 0; while (i < n - 2 && t >= K[i + 1][0]) i++;
+    const h = K[i + 1][0] - K[i][0], x = Math.min(1, Math.max(0, (t - K[i][0]) / h)), a = val(i), b = val(i + 1);
+    const slope = (j, c) => { if (j === 0 || j === n - 1) return spec.moving ? (j ? (val(j)[c] - val(j - 1)[c]) / (K[j][0] - K[j - 1][0]) : (val(1)[c] - val(0)[c]) / (K[1][0] - K[0][0])) * spec.moving : 0; const p = (val(j)[c] - val(j - 1)[c]) / (K[j][0] - K[j - 1][0]), q = (val(j + 1)[c] - val(j)[c]) / (K[j + 1][0] - K[j][0]); return p * q <= 0 ? 0 : 2 * p * q / (p + q); };
+    const x2 = x * x, x3 = x2 * x, o = a.map((v, c) => (2 * x3 - 3 * x2 + 1) * v + (x3 - 2 * x2 + x) * h * slope(i, c) + (3 * x2 - 2 * x3) * b[c] + (x3 - x2) * h * slope(i + 1, c));
+    camera.fov = o[6]; camera.position.set(o[0], o[1], o[2]); camera.updateProjectionMatrix(); camera.lookAt(o[3], o[4], o[5]); if (spec.roll) camera.rotateZ(spec.roll * D2R); return;
+  }
   if (spec.from) {
     const f0 = spec.from, f1 = spec.end?.from || spec.from, l0 = spec.to || [0, 1.2, 0], l1 = spec.end?.to || l0;
     camera.fov = lerp(fovV, spec.end?.fov ?? fovV, k);
@@ -329,8 +349,8 @@ function setupFrame(f) { // pose the whole world for frame f (shared by the thre
   const shot = SHOTS[si];
   const setSpec = typeof shot.set === 'string' ? { type: shot.set } : (shot.set || { type: 'studio' });
   const look = shot.look || setSpec.look || 'DAY_SUN';
-  const L = LOOKS[look] || LOOKS.DAY_SUN;
-  const fullSet = { ...setSpec, night: setSpec.night ?? !!L.night };
+  const L = lookAt(look, shot.look_mix, t);
+  const fullSet = { ...setSpec, night: setSpec.night ?? !!(LOOKS[look] || {}).night };
   delete fullSet.look;
   const set = buildSet(fullSet);
   if (current.set !== set) { if (current.set) scene.remove(current.set.group); scene.add(set.group); current.set = set; }
@@ -340,7 +360,10 @@ function setupFrame(f) { // pose the whole world for frame f (shared by the thre
   const states = [];
   for (const a of shot.actors || []) {
     const ch = cast.get(a.who); if (!ch) { console.warn('unknown actor', a.who); continue; }
-    const st = actorState(a, shot, t); states.push([a, ch, st]); current.actorPos[a.who] = st.pos; used.add(ch);
+    const st = actorState(a, shot, t);
+    if (a.path) { const q = pathAt(a.path, t, a.path_linear); st.pos = [q[0], q[2]]; st.y = q[1]; }
+    if (a.float) st.y += floatY(t, a.float[0], a.float[1]) * (a.float[2] ?? 1.2);
+    states.push([a, ch, st]); current.actorPos[a.who] = st.pos; used.add(ch);
   }
   // pre-pass yaw so face_to between actors works
   for (const [a, ch, st] of states) current.actorYaw[a.who] = resolveYaw({ ...st, faceTo: st.faceTo === 'camera' ? undefined : st.faceTo }, st.pos);
@@ -350,7 +373,8 @@ function setupFrame(f) { // pose the whole world for frame f (shared by the thre
     if (ch.parent !== scene) scene.add(ch);
     ch.visible = !st.hidden;
     ch.position.set(st.pos[0], st.y, st.pos[1]);
-    const yaw = resolveYaw(st, st.pos); ch.rotation.y = yaw; ch.rotation.z = a.flip ? Math.PI : 0; current.actorYaw[a.who] = yaw;
+    const yaw = resolveYaw(st, st.pos); ch.rotation.y = yaw; ch.rotation.z = a.flip ? Math.PI : (a.roll || 0) * D2R; ch.rotation.x = (a.pitch || 0) * D2R;
+    if (a.float) { const k = floatY(t, a.float[0], a.float[1]); ch.rotation.z += Math.sin(t * 1.1 + st.pos[0]) * 0.28 * k; ch.rotation.x = Math.sin(t * 0.9 + st.pos[1]) * 0.3 * k; } else ch.rotation.order = 'YXZ'; current.actorYaw[a.who] = yaw;
     const p = pose(ch, st.clip, t - st.clipT0, t, { speed: st.speed, headYaw: a.head_yaw ? a.head_yaw * D2R : 0,
       prev: st.prev && { clip: st.prev.clip, t: t - st.prev.t0 }, blend: st.prev ? (t - st.prev.at) / 0.28 : 1 });
     let expr = st.face; if (p.face && st.clipT0 >= st.faceT && !(st.clip === 'sleep' && a.face)) expr = p.face; // lying down with an explicit face: awake in bed
@@ -371,10 +395,10 @@ function setupFrame(f) { // pose the whole world for frame f (shared by the thre
       if (ch.parent !== scene) scene.add(ch);
       ch.visible = true; used.add(ch);
       const x = base[0] + (r() - 0.5) * cw, z = base[1] + (r() - 0.5) * cd;
-      ch.position.set(x, 0, z);
+      const fl = c.float ? floatY(t, c.float[0], c.float[1]) : 0; ch.position.set(x, (c.y || 0) + fl * (0.8 + r() * 1.1), z);
       const look = c.face_to && current.actorPos[c.face_to] ? current.actorPos[c.face_to] : (c.face_to === 'camera' ? [camera.position.x, camera.position.z] : null);
-      ch.rotation.y = look ? Math.atan2(look[0] - x, look[1] - z) : (c.yaw ?? 0) * D2R + (r() - 0.5) * 0.6;
-      const clip = Array.isArray(c.do) ? c.do[i % c.do.length] : (c.do ?? 'idle');
+      ch.rotation.y = look ? Math.atan2(look[0] - x, look[1] - z) : (c.yaw ?? 0) * D2R + (r() - 0.5) * 0.6; ch.rotation.z = Math.sin(t * 1.2 + i) * 0.35 * fl; ch.rotation.x = Math.cos(t + i * 2) * 0.35 * fl;
+      const clip = fl > 0.02 ? 'float' : Array.isArray(c.do) ? c.do[i % c.do.length] : (c.do ?? 'idle');
       pose(ch, clip, t - shot.t0 + r() * 2, t + r() * 10);
       const ex = Array.isArray(c.face) ? c.face[i % c.face.length] : (c.face ?? 'smile');
       setFace(ch, ex, ((t + i * 0.7) % 4.1) < 0.1, false);
@@ -383,7 +407,7 @@ function setupFrame(f) { // pose the whole world for frame f (shared by the thre
   for (const ch of [...cast.values(), ...extras]) if (!used.has(ch) && ch.parent === scene) scene.remove(ch);
   // light follows action
   const cen = new THREE.Vector3(); const pts = Object.values(current.actorPos); if (pts.length) { for (const p of pts) { cen.x += p[0]; cen.z += p[1]; } cen.x /= pts.length; cen.z /= pts.length; }
-  applyLook(look, cen, set.indoor);
+  applyLook(L, cen, set.indoor);
   sky.position.copy(camera.position);
   for (const u of set.updaters) u(t);
   // shot props (per-shot extra pieces) are part of set via pieces; fx
@@ -393,7 +417,7 @@ function setupFrame(f) { // pose the whole world for frame f (shared by the thre
   for (const e of active.filter((e) => e.type === 'shake')) { const t0 = evTime(e, shot); const kk = Math.max(0, 1 - (t - t0) / (e.dur ?? 0.4)); const a = (e.amount ?? 0.06) * kk; camera.position.x += Math.sin(t * 90) * a; camera.position.y += Math.cos(t * 77) * a; }
   runParticles(active, t, shot);
   scene.updateMatrixWorld(); camera.updateMatrixWorld();
-  return { t, si, shot, active, look, set };
+  return { t, si, shot, active, look, L, set };
 }
 window.renderFrame = (f, opts = {}) => {
   const { t, shot, active } = setupFrame(f);
@@ -428,8 +452,8 @@ const r4 = (x) => Math.round(x * 1e4) / 1e4;
 window.exportReset = () => { X.last.clear(); };
 window.setFps = (n) => { STORY.fps = n; FPS = n; for (const s of SHOTS) { s.f0 = Math.round(s.t0 * n); s.f1 = Math.round(s.t1 * n) - 1; } return { frames: Math.round(DURATION * n), shots: SHOTS.map((s) => ({ i: s.i, f0: s.f0, f1: s.f1 })) }; };
 window.exportFrame = (f) => {
-  const { si, active, look, set } = setupFrame(f);
-  const out = { f, shot: si, cam: camera.matrixWorld.elements.map(r4), fov: r4(camera.fov), look: LOOKS[look] || LOOKS.DAY_SUN, indoor: !!set.indoor, sun: sun.position.clone().sub(sun.target.position).normalize().toArray().map(r4), fill: fill.intensity ? { c: '#' + fill.color.getHexString(), i: fill.intensity, p: fill.position.toArray() } : null, set: {}, gone: [], inst: {}, geos: {}, mats: {}, texs: {} };
+  const { si, active, L, set } = setupFrame(f);
+  const out = { f, shot: si, cam: camera.matrixWorld.elements.map(r4), fov: r4(camera.fov), look: L, indoor: !!set.indoor, sun: sun.position.clone().sub(sun.target.position).normalize().toArray().map(r4), fill: fill.intensity ? { c: '#' + fill.color.getHexString(), i: fill.intensity, p: fill.position.toArray() } : null, set: {}, gone: [], inst: {}, geos: {}, mats: {}, texs: {} };
   const texKey = (tx) => { if (!tx) return null; const k = tx.uuid; if (!X.texs.has(k)) { X.texs.set(k, 1); out.texs[k] = tx.image.toDataURL('image/png'); } return k; };
   const matKey = (m) => {
     const d = { c: '#' + m.color.getHexString(), e: m.emissive ? '#' + m.emissive.getHexString() : null, ei: m.emissive ? r4(m.emissiveIntensity) : 0, o: m.transparent ? r4(m.opacity) : 1, tr: !!m.transparent, basic: !!m.isMeshBasicMaterial, fog: m.fog !== false, map: texKey(m.map), rep: m.map ? [m.map.repeat.x, m.map.repeat.y] : null };

@@ -80,7 +80,7 @@ sun = light('SUN'); sun.data.angle = math.radians(5)
 fill = light('POINT'); fill.data.shadow_soft_size = .6
 rim = light('SUN'); rim.data.angle = math.radians(20)  # soft back light: detaches the characters from the background
 cam = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); sc.collection.objects.link(cam); sc.camera = cam
-cam.data.sensor_fit = 'VERTICAL'; cam.data.clip_start = .05; cam.data.clip_end = 900
+cam.data.sensor_fit = 'VERTICAL'; cam.data.clip_start = .05; cam.data.clip_end = 3000
 FOG = bpy.data.node_groups.new('fog', 'ShaderNodeTree')  # same linear fog as the preview
 FOG.interface.new_socket('S', in_out='INPUT', socket_type='NodeSocketShader'); FOG.interface.new_socket('S', in_out='OUTPUT', socket_type='NodeSocketShader')
 fi, fo = FOG.nodes.new('NodeGroupInput'), FOG.nodes.new('NodeGroupOutput')
@@ -155,6 +155,8 @@ def box_geo(dim, r):
     char = r > 0
     if not char: r = 0 if mn < .03 else min(.045, mn * .16)
     r = min(r, mn * .47)
+    if char and mn >= 2:  # giant blocks: same black overlap, bigger hair
+        e = .02 + .013 * (zlib.crc32(repr([round(x, 2) for x in dim]).encode()) % 23); dim = [x - e for x in dim]
     if not char and mn >= .03:  # boxes that share a face plane (door frames, signs, keys) went black where they overlap: shrink each size by its own hair
         e = .0008 + .0011 * (zlib.crc32(repr([round(x, 3) for x in dim]).encode()) % 5); dim = [x - e for x in dim]
     bm = bmesh.new(); uvl = bm.loops.layers.uv.new('uv'); vs = {}
@@ -262,7 +264,7 @@ def enter(s):
         for cast in (1, 0):
             parts = [(GEO[e[0]], e[2], e[1]) for i, e in st if e[3] == cast]
             if parts:
-                o = bpy.data.objects.new('static', mesh_from(parts)); sc.collection.objects.link(o); L_.append(o)
+                o = bpy.data.objects.new('static', mesh_from(parts)); o.visible_shadow = bool(cast); sc.collection.objects.link(o); L_.append(o)
         statics[sig] = L_
     shown = statics[sig]
     for o in shown: o.hide_render = False
