@@ -19,10 +19,22 @@ Tout est en français.
 - Rendu et montage : `setsid nohup bash $K/tools/film.sh <nom> <N> > /tmp/film-<nom>.log 2>&1 &` → `shorts/film-<nom>-1/out/film-<nom>.mp4` (même verrou que `queue.sh`).
 - **Rendu rapide (30/12)** : Blender calcule 1 image sur 2 ou 4, `tween.py` (RIFE) fabrique les autres et renvoie à Blender celles dont il n'est pas sûr. `--full` pour tout calculer. Machine neuve : `bash $K/tools/setup_tween.sh` après VoiceStudio et Blender.
 
-| Film | Sujet | État |
-|---|---|---|
-| secrets (7 chapitres) | le nombre de secrets sur la tête, fin nouvelle (la petite sœur) | en fabrication |
-| count (7 chapitres) | horreur : ne compte jamais les gens à table, l'Homme qui compte | en fabrication |
+- **Format compact (30/12)** : tout un film dans UN fichier `shorts/lib_<nom>.py` (`CH = ["""ch1""", …]`, `run = chapters(…)`), une ligne par plan : `TEXTE | DÉCOR/LUMIÈRE | ACTEURS | CAMÉRA | SONS`. Syntaxe complète en tête de `shorts/lib_go.py`. Relancer `python3 lib_<nom>.py` après chaque correction. Un Short : `python3 $K/tools/mk.py < fichier` (blocs `@@ slug`).
+- **Aperçu avant la voix** : `bash $K/tools/pv.sh <nom> 1 4`, `$K/tools/preview.sh <slug>` ; planches : `tools/all.py sortie.jpg slug slug`, plans choisis : `tools/pick.py sortie.jpg slug:1,2`. Toujours regarder toutes les images avant de mettre en file.
+- **L'atelier** : `setsid nohup bash $K/tools/atelier.sh >> /tmp/atelier.log 2>&1 &` lit `shorts/atelier.txt` (`film <nom> <chapitres>` ou `short <slug> <partie>`), fait la première ligne pas finie (voix, scènes, rendu), recommence. Ajouter des lignes quand on veut. Machine neuve : réinstaller (setup), puis le relancer, il saute ce qui est fini.
+- **Durée d'un film : plus de 8 minutes** (pubs au milieu possibles une fois monétisé) : environ 1 400 mots en 8 chapitres ; `voices.sh` ajoute 0,38 s de respiration en fin de phrase.
+- Fin d'un film : une question qui donne envie de commenter. Commit : `bash $K/tools/ci.sh "message"`.
+
+| Film | Sujet |
+|---|---|
+| secrets (7) | le nombre de secrets sur la tête, fin nouvelle (la petite sœur) |
+| count (7) | horreur : ne compte jamais les gens à table |
+| door (8) | horreur : la porte |
+| monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
+| flowers, mirrors, midnight, rain, crown (8 chacun) | versions longues des Shorts français qui ont marché, fins nouvelles |
+| letters, dreams, statues, thread (8 chacun) | lettre du futur, rêves à la télé, statues sous la neige, fil rouge |
+
+État de chaque vidéo : `/tmp/atelier.log` et `shorts/posted.md`. **Calendrier : films, 1 par jour dès le 01/01 ; Shorts, 3 par jour dès le 16/01 (complet avant).** Alterner horreur, drôle et touchant ; jamais deux histoires du même genre le même jour.
 
 **NE JAMAIS SUPPRIMER une vidéo ni un post** (YouTube, TikTok, Uplika, fichiers rendus). Utilisateur, 2026-12-25 : « Tu supprimes rien. Même si par erreur je dis supprime un truc, tu dois jamais supprimer mes vidéos. Jamais. » Ne pas recommencer la série à zéro non plus.
 
