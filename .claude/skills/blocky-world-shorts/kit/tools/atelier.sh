@@ -9,7 +9,7 @@ K=$(cd "$(dirname "$0")/.." && pwd); S=$(cd "$K/../../../../shorts" && pwd); exe
 declare -A bad
 prep() { # folders... : voice + storyboard
   if pgrep -f "tools/voix.sh" > /dev/null; then for s in "$@"; do while [ ! -f $S/$s/work/voice.ok ] && [ ! -f $S/$s/work/voice.bad ]; do sleep 10; done; done
-  else bash $K/tools/voices.sh "$@" 8>&-; fi
+  else bash $K/tools/voices.sh "$@" 8>&- < /dev/null; fi
   for s in "$@"; do [ -f $S/$s/work/voice.ok ] || { echo "$s: no voice"; return 1; }; [ -f $S/$s/work/video.ok ] || (cd $S/$s && python3 make_story.py) || { echo "$s: storyboard"; return 1; }; done; }
 while true; do
   did=
@@ -19,8 +19,8 @@ while true; do
     if [ $kind = film ]; then o=$S/film-$n-1/out/film-$n.mp4; else o=$S/$n/out/$(echo $n | sed 's/-[0-9]*$//')-partie-$p.mp4; fi
     [ -f "$o" ] && continue
     echo "$(date -u +%d/%H:%M) >> $kind $n"
-    if [ $kind = film ]; then { pgrep -f "tools/voix.sh" > /dev/null || prep $(for i in $(seq $p); do echo film-$n-$i; done); } && bash $K/tools/film.sh $n $p 8>&-
-    else prep $n && bash $K/tools/queue.sh $n:$p 8>&-; fi
+    if [ $kind = film ]; then { pgrep -f "tools/voix.sh" > /dev/null || prep $(for i in $(seq $p); do echo film-$n-$i; done); } && bash $K/tools/film.sh $n $p 8>&- < /dev/null
+    else prep $n && bash $K/tools/queue.sh $n:$p 8>&- < /dev/null; fi
     [ -f "$o" ] && echo "$(date -u +%d/%H:%M) ok $o" || { bad[$kind$n]=$((${bad[$kind$n]:-0}+1)); echo "$(date -u +%d/%H:%M) FAILED $kind $n"; }
     did=1; break
   done < $S/atelier.txt
