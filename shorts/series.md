@@ -225,9 +225,12 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 Écrit par machine depuis les textes : règle de départ, puis dernières phrases (ce que la partie 2 doit reprendre).
 
 - **secrets** (film)
+- **truck** (film) — In this town, the ice cream truck comes at three in the morning. … So now he's really got everything. Subscribe. And tell me, quick, before three: what flavor are you going to ask for?
+- **hide** (film) — In this town, there's a game of hide and seek that never ended. … "He told me not to tell." Subscribe. And tell me: where's the best place that you ever hid?
+- **sitter** (film) — In this town, every babysitter gets the same list. … What? I like cookies. Subscribe. And tell me: who do you want to say thank you to?
+- **light** (film) — In this town, the lighthouse doesn't look at the sea. It looks at us. … But if somebody ever gives you a mint, look down. And count his shadows. Subscribe. And tell me: what's the song that your mom always sings?
 - **train** (film) — In this town, everybody's born with an imaginary friend. … There's one friend left, on the bench. He isn't from our town. He says that he's waiting for you. Subscribe. And tell me: what was his name?
 - **market** (film) — In this town, there's a supermarket that's open all night. … "Number eleven. If somebody's watching this, don't turn around." Subscribe. And tell me: did you turn around?
-- **sitter** (film) — In this town, every babysitter gets the same list. … What? I like cookies. Subscribe. And tell me: who do you want to say thank you to?
 - **count** (film)
 - **ficelles-en** (short)
 - **epouvantail-en** (short)
@@ -237,13 +240,11 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **calins-en** (short) — In this town, you only get a thousand hugs. For your whole life. … Because hers is at zero. But mine isn't. Subscribe. And go hug somebody.
 - **tide** (film) — In this town, the sea comes at night. … I think he likes finding things. Subscribe. And tell me: what did you lose, that you'd like to get back?
 - **lava** (film) — In this town, at three o'clock, the floor is lava. … "What about my toothbrush?" Subscribe. And tell me: who do you owe a sorry?
-- **light** (film) — In this town, the lighthouse doesn't look at the sea. It looks at us. … But if somebody ever gives you a mint, look down. And count his shadows. Subscribe. And tell me: what's the song that your mom always sings?
 - **asleep** (film) — In this town, all the grown-ups fell asleep. … "Did you lock the door?" Subscribe. And tell me: did you?
 - **missing** (film) — In this town, the missing posters go up one day early. … So. Hi. How are you? Subscribe. And tell me one thing about you that nobody knows. We'll put it on the wall.
 - **goose** (film) — In this town, the mayor is a goose. … "The mayor says thank you for the bread," I said. Subscribe. And tell me: which animal would be a better mayor?
 - **august** (film) — In this town, it's been August thirty-first for four hundred and twelve days. … We've got a whole shelf of them now. And they're all different. Subscribe. And tell me: if you could keep just one day in a jar, which one is it?
 - **show** (film) — In this town, every Saturday night, one family has to play. … It wasn't for us. It's got your name on it. Subscribe. And tell me: what's the one thing you lost that you'd play for?
-- **hide** (film) — In this town, there's a game of hide and seek that never ended. … "He told me not to tell." Subscribe. And tell me: where's the best place that you ever hid?
 - **room** (film) — In this town, on your birthday, your house grows a new room. … "Oh, yes," I said. Subscribe. And tell me: what would you put in the room for the you from last year?
 - **monster** (film) — In this town, when you turn seven, you get a monster. … And if you hear something under your bed... be nice. It's probably his first day.
 - **laugh** (film) — In this town, nobody's allowed to laugh. … But from much, much deeper, somebody else said: "Who's there?" Subscribe. And tell me your worst joke. Somebody's waiting.
