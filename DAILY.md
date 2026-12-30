@@ -31,6 +31,7 @@ Tout est en français.
 | count (7) | horreur : ne compte jamais les gens à table |
 | door (8) | horreur : la porte |
 | sign (8) | le panneau du village compte des gens que personne ne voit ; monde gris (`grey=True` sur un décor) |
+| houses (8) | les maisons ont faim ; elles mangent ce que plus personne ne veut |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
 | monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
 | flowers, mirrors, midnight, rain, crown (8 chacun) | versions longues des Shorts français qui ont marché, fins nouvelles |
