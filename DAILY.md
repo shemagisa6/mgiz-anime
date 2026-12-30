@@ -43,6 +43,7 @@ Tout est en français.
 | sitter (8) | chaque baby-sitter reçoit la même liste de 8 règles ; la liste ne protège pas l'enfant, elle protège la baby-sitter |
 | missing (8) | les avis de recherche sortent un jour trop tôt ; « disparu » veut dire que plus personne ne te regarde |
 | august (8) | le 31 août se répète depuis 412 jours ; quelqu'un garde les jours dans un bocal pour ne pas partir |
+| show (8) | jeu télé du samedi : trois portes, ce que tu as perdu ; on gagne seulement en jouant pour quelqu'un d'autre |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
 | monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
