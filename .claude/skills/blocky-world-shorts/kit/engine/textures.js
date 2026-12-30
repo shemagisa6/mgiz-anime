@@ -136,6 +136,10 @@ export const EXPRESSIONS = {
 function drawEyes(g, kind, cx, cy, side, look) {
   const lx = look * 8;
   g.fillStyle = '#1c1c22'; g.strokeStyle = '#1c1c22'; g.lineCap = 'round';
+  if (g._iris && !['happy', 'closed', 'heart'].includes(kind) && !(kind === 'wink' && side > 0)) { // coloured, shining eyes
+    g.fillStyle = '#fff'; g.beginPath(); g.ellipse(cx, cy, 22, 27, 0, 0, 7); g.fill(); g.lineWidth = 4; g.stroke();
+    g.fillStyle = g._iris; g.beginPath(); g.arc(cx + lx, cy + 1, 15, 0, 7); g.fill(); g.fillStyle = '#1c1c22'; g.beginPath(); g.arc(cx + lx, cy + 1, 6.5, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.arc(cx + lx - 5, cy - 5, 4, 0, 7); g.fill(); return;
+  }
   if (kind === 'wink' && side > 0) kind = 'happy';
   else if (kind === 'wink') kind = 'open';
   switch (kind) {
@@ -218,7 +222,7 @@ export function faceTex(opts) {
   const key = JSON.stringify(opts);
   if (faceCache.has(key)) return faceCache.get(key);
   const s = 256, c = canvas(s * 3, s * 3), g = c.getContext('2d'); g.scale(3, 3);
-  g._skin = opts.skin;
+  g._skin = opts.skin; g._iris = opts.iris;
   g.fillStyle = opts.skin; g.fillRect(0, 0, s, s);
   if (opts.expr === 'none' || opts.expr === 'slowsmile') { // a page of a notebook instead of a face
     g.fillStyle = 'rgba(70,90,140,0.28)'; for (let y = 40; y < 250; y += 26) g.fillRect(0, y, s, 3); g.fillStyle = 'rgba(200,60,60,0.35)'; g.fillRect(40, 0, 3, s);
@@ -235,6 +239,7 @@ export function faceTex(opts) {
   const big = (k, cx, cy, fn) => { g.save(); g.translate(cx, cy); g.scale(k, k); g.translate(-cx, -cy); fn(); g.restore(); };
   for (const side of [-1, 1]) { const cx = 128 + side * ex; big(1.34, cx, ey, () => drawEyes(g, eyes, cx, ey, side, opts.look || 0)); big(1.3, cx, ey, () => drawBrows(g, e.brows, cx, ey, side)); }
   if (e.tears) { g.fillStyle = '#6cc7ff'; g.fillRect(128 - ex - 6, ey + 6, 10, 40); g.fillRect(128 + ex - 4, ey + 6, 10, 40); }
+  if (opts.shades) { g.fillStyle = '#121218'; for (const side of [-1, 1]) { g.beginPath(); g.roundRect(128 + side * ex - 40, ey - 34, 80, 66, 16); g.fill(); g.fillStyle = 'rgba(255,255,255,0.22)'; g.fillRect(128 + side * ex - 26, ey - 24, 22, 8); g.fillStyle = '#121218'; } g.fillRect(128 - ex + 30, ey - 22, ex * 2 - 60, 12); }
   if (opts.glasses) { g.strokeStyle = '#2a2a33'; g.lineWidth = 6; for (const side of [-1, 1]) { g.strokeRect(128 + side * ex - 36, ey - 36, 72, 70); } g.beginPath(); g.moveTo(128 - ex + 36, ey - 6); g.lineTo(128 + ex - 36, ey - 6); g.stroke(); }
   if (opts.mustache) { g.fillStyle = opts.mustache; g.fillRect(128 - 36, 170, 72, 14); }
   big(1.28, 128, 194, () => drawMouth(g, mouth, 128, 194));

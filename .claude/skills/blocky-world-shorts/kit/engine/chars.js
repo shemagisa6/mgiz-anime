@@ -36,7 +36,7 @@ export function makeCharacter(spec = {}, name = 'x') {
     const knee = new THREE.Group(); knee.position.set(0, -0.38, 0); hip.add(knee);
     knee.add(box(0.225, 0.36, 0.245, pantsM, 0, -0.13, 0, 0.08));
     knee.add(box(0.25, 0.15, 0.36, shoeM, 0, -0.345, 0.045, 0.07));
-    body.add(hip); legs.push(hip); knees.push(knee);
+    if (!s.legless) body.add(hip); legs.push(hip); knees.push(knee);
   }
   body.add(box(0.47, 0.2, 0.275, pantsM, 0, 0.83, 0, 0.08));
   if (s.dress) body.add(box(0.6, 0.5, 0.38, mat(s.dress === true ? (s.shirt2 || s.shirt) : s.dress), 0, 0.62, 0, 0.1));
@@ -108,7 +108,7 @@ function makePlastic(s, name) {
     const hip = new THREE.Group(); hip.position.set(side * 0.156, 0.8, 0); hip.add(box(0.302, 0.42, 0.3, pantsM, 0, -0.2, 0, R));
     const knee = new THREE.Group(); knee.position.set(0, -0.4, 0); hip.add(knee);
     knee.add(box(0.3, 0.3, 0.298, s.shorts ? skinM : pantsM, 0, -0.13, 0, R), box(0.308, 0.13, 0.31, shoeM, 0, -0.335, 0.003, R), box(0.312, 0.035, 0.316, mat(s.sole || '#f4f4f4'), 0, -0.383, 0.003, 0.01));
-    body.add(hip); legs.push(hip); knees.push(knee);
+    if (!s.legless) body.add(hip); legs.push(hip); knees.push(knee);
   }
   if (s.dress) body.add(box(0.66, 0.5, 0.36, mat(s.dress === true ? (s.shirt2 || s.shirt) : s.dress), 0, 0.6, 0, 0.04));
   const upper = new THREE.Group(); upper.position.set(0, 0.84, 0); body.add(upper);
@@ -259,7 +259,7 @@ export function setHeld(ch, propName) {
 // ---------- face ----------
 export function setFace(ch, expr, blink, talk, look = 0) {
   const ud = ch.userData, s = ud.spec;
-  const opts = { skin: s.mask || s.skin, expr, blink: !!blink && !s.mask, talk: !!talk && !s.mask, glasses: !!s.glasses, mustache: s.mustache ? (s.mustache === true ? (s.hair?.color || '#3a2a1a') : s.mustache) : 0, freckles: !!s.freckles, look };
+  const opts = { skin: s.mask || s.skin, expr, blink: !!blink && !s.mask, talk: !!talk && !s.mask, glasses: !!s.glasses, mustache: s.mustache ? (s.mustache === true ? (s.hair?.color || '#3a2a1a') : s.mustache) : 0, freckles: !!s.freckles, look, ...(s.iris ? { iris: s.iris } : {}), ...(s.shades ? { shades: true } : {}) };
   if (s.faceless) Object.assign(opts, { expr: expr === 'smile' ? 'slowsmile' : 'none', blink: false, talk: false }); // a blank page instead of a face
   const key = JSON.stringify(opts);
   if (key === ud.faceKey) return;
@@ -309,6 +309,7 @@ export const CLIPS = {
   dance(t, g, r) { const s = Math.sin(g * 8), c = Math.cos(g * 4); return { arms: [[0, (60 + s * 50) * D], [0, -(60 - s * 50) * D]], legs: [s * 18 * D, -s * 18 * D], head: [0, c * 15 * D, s * 10 * D], bob: Math.abs(s) * 0.08, roll: c * 5 * D, elbows: [-60 * D, -60 * D], elbowsZ: [s * 25 * D, s * 25 * D], knees: [Math.max(0, s) * 45 * D + 8 * D, Math.max(0, -s) * 45 * D + 8 * D], twist: c * 16 * D }; },
   sit(t, g, r) { const b = Math.sin(g * 2); return { legs: [-90 * D, -90 * D], arms: [[-30 * D, 4 * D], [-30 * D, -4 * D]], sit: 0.42, head: [b * 2 * D, Math.sin(g * 0.6 + r) * 10 * D, 0], knees: [88 * D, 88 * D], elbows: [-32 * D, -32 * D], breath: b }; },
   sleep(t, g, r) { return { lie: 1, head: [0, 0, 0], arms: [[0, 6 * D], [0, -6 * D]], face: 'sleepy', bob: Math.sin(g * 1.5) * 0.01, breath: Math.sin(g * 1.5) * 1.6, elbows: [-10 * D, -10 * D] }; },
+  tpose(t, g, r) { return { arms: [[0, 88 * D], [0, -88 * D]], head: [8 * D, 0, 6 * D], roll: Math.sin(g * 1.1) * 1.2 * D }; },
   lie(t, g, r) { return { lie: 1, arms: [[0, 30 * D], [0, -30 * D]] }; },
   fall(t, g, r) { const k = ease(t / 0.5); return { lie: k, arms: [[0, 60 * k * D], [0, -60 * k * D]], face: 'shocked', knees: [40 * Math.sin(k * 3.14) * D + 12 * k * D, 25 * k * D], elbows: [-30 * k * D, -30 * k * D] }; },
   facepalm(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms[1] = [-82 * D, 26 * D]; p.head = [18 * D, 0, 0]; p.face = 'bored'; Object.assign(p, { elbows: [-14 * D, -118 * D] }); return p; },
