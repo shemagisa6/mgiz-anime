@@ -16,3 +16,27 @@ costume | NP() | mon@.62,.1 happy | at 0,1.5,0 2.3 | NOT A / COSTUME | lt | #5ae
 fog | FO(*SH(-2.3, -2.6, 1.1, "#8a949c"), *SH(-1.35, -3.2, 1.1, "#929ca4")) | moi@.25,.15 scared ; fak@1.05,-.15 smile | at -.25,1.45,0 2.6 | WHOSE HAND / IS THIS? | lt | #ff5a4a
 candy | SWR(*LOL(1.05, -1.75, 1.1, "#ff5a8a", 1.0), *CASE(.0, -1.6, .55, .8)) | moi@.45,-1.9 smug | at -.2,1.5,-1.8 2.3 | CANDY IS / ILLEGAL | lt | #ff5a8a
 watch | HILN(*MANN(.1, -2.4, 1.2, face=True)) | moi@1.05,.1 scared | at -.1,1.55,0 2.8 | DON'T / BLINK | lt | #ff5a4a
+train | STT() | moi@1.15,.1 cry ; bix@.2,-.9 sad wave | at -.1,1.5,0 3.0 | HE HAS / TO LEAVE | lt | #ffd23a
+market | A7(*eyes(-.5, -3.2, 1.0, "#ffe040", 3.2)) | moi@.95,-1.2 scared | at 0,1.45,-1.3 2.6 | AVOID / AISLE 7 | lt | #ff5a4a
+tide | UND(*LP(1.0, -2.6, .9)) | kno@.35,-2.6 ; moi@1.3,-.1 scared | at 0,1.55,-.2 3.0 | DON'T / ANSWER | lt | #5ae0ff
+lava | LAV(B(.9, -.2, .9, .5, .8, 0, "#8a5a34")) | moi@.9,-.2 scared y.5 | at 0,1.6,-.2 3.0 | THE FLOOR / IS LAVA | lt | #ff8a2a
+asleep | nrue(*WOR(.45, -2.8, .85)) | moi@1.3,.1 scared | at 0,1.5,0 3.0 | DON'T / WAKE IT | lt | #ffd23a
+monster | LITH() | moi@.95,-1.9 scared ; nor@.2,-2.3 happy wave | at -.3,1.5,-2 3.0 | MY MONSTER / IS BROKEN | lt | #8ae05a
+laugh | rue() | moi@1.0 scared ; bea@.3,-1.3 laugh laugh | at -.1,1.5,0 2.8 | DON'T / LAUGH | lt | #ff5a4a
+sign | POPN(413) | moi@1.45,.4 shocked | at .1,1.3,.2 3.1 | WHO'S / EXTRA? | lb | #ffe03a
+bank | BANK(*ORB(.0, -1.4, .95, "#ffd070", 1.1)) | moi@.9,-1.6 sad ; emp@.25,-2.6 smile | at -.35,1.6,-1.6 3.0 | WE BUY / MEMORIES | lt | #ffd23a
+houses | N7() | moi@1.35,.2 scared | at 0,1.9,-1 4.4 | IT'S / HUNGRY | lb | #ff5a4a
+store | STO(*BOX("#5ab0ff", .35, -2.5)) | d1@.35,-2.5 sad ; moi@1.35,-1.5 smug | at -.35,1.6,-2 3.2 | RETURN / YOUR DAD | lt | #ff5a4a
+flowers | rue() | leaf@.65 laugh laugh | at 0,1.75,0 2.4 | DON'T / LIE | lt | #ff6ab0
+midnight | nrue() | momp@.4,-1.6 evil ; moi@1.25,.1 scared | at -.1,1.5,0 2.9 | DON'T / WAKE UP | lt | #ff5a4a
+school | NCL(*eyes(-.3, -3.4, 1.15, "#ff3a20", 2.4), t="") | moi@.95,-1.6 scared | at 0,1.5,-1.7 2.7 | DON'T / BE LAST | lt | #ff5a4a
+mirrors | mir(*gm(.35, -3.4, 1.7, 2.5, y=.2)) | moi@1.15,-1.7 shocked | at 0,1.5,-1.9 2.9 | WHERE / AM I? | lt | #5ae0ff
+rain | rrue(*umb(.7, 0)) | moi@.7,.1 worried | at 0,1.7,0 3.0 | THE RAIN / ERASES YOU | lt | #5ab8ff
+door | ROOM(B(.15, -3.9, 1.5, 2.6, .05, 0, "#e8dcc0"), B(.15, -3.86, 1.2, 2.45, .05, 0, "#050507"), *eyes(.15, -3.7, 1.65, "#ff3a20", 1.4)) | moi@1.05,-1.7 scared | at -.15,1.5,-1.8 2.8 | DON'T / OPEN IT | lt | #ff5a4a
+phone | NB() | moi@1.15,-1.1 shocked | at 0,1.6,-1.8 3.3 | IT NEVER / LIES | lt | #ff5a4a
+crown | CASN(*CROWN("#ffd84a", y=.5, x=-.55, z=-.6, s=.8)) | moi@.95,-.6 scared | at 0,1.4,-.6 2.8 | KING FOR / ONE DAY | lt | #ffd84a
+letters | nrue(*env(.95, .82, .62, .9)) | moi@.9,.1 shocked | at 0,1.5,0 2.6 | FROM: ME / AGE 40 | lt | #ffd84a
+dreams | SALON("#8ab4ff", 1.0) | moi@1.05,-1.6 scared | at 0,1.4,-1.8 2.9 | EVERYONE / IS WATCHING | lt | #ff6ab0
+statues | SN() | fond@.45,-1.6 bored point ; moi@1.2,.1 scared | at 0,1.6,0 3.0 | IT / MOVED | lt | #5ae0ff
+thread | GARN() | moi@1.0,-.3 shocked | at 0,1.4,-.6 3.2 | DON'T / PULL | lt | #ff5a4a
+count | din(plates=False, night=True) | nora@.95,-1.2 scared ; theo@.05,-2.9 smile | at -.1,1.4,-1.4 2.8 | DON'T / COUNT | lt | #ff5a4a

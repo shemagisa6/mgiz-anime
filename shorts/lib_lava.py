@@ -6,17 +6,18 @@ star({"skin": "#e8b48c", "shirt": "#3a8ae0", "shirt_detail": "number", "shirt2":
      gsis={"skin": "#eec4a4", "shirt": "#4a9ae0", "shirt_detail": "collar", "shirt2": "#ffffff", "pants": "#3a4a7a", "shoes": "#ffffff", "hair": {"style": "curly", "color": "#d8d8e0"}, "glasses": True},
      mk={"skin": "#c8946a", "shirt": "#ffffff", "shirt_detail": "tie", "shirt2": "#c8283a", "pants": "#2a2a3a", "shoes": "#1a1a20", "hair": {"style": "short", "color": "#1a1210"}, "kid": True, "hat": {"type": "tophat", "color": "#1a1a24"}, "scale": .8, "fscale": .86},
      bk={"skin": "#f4cba4", "shirt": "#f4f4f4", "shirt_detail": "buttons", "shirt2": "#c8a878", "pants": "#a86a3a", "shoes": "#6a3a1a", "hair": {"style": "short", "color": "#5a3418"}, "kid": True, "scale": .8, "fscale": .86})
+LVC, LVG = "#f03c00", 0.22   # stronger = pink in Blender
 def LF(y=0.04, stones=(), seed=0):
     import random; r = random.Random(seed)
-    o = [glow(0, -1, 40, 0.03, 26, y, "#ff5210", 0.9)]
-    for i in range(16): o.append(B(r.uniform(-7, 7), r.uniform(-4.5, 2.2), r.uniform(0.5, 1.5), 0.04, r.uniform(0.3, 0.8), y + 0.01, "#8a1e08" if i % 3 else "#ffb02a"))
+    o = [glow(0, -1, 40, 0.03, 26, y, LVC, LVG)]
+    for i in range(26): o.append(B(r.uniform(-7, 7), r.uniform(-4.5, 2.2), r.uniform(0.5, 1.5), 0.04, r.uniform(0.3, 0.8), y + 0.01 + .002 * (i % 5), "#7a1804" if i % 3 == 1 else "#ff8a00" if i % 3 else "#ffb400"))
     return o + [B(x, z, w, 0.14, w * 0.8, y, "#5a545e") for x, z, w in stones]
 def COU(x=0, z=0, y=0.12, legs=4, cush=1): return [B(x, z, 2.5, 0.42, 1.0, y, "#7a4ac8"), B(x, z - 0.42, 2.5, 0.75, 0.24, y + 0.4, "#6a3ab8"), B(x - 1.22, z, 0.26, 0.72, 1.0, y, "#6a3ab8"), B(x + 1.22, z, 0.26, 0.72, 1.0, y, "#6a3ab8"), *([B(x - 0.55, z + 0.06, 1.0, 0.14, 0.75, y + 0.42, "#9a6ae8")] if cush else []), B(x + 0.55, z + 0.06, 1.0, 0.14, 0.75, y + 0.42, "#9a6ae8")]
 LAV = lambda *p, s=(), seed=0, y=0.04, **k: rue(*LF(y, s, seed), *p, **k)
 LCO = lambda *p, seed=0, **k: LAV(*COU(), *p, seed=seed, **k)
 LPL = lambda *p, s=(), seed=0, y=0.04, **k: place(*LF(y, s, seed), *p, **k)
-RF = lambda *p, **k: dict(type="field", pieces=[glow(0, -3, 60, 0.03, 40, 0.03, "#ff5210", 0.9), B(0, -1.2, 5.0, 1.5, 2.8, 0, "#c8b090"), B(0, -1.2, 5.4, 0.2, 3.2, 1.45, "#a84a3a"), *p], **k)
-GAP = lambda *p, **k: dict(type="field", pieces=[glow(0, -3, 60, 0.03, 40, 0.03, "#ff5210", 0.9), *[z for sx, c in ((-1, "#c8b090"), (1, "#a8c0d0")) for z in (B(sx * 2.9, -1.2, 3.4, 1.5, 2.8, 0, c), B(sx * 2.9, -1.2, 3.6, 0.2, 3.0, 1.45, "#a84a3a"))], *p], **k)
+RF = lambda *p, **k: dict(type="field", pieces=[glow(0, -3, 60, 0.03, 40, 0.03, LVC, LVG), B(0, -1.2, 5.0, 1.5, 2.8, 0, "#c8b090"), B(0, -1.2, 5.4, 0.2, 3.2, 1.45, "#a84a3a"), *p], **k)
+GAP = lambda *p, **k: dict(type="field", pieces=[glow(0, -3, 60, 0.03, 40, 0.03, LVC, LVG), *[z for sx, c in ((-1, "#c8b090"), (1, "#a8c0d0")) for z in (B(sx * 2.9, -1.2, 3.4, 1.5, 2.8, 0, c), B(sx * 2.9, -1.2, 3.6, 0.2, 3.0, 1.45, "#a84a3a"))], *p], **k)
 CRK = CL(*[B(-1.3 + 0.35 * i, -1.0, 0.42, 0.05, 0.1 + 0.07 * (i % 3), 0.02, "#ff5210", rz=0) for i in range(8)])
 PT = lambda *p: [B(0, -1.0, 2.4, 0.1, 1.2, 0.72, "#a8784a"), *p]
 LOOKS = {"LAV": "GOLDEN", "LCO": "GOLDEN", "LPL": "GOLDEN", "RF": "GOLDEN", "GAP": "GOLDEN"}
