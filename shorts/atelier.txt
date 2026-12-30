@@ -68,6 +68,12 @@ short sommeil-en 1
 short ecole-ombres-en 1
 short jumeau-gateau-en 1
 short bibliotheque-peurs-en 1
+short une-phrase-en 1
+short excuses-en 1
+short piscine-en 1
+short ciel-en 1
+short tricot-en 1
+short appel-nuit-en 1
 short chiens-maitres-en 1
 short voeux-en 1
 short chat-perche-en 1
