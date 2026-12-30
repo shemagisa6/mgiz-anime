@@ -21,9 +21,9 @@ En ligne avant ce jour : cadeau P1, pluie P2. Les 18 autres posts du 18 au 23/12
 | 26/12 | cadeau-2 P2 🟢 post_caee324af8f6b087 | fleurs-2 P2 🟢 post_e1f131e3a020c5f5 | statues P1 🟢 post_15ad572da20c3f04 |
 | 27/12 | fleurs-3 P3 🟢 post_8256126d03778c09 | minuit P1 🟢 post_0fc098c9857f32f4 | pluie-3 P3 🟢 post_2abf5ea41393163b |
 | 28/12 | miroirs-2 P2 🟢 post_0dc01421e92cd4ee | minuit-2 P2 🟢 post_18a49a5190e7bd49 | couronne-noire P1 🟢 post_1e596ef766f8bd84 |
-| 29/12 | secrets P1 🟢 post_f60bb496ae9b27a3 | minuit-3 P3 🟢 post_505e8c76d7b1c9fc | statues-2 P2 ✅ post_d18ecee63f3331fe |
+| 29/12 | secrets P1 🟢 post_f60bb496ae9b27a3 | minuit-3 P3 🟢 post_505e8c76d7b1c9fc | statues-2 P2 🟢 post_d18ecee63f3331fe |
 | 30/12 | reves-tele P1 ✅ post_dadc09572dc3ea83 | couronne-noire-2 P2 ✅ post_269282e62f15abc0 | reves-tele-2 P2 ✅ post_18661fa3dc7d83dc |
-| 31/12 | voeu P1 ✅ post_8621fa73fcd6001d | photos P1 ✅ post_735464253586d7bb | minuit-4 P4 |
+| 31/12 | voeu P1 ✅ post_8621fa73fcd6001d | photos P1 ✅ post_735464253586d7bb | minuit-4 P4 (à programmer, fichier med_b2c02bf22e9987f5 valable jusqu'au 01/01 04:11 UTC) |
 | 01/01 | bonheur P1 (à la place de voeu-2, jamais rendue) | couronne-noire-3 P3 | annees P1 (à la place de cadeau-3, jamais rendue) |
 | 02/01 | porte-interdite P1 | lettre-du-futur P1 | cle P1 (brouillon Uplika post_6d638e0991685772) |
 | 03/01 | porte-interdite-2 P2 | lettre-du-futur-2 P2 | bouton P1 (brouillon Uplika post_9c7bc8d092b5577c) |
