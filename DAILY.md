@@ -30,6 +30,7 @@ Tout est en français.
 | secrets (7) | le nombre de secrets sur la tête, fin nouvelle (la petite sœur) |
 | count (7) | horreur : ne compte jamais les gens à table |
 | door (8) | horreur : la porte |
+| sign (8) | le panneau du village compte des gens que personne ne voit ; monde gris (`grey=True` sur un décor) |
 | monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
 | flowers, mirrors, midnight, rain, crown (8 chacun) | versions longues des Shorts français qui ont marché, fins nouvelles |
 | letters, dreams, statues, thread (8 chacun) | lettre du futur, rêves à la télé, statues sous la neige, fil rouge |

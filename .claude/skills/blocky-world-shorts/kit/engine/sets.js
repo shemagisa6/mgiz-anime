@@ -155,6 +155,13 @@ export const SETS = {
 };
 
 const setCache = new Map();
+// set option grey: true = the same place without its colours (materials and textures copied in black and white)
+function greyOut(g) {
+  const mats = new Map(), texs = new Map(), lum = (r, g2, b) => 0.3 * r + 0.59 * g2 + 0.11 * b;
+  const tex = (t) => { if (!t || !t.image || !t.image.getContext) return t; if (texs.has(t)) return texs.get(t); const c = document.createElement('canvas'); c.width = t.image.width; c.height = t.image.height; const x = c.getContext('2d'); x.drawImage(t.image, 0, 0); const d = x.getImageData(0, 0, c.width, c.height), a = d.data; for (let i = 0; i < a.length; i += 4) a[i] = a[i + 1] = a[i + 2] = lum(a[i], a[i + 1], a[i + 2]); x.putImageData(d, 0, 0); const n = t.clone(); n.image = c; n.needsUpdate = true; texs.set(t, n); return n; };
+  const mat = (m) => { if (mats.has(m)) return mats.get(m); const n = m.clone(); for (const k of ['color', 'emissive']) if (n[k]) { const v = lum(n[k].r, n[k].g, n[k].b); n[k].setRGB(v, v, v); } if (n.map) n.map = tex(n.map); if (n.emissiveMap) n.emissiveMap = tex(n.emissiveMap); mats.set(m, n); return n; };
+  g.traverse((o) => { if (o.material && !o.isSprite) o.material = Array.isArray(o.material) ? o.material.map(mat) : mat(o.material); if (o.instanceColor) { const a = o.instanceColor.array; for (let i = 0; i < a.length; i += 3) a[i] = a[i + 1] = a[i + 2] = lum(a[i], a[i + 1], a[i + 2]); } });
+}
 export function buildSet(spec) {
   const s = typeof spec === 'string' ? { type: spec } : spec;
   const key = JSON.stringify(s);
@@ -164,6 +171,7 @@ export function buildSet(spec) {
   const info = (SETS[s.type] || SETS.studio)(g, s, r) || {};
   for (const p of s.pieces || []) P(g, p);
   if (s.night || s.stars) P(g, { type: 'stars' });
+  if (s.grey) greyOut(g);
   const updaters = []; g.traverse((o) => { if (o.userData.update) updaters.push(o.userData.update); });
   const crowds = []; g.traverse((o) => { if (o.userData.crowd) crowds.push({ ...o.userData.crowd, pos: o.position.clone(), rotY: o.rotation.y }); });
   const res = { group: g, updaters, crowds, ...info, spec: s };
