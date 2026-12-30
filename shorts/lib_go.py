@@ -36,6 +36,10 @@ def paper(lines, w=1.7, ink="#2a2a3a", c="#f8f4e0", size=0.24, bg="#5a6a8a", fir
 def glow(x, z, w, h, d, y, c, g=0.8): return dict(type="box", at=[x, z], w=w, h=h, d=d, y=y, color=c, glow=g)
 def eyes(x, z, y, c="#ffe040", s=1.0): return [glow(x + k * 0.17 * s, z, 0.13 * s, 0.09 * s, 0.04, y, c, 1.4) for k in (-1, 1)]
 def cake(x, z, y=0.92, s=1.0, n=5): return [B(x, z, 0.8 * s, 0.24 * s, 0.6 * s, y, "#f4a8c8"), B(x, z, 0.82 * s, 0.05 * s, 0.62 * s, y + 0.22 * s, "#ffffff"), B(x, z, 0.52 * s, 0.2 * s, 0.4 * s, y + 0.27 * s, "#8a5232")] + sum([[B(x + (i - (n - 1) / 2) * 0.1 * s, z + 0.05, 0.03 * s, 0.14 * s, 0.03 * s, y + 0.47 * s, "#8ad0f0"), glow(x + (i - (n - 1) / 2) * 0.1 * s, z + 0.05, 0.035 * s, 0.05 * s, 0.03, y + 0.61 * s, "#ffc040", 1.2)] for i in range(n)], [])
+def cat(x, z, y=0, s=1.0, c="#e8923a", c2="#f4ecd8", hat=None, sleep=False):   # Biscuit, Grandma Rose's cat (sitting, looks at the camera)
+    b = lambda dx, dz, w, h, d, yy, col: B(x + dx * s, z + dz * s, w * s, h * s, d * s, y + yy * s, col)
+    return [b(0, 0, 0.44, 0.4, 0.5, 0, c), b(0, 0.26, 0.2, 0.26, 0.02, 0.05, c2), b(0, 0.2, 0.42, 0.36, 0.34, 0.36, c), b(-0.14, 0.2, 0.12, 0.13, 0.1, 0.71, c), b(0.14, 0.2, 0.12, 0.13, 0.1, 0.71, c), b(0, 0.375, 0.2, 0.12, 0.03, 0.38, c2), b(0, 0.395, 0.06, 0.04, 0.02, 0.47, "#e86a7a"),
+            b(-0.1, 0.375, 0.07, 0.02 if sleep else 0.1, 0.02, 0.56, "#1a1a1a"), b(0.1, 0.375, 0.07, 0.02 if sleep else 0.1, 0.02, 0.56, "#1a1a1a"), b(-0.13, 0.28, 0.13, 0.1, 0.16, 0, c2), b(0.13, 0.28, 0.13, 0.1, 0.16, 0, c2), b(0.3, -0.14, 0.12, 0.5, 0.12, 0.02, c)] + ([b(0, 0.2, 0.36, 0.1, 0.3, 0.72, hat)] + [b(k * 0.13, 0.33, 0.07, 0.1, 0.04, 0.82, hat) for k in (-1, 0, 1)] if hat else [])
 fs = lambda w: CAST[w].get("fscale", CAST[w].get("scale", 1))   # size used to frame somebody (a tiny kid: scale .62 -> fscale .75)
 _flat = lambda t: t.replace("^", "")
 def go(story, title, film=False, music=None, env=None):
