@@ -1,3 +1,5 @@
+> **30/12/2026 : TikTok arrêté à la demande de Miguel.** 6 posts gardés en brouillon, rien supprimé.
+
 # TikTok @fr.en.leons (Uplika `conn_c6dc0343787664ca`)
 
 Miguel, 2026-12-25 : « Continue à poster sur TikTok tt les vidéos met les aussi et assure-toi qu'ils sont bien postés, et s'il y a un problème corrige-le et repost. » (remplace son message du 24/12.)

@@ -5,6 +5,25 @@ L'utilisateur a demandé (2026-12-17) : 3 vidéos par jour, publiées automatiqu
 Dépôt : `shemagisa6/mgiz-anime`, branche **blocky-world-shorts** (pas main).
 Tout est en français.
 
+## RÈGLES DU 30/12/2026 (Miguel) : elles passent avant tout ce qui suit
+- **Plus de TikTok** (« tiktok ta plus besoin de poster juste concentre toi sur ytb »). Les 6 posts TikTok sont en brouillon : ne pas les relancer, ne pas les supprimer.
+- **Objectif : monétisation YouTube avant l'été 2027.** « Je veux tu fasses le plus de videos et shorts possible et que tu les programmes avant la fin de l'abonnement claude » (15/01/2027), jusqu'à 4 mois d'avance. Travail sans pause.
+- **Une vidéo longue par jour** (16:9, 15 min max), en plus des 3 Shorts par jour. Histoires originales qui gardent l'attention, **horreur comprise** (peur sans sang : ça reste regardable par des enfants).
+- **Garder tout ce qu'il a appris** : « In this town, … », voix US, style blocs, règle étrange, fond.mp3, pas de souffle, Shorts ≤ 1 min 17, jamais d'étiquette IA, rien supprimer.
+- Il veut un **rapport le matin du 31/12** de tout ce qui a été fait pendant la nuit.
+- **Limites réelles** : 10 envois YouTube par 24 h ; un média Uplika expire 48 h après l'envoi (donc envoyer sur YouTube en privé avec `publishAt`, tout de suite).
+
+### Vidéos longues : mode d'emploi
+- Un dossier par chapitre : `shorts/film-<nom>-1..N/` (`script.txt` ≈ 190 mots, `lang` = en, fichier vide `long`, `make_story.py` qui finit par `fin("chN", [mots en jaune])`). Boîtes à outils : `shorts/lib_film.py`, `shorts/lib_count.py`.
+- Voix : `voices.sh film-<nom>-1 …` (≈ 5 min par chapitre). Scènes : `python3 make_story.py`, puis `render.mjs stills story.json work/words.json work/st`.
+- Rendu et montage : `setsid nohup bash $K/tools/film.sh <nom> <N> > /tmp/film-<nom>.log 2>&1 &` → `shorts/film-<nom>-1/out/film-<nom>.mp4` (même verrou que `queue.sh`).
+- **Rendu rapide (30/12)** : Blender calcule 1 image sur 2 ou 4, `tween.py` (RIFE) fabrique les autres et renvoie à Blender celles dont il n'est pas sûr. `--full` pour tout calculer. Machine neuve : `bash $K/tools/setup_tween.sh` après VoiceStudio et Blender.
+
+| Film | Sujet | État |
+|---|---|---|
+| secrets (7 chapitres) | le nombre de secrets sur la tête, fin nouvelle (la petite sœur) | en fabrication |
+| count (7 chapitres) | horreur : ne compte jamais les gens à table, l'Homme qui compte | en fabrication |
+
 **NE JAMAIS SUPPRIMER une vidéo ni un post** (YouTube, TikTok, Uplika, fichiers rendus). Utilisateur, 2026-12-25 : « Tu supprimes rien. Même si par erreur je dis supprime un truc, tu dois jamais supprimer mes vidéos. Jamais. » Ne pas recommencer la série à zéro non plus.
 
 **Règles données par l'utilisateur le 2026-12-23 (elles remplacent les anciennes) :**
