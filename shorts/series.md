@@ -227,12 +227,16 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **secrets** (film)
 - **pets** (film) — In this town, the pets can talk. It's only for one hour a year. … And we can't ask her until next year. Subscribe. And tell me: if your pet could talk for one hour, what's the first thing that you'd ask?
 - **truck** (film) — In this town, the ice cream truck comes at three in the morning. … So now he's really got everything. Subscribe. And tell me, quick, before three: what flavor are you going to ask for?
+- **fog** (film) — In this town, when the fog comes, you hold somebody's hand. … And her hand was wet. Subscribe. And tell me, quickly: what's the rudest thing that your brother or sister's ever said to you? It might save your life.
 - **snow** (film) — In this town, it snows every time that somebody lies. … And I looked out of the window. Subscribe. And tell me, honestly: how are you? I've got ten minutes.
+- **candy** (film) — In this town, candy is illegal. … So, do you want a sprout? It's fresh. That's five dollars. Subscribe. And tell me: what's the one candy that you could never, ever give up? I won't tell anybody.
+- **watch** (film) — In this town, there's a man on the hill. … And I felt somebody pat me on the head. Subscribe. And tell me: if you had to stay awake for two whole hours, all alone, in the dark, who would you want on the bench?
 - **hide** (film) — In this town, there's a game of hide and seek that never ended. … "He told me not to tell." Subscribe. And tell me: where's the best place that you ever hid?
 - **knock** (film) — In this town, something knocks on the floor. From underneath. … "From under us?" Subscribe. And tell me: what's the loudest thing that you've ever heard your neighbors do?
 - **sitter** (film) — In this town, every babysitter gets the same list. … What? I like cookies. Subscribe. And tell me: who do you want to say thank you to?
 - **goose** (film) — In this town, the mayor is a goose. … "The mayor says thank you for the bread," I said. Subscribe. And tell me: which animal would be a better mayor?
 - **light** (film) — In this town, the lighthouse doesn't look at the sea. It looks at us. … But if somebody ever gives you a mint, look down. And count his shadows. Subscribe. And tell me: what's the song that your mom always sings?
+- **costume** (film) — In this town, there's one night a year when your costume turns real. … "Mine's not a costume, either." Subscribe. And tell me: if your costume turned real, what would you go as?
 - **train** (film) — In this town, everybody's born with an imaginary friend. … There's one friend left, on the bench. He isn't from our town. He says that he's waiting for you. Subscribe. And tell me: what was his name?
 - **market** (film) — In this town, there's a supermarket that's open all night. … "Number eleven. If somebody's watching this, don't turn around." Subscribe. And tell me: did you turn around?
 - **count** (film)
