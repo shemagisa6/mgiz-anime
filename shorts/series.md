@@ -323,6 +323,12 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **tableau-en** (short) — In this town, there's a painting of everybody in the museum. … And whoever was supposed to be in it had already climbed out. I had about forty seconds.
 - **oeuf-maire-en** (short) — In this town, whoever finds the golden egg is the mayor. … It's still open. Subscribe. And tell me: what would be your first law?
 - **mamie-louee-en** (short) — In this town, you can rent a grandma. … Her watch went beep. She threw it in the river. Subscribe. And tell me: what does your grandma always say?
+- **nombre-pense-en** (short) — In this town, there's a number over your head. … And all my neighbors came out of their houses. They were looking up at the sky. And somebody up there said my name.
+- **journal-en** (short) — In this town, the newspaper comes one day early. … And behind me, very slowly, a car door opened. "Get in," said the driver. He was holding the paper for Thursday. "There's still time. You've got to see page two."
+- **examen-adulte-en** (short) — In this town, you've got to pass a test to be a grown-up. … "Oh no," said my dad. "I failed again." And he winked. Subscribe. And tell me: would your dad pass?
+- **cinema-en** (short) — In this town, the movie theater only shows one movie. … And then the words came up. The End. Okay. So I don't run for the door.
+- **poste-soi-en** (short) — In this town, you can mail yourself. … They were really nice. Subscribe. And tell me: who would you mail yourself to?
+- **balancoire-en** (short) — In this town, never stop the last swing. … "Thank you," said a little voice. "I've been trying to get off for sixty years." "Now it's his turn."
 - **chiens-maitres-en** (short) — In this town, dogs own people. … And I sat down. And I waited. Because he always comes back. If you've got a dog, go hug them. Subscribe.
 - **voeux-en** (short) — In this town, birthday wishes always come true. … If he comes home to me… who does he disappear from? Subscribe. And tell me: would you still blow?
 - **chat-perche-en** (short) — In this town, we've been playing the same game of tag since nineteen twelve. … It's eleven fifty-eight. And every door on the street just locked.

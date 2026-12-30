@@ -97,6 +97,12 @@ short gps-en 1
 short tableau-en 1
 short oeuf-maire-en 1
 short mamie-louee-en 1
+short nombre-pense-en 1
+short journal-en 1
+short examen-adulte-en 1
+short cinema-en 1
+short poste-soi-en 1
+short balancoire-en 1
 short chiens-maitres-en 1
 short voeux-en 1
 short chat-perche-en 1
