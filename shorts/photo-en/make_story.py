@@ -6,7 +6,7 @@ star({"skin": "#8a5634", "shirt": "#f0c030", "shirt_detail": "collar", "shirt2":
      b={"skin": "#c68a5a", "shirt": "#4aa86a", "pants": "#4a3a5a", "hair": {"style": "bob", "color": "#2a1810"}, "kid": True},
      c={"skin": "#f7dcc0", "shirt": "#5a8ae0", "pants": "#33415c", "hair": {"style": "ponytail", "color": "#c85a2a"}, "kid": True},
      d={"skin": "#a86a40", "shirt": "#b07ad8", "pants": "#3a3a4a", "hair": {"style": "curly", "color": "#1c120c"}, "kid": True},
-     x={"skin": "#c8ccd0", "shirt": "#6a6e74", "shirt_detail": "vest", "shirt2": "#a8acb0", "pants": "#4a4e54", "hair": {"style": "side", "color": "#1a1a1e"}, "kid": True})
+     x={"skin": "#c8ccd0", "shirt": "#6a6e74", "shirt_detail": "vest", "shirt2": "#a8acb0", "pants": "#4a4e54", "hair": {"style": "side", "color": "#1a1a1e"}, "kid": True, "faceless": True})
 for k in "abcd": CAST[k + "g"] = dict(CAST[k], skin="#d0ccc0", shirt="#8a867a", pants="#5a564c", hair=dict(CAST[k]["hair"], color="#4a463c"))
 CAST["gmg"] = dict(CAST["moi"], skin="#a8a498", shirt="#8a867a", pants="#5a564c", hair={"style": "pigtails", "color": "#2a281f"})
 def FR(*p, c="#f4f0e4", wall="#8ab0d0"): return dict(type="room", style="school", furnish=False, wall=wall, window_x=30, pieces=[B(0, -0.2, 2.6, 0.5, 0.05, 0.05, c), B(0, -0.2, 2.6, 0.4, 0.05, 2.35, c), B(-1.05, -0.2, 0.3, 2.4, 0.05, 0.2, c), B(1.05, -0.2, 0.3, 2.4, 0.05, 0.2, c), *p])
