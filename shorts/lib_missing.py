@@ -19,7 +19,7 @@ PRS = lambda *p: VIDE(B(-1.4, -2.6, 1.8, 1.5, 1.0, 0, "#3a4a44"), B(-1.4, -2.6, 
 LIB = lambda: wall("#6a5a4a", *[B(-3 + 1.5 * i, -3.6, 1.3, 2.8, 0.4, 0, "#4a3020") for i in range(5)], *[B(-3 + 1.5 * i + d, -3.38, 0.16, 0.5, 0.1, 0.3 + 0.7 * r, ("#c8433a", "#3a7ac8", "#d8a83a", "#4a9a5a")[(i + r + k) % 4]) for i in range(5) for r in range(4) for k, d in enumerate((-.4, -.15, .1, .35))])
 LOOKS = {"LIB": "INDOOR_WARM", "WAL": "INDOOR_WARM", "LIN": "INDOOR_WARM", "PRS": "INDOOR_COOL"}; ZS = {"LIB": -2.0, "PRS": -1.4}
 CH = ['''
-In this town, the missing posters go up one day ^early. | WAL(*POS()) | | at 0,1.5,-1 3.6 | hook "MISSING: TOMORROW" ; tick ; sting@early
+In this town, the missing posters go up one day ^early. | WAL(*POS()) | | at 0,1.75,-1 4.3 | hook "MISSING: TOMORROW" ; tick ; sting@early
 You go to buy some milk. And there's a new ^face on the wall. | rue(*POS("walt", s=.62, z=-1.6, y=.9)) | moi@-1.0,-0.8 r150 confused | at 0,1.4,-1.6 4.2 | tick@milk ; heartbeat@face
 It says ^"missing." And then it says a date. And it's always tomorrow. | WAL(*POS("walt")) | | at 0,1.5,-1 3.4 | heartbeat@missing ; sting@tomorrow
 And they're never ^wrong. | rue() | papa worried headshake | up | heartbeat ; sting@wrong
