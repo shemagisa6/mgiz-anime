@@ -111,7 +111,15 @@ short chaine13-en 1
 short monnaie-gentille-en 1
 short question-en 1
 short zoo-humain-en 1
+short bonhomme-neige-en 1
+short remplacant-en 1
+short passer-en 1
+short ticket-journee-en 1
+short musique-theme-en 1
+short parapluie-rouge-en 1
+short lune-suit-en 1
 short chiens-maitres-en 1
 short voeux-en 1
 short chat-perche-en 1
 short cris-bocal-en 1
+short fee-dents-en 1

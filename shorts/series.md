@@ -337,7 +337,15 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **monnaie-gentille-en** (short) — In this town, there's no money. You pay with something nice. … He's still got the suitcase. We use it as a sled. Subscribe. And tell me: say something nice, to anybody.
 - **question-en** (short) — In this town, never answer a question twice. … And I looked down. My brother was already asleep. "Oh, good," said the closet. "You talk."
 - **zoo-humain-en** (short) — In this town, the zoo's open at night. … Now I go and see him every Sunday. We take turns being on the outside. Subscribe. And tell me: what would your sign say?
+- **bonhomme-neige-en** (short) — In this town, never give a snowman a mouth. … He looked at the house. He looked back at me. "Yes," he said. "She comes in first."
+- **remplacant-en** (short) — In this town, there are three rules about the substitute teacher. … It was the new kid. Nobody'd told him the rules. The substitute closed his book. "Good," he said. "One's enough."
+- **passer-en** (short) — In this town, you can skip the boring parts. … And I laughed so hard that I cried. Subscribe. And tell me: what would you never skip?
+- **ticket-journee-en** (short) — In this town, every day ends with a receipt. … It just said: "Paid." Subscribe. And go and check the back of yours.
+- **musique-theme-en** (short) — In this town, everybody's got theme music. … It plays when you walk into a room. I'd been in there for an hour.
+- **parapluie-rouge-en** (short) — In this town, never share a red umbrella. … And that's when I looked across the street. The rain had a face. It was as tall as the houses. And it was looking for him.
+- **lune-suit-en** (short) — In this town, the moon only follows one kid. … We've got the same bedtime. Subscribe. And tell me: what are you scared of?
 - **chiens-maitres-en** (short) — In this town, dogs own people. … And I sat down. And I waited. Because he always comes back. If you've got a dog, go hug them. Subscribe.
 - **voeux-en** (short) — In this town, birthday wishes always come true. … If he comes home to me… who does he disappear from? Subscribe. And tell me: would you still blow?
 - **chat-perche-en** (short) — In this town, we've been playing the same game of tag since nineteen twelve. … It's eleven fifty-eight. And every door on the street just locked.
 - **cris-bocal-en** (short) — In this town, we keep our screams in jars. … Behind me, somebody dropped a plate. "Close it," said my mom. "Close it before he hears."
+- **fee-dents-en** (short) — In this town, the tooth fairy gives change. … And my dog was sitting by the door. And he was smiling. I don't have a dog.
