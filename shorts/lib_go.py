@@ -84,7 +84,7 @@ def go(story, title, film=False, music=None, env=None):
                 elif t in CLIPS: o["do"] = t; (o.update(speed=1.6) if t == "run" and "to" in o else None)
                 else: bad.append(f"line {ln}: '{t}' unknown")
             A_.append(o)
-        E_ = lambda o: (1.62 if CAST[o["who"]].get("kid") else 1.72) * CAST[o["who"]].get("scale", 1) + o.get("y", 0) + {"float": 0.5, "sit": -0.3}.get(o.get("do"), 0)
+        E_ = lambda o: (1.62 if CAST[o["who"]].get("kid") else 1.72) * CAST[o["who"]].get("scale", 1) + o.get("y", 0) + {"float": 0.5, "sit": -0.3 * CAST[o["who"]].get("scale", 1)}.get(o.get("do"), 0)
         if isinstance(env.get(cam), str): cam = env[cam]
         c = cam.split() if cam and not cam.startswith("X(") and not isinstance(env.get(cam), dict) else []
         if cam.startswith("X(") or isinstance(env.get(cam), dict): cm = eval(cam, env)
