@@ -240,6 +240,7 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **light** (film) — In this town, the lighthouse doesn't look at the sea. It looks at us. … But if somebody ever gives you a mint, look down. And count his shadows. Subscribe. And tell me: what's the song that your mom always sings?
 - **asleep** (film) — In this town, all the grown-ups fell asleep. … "Did you lock the door?" Subscribe. And tell me: did you?
 - **missing** (film) — In this town, the missing posters go up one day early. … So. Hi. How are you? Subscribe. And tell me one thing about you that nobody knows. We'll put it on the wall.
+- **goose** (film) — In this town, the mayor is a goose. … "The mayor says thank you for the bread," I said. Subscribe. And tell me: which animal would be a better mayor?
 - **august** (film) — In this town, it's been August thirty-first for four hundred and twelve days. … We've got a whole shelf of them now. And they're all different. Subscribe. And tell me: if you could keep just one day in a jar, which one is it?
 - **show** (film) — In this town, every Saturday night, one family has to play. … It wasn't for us. It's got your name on it. Subscribe. And tell me: what's the one thing you lost that you'd play for?
 - **hide** (film) — In this town, there's a game of hide and seek that never ended. … "He told me not to tell." Subscribe. And tell me: where's the best place that you ever hid?

@@ -47,6 +47,7 @@ Tout est en français.
 | light (8) | horreur : le phare regarde la ville, pas la mer ; il cherche ce qui mange les souvenirs, le gentil marchand de rideaux |
 | room (8) | à chaque anniversaire la maison pousse une pièce remplie de ce dont tu auras besoin ; la mienne est vide (c'est moi qui l'ai remplie) |
 | hide (8) | une partie de cache-cache commencée en 1989 ; dans l'arbre, 5 minutes = 4 mois ; « il y a un garçon au fond » |
+| goose (8) | drôle : le maire est une oie (loi de 1700) ; le traducteur ment, une fille parle vraiment oie ; l'étang devenu parking |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
 | monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
