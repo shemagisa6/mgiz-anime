@@ -18,6 +18,7 @@ Tout est en français.
 - Voix : `voices.sh film-<nom>-1 …` (≈ 5 min par chapitre). Scènes : `python3 make_story.py`, puis `render.mjs stills story.json work/words.json work/st`.
 - Rendu et montage : `setsid nohup bash $K/tools/film.sh <nom> <N> > /tmp/film-<nom>.log 2>&1 &` → `shorts/film-<nom>-1/out/film-<nom>.mp4` (même verrou que `queue.sh`).
 - **Miniature 16:9** : une ligne par film dans `shorts/thumbs.txt` (décor, personnage, 2 à 4 mots), puis `python3 $K/tools/thumb.py -d <film>` (brouillon dans `/tmp/bws-thumb/<film>/draft.jpg`) et sans `-d` pour la version finale `shorts/thumbs/<film>.jpg` → `thumbnailMediaId`.
+- **Titre, description et tags d’un Short de l’atelier** : `python3 kit/tools/short_meta.py <slug>` (titres dans `shorts/shorts_titles.txt`). Contrôle d’un film fini : `kit/tools/film_qa.sh <mp4> <planche.jpg>`.
 - **Publier un film** (1 par jour, 15 h 30 Toronto = 20:30 UTC, à partir du 01/01) : `python3 kit/tools/film_meta.py <film>` donne le titre, la description et les tags ; miniature `shorts/thumbs/<film>.jpg` (16:9) ; privé + publishAt ; noter dans `posted.md`. Compte dans les 10 envois par 24 h. Couleurs à vérifier dans Blender : neige `#cdd8e6`, lave `glow` ≤ 0,25 (plus fort = rose).
 - **Rendu rapide (30/12)** : Blender calcule 1 image sur 2 ou 4, `tween.py` (RIFE) fabrique les autres et renvoie à Blender celles dont il n'est pas sûr. `--full` pour tout calculer. Machine neuve : `bash $K/tools/setup_tween.sh` après VoiceStudio et Blender.
 
