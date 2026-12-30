@@ -21,7 +21,7 @@ def secrets_cast():
     hero("secrets"); M = CAST["moi"]
     CAST["moi_f"] = dict(M, skin="#d8d0d8", shirt="#b8d8a0", hands="#d8d0d8", pants="#b0a8c0", hair=dict(M["hair"], color="#8a8a98", color2="#a8a8b8"))  # fading away
     CAST["bebe"] = dict(CAST["lea"], scale=0.5)
-    CAST["babyb"] = dict(CAST["boulanger"], scale=0.45)
+    CAST["babyb"] = dict(CAST["boulanger"], scale=0.45, mustache="#17100c")
     CAST["prof"] = {"skin": "#8a5634", "shirt": "#2a9a8a", "shirt_detail": "collar", "shirt2": "#f4f4f4", "pants": "#3a3a4a", "hair": {"style": "bun", "color": "#1a1210"}, "glasses": True}
     CAST["pyj"] = dict(CAST["boulanger"], shirt="#8ab0e8", shirt_detail="stripes", shirt2="#ffffff", pants="#8ab0e8")
 def rue(*p, **k): return dict(type="street", pieces=list(p), **k)

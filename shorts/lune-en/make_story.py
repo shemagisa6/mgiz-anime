@@ -1,0 +1,41 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from lib_new import *
+H = {"skin": "#d8a070", "shirt": "#3a4ac8", "shirt_detail": "moon", "shirt2": "#ffe880", "pants": "#3a4ac8", "shoes": "#f4f4f4", "hair": {"style": "bob", "color": "#2a1810"}, "freckles": True}
+star(H, ("#2a1810", "curly", "#c87a3a"), astre={"skin": "#f8f8ff", "hands": "#f8f8ff", "shirt": "#d8e0f8", "shirt_detail": "star", "shirt2": "#ffffff", "pants": "#d8e0f8", "dress": "#d8e0f8", "shoes": "#ffffff", "hair": {"style": "long", "color": "#ffffff"}, "kid": True, "scale": 0.55, "iris": "#6ac8ff"})
+def oeil(x, z, y, s=1.0, k=1.0):  # the moon with an eye; k = how open
+    o = [dict(type="box", at=[x + dx * s, z], w=w * s, h=h * s, d=0.3, y=y - h * s / 2, color="#e8ecf8", glow=0.55) for dx, w, h in ((0, 2.6, 2.6), (0, 3.4, 1.8), (0, 1.8, 3.4))]
+    if k: o += [B(x, z + 0.18, 2.2 * s, 1.15 * s * k, 0.1, y - 0.575 * s * k, "#ffffff"), dict(type="box", at=[x, z + 0.26], w=0.95 * s, h=1.0 * s * k, d=0.1, y=y - 0.5 * s * k, color="#3a8af0", glow=0.5), B(x, z + 0.34, 0.42 * s, 0.6 * s * k, 0.1, y - 0.3 * s * k, "#0a0a14"), dict(type="box", at=[x - 0.2 * s, z + 0.4], w=0.16 * s, h=0.16 * s * k, d=0.06, y=y + 0.12 * s * k, color="#ffffff", glow=1)]
+    else: o += [B(x, z + 0.18, 2.0 * s, 0.1 * s, 0.1, y - 0.05 * s, "#6a7090")]
+    return o
+TOIT = lambda *p, **k: dict(type="street", night=True, pieces=list(p), **k)
+MC = X([0.2, 0.9, 5.0], [0, 4.2, -9], [0.1, 1.0, 3.6], [0, 5.0, -9], fov=50)
+shot(0, TOIT(*oeil(0, -12, 7.2, 1.25)), "NIGHT", [], X([0.3, 0.9, 5.4], [0, 4.4, -9], [0.1, 1.0, 4.0], [0, 5.4, -9], fov=52), [HOOK("IT'S LOOKING", 125, 0.72)], [N("sting", "once a year")])
+shot("Just for one night", TOIT(*oeil(0, -12, 7.2, 1.25)), "NIGHT", [A("lea", [0, 0], yaw=180)], X([0.4, 0.8, 3.2], [0, 3.6, -9], [0.3, 0.8, 2.8], [0, 4.0, -9], fov=52), [], [N("heartbeat", "at the town"), N("heartbeat", "every street")])
+shot("And if it looks", TOIT(), "SPOOKY", [A("lea", [0, 0], face="shocked")], C("extreme", "lea", yaw=0, angle="straight"), [], [N("sting", "looks at you"), N("thud", "blink first")])
+VOL = lambda o=0, *p: NOIR(B(0, -4.38, 2.0, 1.7, 0.04, 0.9, "#1a2a5a"), *[B(k * (0.5 + 0.62 * o), -4.24 + 0.2 * o, 0.98 * (1 - 0.6 * o), 1.7, 0.07, 0.9, "#6a4a2c") for k in (-1, 1)], *[B(k * (0.5 + 0.62 * o), -4.18 + 0.2 * o, 0.7 * (1 - 0.6 * o), 0.05, 0.03, 1.1 + 0.28 * i, "#4a3018") for k in (-1, 1) for i in range(5)], *p)
+shot("So everybody stays home", VOL(0), "DARK", [A("maman", [0.6, -3.2], yaw=195, do="reach", face="scared")], X([-0.5, 1.7, 0.2], [0.1, 1.5, -4.0], [-0.4, 1.6, -0.3]), [], [N("thud", "the shutters")])
+shot("We cover the mirrors", NOIR(B(0, -4.2, 1.5, 2.3, 0.14, 0.2, "#e8e4ee"), *[B(-0.5 + 0.33 * i, -4.1, 0.07, 2.2, 0.05, 0.2, "#cfcadb") for i in range(4)]), "DARK", [A("papa", [0.9, -3.0], yaw=-150, do="reach")], X([-0.3, 1.7, 0.4], [0.1, 1.3, -4.0], [-0.2, 1.6, -0.1]), [], [N("tick", "the mirrors")])
+CAT = [B(0, -1.5, 0.7, 0.36, 0.34, 0.24, "#5a5a68"), B(-0.42, -1.5, 0.36, 0.34, 0.34, 0.46, "#5a5a68"), *[B(dx, -1.5 + dz, 0.12, 0.26, 0.12, 0, "#4a4a58") for dx in (-0.25, 0.25) for dz in (-0.1, 0.1)], *[B(-0.42 + dx, -1.32, 0.07, 0.08, 0.02, 0.64, "#ffe040") for dx in (-0.08, 0.08)], B(-0.42, -1.32, 0.06, 0.04, 0.03, 0.57, "#f07a8a"), B(0.42, -1.5, 0.1, 0.5, 0.1, 0.45, "#4a4a58"), B(-0.42, -1.5, 0.46, 0.05, 0.44, 0.8, "#c82a3a"), B(-0.42, -1.5, 0.28, 0.18, 0.28, 0.84, "#c82a3a")]
+shot("We even put little", SAL(*CAT), "INDOOR_WARM", [], X([0.2, 1.0, 0.8], [-0.1, 0.6, -1.5], [0.1, 0.9, 0.1]), [], [N("boing", "the cats")])
+shot("Because every year somebody", TOIT(), "NIGHT", [A("papi", [0, 0], yaw=180, do="point_up")], X([0.6, 1.4, 3.0], [0, 1.6, 0], [0.5, 1.4, 2.4]), [], [N("thud", "somebody forgets")])
+shot("And the next morning", dict(type="sky", pieces=[dict(type="box", at=[0.2, -6], w=0.35, h=0.35, d=0.1, y=4.6, color="#fff6c8", glow=2.4, rot=45)]), "NIGHT", [], X([0, 2.6, 5], [0, 4.2, -6], [0.1, 3.4, 2.0], [0.2, 4.7, -6]), [F("sparkles")], [N("magic", "more star")])
+shot("I've never seen the", SAL(), "INDOOR_WARM", [A("papa", [-0.6, -1.9], yaw=15, talk=True, do="talk", face="worried"), A("papi", [0.6, -2.0], yaw=-15, talk=True, face="sad")], two(-1.9, 1.5, 0.3), [], [N("ding", "it's blue"), N("heartbeat", "it's sad")])
+shot("Last night I was", LIT(), "DARK", [A("moi", [0, -2.8], y=0.55, do="lie", face="neutral")], X([0.9, 2.1, 0.2], [0, 1.2, -3.0], [0.7, 2.0, -0.3]), [], [N("tick", "was dark")])
+shot("And I heard something", LIT(), "DARK", [A("moi", [0, -2.4], y=0.42, do="sit", face="surprised")], X([0.2, 1.5, 0.0], [0, 1.4, -2.4], [0.1, 1.45, -0.6]), [], [N("heartbeat", "was crying")])
+shot("I shouldn't have looked", VOL(0.35), "SPOOKY", [A("moi", [0, -3.2], yaw=180, do="reach")], X([0.8, 1.6, -0.6], [0, 1.5, -4.2], [0.6, 1.6, -1.2]), [], [N("creak", "the shutter")])
+shot("It was a tiny", TOIT(), "NIGHT", [A("astre", [0, 0], face="cry", do="sad")], X([0.4, 2.4, 3.6], [0, 0.7, 0], [0.3, 1.9, 2.6]), [F("sparkles", on="astre")], [N("chime", "silver dress")])
+shot("And she was so", TOIT(dict(type="box", at=[0, -0.5], w=1.1, h=1.3, d=0.03, y=0.02, color="#dfe8ff", glow=1.4)), "NIGHT", [A("astre", [0, 0], face="cry")], C("full", "astre", yaw=0, dist=1.2), [F("sparkles", on="astre"), F("flash", dur=0.2)], [N("magic", "so bright")])
+shot("Are you lost I", VOL(0.6), "DARK", [A("moi", [0, -3.4], yaw=180, talk=True, face="worried", face_to="camera")], X([0.3, 1.6, -1.2], [0, 1.45, -3.4], [0.2, 1.55, -1.7]), [], [N("tick", "I whispered")])
+shot("She looked at me", TOIT(), "NIGHT", [A("astre", [0, 0], face="sad", talk=True)], cl("astre", 1.1), [F("sparkles", on="astre")], [N("sting", "I fell")])
+shot("From where", VOL(0.6), "DARK", [A("moi", [0, -3.4], yaw=180, talk=True, face="confused", face_to="camera")], X([0.2, 1.55, -1.7], [0, 1.45, -3.4], [0.15, 1.5, -2.0]), [], [N("tick", "From where")])
+shot("She pointed up And", TOIT(), "NIGHT", [A("astre", [0, 0], do="point_up", face="sad")], X([0.2, 0.5, 1.7], [0, 0.9, 0], [0.15, 0.4, 1.4], [0, 1.6, 0]), [], [N("heartbeat", "pointed up"), N("heartbeat", "looked up")])
+shot("The whole sky was", dict(type="sky", pieces=oeil(0, -9, 5.2, 1.9)), "SPOOKY", [], X([0.1, 3.4, 5.4], [0, 5.0, -9], [0, 4.2, 1.0], [0, 5.2, -9], fov=52), [F("shake", dur=0.6, amount=0.05)], [N("sting", "an eye"), N("thud", "was huge")])
+shot("It was blue And", dict(type="sky", pieces=oeil(0, -9, 5.2, 1.9)), "SPOOKY", [], X([0.4, 5.0, -1.0], [0, 5.2, -9], [0, 5.2, -4.0], fov=46), [], [N("heartbeat", "was blue"), N("creak", "looking everywhere")])
+BEAM = lambda x: [dict(type="box", at=[x, -1.0], w=1.5, h=0.02, d=3.4, y=0.03, color="#dfe8ff", glow=1.2)]
+shot("In the gardens On", TOIT(*BEAM(-0.8), P("cart", -0.8, -1.2)), "NIGHT", [], X([0.2, 2.6, 4.6], [-0.6, 0.6, -1.0], [0.4, 2.4, 4.0], [0.4, 0.6, -1]), [], [N("tick", "the gardens"), N("tick", "the roofs"), N("tick", "the cars")])
+shot("It wasn't choosing somebody", dict(type="sky", pieces=oeil(0, -9, 5.2, 1.9, 0.8)), "NIGHT", [], X([0.3, 4.6, 0.6], [0, 5.2, -9], [0.1, 5.0, -2.0], fov=48), [], [N("thud", "choosing somebody"), N("sting", "was searching")])
+shot("And the little girl", TOIT(), "NIGHT", [A("astre", [-0.35, 0], yaw=45, do="reach", face="scared"), A("moi", [0.4, -0.1], yaw=-45, face="surprised")], two(0, 1.2, -0.05), [F("sparkles", on="astre")], [N("thud", "my hand")])
+shot("Please she said Don't", TOIT(), "SPOOKY", [A("astre", [0, 0], talk=True, face="scared")], cl("astre", 0.95), [], [N("heartbeat", "Please"), N("sting", "find me")])
+shot("And very slowly the", TOIT(*BEAM(0)), "SPOOKY", [A("moi", [0.3, 0], face="scared"), A("astre", [-0.4, 0.1], face="scared")], X([0.2, 1.5, 3.2], [0, 0.9, 0], [0.1, 1.4, 2.5]), [F("flash", "my window", dur=0.4)], [N("creak", "very slowly"), N("sting", "my window")])
+end_card(dict(type="sky", pieces=oeil(0, -9, 5.2, 1.9)), "SPOOKY", [], X([0.1, 4.6, -1.0], [0, 5.1, -9], [0, 5.0, -3.4], fov=48))
+done("Here, the moon opens its eye once a year 🌕 (Part 1)", ["moon", "eye", "once", "blink", "shutters", "mirrors", "hats", "star", "blue", "sad", "crying", "silver", "bright", "fell", "up", "huge", "searching", "find", "mom", "light", "Subscribe"])
