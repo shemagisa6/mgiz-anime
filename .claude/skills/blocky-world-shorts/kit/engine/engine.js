@@ -39,6 +39,7 @@ export const LOOKS = {
   GOLDEN: { top: '#e89a5a', bottom: '#ffd59a', fog: ['#ffc98a', 40, 180], hemi: ['#ffd6a8', '#5a4030', 1.0], sun: ['#ffb060', 2.8], el: 14, az: 70, amb: 0.2, exp: 1.08 },
   SUNSET: { top: '#5a4a9a', bottom: '#ff9a6a', fog: ['#ff9a7a', 35, 160], hemi: ['#ffb0a0', '#3a2a40', 0.9], sun: ['#ff8a50', 2.4], el: 8, az: 80, amb: 0.22, exp: 1.08 },
   OVERCAST: { top: '#9aa6b4', bottom: '#d4dbe2', fog: ['#c8d0d8', 30, 150], hemi: ['#e0e6ee', '#5a5a5a', 1.6], sun: ['#ffffff', 0.9], el: 60, az: 20, amb: 0.35, exp: 1.0 },
+  FOG: { top: '#bcc6ce', bottom: '#ccd4da', fog: ['#c4ccd4', 3.0, 9.0], hemi: ['#dfe6ee', '#6a6a6e', 1.35], sun: ['#ffffff', 0.7], el: 65, az: 20, amb: 0.3, exp: 1.0 },
   NIGHT: { top: '#0a1230', bottom: '#24305a', fog: ['#1a2448', 25, 130], hemi: ['#5a70b0', '#1a1420', 0.7], sun: ['#9ab4ff', 0.9], el: 45, az: -30, amb: 0.15, exp: 1.15, night: true, fill: ['#ffc070', 6] },
   SPOOKY: { top: '#1a1030', bottom: '#4a3a5a', fog: ['#3a2a4a', 12, 70], hemi: ['#8a70b0', '#1a1020', 0.7], sun: ['#b0a0ff', 0.6], el: 35, az: -50, amb: 0.12, exp: 1.1, night: true },
   INDOOR_WARM: { top: '#3a2a1e', bottom: '#3a2a1e', fog: ['#3a2a1e', 30, 90], hemi: ['#fff0d8', '#5a4030', 1.3], sun: ['#ffe0b0', 1.6], el: 60, az: 25, amb: 0.35, exp: 1.05, fill: ['#ffd090', 10] },

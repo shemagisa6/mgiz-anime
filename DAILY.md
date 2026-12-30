@@ -53,6 +53,7 @@ Tout est en français.
 | pets (8) | une heure par an les animaux parlent ; cette année ils disent tous « ne le laissez pas entrer » : ce qui marche derrière le facteur ; « qui est un bon chien ? » |
 | snow (8) | touchant/enquête : il neige à chaque mensonge ; quelqu'un ment depuis des jours : « I'm fine » |
 | costume (8) | drôle/touchant : une nuit par an le costume devient vrai ; un monstre est venu déguisé en garçon normal ; « great costume! » |
+| fog (8) | horreur/drôle : le brouillard vient du lac, on tient la main de quelqu’un… la mauvaise sœur est trop gentille ; seules les insultes prouvent que c’est la vraie |
 | knock (8) | comédie/mystère : ça cogne sous le plancher, compte à rebours ; ce sont les voisins du dessous qui demandent le silence et tiennent la ville |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
