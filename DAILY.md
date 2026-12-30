@@ -35,6 +35,7 @@ Tout est en français.
 | phone (8) | la cabine qui ne ment jamais ; le papa au bout du fil ; la question sans réponse |
 | school (8) | ne sois jamais le dernier à l'école ; l'horloge qui triche ; la dame du banc |
 | store (8) | on peut rendre ses parents ; le papa qui dit toujours non |
+| tide (8) | la mer monte la nuit ; l'homme au ciré jaune cherche sa fille (Nan, 80 ans) |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
 | monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
 | flowers, mirrors, midnight, rain, crown (8 chacun) | versions longues des Shorts français qui ont marché, fins nouvelles |
