@@ -92,6 +92,10 @@ short machine-en 1
 short lumieres-21h-en 1
 short neige-maison-en 1
 short vendredi-parents-en 1
+short gps-en 1
+short tableau-en 1
+short oeuf-maire-en 1
+short mamie-louee-en 1
 short chiens-maitres-en 1
 short voeux-en 1
 short chat-perche-en 1

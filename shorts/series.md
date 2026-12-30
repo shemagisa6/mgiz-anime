@@ -318,6 +318,10 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **lumieres-21h-en** (short) — In this town, at nine o'clock, everybody turns their lights off. … And from the top of the hill, somebody answered. Subscribe. And tell me: would you go up there?
 - **neige-maison-en** (short) — In this town, it only snows on one house. … And every time that Arnold laughs, it snows a little bit harder. Subscribe. And tell me: who sends you snow?
 - **vendredi-parents-en** (short) — In this town, on Fridays, the kids are the parents. … I read it to the end. Subscribe. And tell me: what would you make your parents do?
+- **gps-en** (short) — In this town, never follow the GPS after dark. … "You have arrived," said the GPS. And it unlocked the doors.
+- **tableau-en** (short) — In this town, there's a painting of everybody in the museum. … And whoever was supposed to be in it had already climbed out. I had about forty seconds.
+- **oeuf-maire-en** (short) — In this town, whoever finds the golden egg is the mayor. … It's still open. Subscribe. And tell me: what would be your first law?
+- **mamie-louee-en** (short) — In this town, you can rent a grandma. … Her watch went beep. She threw it in the river. Subscribe. And tell me: what does your grandma always say?
 - **chiens-maitres-en** (short) — In this town, dogs own people. … And I sat down. And I waited. Because he always comes back. If you've got a dog, go hug them. Subscribe.
 - **voeux-en** (short) — In this town, birthday wishes always come true. … If he comes home to me… who does he disappear from? Subscribe. And tell me: would you still blow?
 - **chat-perche-en** (short) — In this town, we've been playing the same game of tag since nineteen twelve. … It's eleven fifty-eight. And every door on the street just locked.
