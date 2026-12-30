@@ -31,3 +31,11 @@ short fissures-en 1
 short marche-en 1
 short dernier-dort-en 1
 film crown 8
+short mots-tombent-en 1
+short trouves-en 1
+short zip-en 1
+short remontoir-en 1
+short nom-en 1
+short undo-en 1
+short photo-en 1
+short glacier-en 1
