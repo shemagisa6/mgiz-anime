@@ -3,9 +3,9 @@ from lib_go import *
 star({"skin": "#f4d0b0", "shirt": "#c8a868", "shirt_detail": "collar", "shirt2": "#fff4d8", "pants": "#4a3a5a", "shoes": "#6a3a2a", "hair": {"style": "bob", "color": "#c86a2a"}, "hat": {"type": "bow", "color": "#3a8a6a"}, "glasses": "#3a2a2a"}, ("#c86a2a", "long", "#4a8a9a"))
 CAST["oll"] = {"skin": "#8a5a3a", "shirt": "#4ab8c8", "shirt_detail": "scarf", "shirt2": "#e8433a", "pants": "#5a5a6a", "shoes": "#ffd23a", "hair": {"style": "afro", "color": "#1a100c"}, "kid": True}
 CAST["cra"] = {"skin": "#ecd4bc", "shirt": "#5a4a6a", "shirt_detail": "vest", "shirt2": "#8a7a9a", "pants": "#3a3a3a", "shoes": "#2a2a2a", "hair": {"style": "messy", "color": "#b8b8c0"}, "beard": "#b8b8c0"}
-W_ = "#f4f8ff"
+W_ = "#cdd8e6"
 def NG(h=.12, *p):   # snow on the ground + drifts against the houses
-    return [B(0, -3, 40, h, 14, .0, W_), *[B(-5.5 + 2.2 * i, -3.9 - .2 * (i % 2), 2.4, h * 2.2 + .25 * ((i * 7) % 3), 1.0, 0, "#e4ecf8", ry=6 * (i % 3) - 6) for i in range(6)], *p]
+    return [B(0, -3, 40, h, 14, .0, W_), *[B(-5.5 + 2.2 * i, -3.9 - .2 * (i % 2), 2.4, h * 2.2 + .25 * ((i * 7) % 3), 1.0, 0, "#bccadd", ry=6 * (i % 3) - 6) for i in range(6)], *p]
 RN = lambda h=.12, *p: rue(*NG(h), *p)
 NN = lambda h=.12, *p: nrue(*NG(h), *p)
 PN = lambda h=.12, *p: place(*NG(h), *p)
