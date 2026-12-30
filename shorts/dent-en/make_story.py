@@ -28,7 +28,7 @@ CAT = [B(0, -1.5, 0.7, 0.36, 0.34, 0.24, "#e89a3a"), B(-0.42, -1.5, 0.36, 0.34, 
 shot("The next night there", SAL(*CAT, *flat(0.56, -1.4, 0.02, 1.4)), "INDOOR_WARM", [], X([0.5, 1.1, 0.8], [0.1, 0.45, -1.5], [0.4, 0.9, 0.0]), [], [N("ding", "where the cat's"), N("boing", "used to be")])
 NOTE = lambda ls, c="#f8f4e0", s=0.2: NU(B(0, -1.0, 1.5, 1.6, 0.05, 0.75, c), *[TXT(t, 0, -0.96, 2.08 - (s + 0.1) * i, 1.34, s, "#1a1a2a") for i, t in enumerate(ls)], wall="#4a4a6a", night=True)
 NC = X([0.1, 1.6, 2.2], [0, 1.52, -1.0], [0.05, 1.55, 1.6])
-shot("So I put a", LIT(), "DARK", [A("moi", [0, -1.8], do="hold", holds="paper", face="determined")], up("moi", 0.15), [], [N("tick", "under my pillow")])
+shot("So I put a", LIT(), "DARK", [A("moi", [0, -1.8], do="hold", holds="letter", face="determined")], up("moi", 0.15), [], [N("tick", "under my pillow")])
 shot("Please stop We don't", NOTE(("PLEASE STOP.", "WE DON'T WANT", "TO SELL", "ANYTHING ELSE")), "INDOOR_WARM", [], NC, [], [N("tick", "Please stop")])
 shot("And in the morning", LIT(B(0, -2.3, 0.5, 0.03, 0.4, 0.86, "#1c1c2a")), "MORNING", [A("moi", [0, -1.7], yaw=160, do="bow", face="surprised")], X([1.0, 1.8, -0.2], [0, 0.9, -2.2], [0.7, 1.7, -0.7]), [], [N("sting", "another one")])
 shot("In very small letters", NOTE(("dear customer", "you opened", "an account"), "#d8d0f0", 0.13), "INDOOR_COOL", [], NC, [], [N("tick", "small letters")])

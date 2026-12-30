@@ -184,6 +184,7 @@ function plasticHat(neck, t, hairStyle) {
       g.add(box(0.045, 0.2, 0.045, mat('#4aa84a'), 0, 0.06, 0, 0.018), box(0.13, 0.05, 0.05, mat('#5cc05c'), 0.07, 0.06, 0, 0.02));
       for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2; const b = box(0.15, 0.15, 0.08, m, Math.sin(a) * 0.115, 0.27 + Math.cos(a) * 0.115, 0, 0.035); b.rotation.z = -a; g.add(b); }
       g.add(box(0.12, 0.12, 0.11, mat('#f7d64a'), 0, 0.27, 0.01, 0.045)); neck.add(g); break; }
+    case 'star': { const g = new THREE.Group(), m = mat(c || '#ffd030'); g.position.set(0.2, 0.36, 0.27); for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2, b = box(0.075, 0.14, 0.05, m, Math.sin(a) * 0.07, Math.cos(a) * 0.07, 0, 0.02); b.rotation.z = -a; g.add(b); } g.add(box(0.1, 0.1, 0.06, m, 0, 0, 0, 0.02)); neck.add(g); break; }
     case 'crown': { // worn on top of the real hair, never on a bare skull
       const g = new THREE.Group(), bare = !hairStyle || hairStyle === 'bald'; g.scale.setScalar(bare ? 1 : 1.12); g.position.y = bare ? 0 : hairStyle === 'afro' ? 0.28 : ['swoop', 'side', 'messy', 'spiky', 'anime', 'curly', 'waves'].includes(hairStyle) ? 0.07 : 0;
       addHat(g, t); neck.add(g); break; }
@@ -309,6 +310,8 @@ export const CLIPS = {
   dance(t, g, r) { const s = Math.sin(g * 8), c = Math.cos(g * 4); return { arms: [[0, (60 + s * 50) * D], [0, -(60 - s * 50) * D]], legs: [s * 18 * D, -s * 18 * D], head: [0, c * 15 * D, s * 10 * D], bob: Math.abs(s) * 0.08, roll: c * 5 * D, elbows: [-60 * D, -60 * D], elbowsZ: [s * 25 * D, s * 25 * D], knees: [Math.max(0, s) * 45 * D + 8 * D, Math.max(0, -s) * 45 * D + 8 * D], twist: c * 16 * D }; },
   sit(t, g, r) { const b = Math.sin(g * 2); return { legs: [-90 * D, -90 * D], arms: [[-30 * D, 4 * D], [-30 * D, -4 * D]], sit: 0.42, head: [b * 2 * D, Math.sin(g * 0.6 + r) * 10 * D, 0], knees: [88 * D, 88 * D], elbows: [-32 * D, -32 * D], breath: b }; },
   sleep(t, g, r) { return { lie: 1, head: [0, 0, 0], arms: [[0, 6 * D], [0, -6 * D]], face: 'sleepy', bob: Math.sin(g * 1.5) * 0.01, breath: Math.sin(g * 1.5) * 1.6, elbows: [-10 * D, -10 * D] }; },
+  phone(t, g, r) { const p = CLIPS.idle(t, g, r); p.arms[1] = [-38 * D, -30 * D]; Object.assign(p, { elbows: [-14 * D, -128 * D] }); p.head = [2 * D, 6 * D, -7 * D + Math.sin(g * 2) * 2 * D]; return p; },
+  tiptoe(t, g, r) { const p = CLIPS.walk(t, g * 0.45, r); p.lean = 12 * D; p.arms = [[-34 * D, 12 * D], [-34 * D, -12 * D]]; p.elbows = [-70 * D, -70 * D]; return p; },
   tpose(t, g, r) { return { arms: [[0, 88 * D], [0, -88 * D]], head: [8 * D, 0, 6 * D], roll: Math.sin(g * 1.1) * 1.2 * D }; },
   lie(t, g, r) { return { lie: 1, arms: [[0, 30 * D], [0, -30 * D]] }; },
   fall(t, g, r) { const k = ease(t / 0.5); return { lie: k, arms: [[0, 60 * k * D], [0, -60 * k * D]], face: 'shocked', knees: [40 * Math.sin(k * 3.14) * D + 12 * k * D, 25 * k * D], elbows: [-30 * k * D, -30 * k * D] }; },

@@ -30,7 +30,7 @@ shot("Then Grandma came for", SAL(door(0.3, open=0.6)), "INDOOR_WARM", [A("mamie
 shot("It was red", SAL(P("table", 0, -1.4, w=1.4, d=0.8), B(0, -1.35, 0.9, 0.12, 0.5, 0.96, "#d8202c"), B(0.3, -1.05, 0.3, 0.5, 0.06, 0.52, "#d8202c")), "SPOOKY", [A("moi", [0, -2.4], face="shocked")], X([0.2, 1.7, 0.6], [0, 1.25, -1.7], [0.1, 1.6, 0.0]), [F("shake", dur=0.3, amount=0.03)], [N("sting", "was red")])
 shot("I threw it in", NOIR(P("fire", 0, -2.2, scale=1.4), B(0, -2.0, 0.8, 0.1, 0.4, 0.3, "#d8202c")), "DARK", [A("moi", [-0.95, -1.7], yaw=60, face="determined")], X([0.4, 1.6, 1.4], [-0.3, 0.9, -2.0], [0.3, 1.5, 0.8]), [], [N("thud", "in the fire")])
 shot("I locked my door", NOIR(door(0.3, lock=True)), "DARK", [A("moi", [-0.1, -3.1], face_to=[0.6, -4.3], do="turn_key")], X([1.2, 1.7, -0.6], [0.2, 1.2, -4.0], [1.0, 1.6, -1.1]), [], [N("click", "my door"), N("click", "the window")])
-shot("And I sat on", LIT(), "DARK", [A("moi", [0, -2.3], y=0.42, do="sit", holds="lantern", face="scared")], X([0.4, 1.6, 0.8], [0, 1.2, -2.4], [0.3, 1.5, 0.3]), [], [N("heartbeat", "a flashlight")])
+shot("And I sat on", LIT(), "DARK", [A("moi", [0, -2.3], y=0.42, do="sit", holds="lamp_hand", face="scared")], X([0.4, 1.6, 0.8], [0, 1.2, -2.4], [0.3, 1.5, 0.3]), [], [N("heartbeat", "a flashlight")])
 CLK = lambda t: NU(B(0, -1.0, 1.9, 0.8, 0.1, 1.1, "#1a1a22"), TXT(t, 0, -0.93, 1.72, 1.6, 0.5, "#ff4a4a"), wall="#2a2a3a", night=True)
 KC = X([0.1, 1.5, 2.0], [0, 1.48, -1.0], [0.05, 1.5, 1.6])
 shot("Eleven fifty-eight", CLK("11:58"), "DARK", [], KC, [], [N("tick", "Eleven fifty-eight")])

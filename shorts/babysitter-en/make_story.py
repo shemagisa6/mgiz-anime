@@ -26,8 +26,8 @@ shot("It was Mom's voice", BE, "INDOOR_WARM", [A("moi", [0, -1.8], face="happy",
 shot("And I stopped", BE, "DARK", [A("moi", [0, -1.8], face="shocked")], cl("moi", 0.95), [], [N("thud", "I stopped")])
 PH = [B(0.2, -2.7, 0.3, 0.06, 0.18, 0.86, "#111118"), dict(type="box", at=[0.2, -2.7], w=0.26, h=0.02, d=0.15, y=0.92, color="#5af07a", glow=1.2)]
 shot("My phone was ringing", LIT(*PH), "DARK", [], X([0.6, 1.7, -0.9], [0.15, 0.9, -2.8], [0.45, 1.5, -1.5]), [T("MOM", "It was Mom", y=0.1, size=150)], [N("bell", "was ringing"), N("bell", "my pillow"), N("sting", "It was Mom")])
-shot("Hi baby The road", dict(type="street", night=True, pieces=[P("sign", 1.2, -0.8, text="CLOSED")]), "NIGHT", [A("maman", [-0.2, 0], do="phone", talk=True, face="smile"), A("papa", [-1.2, -0.7], face="worried")], X([0.2, 1.6, 3.4], [0, 1.4, -0.2], [0.1, 1.6, 2.7]), [F("rain")], [N("tick", "is closed"), N("tick", "at midnight")])
-shot("I couldn't talk", BE, "DARK", [A("moi", [0, -1.8], do="phone", face="scared")], cl("moi", 0.95), [], [N("heartbeat", "couldn't talk"), N("sting", "still calling me")])
+shot("Hi baby The road", dict(type="street", night=True, pieces=[P("sign", 1.2, -0.8, text="CLOSED")]), "NIGHT", [A("maman", [-0.2, 0], do="phone", holds="phone", talk=True, face="smile"), A("papa", [-1.2, -0.7], face="worried")], X([0.2, 1.6, 3.4], [0, 1.4, -0.2], [0.1, 1.6, 2.7]), [F("rain")], [N("tick", "is closed"), N("tick", "at midnight")])
+shot("I couldn't talk", BE, "DARK", [A("moi", [0, -1.8], do="phone", holds="phone", face="scared")], cl("moi", 0.95), [], [N("heartbeat", "couldn't talk"), N("sting", "still calling me")])
 shot("Sweetheart Come say hi", hall(), "SPOOKY", [], X([-1.2, 2.4, -1.8], [1.0, 0.6, -2.6], [-0.9, 2.2, -1.9]), [], [N("heartbeat", "Come say hi"), N("creak", "a present")])
 BAR = [B(-0.9 + 0.36 * i, -0.2, 0.09, 1.7, 0.09, 0.5, "#5a3a24") for i in range(6)]
 shot("I looked through the", PD(*BAR), "SPOOKY", [A("fmaman", [-0.6, -3.6]), A("fpapa", [0.6, -3.6])], X([0.1, 2.2, 1.7], [0, 1.3, -3.4], [0.05, 2.0, 1.2]), [], [N("sting", "at the door")])

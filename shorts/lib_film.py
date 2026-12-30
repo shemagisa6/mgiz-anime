@@ -16,7 +16,7 @@ def fin(title, highlight):
 # ---- the « secrets » film ----
 Y = {"kid": 2.0, "adult": 2.36, "chef": 2.75, "bun": 2.62, "hat": 2.85}
 RED, WH = "#ff5a5a", "#ffffff"
-def num(n, x, z, h="adult", color="#ffd84a", s=1.0): return TXT(str(n), x, z, Y[h], 0.5 * s, 0.5 * s, color)
+def num(n, x, z, h="adult", color="#ffd84a", s=1.0): return TXT(str(n), x, z, Y[h] if isinstance(h, str) else h, 0.5 * s, 0.5 * s, color)
 def secrets_cast():
     hero("secrets"); M = CAST["moi"]
     CAST["moi_f"] = dict(M, skin="#d8d0d8", shirt="#b8d8a0", hands="#d8d0d8", pants="#b0a8c0", hair=dict(M["hair"], color="#8a8a98", color2="#a8a8b8"))  # fading away
