@@ -4,7 +4,7 @@
 #   setsid nohup bash queue.sh fleurs-3:3 secrets:1 > /tmp/queue.log 2>&1 &
 K=$(cd "$(dirname "$0")/.." && pwd); S=$(cd "$K/../../../../shorts" && pwd)
 exec 9>/tmp/bws-queue.lock; flock 9   # a second queue waits for the first one to end
-while pgrep -f "tools/(voices|stills).sh" > /dev/null; do sleep 15; done   # voices and renders slow each other down
+while pgrep -f "tools/stills.sh" > /dev/null; do sleep 15; done
 for e in "$@"; do
   s=${e%%:*}; n=${e##*:}; o=out/$(echo $s | sed 's/-[0-9]*$//')-partie-$n.mp4
   cd "$S/$s" || continue
