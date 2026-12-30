@@ -3,7 +3,7 @@ from lib_new import *
 H = {"skin": "#f8d8b8", "shirt": "#a8d8f8", "shirt_detail": "pajama", "shirt2": "#ffffff", "pants": "#a8d8f8", "shoes": "#f07aa0", "hair": {"style": "long", "color": "#e8a838"}, "freckles": True}
 star(H, ("#e8a838", "bob", "#c83a5a"), pearl={"skin": "#e8e4f0", "hands": "#ffffff", "shirt": "#1c1c2a", "shirt_detail": "collar", "shirt2": "#ffffff", "pants": "#1c1c2a", "dress": "#1c1c2a", "shoes": "#0c0c12", "hair": {"style": "bun", "color": "#c8c8d8"}, "stretch": [0.92, 1.28, 0.92]})
 CAST["moi_j"] = dict(H, shirt="#f07aa0", shirt_detail="star", shirt2="#fff4a0", pants="#4a5a9a")
-CAST["fmaman"] = dict(CAST["maman"], legless=True, faceless=True); CAST["fpapa"] = dict(CAST["papa"], legless=True, faceless=True, hat={"type": "fedora", "color": "#2a2a34"}); CAST["papa"]["hat"] = {"type": "fedora", "color": "#2a2a34"}
+CAST["fmaman"] = dict(CAST["maman"], legless=True, faceless=True); CAST["fpapa"] = dict(CAST["papa"], legless=True, faceless=True, hat={"type": "tophat", "color": "#2a2a34"}); CAST["papa"]["hat"] = {"type": "fedora", "color": "#2a2a34"}
 PD = lambda *p, **k: dict(type="room", style="hall", furnish=False, wall="#5e5a78", wall_texture="plaster", floor="#4a4048", night=True, window_x=30, pieces=[door(0, z=-4.35, color="#6a2a2a"), *p], **k)
 HB = dict(type="street", night=True, pieces=[P("house", 0, -4.5, w=4.6, d=3, h=3.6, color="#8a9ab8", color2="#3a2a4a")])
 shot(0, HB, "SPOOKY", [A("pearl", [0, -0.6], face="smile")], X([0.4, 1.3, 4.4], [0, 1.6, -0.6], [0.2, 1.4, 3.0]), [HOOK("DON'T COME DOWN", 105, 0.06)], [N("bell", 0), N("sting", "turn ten")])
