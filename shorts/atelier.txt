@@ -5,6 +5,7 @@ short epouvantail-en 1
 short yeux-rouges-en 1
 short fleche-en 1
 short geant-en 1
+short calins-en 1
 film monster 8
 film sign 8
 film flowers 8
@@ -44,7 +45,6 @@ short glacier-en 1
 film letters 8
 film dreams 8
 film statues 8
-short centmots-en 1
 short peluches-en 1
 short retour-en 1
 short hoquet-en 1
@@ -61,3 +61,7 @@ short guichet-en 1
 short dernier-jour-en 1
 short enfant-seul-en 1
 short objets-parlent-en 1
+short sommeil-en 1
+short ecole-ombres-en 1
+short jumeau-gateau-en 1
+short bibliotheque-peurs-en 1
