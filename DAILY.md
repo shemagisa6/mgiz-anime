@@ -17,6 +17,7 @@ Tout est en français.
 - Un dossier par chapitre : `shorts/film-<nom>-1..N/` (`script.txt` ≈ 190 mots, `lang` = en, fichier vide `long`, `make_story.py` qui finit par `fin("chN", [mots en jaune])`). Boîtes à outils : `shorts/lib_film.py`, `shorts/lib_count.py`.
 - Voix : `voices.sh film-<nom>-1 …` (≈ 5 min par chapitre). Scènes : `python3 make_story.py`, puis `render.mjs stills story.json work/words.json work/st`.
 - Rendu et montage : `setsid nohup bash $K/tools/film.sh <nom> <N> > /tmp/film-<nom>.log 2>&1 &` → `shorts/film-<nom>-1/out/film-<nom>.mp4` (même verrou que `queue.sh`).
+- **Miniature 16:9** : une ligne par film dans `shorts/thumbs.txt` (décor, personnage, 2 à 4 mots), puis `python3 $K/tools/thumb.py -d <film>` (brouillon dans `/tmp/bws-thumb/<film>/draft.jpg`) et sans `-d` pour la version finale `shorts/thumbs/<film>.jpg` → `thumbnailMediaId`.
 - **Rendu rapide (30/12)** : Blender calcule 1 image sur 2 ou 4, `tween.py` (RIFE) fabrique les autres et renvoie à Blender celles dont il n'est pas sûr. `--full` pour tout calculer. Machine neuve : `bash $K/tools/setup_tween.sh` après VoiceStudio et Blender.
 
 - **Format compact (30/12)** : tout un film dans UN fichier `shorts/lib_<nom>.py` (`CH = ["""ch1""", …]`, `run = chapters(…)`), une ligne par plan : `TEXTE | DÉCOR/LUMIÈRE | ACTEURS | CAMÉRA | SONS`. Syntaxe complète en tête de `shorts/lib_go.py`. Relancer `python3 lib_<nom>.py` après chaque correction. Un Short : `python3 $K/tools/mk.py < fichier` (blocs `@@ slug`).
@@ -49,6 +50,7 @@ Tout est en français.
 | hide (8) | une partie de cache-cache commencée en 1989 ; dans l'arbre, 5 minutes = 4 mois ; « il y a un garçon au fond » |
 | goose (8) | drôle : le maire est une oie (loi de 1700) ; le traducteur ment, une fille parle vraiment oie ; l'étang devenu parking |
 | truck (8) | horreur : le camion de glaces de 3 h du matin a tous les goûts du monde ; il collectionne les malins ; il n'a pas de vanille |
+| pets (8) | une heure par an les animaux parlent ; cette année ils disent tous « ne le laissez pas entrer » : ce qui marche derrière le facteur ; « qui est un bon chien ? » |
 | knock (8) | comédie/mystère : ça cogne sous le plancher, compte à rebours ; ce sont les voisins du dessous qui demandent le silence et tiennent la ville |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |

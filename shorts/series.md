@@ -225,6 +225,7 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 Écrit par machine depuis les textes : règle de départ, puis dernières phrases (ce que la partie 2 doit reprendre).
 
 - **secrets** (film)
+- **pets** (film) — In this town, the pets can talk. It's only for one hour a year. … And we can't ask her until next year. Subscribe. And tell me: if your pet could talk for one hour, what's the first thing that you'd ask?
 - **truck** (film) — In this town, the ice cream truck comes at three in the morning. … So now he's really got everything. Subscribe. And tell me, quick, before three: what flavor are you going to ask for?
 - **knock** (film) — In this town, something knocks on the floor. From underneath. … "From under us?" Subscribe. And tell me: what's the loudest thing that you've ever heard your neighbors do?
 - **hide** (film) — In this town, there's a game of hide and seek that never ended. … "He told me not to tell." Subscribe. And tell me: where's the best place that you ever hid?

@@ -10,3 +10,4 @@ goose | MAI(*OIE(.3, -1.0, .35, 1.25)) | moi@1.35,-.9 confused | at 0.1,1.65,-1 
 room | EMP() | moi@.7,-1.4 shocked | at 0,1.4,-1.7 2.7 | IT WAS / EMPTY | lt | #ff5a4a
 august | CAL("31", "AUGUST", red=1) | moi@1.05,-.2 shocked | at .3,1.6,-.7 3.0 | DAY 412 | lb | #ffe03a
 knock | FLO(B(-.35, -1.5, 1.5, .03, 1.1, .005, "#050508"), *eyes(-.35, -1.25, .12, "#ffe040", 1.8), B(-.35, -2.1, 1.5, 1.0, .08, 0, "#8a5a32")) | moi@.85,-1.5 shocked | at 0,1.05,-1.5 2.6 | DON'T / KNOCK BACK | lt | #ff5a4a
+pets | POR(*MB(-.75, -.9, 0, 1.35, True)) | moi@.75,-1.2 scared | at 0,1.3,-1.2 3.0 | DON'T LET / HIM IN | lt | #ff5a4a
