@@ -234,6 +234,7 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **calins-en** (short) — In this town, you only get a thousand hugs. For your whole life. … Because hers is at zero. But mine isn't. Subscribe. And go hug somebody.
 - **tide** (film) — In this town, the sea comes at night. … I think he likes finding things. Subscribe. And tell me: what did you lose, that you'd like to get back?
 - **monster** (film) — In this town, when you turn seven, you get a monster. … And if you hear something under your bed... be nice. It's probably his first day.
+- **laugh** (film) — In this town, nobody's allowed to laugh. … But from much, much deeper, somebody else said: "Who's there?" Subscribe. And tell me your worst joke. Somebody's waiting.
 - **sign** (film) — In this town, the sign tells you how many people live here. … Are you sure? Go check the photos. Because I don't have a sister.
 - **bank** (film) — In this town, you can sell your memories. … What's the one memory you would never sell? Tell me. Then there's two.
 - **houses** (film) — In this town, the houses get hungry. … Go tell them. Tonight. Before Sunday. And subscribe. You're wanted here.
