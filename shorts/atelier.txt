@@ -84,6 +84,12 @@ short pensees-en 1
 short des-en 1
 short invite-en 1
 short ampoule-lune-en 1
+short voix-bois-en 1
+short lac-en 1
+short machine-en 1
+short lumieres-21h-en 1
+short neige-maison-en 1
+short vendredi-parents-en 1
 short chiens-maitres-en 1
 short voeux-en 1
 short chat-perche-en 1

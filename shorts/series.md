@@ -310,6 +310,12 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **des-en** (short) — In this town, you roll a dice every morning. … "You're not going out," she said. "You know what a zero is." And Dad's coffee was already see-through. So was his hand.
 - **invite-en** (short) — In this town, every birthday party has one extra guest. … He had a suitcase. "Happy birthday," he said. "I'm all out of presents. So I brought me."
 - **ampoule-lune-en** (short) — In this town, somebody has to change the moon. … They were a hundred years old. And behind the moon, in the dark, somebody whistled.
+- **voix-bois-en** (short) — In this town, something in the woods does voices. … And then, from the yard, it yelled: "PANCAKE! Pancake! Please, open the door!"
+- **lac-en** (short) — In this town, the lake fixes everything. … But last night, I went back to the lake. And somebody was screaming, down there, under the water. And I know that scream.
+- **machine-en** (short) — In this town, there's a vending machine that knows what you need. … And the machine's light went off. And then, all the others.
+- **lumieres-21h-en** (short) — In this town, at nine o'clock, everybody turns their lights off. … And from the top of the hill, somebody answered. Subscribe. And tell me: would you go up there?
+- **neige-maison-en** (short) — In this town, it only snows on one house. … And every time that Arnold laughs, it snows a little bit harder. Subscribe. And tell me: who sends you snow?
+- **vendredi-parents-en** (short) — In this town, on Fridays, the kids are the parents. … I read it to the end. Subscribe. And tell me: what would you make your parents do?
 - **chiens-maitres-en** (short) — In this town, dogs own people. … And I sat down. And I waited. Because he always comes back. If you've got a dog, go hug them. Subscribe.
 - **voeux-en** (short) — In this town, birthday wishes always come true. … If he comes home to me… who does he disappear from? Subscribe. And tell me: would you still blow?
 - **chat-perche-en** (short) — In this town, we've been playing the same game of tag since nineteen twelve. … It's eleven fifty-eight. And every door on the street just locked.

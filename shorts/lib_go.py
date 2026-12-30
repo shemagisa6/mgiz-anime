@@ -28,6 +28,7 @@ ECO = lambda *p, **k: R("school", *p, **k)
 SHOP = lambda *p, **k: R("bakery", *p, **k)
 VIDE = lambda *p, **k: dict(type="room", style="hall", furnish=False, wall="#4a4a5a", wall_texture="plaster", floor="#3a3a44", night=True, window_x=30, pieces=list(p), **k)   # a plain dark room
 LOOK["CL"] = "INDOOR_COOL"; Z0.update(KI=-2.8, KIN=-2.8, SHOP=-1.7)
+HAL = lambda *p, **k: R("home", *p, bare=True, wall="#c8b8a0", window_x=-3.0, **k); LOOK["HAL"] = "INDOOR_WARM"; Z0["HAL"] = -1.8   # a plain hall
 CL = lambda *p, **k: dict(type="room", style="hall", furnish=False, night=True, wall="#3a3a52", floor="#3a3a44", window_x=30, pieces=list(p), **k)   # a plain wall for a thing seen close (camera: at 0,1.3,-1 2.6)
 def wall(color, *p, night=False, **k): return R("home", *p, bare=True, night=night, wall=color, window_x=-3.2, **k)
 def paper(lines, w=1.7, ink="#2a2a3a", c="#f8f4e0", size=0.24, bg="#5a6a8a", first=None):
