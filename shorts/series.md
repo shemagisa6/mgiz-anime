@@ -225,6 +225,7 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 Écrit par machine depuis les textes : règle de départ, puis dernières phrases (ce que la partie 2 doit reprendre).
 
 - **secrets** (film)
+- **train** (film) — In this town, everybody's born with an imaginary friend. … There's one friend left, on the bench. He isn't from our town. He says that he's waiting for you. Subscribe. And tell me: what was his name?
 - **count** (film)
 - **ficelles-en** (short)
 - **epouvantail-en** (short)
