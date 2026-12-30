@@ -26,7 +26,7 @@ Tout est en français.
 - **Aperçu avant la voix** : `bash $K/tools/pv.sh <nom> 1 4`, `$K/tools/preview.sh <slug>` ; planches : `tools/all.py sortie.jpg slug slug`, plans choisis : `tools/pick.py sortie.jpg slug:1,2`. Toujours regarder toutes les images avant de mettre en file.
 - **L'atelier** : `setsid nohup bash $K/tools/atelier.sh >> /tmp/atelier.log 2>&1 &` lit `shorts/atelier.txt` (`film <nom> <chapitres>` ou `short <slug> <partie>`), fait la première ligne pas finie (voix, scènes, rendu), recommence. Ajouter des lignes quand on veut. Machine neuve : réinstaller (setup), puis le relancer, il saute ce qui est fini.
 - **Durée d'un film : plus de 8 minutes** (pubs au milieu possibles une fois monétisé) : environ 1 400 mots en 8 chapitres ; `voices.sh` ajoute 0,38 s de respiration en fin de phrase, puis `slow.py` ralentit un peu tout le film (même vitesse partout) pour arriver à 8 min 10.
-- **Voix et rendu en même temps** : lancer aussi `setsid nohup bash $K/tools/voix.sh >> /tmp/voix.log 2>&1 &` (voix en avance, 12 dossiers max). Échec 2 fois = `work/voice.bad`.
+- **Pas de voix pendant un rendu** (mesuré le 30/12) : les deux ensemble se gênent, le rendu passe de 2,0 à 3,5 s par image et la voix prend 5 fois plus de temps. `voix.sh` existe mais ne sert à rien sur 4 cœurs.
 - Fin d'un film : une question qui donne envie de commenter. Commit : `bash $K/tools/ci.sh "message"`.
 
 | Film | Sujet |
