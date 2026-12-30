@@ -42,3 +42,11 @@ short glacier-en 1
 film letters 8
 film dreams 8
 film statues 8
+short centmots-en 1
+short peluches-en 1
+short retour-en 1
+short hoquet-en 1
+short etage-en 1
+short dessins-en 1
+short placard-en 1
+short silence-en 1
