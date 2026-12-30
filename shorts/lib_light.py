@@ -66,7 +66,7 @@ So we went to the curtain shop. Mr. Pell was in the ^back. He's always in the ba
 And Teddy ^dropped his mint. | CUR() | ted shocked | cl | pop@dropped ; heartbeat
 It rolled under the counter. And I got down to ^get it. | CUR() | moi confused sit | up | boing@rolled ; tick@get
 And I saw his shoes. And everything in that shop had a shadow. The chair had one. The ^cat had one. | CUR(*cat(.9, -1.6, 0, .7, "#2a2a2a", "#4a4a4a")) | | at .3,.6,-1.6 2.8 | tick@shoes ; heartbeat@shadow ; tick@cat
-Mr. Pell had ^four. | CUR(*[B(.14 * a + a * .33 * k, -1.35 + (.12 if abs(a) > 1.5 else .27) * k, .34, .02, .34, .01, "#08080c") for a in (-2.2, -.8, .8, 2.2) for k in range(5)]) | pell@0,-1.7 smile | at 0,.75,-1.2 3.6 | heartbeat@Pell ; sting@four ; shake@four
+Mr. Pell had ^four. | CUR(*[B(.12 * a + a * .1 * k, -1.45 + (.05 if a > 2 else .1) * k, .26, .02, .13, .01 + .001 * k, "#08080c") for a in (-.75, .35, 1.35, 2.4) for k in range(10)]) | pell@0,-1.7 smile | at .5,.8,-1.2 3.7 | heartbeat@Pell ; sting@four ; shake@four
 ''', '''
 We walked home really ^normally. | rue() | ted@-.4 scared walk ; moi@.4 scared walk | two | boing@normally ; heartbeat
 "He's got four ^shadows," said Teddy. "Noor. He's got four shadows." | rue() | ted scared * | cl | heartbeat@four ; sting@shadows
