@@ -68,7 +68,7 @@ Mr. Otto lives at the very end of the last ^street. He's ninety-four. | nrue() |
 He had the door open before we ^knocked. "Which one of you got the chair?" he said. | HAL() | otto surprised * | up | creak@door ; sting@chair
 I put my ^hand up. | HAL() | moih worried hold_up | up | pop@hand
 "Take that ^thing off your head," he said. "There's nothing in here but cats." | HAL(*cat(.95, -1.9, 0, .7, "#e8a04a", "#fff0d8"), *cat(-1.1, -2.1, 0, .6, "#5a5a62", "#d8d8dc")) | otto smile * | full | boing@thing ; ding@cats
-So I took it off. A cat got into it, straight ^away. He looked great. | HAL(*cat(0, -1.7, .0, 1.1, "#e8a04a", "#fff0d8"), B(0, -1.62, .62, .3, .62, .98, "#4ad84a")) | | at 0,.8,-1.7 2.8 | pop@off ; boing@great
+So I took it off. A cat got into it, straight ^away. He looked great. | HAL(*cat(0, -1.7, .0, 1.1, "#e8a04a", "#fff0d8"), B(0, -1.62, .62, .3, .62, .84, "#4ad84a")) | | at 0,.8,-1.7 2.8 | pop@off ; boing@great
 "I was ^eleven," he said. "It was 1943. There was one chair." | HAL() | otto sad * | cl | tick@eleven ; heartbeat@chair
 "And what ^happened?" I said. | HAL() | moi scared * | cl | heartbeat@happened
 And he laughed so much that a cat fell ^off him. | HAL() | otto laugh | cl | boing@laughed ; pop@off
