@@ -188,6 +188,7 @@ function plasticHat(neck, t, hairStyle) {
     case 'crown': { // worn on top of the real hair, never on a bare skull
       const g = new THREE.Group(), bare = !hairStyle || hairStyle === 'bald'; g.scale.setScalar(bare ? 1 : 1.12); g.position.y = bare ? 0 : hairStyle === 'afro' ? 0.28 : ['swoop', 'side', 'messy', 'spiky', 'anime', 'curly', 'waves'].includes(hairStyle) ? 0.07 : 0;
       addHat(g, t); neck.add(g); break; }
+    case 'horns': for (const x of [-1, 1]) { const m = mat(c || '#f4e8c0'), lo = box(0.11, 0.16, 0.11, m, x * 0.19, 0.6, 0.04, 0.04), up = box(0.075, 0.14, 0.075, m, x * 0.235, 0.71, 0.04, 0.035); lo.rotation.z = -x * 0.25; up.rotation.z = x * 0.2; neck.add(lo, up); } break;
     default: addHat(neck, t);
   }
 }

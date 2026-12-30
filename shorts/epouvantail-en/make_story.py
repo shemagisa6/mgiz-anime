@@ -40,7 +40,7 @@ shot("Even the hat", FI(*FIRE, B(0, 0.4, 0.7, 0.06, 0.7, 0.35, "#d8b050"), B(0, 
 shot("And for the first", dict(type="street", night=True, pieces=[]), "NIGHT", [], X([-2.4, 2.2, 5], [0, 2.2, -8], [1.8, 2.2, 4.4], [1.0, 2.2, -8]), [], [N("chime", "curtains open")])
 ASH = [B(0.3 * a, 0.3 * b, 0.34, 0.08, 0.3, 0, c) for a, b, c in ((-1.2, 0, "#3a3a40"), (0, 0.6, "#2a2a30"), (1.1, 0.2, "#44444a"), (0.4, -0.8, "#303036"), (-0.6, 1.2, "#3a3a40"))]
 shot("But I found something", FI(*ASH, B(0, 0.1, 0.9, 0.1, 0.4, 0.06, "#8a6a44")), "MORNING", [A("moi", [0, -0.9], do="bow", face="surprised")], X([0.4, 1.8, 2.4], [0, 0.5, -0.2], [0.2, 1.6, 1.8]), [], [N("ding", "in the ashes")])
-WOOD = lambda *l: NU(B(0, -1.0, 1.5, 1.5, 0.08, 0.8, "#a8804e"), *[B(0, -0.95, 1.5, 0.02, 0.02, 0.8 + 0.37 * i, "#7a5a34") for i in range(1, 4)], *[TXT(t, 0, -0.92, 2.0 - 0.36 * i, 1.3, 0.28, "#2a1a10") for i, t in enumerate(l)], wall="#4a4a3a")
+WOOD = lambda *l: NU(B(0, -1.0, 1.5, 1.5, 0.08, 0.8, "#7a5230"), *[B(0, -0.95, 1.5, 0.02, 0.02, 0.8 + 0.37 * i, "#4a3018") for i in range(1, 4)], *[TXT(t, 0, -0.92, 2.0 - 0.36 * i, 1.3, 0.28, "#fff4d8") for i, t in enumerate(l)], wall="#4a4a3a")
 WC = X([0.15, 1.6, 2.3], [0, 1.5, -1.0], [0.05, 1.55, 1.7])
 shot("Somebody had written on", WOOD("..."), "INDOOR_COOL", [], WC, [], [N("tick", "long time ago")])
 shot("He's not walking toward", WOOD("HE'S NOT", "WALKING", "TOWARD YOU"), "INDOOR_COOL", [], WC, [], [N("heartbeat", "toward you")])

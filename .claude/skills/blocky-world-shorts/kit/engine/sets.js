@@ -149,7 +149,7 @@ export const SETS = {
     const isl = makeProp({ type: 'box', w: 16, h: 3, d: 16, color: '#6fae4a' }); isl.position.y = -3; g.add(isl);
     const dirt = makeProp({ type: 'box', w: 14, h: 4, d: 14, texture: 'dirt', color: '#8a6a44' }); dirt.position.y = -7; g.add(dirt);
     for (let i = 0; i < 30; i++) P(g, { type: 'cloud', at: [(r() - 0.5) * 200, (r() - 0.5) * 200], y_offset: -12 + r() * 6, size: 10 + r() * 10, seed: i });
-    for (let i = 0; i < 4; i++) P(g, { type: 'tree', at: [-6 + i * 4, -5 + (i % 2) * 2], seed: i });
+    if (o.trees !== false) for (let i = 0; i < 4; i++) P(g, { type: 'tree', at: [-6 + i * 4, -5 + (i % 2) * 2], seed: i });
     return { crowdArea: [[-5, -3], [5, 3]] };
   },
 };
@@ -160,7 +160,7 @@ export function buildSet(spec) {
   const key = JSON.stringify(s);
   if (setCache.has(key)) return setCache.get(key);
   const g = new THREE.Group();
-  const r = rng(hashStr(key));
+  const r = rng(hashStr(spec.town != null ? `town${spec.town}` : key)); // town: 'x' keeps the same houses from one shot to the next
   const info = (SETS[s.type] || SETS.studio)(g, s, r) || {};
   for (const p of s.pieces || []) P(g, p);
   if (s.night || s.stars) P(g, { type: 'stars' });

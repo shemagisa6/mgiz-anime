@@ -224,8 +224,8 @@ export function faceTex(opts) {
   const s = 256, c = canvas(s * 3, s * 3), g = c.getContext('2d'); g.scale(3, 3);
   g._skin = opts.skin; g._iris = opts.iris;
   g.fillStyle = opts.skin; g.fillRect(0, 0, s, s);
-  if (opts.expr === 'none' || opts.expr === 'slowsmile') { // a page of a notebook instead of a face
-    g.fillStyle = 'rgba(70,90,140,0.28)'; for (let y = 40; y < 250; y += 26) g.fillRect(0, y, s, 3); g.fillStyle = 'rgba(200,60,60,0.35)'; g.fillRect(40, 0, 3, s);
+  if (opts.expr === 'none' || opts.expr === 'slowsmile') { // smooth skin instead of a face
+    for (const x of [82, 174]) { const r = g.createRadialGradient(x, 108, 4, x, 108, 40); r.addColorStop(0, 'rgba(0,0,0,0.34)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(x - 40, 68, 80, 80); } // two soft hollows where the eyes should be
     if (opts.expr === 'slowsmile') { g.strokeStyle = '#1a1a22'; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(66, 158); g.quadraticCurveTo(130, 214, 196, 150); g.stroke(); }
     const t = toTex(c); faceCache.set(key, t); return t;
   }
@@ -288,7 +288,9 @@ export function textTex(text, opts = {}) {
   let size = h * 0.55; g.font = `${size}px Cap, sans-serif`;
   while (g.measureText(text).width > w * 0.88 && size > 10) { size -= 4; g.font = `${size}px Cap, sans-serif`; }
   g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle';
-  if (opts.stroke) { g.lineWidth = size * 0.14; g.strokeStyle = opts.stroke; g.strokeText(text, w / 2, h / 2 + 4); }
+  const dark = /^#[0-9a-f]{6}$/i.test(fg) && parseInt(fg.slice(1, 3), 16) * 0.3 + parseInt(fg.slice(3, 5), 16) * 0.59 + parseInt(fg.slice(5, 7), 16) * 0.11 < 75;
+  if (opts.stroke && !dark) { // dark ink needs no dark outline: it would fill the letters
+    g.lineWidth = size * 0.14; g.strokeStyle = opts.stroke; g.strokeText(text, w / 2, h / 2 + 4); }
   g.fillText(text, w / 2, h / 2 + 4);
   return toTex(c);
 }
