@@ -237,6 +237,7 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **calins-en** (short) — In this town, you only get a thousand hugs. For your whole life. … Because hers is at zero. But mine isn't. Subscribe. And go hug somebody.
 - **tide** (film) — In this town, the sea comes at night. … I think he likes finding things. Subscribe. And tell me: what did you lose, that you'd like to get back?
 - **lava** (film) — In this town, at three o'clock, the floor is lava. … "What about my toothbrush?" Subscribe. And tell me: who do you owe a sorry?
+- **light** (film) — In this town, the lighthouse doesn't look at the sea. It looks at us. … But if somebody ever gives you a mint, look down. And count his shadows. Subscribe. And tell me: what's the song that your mom always sings?
 - **asleep** (film) — In this town, all the grown-ups fell asleep. … "Did you lock the door?" Subscribe. And tell me: did you?
 - **missing** (film) — In this town, the missing posters go up one day early. … So. Hi. How are you? Subscribe. And tell me one thing about you that nobody knows. We'll put it on the wall.
 - **august** (film) — In this town, it's been August thirty-first for four hundred and twelve days. … We've got a whole shelf of them now. And they're all different. Subscribe. And tell me: if you could keep just one day in a jar, which one is it?
