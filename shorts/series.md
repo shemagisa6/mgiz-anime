@@ -329,6 +329,12 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **cinema-en** (short) — In this town, the movie theater only shows one movie. … And then the words came up. The End. Okay. So I don't run for the door.
 - **poste-soi-en** (short) — In this town, you can mail yourself. … They were really nice. Subscribe. And tell me: who would you mail yourself to?
 - **balancoire-en** (short) — In this town, never stop the last swing. … "Thank you," said a little voice. "I've been trying to get off for sixty years." "Now it's his turn."
+- **feux-en** (short) — In this town, the traffic light has a fourth color. … There was a big eye. Right up against the window. It was looking at the phone. And under my window, on my street, something was glowing. Blue.
+- **pouvoir-en** (short) — In this town, everybody gets one free superpower. … My mom says it's the biggest. Subscribe. And tell me: what would yours be?
+- **chaine13-en** (short) — In this town, never watch channel thirteen. … "We're home!" said my mom. "What are you watching, sweetie?"
+- **monnaie-gentille-en** (short) — In this town, there's no money. You pay with something nice. … He's still got the suitcase. We use it as a sled. Subscribe. And tell me: say something nice, to anybody.
+- **question-en** (short) — In this town, never answer a question twice. … And I looked down. My brother was already asleep. "Oh, good," said the closet. "You talk."
+- **zoo-humain-en** (short) — In this town, the zoo's open at night. … Now I go and see him every Sunday. We take turns being on the outside. Subscribe. And tell me: what would your sign say?
 - **chiens-maitres-en** (short) — In this town, dogs own people. … And I sat down. And I waited. Because he always comes back. If you've got a dog, go hug them. Subscribe.
 - **voeux-en** (short) — In this town, birthday wishes always come true. … If he comes home to me… who does he disappear from? Subscribe. And tell me: would you still blow?
 - **chat-perche-en** (short) — In this town, we've been playing the same game of tag since nineteen twelve. … It's eleven fifty-eight. And every door on the street just locked.

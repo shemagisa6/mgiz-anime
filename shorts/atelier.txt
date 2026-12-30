@@ -103,6 +103,12 @@ short examen-adulte-en 1
 short cinema-en 1
 short poste-soi-en 1
 short balancoire-en 1
+short feux-en 1
+short pouvoir-en 1
+short chaine13-en 1
+short monnaie-gentille-en 1
+short question-en 1
+short zoo-humain-en 1
 short chiens-maitres-en 1
 short voeux-en 1
 short chat-perche-en 1
