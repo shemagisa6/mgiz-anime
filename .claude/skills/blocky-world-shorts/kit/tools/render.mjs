@@ -167,7 +167,7 @@ async function main() {
       for (const [i, f] of list.entries()) { const fp = join(outP, `shot_${String(i + 1).padStart(4, '0')}.jpg`); writeFileSync(fp, b64(await compose(f, { label: `#${i + 1}  ${(f / fps).toFixed(1)}s` }))); files.push(fp); }
       for (let k = 0; k * 12 < files.length; k++) { const sh = join(outP, `sheet_${k + 1}.jpg`); sheet(files.slice(k * 12, k * 12 + 12), sh, 4); console.log('sheet ->', sh); }
     } else {
-      const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-vf', 'hqdn3d=0:0:3:3', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', outP], { stdio: ['pipe', 'inherit', 'inherit'] });
+      const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-vf', 'hqdn3d=0:0:3:3', '-c:v', 'libx264', '-preset', 'medium', '-crf', story.wide ? '19' : '17', '-pix_fmt', 'yuv420p', outP], { stdio: ['pipe', 'inherit', 'inherit'] });
       for (const f of list) if (!ff.stdin.write(b64(await compose(f, { quality: 0.95 })))) await new Promise((r) => ff.stdin.once('drain', r));
       ff.stdin.end(); await new Promise((r, j) => ff.on('close', (c) => (c === 0 ? r() : j(new Error('ffmpeg ' + c)))));
       if (!process.env.KEEP_PARTS) rmSync(tmp, { recursive: true, force: true });

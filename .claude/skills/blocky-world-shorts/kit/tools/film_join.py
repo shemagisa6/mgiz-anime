@@ -15,6 +15,6 @@ for i in range(1, n + 1):
     lst.append(f"file '{os.path.abspath(d)}/work/video.mp4'"); story = story or s
 open(T + '/list.txt', 'w').write('\n'.join(lst)); json.dump(dict(story, wide=True, shots=shots), open(T + '/story.json', 'w')); json.dump({'words': words}, open(T + '/words.json', 'w'))
 with wave.open(T + '/voice.wav', 'wb') as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.concatenate(voice).tobytes())
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', T + '/list.txt', '-c', 'copy', T + '/video.mp4'], check=True)
-subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'finish.py'), T + '/story.json', T + '/words.json', T + '/video.mp4', T + '/voice.wav', out + '.tmp.mp4'], check=True)
-os.replace(out + '.tmp.mp4', out); print('chapters at', ' '.join(f'{int(m // 60)}:{int(m % 60):02d}' for m in marks))
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', T + '/list.txt', '-c', 'copy', T + '/tmp_picture.mp4'], check=True)  # exact copy of the chapters, only needed until the sound is added
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'finish.py'), T + '/story.json', T + '/words.json', T + '/tmp_picture.mp4', T + '/voice.wav', out + '.tmp.mp4'], check=True)
+os.replace(out + '.tmp.mp4', out); os.remove(T + '/tmp_picture.mp4'); print('chapters at', ' '.join(f'{int(m // 60)}:{int(m % 60):02d}' for m in marks))
