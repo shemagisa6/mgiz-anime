@@ -1,0 +1,12 @@
+# film | SET/LOOK | ACTORS | CAMERA | TEXT / SECOND LINE | side (l r, + t b) | colour of the last line        -> python3 kit/tools/thumb.py [-d] <film>
+secrets | rue(num(7, 0.55, 0, "kid", s=1.6))/DAY_SUN | moi@.55 shocked | at 0,1.85,0 2.1 | I HAVE / 7 SECRETS | lb | #ff5a4a
+truck | nrue(*CAM(-.4, -2.4), *GLACE(.05, .35, 1.0, 1.0, "#8ad84a"))/NIGHT | man@.62 happy | at 0,1.55,0 2.4 | 3:00 AM | lt | #ff6ab0
+hide | ARB(*eyes(0.0, -2.2, .72, "#ffffff", 1.6)) | moi@1.15,-1.3 shocked | at .35,1.15,-1.7 2.7 | HIDING / SINCE 1989 | lt | #ffe03a
+sitter | HAL(B(-.8, -3.02, .75, 1.7, .05, 0, "#050507"), *eyes(-.8, -2.9, 1.35, "#ff1a10", 1.3))/DARK | ril@.55 scared | at 0,1.5,-2 2.3 | 8 RULES | lt | #ff5a4a
+light | PHA(B(0,-9,.01,.01,.01,0,"#000000")) | moi@.8,-2.4 scared | at -.1,2.0,-3 3.6 | DON'T / MOVE | rt | #ffe03a
+missing | LIB() | moi@.55 shocked | at 0,1.5,-2 2.3 | MISSING / TOMORROW | lt | #ff5a4a
+show | OP3() | host@.7 laugh ; moi@-.9 scared | at 0,1.45,-1.2 3.3 | PICK A DOOR | b | #ffe03a
+goose | MAI(*OIE(.3, -1.0, .35, 1.25)) | moi@1.35,-.9 confused | at 0.1,1.65,-1 3.0 | OUR / MAYOR | lt | #ffe03a
+room | EMP() | moi@.7,-1.4 shocked | at 0,1.4,-1.7 2.7 | IT WAS / EMPTY | lt | #ff5a4a
+august | CAL("31", "AUGUST", red=1) | moi@1.05,-.2 shocked | at .3,1.6,-.7 3.0 | DAY 412 | lb | #ffe03a
+knock | FLO(B(-.35, -1.5, 1.5, .03, 1.1, .005, "#050508"), *eyes(-.35, -1.25, .12, "#ffe040", 1.8), B(-.35, -2.1, 1.5, 1.0, .08, 0, "#8a5a32")) | moi@.85,-1.5 shocked | at 0,1.05,-1.5 2.6 | DON'T / KNOCK BACK | lt | #ff5a4a

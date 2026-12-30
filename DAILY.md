@@ -49,6 +49,7 @@ Tout est en français.
 | hide (8) | une partie de cache-cache commencée en 1989 ; dans l'arbre, 5 minutes = 4 mois ; « il y a un garçon au fond » |
 | goose (8) | drôle : le maire est une oie (loi de 1700) ; le traducteur ment, une fille parle vraiment oie ; l'étang devenu parking |
 | truck (8) | horreur : le camion de glaces de 3 h du matin a tous les goûts du monde ; il collectionne les malins ; il n'a pas de vanille |
+| knock (8) | comédie/mystère : ça cogne sous le plancher, compte à rebours ; ce sont les voisins du dessous qui demandent le silence et tiennent la ville |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
 | monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
