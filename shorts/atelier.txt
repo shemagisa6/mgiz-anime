@@ -56,3 +56,7 @@ short numero-en 1
 short reflet-loue-en 1
 short carte-en 1
 short larmes-en 1
+short guichet-en 1
+short dernier-jour-en 1
+short enfant-seul-en 1
+short objets-parlent-en 1
