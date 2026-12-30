@@ -5,6 +5,8 @@
 K=$(cd "$(dirname "$0")/.." && pwd); S=$(cd "$K/../../../../shorts" && pwd); n=$1; N=$2; O=$S/film-$n-1/out/film-$n.mp4
 [ -f "$O" ] && { echo "$n: already done"; exit 0; }
 exec 9>/tmp/bws-queue.lock; flock 9
+v=0; for i in $(seq $N); do [ -f $S/film-$n-$i/work/voice.ok ] && v=$((v+1)); done
+[ $v = $N ] && python3 $K/tools/slow.py $S/film-$n $N   # the whole film: more than 8 minutes
 for i in $(seq $N); do
   while pgrep -f "tools/stills.sh" > /dev/null; do sleep 15; done
   cd "$S/film-$n-$i" || exit 1
