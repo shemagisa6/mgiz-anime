@@ -11,7 +11,7 @@ def HF(c="#e8d8b8", eye=None, mouth=0.0, n="7", *p):   # the front of a house: w
     if mouth: a += [B(-0.36 + 0.24 * i, -2.44, 0.16, 0.2, 0.05, 1.7, "#fff8e8") for i in range(4)] + [B(-0.36 + 0.24 * i, -2.44, 0.16, 0.16, 0.05, 0.02, "#fff8e8") for i in range(4)] + [B(0, -1.9, 0.86, 0.05, 1.3, 0.01, "#c8303a")]
     return a + list(p)
 H7 = lambda *p: rue(*HF("#e8d8b8", None, 0, "7", *p)); N7 = lambda *p: nrue(*HF("#e8d8b8", "#ffc040", 1, "7", *p)); Q7 = lambda *p: nrue(*HF("#e8d8b8", None, 0, "7", *p))
-D13 = lambda *p: rue(*HF("#5a5a6a", None, 0, "13", *[B(0, -2.4, 1.7, 0.2, 0.05, y, "#8a6a44", rz=r) for y, r in ((0.5, .2), (1.0, -.2), (1.5, .15))], *p)); N13 = lambda *p: nrue(*HF("#4a4a5a", "#ff5040", 1, "13", *p))
+D13 = lambda *p: rue(*HF("#5a5a6a", None, 0, "13", *[B(0, -2.4, 1.7, 0.2, 0.05, y, "#8a6a44", rz=r) for y, r in ((0.5, 9), (1.0, -10), (1.5, 7))], *p)); N13 = lambda *p: nrue(*HF("#4a4a5a", "#ff5040", 1, "13", *p))
 SOF = lambda x=0, z=-2.6, c="#5a7ab0": [B(x, z, 2.2, 0.45, 0.9, 0, c), B(x, z - 0.4, 2.2, 0.7, 0.25, 0.4, c), B(x - 1.05, z, 0.25, 0.7, 0.9, 0, c), B(x + 1.05, z, 0.25, 0.7, 0.9, 0, c)]
 SAL = lambda *p, **k: R("home", *p, bare=True, wall="#d8c8a0", window_x=-3.0, **k); SALN = lambda *p, **k: SAL(*p, night=True, **k)
 JUNK = [B(-2.6, -3.8, 0.8, 0.8, 0.7, 0, "#8a6a44"), B(-2.4, -3.7, 0.6, 0.5, 0.5, 0.8, "#c84a3a"), B(2.6, -3.8, 0.9, 1.1, 0.7, 0, "#5a7a5a"), B(2.5, -3.7, 0.5, 0.4, 0.5, 1.1, "#e0b040"), B(-1.7, -4.0, 0.5, 1.4, 0.4, 0, "#6a5a7a"), B(1.7, -4.0, 0.5, 0.7, 0.4, 0, "#4a8ab0"), B(1.7, -4.0, 0.3, 0.5, 0.3, 0.7, "#e8e0d0")]

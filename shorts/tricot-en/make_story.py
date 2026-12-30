@@ -15,7 +15,7 @@ My brother's got a ^hole in his. It was a Tuesday. He won't talk about it. | rue
 Mine's the ^prettiest. She never stops. Even when she eats. | SAL() | mamie happy eat | up | hearts@prettiest ; boing@eats
 Last night, I couldn't ^sleep. I went down. She was still knitting. | SALN(*SC(5, 0.9, -2.0, 0.3, .7)) | mamie@-.2 sad sit | up | creak@sleep ; tick@knitting
 But she wasn't going ^forward. | SALN() | mamie sad | cl | heartbeat ; sting@forward
-She was pulling it ^out. Row by row. | CL(*SC(6, 0, -1.0, 0.3), *[B(0.5 + 0.1 * (i % 3), -0.9, 0.04, 0.5, 0.04, 0.4 + 0.3 * i, "#4a8ae0", rz=0.4 * (-1) ** i) for i in range(5)]) | | at 0,1.1,-1 2.8 | thud@out ; tick@Row ; tick@row
+She was pulling it ^out. Row by row. | CL(*SC(6, 0, -1.0, 0.3), *[B(0.5 + 0.1 * (i % 3), -0.9, 0.04, 0.5, 0.04, 0.4 + 0.3 * i, "#4a8ae0", rz=24 * (-1) ** i) for i in range(5)]) | | at 0,1.1,-1 2.8 | thud@out ; tick@Row ; tick@row
 "Grandma? What are you ^doing?" | SALN() | moi worried * | cl | heartbeat@doing
 She was ^crying. "I made a mistake," she said. "In March. I have to go back." | SALN() | mamie cry * | cl | heartbeat@crying ; sting@March ; tick@back
 "What's in ^March?" | SALN() | moi scared * | cl | heartbeat@March

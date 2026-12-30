@@ -2,7 +2,7 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from lib_go import *
 star({"skin": "#c08050", "shirt": "#3a6ad0", "shirt_detail": "plain", "shirt2": "#ffffff", "pants": "#8a6a4a", "shoes": "#2a2a2a", "hair": {"style": "messy", "color": "#1a100a"}}, ("#1a100a", "long", "#d0a040"),
      post={"skin": "#f0cca8", "shirt": "#2a5a9a", "shirt_detail": "buttons", "shirt2": "#ffd23a", "pants": "#22406a", "hair": {"style": "short", "color": "#8a5a2a"}, "hat": {"type": "cap", "color": "#2a5a9a"}})
-LET = lambda c="#f8f4e0", *p: [B(0, -1.0, 1.36, 0.95, 0.05, 0.95, c), B(-0.34, -0.96, 0.8, 0.04, 0.02, 1.6, "#c8b890", rz=-0.55), B(0.34, -0.96, 0.8, 0.04, 0.02, 1.6, "#c8b890", rz=0.55), B(0, -0.94, 0.24, 0.24, 0.04, 1.28, "#d83a4a"), *p]
+LET = lambda c="#f8f4e0", *p: [B(0, -1.0, 1.36, 0.95, 0.05, 0.95, c), B(-0.34, -0.96, 0.78, 0.04, 0.02, 1.7, "#c8b890", rz=-25), B(0.34, -0.96, 0.78, 0.04, 0.02, 1.7, "#c8b890", rz=25), B(0, -0.94, 0.24, 0.24, 0.04, 1.28, "#d83a4a"), *p]
 go('''
 In this town, the mailman delivers every ^sorry you never said. | rue() | post happy hold | up | hook "SORRY." ; ding ; sting@sorry
 You kept it in? It comes out. In an ^envelope. | CL(*LET()) | | at 0,1.4,-1 4.1 | tick@in ; pop@envelope

@@ -14,7 +14,7 @@ POL = [o for i in range(4) for o in (B(1.5 + 0.35 * i, -1.5 - 2.6 * i, 0.16, 3.4
 EXC = lambda *p, **k: dict(type="room", style="hall", furnish=False, night=True, window_x=30, wall="#3a3230", wall_texture="plaster", floor="#4a3a30", pieces=[B(0, -4.0, 5.2, 2.7, 0.3, 0.5, "#6a4a30"), *[glow(-2.35 + 0.36 * (i % 14), -3.82, 0.12, 0.12, 0.05, 1.1 + 0.36 * (i // 14), ("#ffc040", "#ff6a4a", "#8ae0a0", "#e8e0c0")[(i * 7) % 4], 1.0) for i in range(70)], B(0, -3.3, 5.2, 0.1, 0.9, 0.9, "#7a5638"), *p], **k)
 EXN = lambda *p: dict(type="room", style="hall", furnish=False, night=True, window_x=30, wall="#3a3230", wall_texture="plaster", floor="#4a3a30", pieces=[B(0, -4.0, 5.2, 2.7, 0.3, 0.5, "#4a3424"), *[B(-2.35 + 0.36 * (i % 14), -3.82, 0.12, 0.12, 0.05, 1.1 + 0.36 * (i // 14), "#1e1814") for i in range(70)], glow(-0.91, -3.8, 0.13, 0.13, 0.06, 1.82, "#ffc040", 1.5), B(0, -3.3, 5.2, 0.1, 0.9, 0.9, "#5a4028"), *p])
 CHAIR = lambda x=0, z=-2.6: [B(x, z, 0.7, 0.1, 0.7, 0.45, "#7a3a3a"), B(x, z - 0.32, 0.7, 0.9, 0.1, 0.5, "#7a3a3a"), B(x, z, 0.12, 0.45, 0.12, 0, "#2a2a2a")]
-CRN = [B(2.6, -3.4, 1.8, 1.1, 1.4, 0.4, "#f0b020"), B(2.3, -3.4, 0.9, 0.9, 1.2, 1.5, "#f0b020"), B(1.4, -3.4, 0.24, 3.6, 0.24, 1.2, "#e0a010", rz=0.45), B(0.62, -3.0, 0.05, 1.3, 0.05, 3.1, "#2a2a2a")]
+CRN = [B(2.6, -3.4, 1.8, 1.1, 1.4, 0.4, "#f0b020"), B(2.3, -3.4, 0.9, 0.9, 1.2, 1.5, "#f0b020"), B(1.4, -3.4, 0.24, 3.6, 0.24, 1.2, "#e0a010", rz=26), B(0.62, -3.0, 0.05, 1.3, 0.05, 3.1, "#2a2a2a")]
 LOOKS = {"PB": "DAY_SUN", "NB": "NIGHT", "RECV": "INDOOR_COOL", "EXC": "INDOOR_WARM", "EXN": "DARK"}
 ZS = dict(PB=-1.2, NB=-1.2, EXC=-1.9, EXN=-1.9)
 IN = "at 0,1.6,-2.2 3.0"; BB = "at 0,1.55,-2.4 4.2"
@@ -70,7 +70,7 @@ I'd walked past it every day of my ^life. | rue() | moi amazed | cl | heartbeat 
 We followed it. Behind the ^bakery. Behind the school. Up onto the poles. | rue(*POL) | moi@-.6 determined walk ; gus@.2 worried walk | two 1.15 | tick@bakery ; tick@school ; tick@poles
 And then, into the ^forest. | foret(*POL) | | at 0.4,1.6,-3 5.0 | heartbeat@into ; sting@forest
 "It's getting dark," said Gus. "And I have ^short legs." | foret(*POL) | gus scared * | up | heartbeat@dark ; boing@short
-There's a building in there. No windows. Just a door, and about two hundred ^wires. | foret(B(0, -4.4, 4.4, 3.0, 2.0, 0, "#6a6058"), B(0, -3.36, 1.1, 2.1, 0.06, 0, "#3a2a20"), B(0, -3.38, 2.6, 0.4, 0.05, 2.4, "#e8dcc0"), TXT("TELEPHONE CO.", 0, -3.34, 2.6, 2.4, 0.26, "#3a2a20"), *[B(-2 + 0.45 * i, -4.0, 0.05, 2.6, 0.05, 3.0, "#141414", rz=0.12 * (i - 4)) for i in range(9)])/OVERCAST | | at 0,1.7,-3.4 4.4 | creak@door ; sting@wires
+There's a building in there. No windows. Just a door, and about two hundred ^wires. | foret(B(0, -4.4, 4.4, 3.0, 2.0, 0, "#6a6058"), B(0, -3.36, 1.1, 2.1, 0.06, 0, "#3a2a20"), B(0, -3.38, 2.6, 0.4, 0.05, 2.4, "#e8dcc0"), TXT("TELEPHONE CO.", 0, -3.34, 2.6, 2.4, 0.26, "#3a2a20"), *[B(-2 + 0.45 * i, -4.0, 0.05, 2.6, 0.05, 3.0, "#141414", rz=7 * (i - 4)) for i in range(9)])/OVERCAST | | at 0,1.7,-3.4 4.4 | creak@door ; sting@wires
 The sign said, "Closed. Nineteen ^thirty-one." | paper(["TELEPHONE CO.", "CLOSED", "1931"]) | | at 0,1.4,-1.0 2.7 | tick@Closed ; heartbeat@Nineteen
 But I could hear it. ^Humming. | foret() | moi scared | cl | heartbeat ; magic@Humming
 
