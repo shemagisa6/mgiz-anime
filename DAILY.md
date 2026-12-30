@@ -51,6 +51,7 @@ Tout est en français.
 | goose (8) | drôle : le maire est une oie (loi de 1700) ; le traducteur ment, une fille parle vraiment oie ; l'étang devenu parking |
 | truck (8) | horreur : le camion de glaces de 3 h du matin a tous les goûts du monde ; il collectionne les malins ; il n'a pas de vanille |
 | pets (8) | une heure par an les animaux parlent ; cette année ils disent tous « ne le laissez pas entrer » : ce qui marche derrière le facteur ; « qui est un bon chien ? » |
+| snow (8) | touchant/enquête : il neige à chaque mensonge ; quelqu'un ment depuis des jours : « I'm fine » |
 | knock (8) | comédie/mystère : ça cogne sous le plancher, compte à rebours ; ce sont les voisins du dessous qui demandent le silence et tiennent la ville |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |

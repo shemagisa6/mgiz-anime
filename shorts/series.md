@@ -227,9 +227,11 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **secrets** (film)
 - **pets** (film) — In this town, the pets can talk. It's only for one hour a year. … And we can't ask her until next year. Subscribe. And tell me: if your pet could talk for one hour, what's the first thing that you'd ask?
 - **truck** (film) — In this town, the ice cream truck comes at three in the morning. … So now he's really got everything. Subscribe. And tell me, quick, before three: what flavor are you going to ask for?
-- **knock** (film) — In this town, something knocks on the floor. From underneath. … "From under us?" Subscribe. And tell me: what's the loudest thing that you've ever heard your neighbors do?
+- **snow** (film) — In this town, it snows every time that somebody lies. … And I looked out of the window. Subscribe. And tell me, honestly: how are you? I've got ten minutes.
 - **hide** (film) — In this town, there's a game of hide and seek that never ended. … "He told me not to tell." Subscribe. And tell me: where's the best place that you ever hid?
+- **knock** (film) — In this town, something knocks on the floor. From underneath. … "From under us?" Subscribe. And tell me: what's the loudest thing that you've ever heard your neighbors do?
 - **sitter** (film) — In this town, every babysitter gets the same list. … What? I like cookies. Subscribe. And tell me: who do you want to say thank you to?
+- **goose** (film) — In this town, the mayor is a goose. … "The mayor says thank you for the bread," I said. Subscribe. And tell me: which animal would be a better mayor?
 - **light** (film) — In this town, the lighthouse doesn't look at the sea. It looks at us. … But if somebody ever gives you a mint, look down. And count his shadows. Subscribe. And tell me: what's the song that your mom always sings?
 - **train** (film) — In this town, everybody's born with an imaginary friend. … There's one friend left, on the bench. He isn't from our town. He says that he's waiting for you. Subscribe. And tell me: what was his name?
 - **market** (film) — In this town, there's a supermarket that's open all night. … "Number eleven. If somebody's watching this, don't turn around." Subscribe. And tell me: did you turn around?
@@ -244,7 +246,6 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **lava** (film) — In this town, at three o'clock, the floor is lava. … "What about my toothbrush?" Subscribe. And tell me: who do you owe a sorry?
 - **asleep** (film) — In this town, all the grown-ups fell asleep. … "Did you lock the door?" Subscribe. And tell me: did you?
 - **missing** (film) — In this town, the missing posters go up one day early. … So. Hi. How are you? Subscribe. And tell me one thing about you that nobody knows. We'll put it on the wall.
-- **goose** (film) — In this town, the mayor is a goose. … "The mayor says thank you for the bread," I said. Subscribe. And tell me: which animal would be a better mayor?
 - **august** (film) — In this town, it's been August thirty-first for four hundred and twelve days. … We've got a whole shelf of them now. And they're all different. Subscribe. And tell me: if you could keep just one day in a jar, which one is it?
 - **show** (film) — In this town, every Saturday night, one family has to play. … It wasn't for us. It's got your name on it. Subscribe. And tell me: what's the one thing you lost that you'd play for?
 - **room** (film) — In this town, on your birthday, your house grows a new room. … "Oh, yes," I said. Subscribe. And tell me: what would you put in the room for the you from last year?
