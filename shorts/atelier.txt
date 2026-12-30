@@ -76,6 +76,12 @@ short piscine-en 1
 short ciel-en 1
 short tricot-en 1
 short appel-nuit-en 1
+short pause-en 1
+short pince-en 1
+short pensees-en 1
+short des-en 1
+short invite-en 1
+short ampoule-lune-en 1
 short chiens-maitres-en 1
 short voeux-en 1
 short chat-perche-en 1
