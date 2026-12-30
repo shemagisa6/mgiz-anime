@@ -219,3 +219,97 @@ Histoires ouvertes après le 31/12 : secrets, cle, photos, bouton, fil, telephon
 - **ombre P1** 👤 (anglais) — Règle : ton ombre bouge 10 secondes avant toi. Le héros a deux ombres. Fin : « il nous a retrouvés », les deux ombres se mettent à courir. P2 doit : à qui est la deuxième ombre, qui les cherche.
 - **coeur P1** ❤️ (anglais) — Règle : tout le monde entend ton coeur. Celui du héros est dans une boîte au grenier ; dans sa poitrine, une horloge. Fin : « Combien de temps il reste ? » P2 doit : ce qui se passe à la fin du temps, comment on remet le coeur.
 - **minuteur P1** ⏳ (anglais) — Règle : un minuteur compte jusqu'à la personne qui va changer ta vie. Fin : derrière la porte, un garçon avec le même visage, à zéro lui aussi. P2 doit : le jumeau, pourquoi Maman l'a caché.
+
+## Stock de l'atelier (30/12/2026, tout en anglais)
+
+Écrit par machine depuis les textes : règle de départ, puis dernières phrases (ce que la partie 2 doit reprendre).
+
+- **secrets** (film)
+- **count** (film)
+- **ficelles-en** (short)
+- **epouvantail-en** (short)
+- **yeux-rouges-en** (short)
+- **fleche-en** (short)
+- **geant-en** (short)
+- **calins-en** (short) — In this town, you only get a thousand hugs. For your whole life. … Because hers is at zero. But mine isn't. Subscribe. And go hug somebody.
+- **tide** (film) — In this town, the sea comes at night. … I think he likes finding things. Subscribe. And tell me: what did you lose, that you'd like to get back?
+- **monster** (film) — In this town, when you turn seven, you get a monster. … And if you hear something under your bed... be nice. It's probably his first day.
+- **sign** (film) — In this town, the sign tells you how many people live here. … Are you sure? Go check the photos. Because I don't have a sister.
+- **bank** (film) — In this town, you can sell your memories. … What's the one memory you would never sell? Tell me. Then there's two.
+- **houses** (film) — In this town, the houses get hungry. … Go tell them. Tonight. Before Sunday. And subscribe. You're wanted here.
+- **store** (film) — In this town, you can return your parents. … Best word in the world. Subscribe. And tell me: what do your parents always say no to?
+- **flowers** (film) — In this town, every time you lie, a flower grows on your head. … Pop. Subscribe if you've ever told a black flower lie.
+- **babysitter-en** (short)
+- **dent-en** (short)
+- **bonhomme-en** (short)
+- **affiche-en** (short)
+- **midnight** (film) — In this town, there's only one rule. At midnight, everybody has to be asleep. … Click. The duck went dark. Subscribe. And don't fall asleep.
+- **brille-en** (short)
+- **rapetisse-en** (short)
+- **pluie-pleure-en** (short)
+- **gravite-en** (short)
+- **school** (film) — In this town, never be the last kid at school. … Somebody's on their way. Subscribe. And tell me: who always came to get you?
+- **mirrors** (film) — In this town, mirrors don't show you today. They show you tomorrow. … And then, very softly, somebody knocked. From the inside. So I covered it with a towel. That's allowed now. Subscribe if you just checked your mirror.
+- **monstre-en** (short)
+- **bonne-nuit-en** (short)
+- **lune-en** (short)
+- **bougie-en** (short)
+- **rain** (film) — In this town, when it rains, you forget your whole day. … So I did forget something. Just once. And I chose to. Subscribe. And tell me. Would you open it?
+- **mensonges-en** (short) — In this town, every lie ties a balloon to your wrist. … He smiled. "I told you the cookies were gone." Subscribe if you would catch his foot.
+- **pierres-en** (short) — In this town, your worries turn into stones. … "No," I said. "It's lighter with two." Subscribe if you would carry one for her.
+- **poupee-en** (short) — In this town, every family gets a tiny copy of their house. … And a giant hand came down. It had my bracelet on.
+- **echo-en** (short) — In this town, the echo answers before you speak. … And his voice was coming from this hill. Then the wood cracked under my hands.
+- **door** (film)
+- **heure-en** (short)
+- **fissures-en** (short) — In this town, your heart breaks where everybody can see. … It was shining. Subscribe if you have a gold one too.
+- **marche-en** (short) — In this town, your basement gets one more step every night. … The steps stopped. And right behind the door, a very small voice said: "Please don't stop. I almost made it home."
+- **dernier-dort-en** (short) — In this town, the last person to fall asleep disappears. … Her light was off. And the sign on the tower said one.
+- **phone** (film) — In this town, there's a phone that never lies. … "Now. Ask me something." Subscribe. And tell me: if it could never lie to you… what would you ask?
+- **crown** (film) — In this town, every morning, somebody wakes up with a crown on their head. … So. Tomorrow, you're the king. What's your first rule? Subscribe. And tell me.
+- **mots-tombent-en** (short) — In this town, your words fall on the floor when you talk. … Then I touched the last one. It was still warm.
+- **trouves-en** (short) — In this town, everything you lose goes to the lost and found. … Then he saw my shoes. "Wait," he said. "If I'm Ben… then who did she take home?"
+- **zip-en** (short) — In this town, everybody has a zipper on their back. … "Are you the real one, too?" Then Miss Bell stopped writing.
+- **remontoir-en** (short) — In this town, somebody has to wind you up every night. … And the pink cup moved. Subscribe if somebody winds you up.
+- **nom-en** (short) — In this town, you can sell your name. … Then she looked at me. "Hello, little boy," she said. "Are you lost?"
+- **undo-en** (short) — In this town, you get one undo. … He looked at my fingers. He squeezed them. "Best soup of my life," he said. Subscribe. And tell me: what would you undo?
+- **photo-en** (short) — In this town, there's always one extra kid in the class photo. … And there's a grey hand on my shoulder. It's not on the picture anymore. It's cold.
+- **glacier-en** (short) — In this town, the ice cream truck only comes at night. … "I don't know," he whispered. "Nobody's ever come back for a second scoop." And he was already holding out the cone.
+- **letters** (film) — In this town, when you turn ten, you get a letter from yourself. … "Thank you for leaving the chair empty." It was signed: the mayor. What would you write to yourself? Tell me in the comments. And subscribe. Before he writes to you.
+- **dreams** (film) — In this town, your dreams are on TV. … So who's watching us? Tell me your last dream in the comments. And subscribe. Before everybody sees it.
+- **statues** (film) — In this town, the statues move when it snows. … And on the pedestal, it says: "He forgot to subscribe."
+- **peluches-en** (short) — In this town, your stuffed animals vote at night. … "The rule is one, every night. We've run out of toys." And they all turned around. And looked at my bed.
+- **retour-en** (short) — In this town, you buy your kids at the store. … All of them, the night before I turned ten. Then I heard Mom on the phone. "Yes," she said. "He's doing it again."
+- **hoquet-en** (short) — In this town, when you get the hiccups, you switch bodies. … Now I do the dishes. Every night. She still doesn't know why. Subscribe. And go hug somebody. Before you hiccup.
+- **etage-en** (short) — In this town, never count the stairs. … "Sweetie," said the voice. "Come in. We've been counting on you." I turned around to run. And the stairs were gone.
+- **dessins-en** (short) — In this town, whatever kids draw comes true. … "That's it," she said. "That's exactly it." Subscribe. And tell me what you'd draw first.
+- **placard-en** (short) — In this town, somebody rents your closet. … "He has not paid in a very long time." And under my bed, something went click.
+- **silence-en** (short) — In this town, one minute a day, you can't make a sound. … So... where's the old mayor? Subscribe if you want to know. Quietly.
+- **thread** (film) — In this town, everybody has a red thread tied to their wrist. … Somebody's at the other end. So write it in the comments. One for yes. Two for no. Are you there?
+- **numero-en** (short) — In this town, you can call your future self. … "Oh. And be nice to your sister. She's sitting right next to me." Subscribe. And tell me: what would you ask?
+- **reflet-loue-en** (short) — In this town, there's a machine that sells copies of you. … There was nothing. Eleven fifty-nine.
+- **carte-en** (short) — In this town, the sign tells you how many people live here. … We're four hundred and nine. And this morning, the baker didn't know my name.
+- **larmes-en** (short) — In this town, you pay with your tears. … She put it in a little jar, by the window. We're never going to spend it. Subscribe. And tell me: when did you last cry laughing?
+- **guichet-en** (short) — In this town, you can sell your memories. … His name was Pickle. He was a very bad dog. Subscribe. And tell me the name of yours.
+- **dernier-jour-en** (short) — In this town, the school bus has one extra stop. … So I got off. Subscribe if you'd have got off too.
+- **enfant-seul-en** (short) — In this town, your parents are not allowed to leave you alone. … We don't have a password. And behind her, somebody was knocking on the door. "It's Mom! Why is it locked?"
+- **objets-parlent-en** (short) — In this town, your things can talk. … The mirror looked at me for a long time. "You did," it said. "You just keep forgetting."
+- **sommeil-en** (short) — In this town, you can sell your sleep. … I said no. I went home. I got into bed. I closed my eyes. And I heard my mom, downstairs. "He's nine," she said. "He won't miss it."
+- **ecole-ombres-en** (short) — In this town, your shadow goes to school at night. … And I saw the last line. For tomorrow. "Final exam. Trading places."
+- **jumeau-gateau-en** (short) — In this town, on your birthday, you meet yourself. … She sat down on the last chair. And she looked at my candles. "Don't blow them out," she said.
+- **bibliotheque-peurs-en** (short) — In this town, the library lends out fears. … "Did she sleep there last night?" asked the lady. "Without this?" I looked at my phone. Mom said: "She slept like a baby. She's still in bed."
+- **une-phrase-en** (short) — In this town, your dog can say one sentence. … He said: "Your mom's been home for an hour." And upstairs, the shower turned off.
+- **excuses-en** (short) — In this town, the mailman delivers every sorry you never said. … He's been our mailman for eleven years. Subscribe. And tell me: who do you owe a sorry?
+- **piscine-en** (short) — In this town, nobody's ever touched the bottom of the pool. … And from very far down, somebody shouted, "You're welcome!" "And tell the coach we've finished his sandwich!"
+- **ciel-en** (short) — In this town, somebody has to hold up the sky. … And everybody turned around to look at me. Then it started to get low.
+- **tricot-en** (short) — In this town, your grandma knits your life. … She held up the end. The last row was black. And then my grandma ran out of wool.
+- **appel-nuit-en** (short) — In this town, the school takes attendance at midnight. … Then the voice stopped. And it read a new name. "Mom."
+- **pause-en** (short) — In this town, you can pause time. … Everything came back. The birds. The bus. He was gone. But there was a button in my pocket. It wasn't mine. And it was still pressed.
+- **pince-en** (short) — In this town, a giant claw comes down from the sky. … Over the roofs. Over the clouds. And I saw a huge pair of eyes. And I heard a little girl say, "Mom! I got TWO!"
+- **pensees-en** (short) — In this town, on Sundays, everybody hears your thoughts. … It was quiet for a long time. And then the door opened. Subscribe. And tell me: who would you listen to?
+- **des-en** (short) — In this town, you roll a dice every morning. … "You're not going out," she said. "You know what a zero is." And Dad's coffee was already see-through. So was his hand.
+- **invite-en** (short) — In this town, every birthday party has one extra guest. … He had a suitcase. "Happy birthday," he said. "I'm all out of presents. So I brought me."
+- **ampoule-lune-en** (short) — In this town, somebody has to change the moon. … They were a hundred years old. And behind the moon, in the dark, somebody whistled.
+- **chiens-maitres-en** (short) — In this town, dogs own people. … And I sat down. And I waited. Because he always comes back. If you've got a dog, go hug them. Subscribe.
+- **voeux-en** (short) — In this town, birthday wishes always come true. … If he comes home to me… who does he disappear from? Subscribe. And tell me: would you still blow?
+- **chat-perche-en** (short) — In this town, we've been playing the same game of tag since nineteen twelve. … It's eleven fifty-eight. And every door on the street just locked.
+- **cris-bocal-en** (short) — In this town, we keep our screams in jars. … Behind me, somebody dropped a plate. "Close it," said my mom. "Close it before he hears."
