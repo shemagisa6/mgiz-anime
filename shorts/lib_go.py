@@ -32,8 +32,8 @@ CL = lambda *p, **k: dict(type="room", style="hall", furnish=False, night=True, 
 def wall(color, *p, night=False, **k): return R("home", *p, bare=True, night=night, wall=color, window_x=-3.2, **k)
 def paper(lines, w=1.7, ink="#2a2a3a", c="#f8f4e0", size=0.24, bg="#5a6a8a", first=None):
     """A sheet of paper that fills the picture (camera: at 0,1.45,-1 2.6). lines: texts from the top; first: colour of the first line."""
-    h = 0.5 + 0.34 * len(lines); top = 1.45 + h / 2
-    return R("home", B(0, -1.0, w, h, 0.04, top - h, c), *[TXT(t, 0, -0.96, top - 0.42 - 0.34 * i, w * 0.86, size, first if first and i == 0 else ink) for i, t in enumerate(lines) if t], bare=True, wall=bg)
+    n = len(lines); st = 0.34 if n < 4 else 0.3; h = 0.5 + st * n; top = (1.45 if n < 4 else 1.56) + h / 2
+    return R("home", B(0, -1.0, w, h, 0.04, top - h, c), *[TXT(t, 0, -0.96, top - 0.42 + (0.34 - st) - st * i, w * 0.86, size, first if first and i == 0 else ink) for i, t in enumerate(lines) if t], bare=True, wall=bg)
 def glow(x, z, w, h, d, y, c, g=0.8): return dict(type="box", at=[x, z], w=w, h=h, d=d, y=y, color=c, glow=g)
 def eyes(x, z, y, c="#ffe040", s=1.0): return [glow(x + k * 0.17 * s, z, 0.13 * s, 0.09 * s, 0.04, y, c, 1.4) for k in (-1, 1)]
 def cake(x, z, y=0.92, s=1.0, n=5): return [B(x, z, 0.8 * s, 0.24 * s, 0.6 * s, y, "#f4a8c8"), B(x, z, 0.82 * s, 0.05 * s, 0.62 * s, y + 0.22 * s, "#ffffff"), B(x, z, 0.52 * s, 0.2 * s, 0.4 * s, y + 0.27 * s, "#8a5232")] + sum([[B(x + (i - (n - 1) / 2) * 0.1 * s, z + 0.05, 0.03 * s, 0.14 * s, 0.03 * s, y + 0.47 * s, "#8ad0f0"), glow(x + (i - (n - 1) / 2) * 0.1 * s, z + 0.05, 0.035 * s, 0.05 * s, 0.03, y + 0.61 * s, "#ffc040", 1.2)] for i in range(n)], [])
