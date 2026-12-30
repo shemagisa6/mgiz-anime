@@ -184,6 +184,11 @@ function plasticHat(neck, t, hairStyle) {
       g.add(box(0.045, 0.2, 0.045, mat('#4aa84a'), 0, 0.06, 0, 0.018), box(0.13, 0.05, 0.05, mat('#5cc05c'), 0.07, 0.06, 0, 0.02));
       for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2; const b = box(0.15, 0.15, 0.08, m, Math.sin(a) * 0.115, 0.27 + Math.cos(a) * 0.115, 0, 0.035); b.rotation.z = -a; g.add(b); }
       g.add(box(0.12, 0.12, 0.11, mat('#f7d64a'), 0, 0.27, 0.01, 0.045)); neck.add(g); break; }
+    case 'flowers': { // a head covered in flowers (lies), rows from the forehead to the back; t.black: a big black one in front
+      const cols = ['#f06aa0', '#e8323c', '#9a5ad8', '#ffb030', '#f7a8c8', '#5ab0f0', '#ffffff'], G5 = (x, y, z, rx, ry, k, col, mid) => { const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.set(rx, ry, 0, 'YXZ'); g.scale.setScalar(k); const m = mat(col); for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2, b = box(0.15, 0.15, 0.08, m, Math.sin(a) * 0.115, Math.cos(a) * 0.115, 0, 0.035); b.rotation.z = -a; g.add(b); } g.add(box(0.12, 0.12, 0.11, mat(mid), 0, 0, 0.01, 0.045)); neck.add(g); };
+      let n = 0; for (const [y, r, num, rx, k] of [[0.42, 0.31, 9, -0.1, 0.62], [0.58, 0.27, 7, -0.55, 0.66], [0.7, 0.13, 4, -1.0, 0.66]]) for (let i = 0; i < num; i++) { const a = (i + (num === 7 ? 0.5 : 0)) / num * Math.PI * 2; G5(Math.sin(a) * r, y, Math.cos(a) * r, rx, a, k, cols[(n++ * 3) % 7], '#f7d64a'); }
+      if (t.black) G5(0.05, 0.62, 0.36, -0.2, 0.05, 1.05, '#0a0a0c', '#3a3a44');
+      break; }
     case 'star': { const g = new THREE.Group(), m = mat(c || '#ffd030'); g.position.set(0.2, 0.36, 0.27); for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2, b = box(0.075, 0.14, 0.05, m, Math.sin(a) * 0.07, Math.cos(a) * 0.07, 0, 0.02); b.rotation.z = -a; g.add(b); } g.add(box(0.1, 0.1, 0.06, m, 0, 0, 0, 0.02)); neck.add(g); break; }
     case 'crown': { // worn on top of the real hair, never on a bare skull
       const g = new THREE.Group(), bare = !hairStyle || hairStyle === 'bald'; g.scale.setScalar(bare ? 1 : 1.12); g.position.y = bare ? 0 : hairStyle === 'afro' ? 0.28 : ['swoop', 'side', 'messy', 'spiky', 'anime', 'curly', 'waves'].includes(hairStyle) ? 0.07 : 0;

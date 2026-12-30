@@ -35,8 +35,9 @@ def paper(lines, w=1.7, ink="#2a2a3a", c="#f8f4e0", size=0.24, bg="#5a6a8a", fir
     return R("home", B(0, -1.0, w, h, 0.04, top - h, c), *[TXT(t, 0, -0.96, top - 0.42 - 0.34 * i, w * 0.86, size, first if first and i == 0 else ink) for i, t in enumerate(lines) if t], bare=True, wall=bg)
 def glow(x, z, w, h, d, y, c, g=0.8): return dict(type="box", at=[x, z], w=w, h=h, d=d, y=y, color=c, glow=g)
 def eyes(x, z, y, c="#ffe040", s=1.0): return [glow(x + k * 0.17 * s, z, 0.13 * s, 0.09 * s, 0.04, y, c, 1.4) for k in (-1, 1)]
+def cake(x, z, y=0.92, s=1.0, n=5): return [B(x, z, 0.8 * s, 0.24 * s, 0.6 * s, y, "#f4a8c8"), B(x, z, 0.82 * s, 0.05 * s, 0.62 * s, y + 0.22 * s, "#ffffff"), B(x, z, 0.52 * s, 0.2 * s, 0.4 * s, y + 0.27 * s, "#8a5232")] + sum([[B(x + (i - (n - 1) / 2) * 0.1 * s, z + 0.05, 0.03 * s, 0.14 * s, 0.03 * s, y + 0.47 * s, "#8ad0f0"), glow(x + (i - (n - 1) / 2) * 0.1 * s, z + 0.05, 0.035 * s, 0.05 * s, 0.03, y + 0.61 * s, "#ffc040", 1.2)] for i in range(n)], [])
 _flat = lambda t: t.replace("^", "")
-def go(story, title, film=False, music=None):
+def go(story, title, film=False, music=None, env=None):
     lines, par = [], [[]]
     for raw in story.strip("\n").split("\n"):
         if raw.strip().startswith("#"): continue
@@ -46,7 +47,7 @@ def go(story, title, film=False, music=None):
     old = open("script.txt").read() if os.path.exists("script.txt") else ""
     if "script" in sys.argv[1:]: open("script.txt", "w").write(script); open("lang", "w").write("en\n"); (film and open("long", "w").close()); print(len(script.split()), "words,", len(lines), "shots"); return
     if script.split() != old.split(): raise SystemExit("script.txt is not the text of the storyboard (python3 make_story.py script, then a new voice)")
-    env = dict(globals(), **sys._getframe(1).f_globals); L.W("", 0) if L._WORDS is None else None
+    env = dict(globals(), **(env or sys._getframe(1).f_globals)); L.W("", 0) if L._WORDS is None else None
     words = L._WORDS; n, prev, bad, hl = 0, (None, None, ""), [], []
     raw = script.split()
     assert len(words) == len(raw), (len(words), len(raw))
@@ -84,6 +85,7 @@ def go(story, title, film=False, music=None):
                 else: bad.append(f"line {ln}: '{t}' unknown")
             A_.append(o)
         E_ = lambda o: (1.62 if CAST[o["who"]].get("kid") else 1.72) * CAST[o["who"]].get("scale", 1) + o.get("y", 0) + {"float": 0.5, "sit": -0.3}.get(o.get("do"), 0)
+        if isinstance(env.get(cam), str): cam = env[cam]
         c = cam.split() if cam and not cam.startswith("X(") and not isinstance(env.get(cam), dict) else []
         if cam.startswith("X(") or isinstance(env.get(cam), dict): cm = eval(cam, env)
         elif c and c[0] == "bed":  # somebody lying down, seen from above the feet
@@ -118,3 +120,13 @@ def go(story, title, film=False, music=None):
     if film:
         d = json.load(open("story.json")); d["wide"] = True; d["end_hold"] = 0.5
         d["captions"].update(style="chunk", chunk=4, size=76, y=0.885); json.dump(d, open("story.json", "w"), ensure_ascii=False, indent=1)
+def chapters(name, CH, title, env=None):
+    """A long film in ONE file (lib_<name>.py: CH = ["chapter 1 lines", ...]). `python3 lib_<name>.py` makes the folders film-<name>-1..N; each make_story.py calls run()."""
+    env = env or sys._getframe(1).f_globals
+    if env.get("__name__") == "__main__":
+        root = os.path.dirname(os.path.abspath(__file__))
+        for i in range(1, len(CH) + 1):
+            d = os.path.join(root, f"film-{name}-{i}"); os.makedirs(d, exist_ok=True)
+            open(os.path.join(d, "make_story.py"), "w").write(f"import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nimport lib_{name}\nlib_{name}.run({i})\n")
+            os.system(f"cd {d} && python3 make_story.py script")
+    return lambda i: go(CH[i - 1], title, film=True, env=env)
