@@ -260,6 +260,7 @@ export function setHeld(ch, propName) {
 export function setFace(ch, expr, blink, talk, look = 0) {
   const ud = ch.userData, s = ud.spec;
   const opts = { skin: s.mask || s.skin, expr, blink: !!blink && !s.mask, talk: !!talk && !s.mask, glasses: !!s.glasses, mustache: s.mustache ? (s.mustache === true ? (s.hair?.color || '#3a2a1a') : s.mustache) : 0, freckles: !!s.freckles, look };
+  if (s.faceless) Object.assign(opts, { expr: expr === 'smile' ? 'slowsmile' : 'none', blink: false, talk: false }); // a blank page instead of a face
   const key = JSON.stringify(opts);
   if (key === ud.faceKey) return;
   ud.faceKey = key;
@@ -361,7 +362,7 @@ export function pose(ch, clipName, t, g, extra = {}) {
   ud.dangle.rotation.set(clampA((late.head[0] - q.head[0]) * 1.5 - (late.one[0] - bob) * 3, 0.6) - hx * 0.6, 0, clampA((late.head[1] - q.head[1]) * 1.5, 0.6) - q.head[2] * 0.7);
   if (ud.cape) ud.cape.rotation.x = 0.06 + lean * 0.9 + clampA((bob - late.one[0]) * -2, 0.3) + Math.sin(g * 2.4) * 0.03;
   ud.body.position.y = bob - sit;
-  ud.body.scale.set(1 + squash * 0.6, 1 - squash, 1 + squash * 0.6);
+  const st = ud.spec.stretch || [1, 1, 1]; ud.body.scale.set((1 + squash * 0.6) * st[0], (1 - squash) * st[1], (1 + squash * 0.6) * st[2]);
   ud.body.rotation.set(0, 0, roll);
   if (lie) { ud.body.rotation.x = -Math.PI / 2 * lie; ud.body.position.y = 0.22 * lie + bob; ud.body.position.z = 0.9 * lie; } else ud.body.position.z = 0;
   return p;

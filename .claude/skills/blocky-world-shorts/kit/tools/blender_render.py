@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Blender (Cycles, CPU) renderer for Blocky World. Called by render.mjs blender / blender-stills.
 
-  python blender_render.py <scene.jsonl> <outdir> [--size 720x1280] [--samples 4] [--frames 0-99,120] [--threads 4]
+  python blender_render.py <scene.jsonl> <outdir> [--size 720x1280] [--samples 2] [--frames 0-99,120] [--threads 4] [--tween]
 
 scene.jsonl = one line per frame, written by window.exportFrame (engine.js): what changed since the frame before.
 Every box becomes a rounded, slightly glossy "toy" block; soft sun, sky light, contact shadows.
@@ -15,8 +15,9 @@ from mathutils import Matrix, Vector
 
 ap = argparse.ArgumentParser()
 ap.add_argument('scene'); ap.add_argument('out')
-ap.add_argument('--size', default='720x1280'); ap.add_argument('--samples', type=int, default=4)
+ap.add_argument('--size', default='720x1280'); ap.add_argument('--samples', type=int, default=3)
 ap.add_argument('--frames', default=''); ap.add_argument('--threads', type=int, default=0)
+ap.add_argument('--tween', action='store_true')  # render 1 image out of 2 or 4, tools/tween.py makes the ones in between; those it is not sure of are rendered too
 a = ap.parse_args(sys.argv[1:])
 W, H = map(int, a.size.split('x'))
 os.makedirs(a.out, exist_ok=True)
@@ -303,29 +304,76 @@ def particles(fr):
         o.hide_render = False
 
 
-todo = [i for i, fr in enumerate(frames) if (want is None or fr['f'] in want) and not os.path.exists(os.path.join(a.out, f"f_{fr['f']:05d}.jpg"))]
-last = max(todo) if todo else -1; todo = set(todo); done = 0; t0 = time.time(); tl = t0
+path = lambda fr: os.path.join(a.out, f"f_{fr['f']:05d}.jpg")
 devnull = os.open(os.devnull, os.O_WRONLY); real = os.dup(1)
-for n, fr in enumerate(frames):
-    if n > last: break
-    new = fr['shot'] != cur
-    for i in fr['gone']: state.pop(str(i), None)
-    for i, e in fr['set'].items(): state[i] = e
-    if n not in todo:
+
+
+def render(ns, what):
+    """Renders the frames ns (positions in the scene file) that are not there yet."""
+    global cur
+    todo = {n for n in ns if not os.path.exists(path(frames[n]))}
+    last = max(todo) if todo else -1; done = 0; t0 = tl = time.time(); state.clear(); cur = None
+    for n, fr in enumerate(frames):
+        if n > last: break
+        new = fr['shot'] != cur
+        for i in fr['gone']: state.pop(str(i), None)
+        for i, e in fr['set'].items(): state[i] = e
         if new: cur = None
-        continue
-    if cur is None or new or fr['shot'] != cur: cur = fr['shot']; enter(cur)
-    else:
-        for i in moving[cur]:
-            if i in state: moving_obj(i, state[i])
-            elif i in objs: objs[i].hide_render = True
-    particles(fr); apply_look(fr)
-    M = Matrix(np.array(fr['cam']).reshape(4, 4).T.tolist()); cam.matrix_world = M; cam.data.angle = math.radians(fr['fov'])
-    p = os.path.join(a.out, f"f_{fr['f']:05d}.jpg"); tmp = p[:-4] + '.part.jpg'; sc.render.filepath = tmp
-    sys.stdout.flush(); os.dup2(devnull, 1)
-    try: bpy.ops.render.render(write_still=True)
-    finally: os.dup2(real, 1)
-    os.replace(tmp, p); done += 1
-    if time.time() - tl > 20 or done == len(todo):
-        tl = time.time(); r = (tl - t0) / done; print(f'blender {done}/{len(todo)} images  {r:.2f} s/image  eta {(len(todo) - done) * r / 60:.1f} min', flush=True)
+        if n not in todo: continue
+        if cur is None: cur = fr['shot']; enter(cur)
+        else:
+            for i in moving[cur]:
+                if i in state: moving_obj(i, state[i])
+                elif i in objs: objs[i].hide_render = True
+        particles(fr); apply_look(fr)
+        cam.matrix_world = Matrix(np.array(fr['cam']).reshape(4, 4).T.tolist()); cam.data.angle = math.radians(fr['fov'])
+        p = path(fr); tmp = p[:-4] + '.part.jpg'; sc.render.filepath = tmp
+        sys.stdout.flush(); os.dup2(devnull, 1)
+        try: bpy.ops.render.render(write_still=True)
+        finally: os.dup2(real, 1)
+        os.replace(tmp, p); done += 1
+        if time.time() - tl > 20 or done == len(todo):
+            tl = time.time(); r = (tl - t0) / done; print(f'blender {what}: {done}/{len(todo)} images  {r:.2f} s/image  eta {(len(todo) - done) * r / 60:.1f} min', flush=True)
+
+
+def jumps():
+    """Frames where something changes at once (mouth, blink, object that appears): no in-between can guess those from far away."""
+    out, st, shot = set(), {}, None
+    for n, fr in enumerate(frames):
+        same = fr['shot'] == shot; shot = fr['shot']
+        if same and fr['gone']: out.add(n)
+        for i in fr['gone']: st.pop(str(i), None)
+        for i, e in fr['set'].items():
+            v = (e[0], tuple(e[1]))
+            if same and st.get(i) != v: out.add(n)
+            st[i] = v
+        if fr['inst']: out.add(n)   # confetti, snow, sparkles
+    return out
+
+
+def tween(tr, limit, move, what):
+    """tr: [(before, middle, after)] -> the middles that must be rendered for real"""
+    import subprocess
+    tr = [t for t in tr if not os.path.exists(path(frames[t[1]]))]
+    if not tr: return []
+    pj, rj = os.path.join(a.out, 'pairs.json'), os.path.join(a.out, 'redo.json'); num = {frames[t[1]]['f']: t[1] for t in tr}
+    json.dump([[frames[x]['f'] for x in t] for t in tr], open(pj, 'w')); print(what, end=' ', flush=True)
+    subprocess.run([os.environ.get('TWEEN_PY', '/opt/voicestudio/app/.venv/bin/python'), os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tween.py'), a.out, pj, rj, '--limit', str(limit), '--move', str(move)], check=True)
+    return [num[f] for f in json.load(open(rj))]
+
+
+ok = [n for n, fr in enumerate(frames) if want is None or fr['f'] in want]
+if not a.tween: render(ok, 'all')
+else:
+    J = jumps(); keys, t4, t2 = set(), [], []
+    for s, idx in shots.items():
+        idx = [n for n in idx if want is None or frames[n]['f'] in want]; i, z = 0, len(idx) - 1
+        while i < z:
+            keys.add(idx[i]); st = 4 if i + 4 <= z and not any(x in J for x in idx[i + 1:i + 5]) else 2 if i + 2 <= z else 1
+            if st == 4: t4.append((idx[i], idx[i + 2], idx[i + 4])); t2 += [(idx[i], idx[i + 1], idx[i + 2]), (idx[i + 2], idx[i + 3], idx[i + 4])]
+            elif st == 2: t2.append((idx[i], idx[i + 1], idx[i + 2]))
+            i += st
+        if idx: keys.add(idx[z])
+    print(f'{len(ok)} images: {len(keys)} rendered first, {len(t4)} + {len(t2)} in between', flush=True)
+    render(keys, 'keys'); render(tween(t4, .3, 13 * max(W, H) / 1280, 'every 4:'), 'fix 1'); render(tween(t2, .35, 28 * max(W, H) / 1280, 'every 2:'), 'fix 2')
 print('blender done', flush=True)

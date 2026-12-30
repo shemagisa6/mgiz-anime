@@ -4,7 +4,7 @@
   python3 finish.py story.json work/words.json work/video.mp4 voice.mp3 out/final.mp4
 
 - Music: ALWAYS the user's own track, kit/audio/fond.mp3 (77.7 s), under the voice for the whole video.
-  The video must never be longer than 77 s (user's rule: 1 min 17 max); finish.py refuses otherwise.
+  A Short must never be longer than 77 s (user's rule: 1 min 17 max); finish.py refuses otherwise. Long videos (story.wide): the track loops.
   Only if story.music.synth is true: synthesized bed in the mood of story.music.mood (whimsical, mystery, emotional, upbeat,
   spooky, epic, calm), level = story.music.level x voice level (gated RMS, default 0.5 = -6 dB).
   "stop_at_word": N makes the music stop on a word (twist sting) and a low drone carry on.
@@ -168,7 +168,7 @@ def main():
     story = json.load(open(storyP, encoding='utf-8'))
     wd = json.load(open(wordsP, encoding='utf-8')); words = wd['words'] if isinstance(wd, dict) else wd
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', videoP], capture_output=True, text=True).stdout.strip())
-    if dur > 77.0: sys.exit(f'STOP: video is {dur:.1f} s, the limit is 77 s (1 min 17). Shorten the script and redo the voice.')
+    if dur > 77.0 and not story.get('wide'): sys.exit(f'STOP: video is {dur:.1f} s, the limit is 77 s (1 min 17). Shorten the script and redo the voice.')
     voice = load_audio(voiceP)
     total = int(dur * SR)
     v = np.zeros(total); v[:min(total, len(voice))] = voice[:total]
@@ -179,7 +179,12 @@ def main():
     if mus_cfg.get('synth'):
         mbed = music(dur, mood, stop_t) if mood != 'none' else np.zeros(total)
     else:
-        mbed = load_audio(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'audio', 'fond.mp3'))[:total].copy()
+        mbed = load_audio(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'audio', 'fond.mp3')).copy()
+        if total > len(mbed):  # long video: the same track again and again, joined by a 2 s crossfade
+            x = 2 * SR; one = mbed[:len(mbed) - SR // 2]; r = np.linspace(0, 1, x); loop = one.copy()
+            while len(loop) < total: loop = np.concatenate([loop[:-x], loop[-x:] * np.sqrt(1 - r) + one[:x] * np.sqrt(r), one[x:]])
+            mbed = loop
+        mbed = mbed[:total]
         fo = min(int(0.8 * SR), len(mbed)); mbed[-fo:] *= np.linspace(1, 0, fo)
     mbed = np.pad(mbed, (0, max(0, total - len(mbed))))[:total]
     for t0, t1, g in mus_cfg.get('duck', []):  # a held breath: the background almost stops between t0 and t1 (seconds)

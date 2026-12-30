@@ -220,6 +220,11 @@ export function faceTex(opts) {
   const s = 256, c = canvas(s * 3, s * 3), g = c.getContext('2d'); g.scale(3, 3);
   g._skin = opts.skin;
   g.fillStyle = opts.skin; g.fillRect(0, 0, s, s);
+  if (opts.expr === 'none' || opts.expr === 'slowsmile') { // a page of a notebook instead of a face
+    g.fillStyle = 'rgba(70,90,140,0.28)'; for (let y = 40; y < 250; y += 26) g.fillRect(0, y, s, 3); g.fillStyle = 'rgba(200,60,60,0.35)'; g.fillRect(40, 0, 3, s);
+    if (opts.expr === 'slowsmile') { g.strokeStyle = '#1a1a22'; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(66, 158); g.quadraticCurveTo(130, 214, 196, 150); g.stroke(); }
+    const t = toTex(c); faceCache.set(key, t); return t;
+  }
   const e = { ...(EXPRESSIONS[opts.expr] || EXPRESSIONS.neutral) };
   let eyes = e.eyes; if (opts.blink && !['happy', 'closed', 'heart'].includes(eyes)) eyes = 'closed';
   let mouth = e.mouth; if (opts.talk) mouth = (['grin', 'laugh', 'bigo', 'teeth'].includes(mouth) ? mouth : 'open');
