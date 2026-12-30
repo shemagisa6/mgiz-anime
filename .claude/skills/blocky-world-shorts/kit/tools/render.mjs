@@ -27,8 +27,9 @@ const [mode, ...args] = process.argv.slice(2);
 const flag = (name, def) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : def; };
 const MIME = { '.js': 'text/javascript', '.html': 'text/html', '.woff2': 'font/woff2', '.json': 'application/json' };
 
+const WIDE = (() => { try { return !!JSON.parse(readFileSync(args[0], 'utf8')).wide; } catch { return false; } })();   // story.wide: long video, 1920x1080
 async function openPage(browser) {
-  const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
+  const page = await browser.newPage({ viewport: WIDE ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });
   page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') console.error('[page]', m.text()); });
   page.on('pageerror', (e) => console.error('[page error]', e.message));
   await page.route('http://kit.local/**', (route) => {
@@ -36,7 +37,7 @@ async function openPage(browser) {
     if (!existsSync(p)) return route.fulfill({ status: 404, body: 'nf' });
     route.fulfill({ status: 200, contentType: MIME[extname(p)] || 'application/octet-stream', body: readFileSync(p) });
   });
-  await page.goto('http://kit.local/index.html');
+  await page.goto('http://kit.local/index.html' + (WIDE ? '?wide' : ''));
   await page.waitForFunction(() => window.ready === true, null, { timeout: 60000 });
   return page;
 }
@@ -47,14 +48,15 @@ function launch() {
 const readJSON = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const b64 = (d) => Buffer.from(d.split(',')[1], 'base64');
 function parseFrames(s) { const out = []; for (const part of s.split(',')) { const [a, b] = part.split('-').map(Number); if (b == null || isNaN(b)) out.push(a); else for (let i = a; i <= b; i++) out.push(i); } return out; }
+const [TW, TH] = WIDE ? [480, 270] : [270, 480];
 function sheet(files, outPath, cols = 4) {
   const rows = Math.ceil(files.length / cols);
   const inputs = files.flatMap((f) => ['-i', f]);
-  const scaled = files.map((_, i) => `[${i}:v]scale=270:480[s${i}]`).join(';');
+  const scaled = files.map((_, i) => `[${i}:v]scale=${TW}:${TH}[s${i}]`).join(';');
   const padN = cols * rows - files.length;
   let chain = scaled; let labels = files.map((_, i) => `[s${i}]`).join('');
-  if (padN) { for (let i = 0; i < padN; i++) chain += `;color=c=black:s=270x480:d=1[p${i}]`; labels += Array.from({ length: padN }, (_, i) => `[p${i}]`).join(''); }
-  const layout = Array.from({ length: cols * rows }, (_, i) => `${(i % cols) * 270}_${Math.floor(i / cols) * 480}`).join('|');
+  if (padN) { for (let i = 0; i < padN; i++) chain += `;color=c=black:s=${TW}x${TH}:d=1[p${i}]`; labels += Array.from({ length: padN }, (_, i) => `[p${i}]`).join(''); }
+  const layout = Array.from({ length: cols * rows }, (_, i) => `${(i % cols) * TW}_${Math.floor(i / cols) * TH}`).join('|');
   execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', `${chain};${labels}xstack=inputs=${cols * rows}:layout=${layout}`, '-frames:v', '1', '-q:v', '3', outPath]);
 }
 
@@ -140,7 +142,7 @@ async function main() {
   if (mode === 'blender' || mode === 'blender-stills') {
     // 1) the engine poses every frame and exports the scene  2) Blender renders it  3) the engine puts captions/titles on top
     const stills = mode === 'blender-stills';
-    const fps = Number(flag('--fps', 24)), size = flag('--size', '720x1280'), samples = flag('--samples', '4');
+    const fps = Number(flag('--fps', 24)), size = flag('--size', WIDE ? '1280x720' : '720x1280'), samples = flag('--samples', '4');
     const py = process.env.BLENDER_PY || '/opt/blender-py/bin/python';
     if (!existsSync(py)) { console.error(`Blender not found (${py}): run  bash kit/tools/setup_blender.sh`); process.exit(1); }
     const tmp = stills ? join(outP, 'blender') : outP + '.blender'; mkdirSync(tmp, { recursive: true });

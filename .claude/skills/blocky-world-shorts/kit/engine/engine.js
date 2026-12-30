@@ -4,12 +4,13 @@ import { makeCharacter, setFace, setHeld, pose, CLIPS } from './chars.js';
 import { buildSet } from './sets.js';
 import { faceTex, EXPRESSIONS, rng, hashStr, STYLE } from './textures.js';
 
-const W = 1080, H = 1920;
+const WIDE = new URLSearchParams(location.search).has('wide'); // long videos: 1920x1080 (story.wide)
+const W = WIDE ? 1920 : 1080, H = WIDE ? 1080 : 1920;
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(W, H, false);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
-const out = document.getElementById('out'); const ctx = out.getContext('2d');
+const out = document.getElementById('out'); out.width = W; out.height = H; const ctx = out.getContext('2d');
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 600);
@@ -294,7 +295,9 @@ function captionAt(t) {
   const endHold = next ? Math.min(next.s, w.e + 0.6) : w.e + 0.6;
   if (t > endHold) return null;
   if (cap.style === 'chunk') { // 2-3 words
-    const n = cap.chunk ?? 3, a = Math.floor(i / n) * n; return { text: WORDS.slice(a, a + n).map((x) => x.w).join(' '), hi: WORDS[i].w, since: t - WORDS[a].s, idx: i };
+    const n = cap.chunk ?? 3; let a = 0, b = 0; // groups never run across the end of a sentence, nor a comma once they have 2 words
+    for (let k = 0; k <= i; k++) { if (k === b) { a = k; b = k + 1; while (b < WORDS.length && b - a < n && !/[.!?…][»"”']?$/.test(WORDS[b - 1].w) && !(b - a > 1 && /[,:;]$/.test(WORDS[b - 1].w))) b++; } }
+    return { text: WORDS.slice(a, b).map((x) => x.w).join(' '), hi: WORDS[i].w, since: t - WORDS[a].s, idx: i };
   }
   return { text: w.w, since: t - w.s, idx: i };
 }
