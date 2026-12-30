@@ -3,6 +3,7 @@
 cd "$(dirname "$0")/../../../../../shorts" || exit 1
 K=$(cd ../.claude/skills/blocky-world-shorts/kit && pwd); P=/tmp/bws-prev; mkdir -p $P; ln -sf "$PWD"/lib_*.py $P/
 for s in "$@"; do
+  grep -q lib_go $s/make_story.py && [ ! -f $s/work/voice.ok ] && (cd $s && python3 make_story.py script > /dev/null)
   mkdir -p $P/$s/work $P/$s/out; cp $s/make_story.py $s/script.txt $s/lang $P/$s/; [ -f $s/long ] && touch $P/$s/long
   ( cd $P/$s || exit; python3 - <<'PY'
 import json, re
