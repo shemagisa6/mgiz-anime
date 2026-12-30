@@ -36,6 +36,7 @@ def paper(lines, w=1.7, ink="#2a2a3a", c="#f8f4e0", size=0.24, bg="#5a6a8a", fir
 def glow(x, z, w, h, d, y, c, g=0.8): return dict(type="box", at=[x, z], w=w, h=h, d=d, y=y, color=c, glow=g)
 def eyes(x, z, y, c="#ffe040", s=1.0): return [glow(x + k * 0.17 * s, z, 0.13 * s, 0.09 * s, 0.04, y, c, 1.4) for k in (-1, 1)]
 def cake(x, z, y=0.92, s=1.0, n=5): return [B(x, z, 0.8 * s, 0.24 * s, 0.6 * s, y, "#f4a8c8"), B(x, z, 0.82 * s, 0.05 * s, 0.62 * s, y + 0.22 * s, "#ffffff"), B(x, z, 0.52 * s, 0.2 * s, 0.4 * s, y + 0.27 * s, "#8a5232")] + sum([[B(x + (i - (n - 1) / 2) * 0.1 * s, z + 0.05, 0.03 * s, 0.14 * s, 0.03 * s, y + 0.47 * s, "#8ad0f0"), glow(x + (i - (n - 1) / 2) * 0.1 * s, z + 0.05, 0.035 * s, 0.05 * s, 0.03, y + 0.61 * s, "#ffc040", 1.2)] for i in range(n)], [])
+fs = lambda w: CAST[w].get("fscale", CAST[w].get("scale", 1))   # size used to frame somebody (a tiny kid: scale .62 -> fscale .75)
 _flat = lambda t: t.replace("^", "")
 def go(story, title, film=False, music=None, env=None):
     lines, par = [], [[]]
@@ -84,7 +85,7 @@ def go(story, title, film=False, music=None, env=None):
                 elif t in CLIPS: o["do"] = t; (o.update(speed=1.6) if t == "run" and "to" in o else None)
                 else: bad.append(f"line {ln}: '{t}' unknown")
             A_.append(o)
-        E_ = lambda o: (1.62 if CAST[o["who"]].get("kid") else 1.72) * CAST[o["who"]].get("scale", 1) + o.get("y", 0) + {"float": 0.5, "sit": -0.3 * CAST[o["who"]].get("scale", 1)}.get(o.get("do"), 0)
+        E_ = lambda o: (1.62 if CAST[o["who"]].get("kid") else 1.72) * fs(o["who"]) + o.get("y", 0) + {"float": 0.5, "sit": -0.3 * fs(o["who"])}.get(o.get("do"), 0)
         if isinstance(env.get(cam), str): cam = env[cam]
         c = cam.split() if cam and not cam.startswith("X(") and not isinstance(env.get(cam), dict) else []
         if cam.startswith("X(") or isinstance(env.get(cam), dict): cm = eval(cam, env)
@@ -96,7 +97,7 @@ def go(story, title, film=False, music=None, env=None):
         elif not A_: bad.append(f"line {ln}: nobody and no camera"); cm = None
         else:
             kind, _, tgt = (c[0] if c else ("two" if N_ > 1 else ("cl" if ln % 2 else "up"))).partition(":"); d = float(c[1]) if len(c) > 1 else None; o = next((q for q in A_ if q["who"] == tgt), A_[0])
-            sc = CAST[o["who"]].get("scale", 1); ex, ez = o["at"]
+            sc = fs(o["who"]); ex, ez = o["at"]
             if "to" in o: cm = C("full" if kind == "full" else "medium", o["who"], yaw=0, dist=d or (1.35 if kind != "full" else 1.0), aim_y=0.2)
             elif kind == "two": cx, cz = sum(q["at"][0] for q in A_) / N_, sum(q["at"][1] for q in A_) / N_; w = max(q["at"][0] for q in A_) - min(q["at"][0] for q in A_); cm = C("medium", [cx, cz], yaw=0, dist=d or round(max(1.15, (1.0 if film else 1.05) + (0.18 if film else 0.42) * w), 2), aim_y=0.15 + (o.get("y", 0)))
             elif kind in ("cl", "up", "full", "extreme"):
