@@ -39,6 +39,7 @@ Tout est en français.
 | laugh (8) | rire est interdit ; le monstre poli qui attend la fin de la blague depuis 1926 |
 | train (8) | à 10 ans ton ami imaginaire prend le train ; le contrôleur est un enfant qui a oublié le sien |
 | lava (8) | le sol est de la lave à 15 h ; seuls les « pardon » la refroidissent |
+| asleep (8) | tous les adultes s'endorment lundi à 16 h 12 ; 400 enfants, une chèvre, et ce que les parents retenaient derrière la porte : le Souci |
 | market (8) | 9 règles pour la nuit au supermarché ; ne jamais croire celles en rouge |
 | bank (8) | on vend ses souvenirs ; le petit frère que plus personne ne se rappelle |
 | monster (8) | à 7 ans, chaque enfant reçoit un monstre ; le mien se fait virer |
