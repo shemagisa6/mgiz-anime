@@ -255,3 +255,8 @@ Mets à jour `shorts/series.md` (règle, mystères, cliffhanger, ce que la parti
 ```bash
 git add -A && git commit -m "Épisodes du <date>" && git push origin HEAD:blocky-world-shorts
 ```
+
+## La machine s'éteint quand le tour se termine (constaté les 30 et 31/12)
+
+- Dès que Claude envoie son message final, le conteneur peut s'arrêter et le rendu avec (30/12 : 12 h 44 → 17 h 31 UTC ; 31/12 : tout de suite après le rapport de 11 h 36 UTC).
+- Donc : garder le tour ouvert avec des attentes courtes (`/tmp/w.sh`, moins de 10 min chacune) tant que l'atelier tourne. S'il faut finir le tour (répondre à Miguel), programmer d'abord un réveil 1 à 4 minutes plus tard, puis relancer `tools/atelier.sh` : il reprend là où il en était.
