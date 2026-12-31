@@ -119,6 +119,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-15 | 17:15 | Here, the radio tells the future 📻 (Part 1) | YT post_ad517ee7ed8d758c (envoi programmé le 31/12 à 09:30 UTC, puis public à l'heure) |
 | 2027-01-15 | 19:15 | Here, a timer counts down to who will change your life ⏳ (Part 1) | YT post_83f261762ecf5d91 (envoi programmé le 01/01 à 09:00 UTC, puis public à l'heure) |
 | 2027-01-01 | 15:30 | FILM LONG : In this town, everybody has a number above their head 🔢 | Full Story | YT post_f2839d6041011ee5 (envoi programmé le 01/01 à 09:05 UTC, puis public à l'heure) |
+| 2027-01-02 | 15:30 | FILM LONG : In this town, the pets can talk for one hour a year 🐶 | Full Story | YT post_07af4ea517bf8698 (envoi programmé le 01/01 à 09:10 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
