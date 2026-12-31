@@ -20,7 +20,9 @@ while true; do
     [ -f "$o" ] && continue
     echo "$(date -u +%d/%H:%M) >> $kind $n"
     if [ $kind = film ]; then { pgrep -f "tools/voix.sh" > /dev/null || prep $(for i in $(seq $p); do echo film-$n-$i; done); } && bash $K/tools/film.sh $n $p 8>&- < /dev/null
-    else prep $n && bash $K/tools/queue.sh $n:$p 8>&- < /dev/null; fi
+    else # voices by batches of 6 Shorts: the voice engine starts once
+      [ -f $S/$n/work/voice.ok ] || bash $K/tools/voices.sh $n $(awk '$1=="short"{print $2}' $S/atelier.txt | while read -r x; do [ $x = $n ] || [ -f $S/$x/work/voice.ok ] || echo $x; done | head -5) 8>&- < /dev/null
+      prep $n && bash $K/tools/queue.sh $n:$p 8>&- < /dev/null; fi
     [ -f "$o" ] && echo "$(date -u +%d/%H:%M) ok $o" || { bad[$kind$n]=$((${bad[$kind$n]:-0}+1)); echo "$(date -u +%d/%H:%M) FAILED $kind $n"; }
     did=1; break
   done < $S/atelier.txt

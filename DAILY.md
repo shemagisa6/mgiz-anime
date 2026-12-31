@@ -260,3 +260,10 @@ git add -A && git commit -m "Épisodes du <date>" && git push origin HEAD:blocky
 
 - Dès que Claude envoie son message final, le conteneur peut s'arrêter et le rendu avec (30/12 : 12 h 44 → 17 h 31 UTC ; 31/12 : tout de suite après le rapport de 11 h 36 UTC).
 - Donc : garder le tour ouvert avec des attentes courtes (`/tmp/w.sh`, moins de 10 min chacune) tant que l'atelier tourne. S'il faut finir le tour (répondre à Miguel), programmer d'abord un réveil 1 à 4 minutes plus tard, puis relancer `tools/atelier.sh` : il reprend là où il en était.
+
+## PLUS DE FILMS LONGS (Miguel, 31/12 au soir)
+
+« Les vidéos longues, tu peux les arrêter maintenant, j'en ai plus besoin […] Sur les 8 que tu as fait, tu les postes, mais le reste, tu n'as plus besoin de les faire ou les créer. Mais les shorts, tu continues comme d'habitude. »
+
+- Ceci remplace « un film long par jour ». Les 8 films finis (secrets, pets, truck, fog, snow, candy, watch, hide) sortent du 1er au 8 janvier à 15 h 30 ; aucun autre n'est fabriqué ni publié. Les scripts et miniatures des 33 autres restent sur le disque (rien n'est supprimé).
+- On continue seulement les Shorts : 3 par jour (12 h 15 / 17 h 15 / 19 h 15 Toronto), calendrier plein jusqu'au 15/01, puis les 99 Shorts de `shorts/atelier.txt` à partir du 16/01. YouTube seulement.
