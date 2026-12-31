@@ -20,7 +20,7 @@ def meta(n):
         out = (out + " " + s).strip()
     q = [s for s in re.split(r"(?<=[.?!])\s+", last) if s.endswith("?")]
     q = [Q.get(n) or re.sub(r"^And tell me[^:]*: ", "", q[-1])] if q or n in Q else []; q = [q[0][0].upper() + q[0][1:]] if q else []
-    kind = ("scary", ["scary story", "scary stories", "scary animation", "creepy story", "horror for kids"]) if n in HORROR else ("funny", ["funny story", "funny animation", "comedy", "cartoon story"]) if n in FUNNY else ("mystery", ["mystery story", "story time", "touching story", "cartoon story"])
+    kind = ("scary", ["scary story", "scary stories", "scary animation", "creepy story", "spooky story"]) if n in HORROR else ("funny", ["funny story", "funny animation", "comedy", "cartoon story"]) if n in FUNNY else ("mystery", ["mystery story", "story time", "touching story", "cartoon story"])
     desc = f"{out}\n\n" + (f"Tell me in the comments: {q[-1]}\n\n" if q else "") + f"A new full story every day, and new Shorts too. Subscribe so you don't miss the next one.\n\nOriginal {kind[0]} story, written and animated for this channel, in 3D blocks.\n\n#inthistown #story #animation"
     tags = ["in this town", "full story", "animated story", "animation", "story", "3d animation", "blocky", "storytime"] + kind[1]
     assert len(title) <= 100, (n, len(title), title)
