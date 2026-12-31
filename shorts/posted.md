@@ -123,6 +123,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-03 | 15:30 | FILM LONG : In this town, the ice cream truck comes at 3 AM 🍦 | Full Story | YT post_6d84ffd0a5e039f2 (envoi programmé le 01/01 à 09:35 UTC, puis public à l'heure) |
 | 2027-01-04 | 15:30 | FILM LONG : In this town, when the fog comes, you hold somebody's hand 🌫️ | Full Story | YT post_62a11a9b92355188 (envoi programmé le 01/01 à 09:40 UTC, puis public à l'heure) |
 | 2027-01-05 | 15:30 | FILM LONG : In this town, it snows every time somebody lies ❄️ | Full Story | YT post_51b9b25339469b04 (envoi programmé le 01/01 à 09:45 UTC, puis public à l'heure) |
+| 2027-01-06 | 15:30 | FILM LONG : In this town, candy is illegal 🍬 | Full Story | YT post_9e51b836c66d504c (envoi programmé le 01/01 à 09:50 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
