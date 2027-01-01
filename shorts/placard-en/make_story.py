@@ -14,9 +14,11 @@ Knock before you open. Never leave the door open at ^night. | CLO(0) | moi@0,-2.
 And never, ever ask for the rent ^early. | LIT() | papa scared headshake | up | heartbeat ; sting@early
 
 Ours is really ^nice. He folds my shirts. | CL(*[B(0, -1.0, 0.9, 0.16, 0.6, 0.95 + 0.17 * i, c) for i, c in enumerate(("#3ac8b0", "#e8503a", "#f0c83a", "#5a8ae0"))]) | | at 0,1.3,-1 2.7 | chime ; ding@shirts
+He even leaves me the last ^cookie. I never told my parents. | LIT() | moi happy | up | chime@cookie ; tick@told
 Once, I had a bad dream. And a hand pushed my night light ^closer. | LIT(glow(0.5, -1.9, 0.3, 0.4, 0.3, 0.6, "#ffd080", 1.4)) | moi@-.25,-2.4 y.42 surprised sit | up | heartbeat ; magic@closer
 But last Sunday, there was no ^envelope. | LIT() | moi confused shrug | up | tick ; sting@envelope
 And the Sunday after, ^nothing. | LIT() | moi worried | cl | heartbeat@nothing
+I put my ear on the door. I couldn't hear him ^breathing. | CLO(0) | moi@0,-2.8 r180 worried | full | tick@ear ; heartbeat@breathing
 Dad was angry. He ^knocked. No answer. | CLO(0) | papa@0,-2.8 r180 angry knock | full | thud ; thud@knocked ; thud ; heartbeat@answer
 So he opened the ^door. | CLO(0.9) | | at 0,1.4,-4 3.6 | creak@door ; sting
 It was ^empty. Just my shirts. Folded. And a note. | CLO(0.9, B(0, -3.7, 0.7, 0.5, 0.4, 0, "#3ac8b0"), B(0, -3.7, 0.3, 0.02, 0.24, 0.51, "#fdfcf4")) | | at 0,0.5,-3.7 2.8 | thud@empty ; tick@Folded ; heartbeat@note

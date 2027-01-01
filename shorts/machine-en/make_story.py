@@ -11,8 +11,10 @@ You put in a dollar. You don't pick. It ^picks. | rue(*VM()) | | at 0,1.4,-1.6 5
 The baker wanted a soda. He got a ^bandage. | rue() | boulanger confused hold | up | tick@soda ; boing@bandage
 Ten minutes later, he cut his ^thumb. | rue() | boulanger shocked | cl | tick@minutes ; sting@thumb
 My teacher got an umbrella. In ^July. | rue() | prof confused hold | up | boing@July ; thud
+She was mad. Then the ^sprinklers came on. | rue() | prof shocked | cl | boing@mad ; pop@sprinklers
 The mayor got a mirror, and a piece of ^spinach fell out of his teeth. | place() | maire embarrassed | cl | ding@mirror ; boing@spinach
 It's never been wrong. Not ^once. | rue() | moi worried * | up | tick@never ; heartbeat@once
+Some people don't even look anymore. They just say ^thanks. | rue() | papi smile | up | tick@look ; ding@thanks
 
 On Tuesday, I wanted ^chips. | rue(*VM()) | moi@.2,0.2 happy | full | bell@Tuesday ; pop@chips
 I got a ^flashlight. | TB(0, *FL()) | | at 0,1.0,-1 3.2 | thud ; sting@flashlight

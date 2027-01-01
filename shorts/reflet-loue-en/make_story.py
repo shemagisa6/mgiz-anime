@@ -9,12 +9,15 @@ In this town, there's a machine that sells ^copies of you. | VM() | | at 0,1.4,-
 Five dollars. It lasts one ^day. | VM() | moi@-.45,0 smile ; copie@.45,0 smile | two | pop ; ding@Five ; tick@day
 You send it to school. You stay in ^bed. | ECO() | copie happy wave | up | chime@school ; boing@bed
 The baker has nine. They argue about ^bread. | SHOP() | boul2@-.55,-2.2 angry * r25 ; boulanger@.55,-2.2 angry * r-25 | two | tick@nine ; boing@bread
+My teacher sends hers to the ^dentist. Every time. | rue() | prof smug | up | boing@dentist
 There's one rule. At ^midnight, you have to bring it back. | nplace(hour=11, minute=30) | | HORL | bell@midnight ; sting
 
 Yesterday, I had a math ^test. So I bought one. | VM() | moi@0,-0.2 smug | full .95 | tick ; ding@bought
 She was perfect. She even had my ^scar. | rue() | copie smile | cl | chime ; heartbeat@scar
 She went to school. She got an A. She made my mom ^laugh. | KI() | maman@.5 laugh laugh ; copie@-.5 happy | two | ding ; chime@laugh
+She remembered Grandma's ^birthday. I forgot. | KI() | copie happy hold | up | ding@birthday ; thud@forgot
 She cleaned my ^room. I watched from the closet. | LIT(B(-1.1, -0.8, 1.0, 3.2, 0.1, 0, "#120a06")) | copie@.45,-1.8 happy sweep | full | tick@room ; heartbeat@closet
+Honestly? She was better at being me than ^me. | LIT() | moi worried | cl | heartbeat@better ; sting@me
 At eleven, I said: "Okay. Time to go ^back." | LIT() | moi@-.45 bored * r20 ; copie@.45 sad r-20 | two | bell@eleven ; heartbeat@back
 She started to ^cry. "That's what I was going to say," she said. | LIT() | copie cry * | cl | heartbeat@cry ; sting@say
 I ^laughed. | LIT() | moi laugh laugh | cl | boing@laughed

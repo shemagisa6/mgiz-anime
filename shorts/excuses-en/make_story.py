@@ -10,6 +10,7 @@ It takes about a ^week. | rue() | post smile walk | up | tick@week
 "Sorry I ate your ^yogurt." My sister got eleven of those. | KI() | lea angry cross_arms | up | pop@yogurt ; boing@eleven
 "Sorry I said your baby looks like a ^potato." | rue() | mamie shocked | up | tick ; boing@potato
 So people here say it ^fast. It's cheaper. | rue() | boulanger@-.5 embarrassed * ; prof@.5 smile | two | chime@fast ; ding@cheaper
+My dad says it before he even does ^anything. Just in case. | KI() | papa embarrassed * | up | tick ; boing@anything
 
 We never got any ^big ones. | KI() | maman smile | up | tick@big
 Then this morning, there was a ^truck. | rue(B(0, -2.0, 2.6, 1.9, 1.4, 0.3, "#2a5a9a"), B(0, -1.28, 1.6, 0.5, 0.03, 1.2, "#ffd23a"), TXT("MAIL", 0, -1.25, 1.45, 1.2, 0.36, "#22406a"), *[B(x, -1.3, 0.5, 0.5, 0.15, 0, "#1a1a20") for x in (-0.8, 0.8)]) | | at 0,1.3,-1.4 6.6 | thud@truck ; sting@truck

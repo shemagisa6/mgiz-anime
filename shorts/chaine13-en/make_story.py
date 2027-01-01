@@ -11,7 +11,9 @@ go('''
 In this town, never watch channel ^thirteen. | FAM() | dad2@-.45 bored ; mom2@.45 bored | at 0,1.45,-1 7 | hook "CHANNEL 13" ; click ; sting@thirteen
 There's nothing wrong with it. It's just a ^family. | FAM() | dad2@-.45 bored ; mom2@.45 bored | at 0,1.45,-1 6.4 | tick@wrong ; heartbeat@family
 They sit on a couch. They're watching ^TV. That's the whole show. | FAM() | dad2@-.45 bored ; mom2@.45 bored | at 0,1.45,-1 6.4 | tick@couch ; boing@show
+No music. No commercials. They never get ^up. | FAM() | dad2@-.45 bored ; mom2@.45 bored | at 0,1.45,-1 5.6 | tick@music ; tick@commercials ; heartbeat@up
 My mom put tape over the ^button. | HAL() | maman worried headshake | up | click@tape ; heartbeat@button
+She said it was ^broken. She said it really fast. | HAL() | maman worried * | cl | tick@broken ; heartbeat@fast
 On Saturday, I was home alone. I took off the ^tape. | HAL()/NIGHT | moi smug reach | up | bell@Saturday ; creak@tape
 ^Click. | FAM() | dad2@-.45 sad ; mom2@.45 sad | at 0,1.45,-1 6.4 | click@Click
 There was a mom and a dad on a couch. They looked really ^sad. | FAM() | dad2@-.45 sad ; mom2@.45 sad | at 0,1.45,-1 6.4 | heartbeat@couch ; heartbeat@sad

@@ -10,8 +10,11 @@ In this town, the school takes attendance at ^midnight. | nplace(hour=0, minute=
 You're in bed. You hear your ^name. In your head. | LITH() | moi@0,-2.7 y.55 shocked lie | bed | heartbeat@name ; sting@head
 And you have to say, "^Here." | LITH() | moi scared * | cl | tick ; ding@Here
 That's it. Then you go back to ^sleep. | LITH() | moi@0,-2.7 y.55 sleepy lie | bed | chime@sleep
+It's a little like a ^phone call. Except nobody's holding a phone. | LITH() | moi sleepy shrug | up | bell@phone ; heartbeat@holding
 There are twenty-two kids in my class. I hear all of ^them. Every night. | nrue() | | at 0,2.0,-3 6 | tick@kids ; heartbeat@them
+The voice sounds like our principal. But our principal's ^asleep, too. | ECN() | dir@0 neutral * | up | heartbeat@voice ; sting@asleep
 "^Adam." Here. "Bella." Here. "Chris." Chris snores. | LIT() | lea@0,-2.7 y.55 sleepy lie | bed | tick@Adam ; tick@Bella ; boing@snores
+He answers in his ^sleep. It counts. | LIT() | lea@0,-2.7 y.55 sleepy lie | bed | ding@counts
 
 There's one ^rule. You have to answer before the third time. | rue() | prof worried * point_up | up | thud@rule ; sting@third
 Because if you don't… something else ^will. | ECN(*eyes(0, -3.6, 1.6, "#ff5040", 1.1)) | | at 0,1.5,-3.6 3.2 | heartbeat@else ; sting@will
@@ -21,6 +24,7 @@ In March, Danny had the ^flu. He slept right through it. | LIT() | gus_@0,-2.7 y
 And a voice said, "^Here." It wasn't his. | LITH() | moi shocked | cl .9 | sting@Here ; shake@Here
 Danny was at school the next ^day. He's really good at math now. | ECO() | gus_ smile | up | ding@day ; boing@math
 He never ^blinks. | ECO() | gus_ smile | extreme | heartbeat ; sting@blinks
+And at lunch, he just ^watches us eat. | ECO() | gus_ smile | cl | heartbeat@lunch ; sting@watches
 
 Last night, I was ^ready. "Adam." Here. "Bella." Here. | LITH() | moi determined | up | tick@Adam ; tick@Bella
 Then the voice stopped. And it read a new ^name. | LITH() | moi worried | cl | heartbeat@stopped ; sting@name

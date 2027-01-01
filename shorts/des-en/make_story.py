@@ -9,6 +9,7 @@ In this town, you roll a dice every ^morning. | DI(5) | | at 0,1.3,-0.6 4.5 | ho
 Six is a great ^day. You find money. You find a parking spot. | rue() | boulanger happy cheer | up | ding@Six ; confetti@day
 One's a bad day. You stay in ^bed. | LIT() | lea@0,-2.7 y.55 worried lie | bed | thud ; boing@bed
 Three's just… ^Three. You have soup. | KI() | papi bored eat | up | tick@Three ; boing@soup
+Two's when you step in ^something. It's always the left shoe. | rue() | papa sad | up | thud@something ; boing@shoe
 Nobody cheats. You can't. My cousin glued ^hers. | rue() | lea embarrassed | up | tick@cheats ; boing@hers
 She got a six every day for a week. On Sunday, she got all the ones at ^once. | rue()/OVERCAST | lea shocked look_around | full | ding@six ; thud@ones ; thud ; sting@once
 
@@ -17,6 +18,7 @@ Mom got a ^four. I got a five. | KI() | maman happy | up | ding@four ; ding@five
 Dad rolled. It bounced off the ^milk. It spun for a long time. | KI() | papa smile look_around | up | boing@milk ; tick@spun ; tick ; tick@time
 Then it ^stopped. | KI() | papa neutral | cl | thud@stopped
 There was nothing on ^it. | DI(0) | | at 0,1.3,-0.6 4.1 | heartbeat ; sting@nothing
+Mom stopped chewing. Nobody said ^anything. | KI() | maman shocked | cl | heartbeat ; heartbeat@anything
 No dots. A ^zero. There isn't a zero on a dice. | KI() | moi shocked | cl | heartbeat@dots ; sting@zero
 "Huh," said ^Dad. He put on his shoes, like nothing happened. | KI() | papa smile shrug * | up | tick ; boing@Huh
 My mom locked the ^door. | KI() | maman scared | cl | click@locked ; heartbeat

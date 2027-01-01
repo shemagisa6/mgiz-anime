@@ -11,9 +11,11 @@ ZS = {"STORE": -2.2}
 go('''
 In this town, you buy your kids at the ^store. | STORE() | k1@-.45,-2.4 happy ; k2@.45,-2.4 smile | two 1.2 | hook "KIDS: 2 FOR 1" ; bell ; ding@store
 Batteries not ^included. | STORE() | k1@0,-2.2 sleepy bow | up | tick ; boing@included
+Mom says she picked me because I was ^quiet. She laughs every time. | KI() | maman laugh | up | tick ; boing@laughs
 You have ten years to change your ^mind. After that, no refunds. | TICK("FAMILY STORE", "", "1 KID", "", "10 YEAR RETURN", y=1.62) | | at 0,1.4,-1.0 3.4 | ding ; sting@mind ; thud@refunds
 Everybody has a ticket. It's hidden ^somewhere. Mostly under the foot. | rue(B(0, -0.6, 0.5, 0.5, 1.4, 0.7, "#33415c"), B(0, 0.2, 0.62, 1.0, 0.16, 0.6, "#f7d8b8"), *[B(-0.25 + 0.125 * i, 0.2, 0.11, 0.2 - 0.02 * i, 0.16, 1.58, "#f7d8b8") for i in range(5)], B(0, 0.3, 0.42, 0.42, 0.03, 0.95, "#fbfbf4"), TXT("1 KID", 0, 0.33, 1.22, 0.36, 0.12, "#2a2a34"), *[B(-0.15 + 0.05 * i, 0.33, 0.02, 0.1, 0.02, 0.98, "#1a1a22") for i in range(7)]) | | at 0,1.15,0.2 2.7 | tick ; boing@foot
 My friend Mia was on ^sale. She doesn't like to talk about it. | rue() | k2 embarrassed cross_arms | up | ding@sale ; boing@talk
+Her dad kept the ^coupon. It's on their fridge. | KI() | papa proud hold | up | ding@coupon ; boing@fridge
 
 Tomorrow, I turn ^ten. | KI(*cake(0.0, -1.6, 0.94, 0.5, 10)) | moi happy | up | chime ; ding@ten
 And tonight, Dad looked at me for a long time. Then he looked at the ^calendar. | LIT() | papa bored think | up | tick ; sting@calendar

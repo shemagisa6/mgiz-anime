@@ -9,10 +9,12 @@ ZS = {"POOL": -3.6, "SEA": -2.0}
 go('''
 In this town, nobody's ever touched the ^bottom of the pool. | POOL() | | at 0,0.5,-1.6 4.4 | hook "HOW DEEP?" ; bubbles ; sting@bottom
 It's just the ^school pool. It says two meters on the side. | POOL(B(0, -0.05, 1.7, 0.5, 0.04, 0.1, "#ffffff"), TXT("2 m", 0, -0.02, 0.35, 1.0, 0.36, "#c83a3a")) | | at 0,0.5,-0.4 3.0 | tick@school ; ding@two
+Nobody knows who ^dug it. It was here before the school. | POOL() | | at 0,0.5,-1.6 3.8 | bubbles ; heartbeat@dug ; sting@before
 We dropped a rope in, ^once. We ran out of rope. | POOL() | coach confused * hold | up | thud@rope ; boing@ran
 We dropped a rock. We never heard it ^land. | POOL() | coach worried look_around | cl | tick@rock ; heartbeat ; heartbeat@land
 So there's one ^rule. If you drop something, you leave it. | POOL() | coach determined * point_up | up | thud@rule ; sting@leave
 My cousin dropped his ^sandwich. He was sad. He left it. | POOL() | lea sad | up | pop@sandwich ; boing@sad
+There's a whole ^car down there. We don't talk about the car. | POOL() | coach embarrassed | cl | thud@car ; boing@talk
 
 On Monday, I dropped my ^goggles. | POOL() | moi shocked | up | pop@goggles ; bubbles@goggles
 They were my brother's. He's going to be so ^mad. | POOL() | moi worried facepalm | up | heartbeat ; boing@mad

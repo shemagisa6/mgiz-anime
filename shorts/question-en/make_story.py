@@ -7,16 +7,19 @@ go('''
 In this town, never answer a question ^twice. | nrue() | moi scared | up | hook "ONCE ONLY" ; heartbeat ; sting@twice
 The first time, it's a ^person asking. | rue() | papi smile * | up | tick@person
 The second time, it's ^not. | nrue(*eyes(0, -3.4, 1.8, "#ffe040", 1.4)) | | at 0,1.6,-3.4 5 | heartbeat ; sting@not
+Nobody knows what it ^is. But it's really good at voices. | nrue() | papa worried | up | heartbeat@is ; sting@voices
 So if your mom says, "Are you hungry?" You say ^yes. Once. | KI() | moi happy * | cl | tick@hungry ; ding@yes
 And if she says it ^again, you go really quiet. And you don't look at her. | KI()/DARK | maman smile * | cl | heartbeat@again ; sting@quiet
 It just wants to have a ^conversation. That's how it gets in. | nrue() | papa scared * | cl | heartbeat@conversation ; sting@in
 Everybody's very good at ^listening here. | rue() | mamie smile nod | up | chime@listening ; boing
+Our teacher says everything ^once. Our grades are really bad. | rue() | prof embarrassed shrug | up | ding@once ; boing@bad
 
 But my little brother's ^three. | HAL() | fre happy | full | tick@little ; boing@three
 He asks ^everything twice. | HAL() | fre confused * | cl | boing@everything ; boing@twice
 "Why's the sky blue?" Because of the air. "Why's the sky ^blue?" | HAL() | fre smile * | cl .9 | tick@air ; heartbeat ; tick@blue
 We're ^used to it. | HAL() | moi bored | cl | boing@used
 Last night, I put him to ^bed. | LITH() | fre@.35 happy ; moi@-.45 smile | two | bell@night ; chime@bed
+Pajamas. Teeth. One story. ^Once. | LITH() | fre happy | up | tick@Teeth ; tick@story ; ding@Once
 "Is there a monster in my ^closet?" he said. | LITH() | fre worried * | cl | heartbeat@monster ; tick@closet
 "No," I said. "There ^isn't." | LITH() | moi smile * | cl | tick@isn't
 "Is there a monster in my ^closet?" | NOIR() | | at 0,1.4,-3.2 4.4 | heartbeat ; heartbeat@monster ; sting@closet

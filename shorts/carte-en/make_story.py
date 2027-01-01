@@ -7,6 +7,7 @@ In this town, the sign tells you how many people live ^here. | champ(*SGN("WELCO
 It changes by ^itself. A baby's born, it goes up. | champ(*SGN("WELCOME", "POP. 413")) | | at 0,1.5,-0.6 2.6 | magic@itself ; ding@born ; chime@up
 Somebody moves away, it goes ^down. | champ(*SGN("WELCOME", "POP. 412")) | | at 0,1.5,-0.6 2.6 | tick@away ; thud@down
 It's never ^wrong. Not once in two hundred years. | rue() | papi proud * | up | heartbeat@wrong
+When Grandpa's sister ran away, the sign knew ^first. | champ(*SGN("WELCOME", "POP. 411")) | | at 0,1.5,-0.6 2.6 | tick ; heartbeat@first
 My job is to read it every ^morning. I'm nine. It's a good job. | champ() | moi proud wave | up | chime@morning ; boing@nine
 
 On Monday, it said four hundred and ^thirteen. | champ(*SGN("WELCOME", "POP. 413", x=-0.35)) | moi@0.72,0.1 confused r-30 | at 0,1.35,-0.3 5.4 | tick@Monday ; ding@thirteen
@@ -16,6 +17,7 @@ On Wednesday, ^fifteen. | champ(*SGN("WELCOME", "POP. 415")) | | at 0,1.5,-0.6 2
 So the mayor counted everybody. Twice. We were four hundred and ^twelve. | place() | maire@0 worried point | up | tick ; tick@Twice ; heartbeat@twelve
 Three people were living here. And we'd never ^seen them. | KI() | maman scared * | cl | heartbeat ; sting@seen
 That night, everybody locked their ^doors. | nrue() | | at 0,1.6,-2 5.4 | click ; click@locked ; thud@doors
+We put chairs against the windows. Nobody ^slept. | KI() | maman scared look_around | up | thud@chairs ; heartbeat@slept
 But that's not what ^scares me. | LIT() | moi worried | cl | heartbeat@scares
 What scares me is this morning. The sign's back to four hundred and ^twelve. | champ(*SGN("WELCOME", "POP. 412")) /OVERCAST | | at 0,1.5,-0.6 2.6 | tick ; sting@twelve
 "Great!" said the mayor. "They're ^gone!" | place() | maire happy * cheer | up | chime ; confetti@gone

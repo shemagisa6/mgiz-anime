@@ -10,10 +10,12 @@ In this town, we keep our screams in ^jars. | CAVE() | moi smile hold | up | hoo
 You're angry? You take a jar. You ^scream. You close the lid. | CL(*JAR(0, -1.0, 1.0, "#ff7a5a", 1.7)) | | at 0,1.3,-1 2.7 | tick ; shake@scream ; click@lid
 And after that, it's gone. You feel ^great. | rue() | maman happy | up | chime ; ding@great
 So nobody yells here. The teacher's ^sweet. The baker sings. | rue() | prof@-.5 happy ; boulanger@.5 happy dance | two | chime@sweet ; boing@sings
+Even the dogs are ^calm. | champ() | papi smile | up | chime@calm
 And all the jars go down to the ^basement. | CAVE() | | at 0,1.4,-3.9 3.6 | creak@jars ; heartbeat@basement
 My grandma's has a jar from every single ^Monday of her life. | KI() | mamie smug * | cl | tick ; boing@Monday
 
 There's one rule. Never open somebody ^else's. | CAVE() | maman worried * point_up | up | heartbeat ; sting@else's
+You don't know what's in there. You don't know how ^loud. | CAVE() | maman worried * | cl | creak@there ; heartbeat@loud
 Yesterday, I was looking for the ^jam. | CAVE() | moi think | up | tick@jam
 And way in the back, I found one with ^dust on it. And a label. | CL(*JAR(0, -1.0, 1.0, "#9ad0ff", 1.7), B(0, -0.68, 0.5, 0.2, 0.02, 1.15, "#f8f4e0")) | | at 0,1.3,-1 2.6 | heartbeat@back ; tick@dust ; sting@label
 It had my name on it. In my mom's ^writing. | CAVE() | moi confused | cl | heartbeat@name ; sting@writing

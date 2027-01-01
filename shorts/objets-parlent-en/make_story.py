@@ -10,6 +10,7 @@ In this town, your ^things can talk. | KI(*MUG(0, -1.75, 0.94, 0.9)) | moi@0,-2.
 Your mug says good ^morning. | CL(*MUG(0, -1.0, 0.95, 1.2)) | | at 0,1.25,-1 2.2 | chime@morning
 Your fridge knows what you did last ^night. | KI(*FRI()) | | at 0,1.6,-3.4 3.8 | tick ; boing@night
 And your left shoe hates your right ^shoe. | CL(*SHOE(-0.25, -1.0, 0.95), *SHOE(0.25, -1.0, 0.95)) | | at 0,1.1,-0.8 2.3 | boing@hates ; boing@shoe
+My toothbrush sings. It's really ^bad. We don't tell it. | KI() | moi embarrassed | up | chime@sings ; boing@bad
 It's nice. It's never quiet. You're never really ^alone. | KI() | moi happy | up | chime ; hearts@alone
 
 There's just one thing they ^don't do. | KI() | maman worried * | up | heartbeat@don't
@@ -17,6 +18,7 @@ They don't talk about the people who lived here ^before. | KI() | maman worried 
 "Who had this room before me?" I asked my ^bed. | LIT() | moi@0,-2.4 y.42 confused sit * | up | tick@bed
 "^Nobody," said my bed. Way too fast. | LIT(*FACE(0, -1.42, 0.35, 1.8)) | | at 0,0.7,-1.8 2.8 | boing@Nobody ; heartbeat@fast
 I asked the closet. The closet closed its ^door. | LIT() | moi confused | up | thud@closed ; creak@door
+I asked the rug. It just pretended to be a ^rug. | LIT() | moi bored | cl | tick ; boing@rug
 I asked my night light. It started to ^shake. | LIT(glow(0, -1.5, 0.3, 0.42, 0.3, 0.8, "#ffd080", 1.2), *FACE(0, -1.33, 1.05, 0.9, True), B(0, -1.5, 0.4, 0.8, 0.4, 0, "#6a4a30")) | | at 0,1.0,-1.5 2.2 | tick ; heartbeat@shake ; sting
 "Please," it said. "Don't make me ^say it." | LIT(glow(0, -1.5, 0.3, 0.42, 0.3, 0.8, "#ffd080", 1.2), *FACE(0, -1.33, 1.05, 0.9, True), B(0, -1.5, 0.4, 0.8, 0.4, 0, "#6a4a30")) | | at 0,1.05,-1.5 1.5 | heartbeat ; sting@say
 So I waited for everybody to be asleep. And I went to see the ^mirror. | NOIR(B(0, -4.0, 1.2, 2.2, 0.1, 0.4, "#c8a050"), B(0, -3.93, 1.0, 2.0, 0.04, 0.5, "#8aa0b8")) | moi@0,-2.4 r180 worried tiptoe | full | tick ; heartbeat@mirror

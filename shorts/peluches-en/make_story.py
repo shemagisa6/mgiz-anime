@@ -16,10 +16,12 @@ In the morning, there's always one ^missing. | LIT(*PEL(-0.42, -1.2, **ELE), *PE
 Your parents say it's under the bed. It's ^never under the bed. | LIT() | maman smile shrug | up | tick ; heartbeat@never
 
 I had twelve. ^Now I have three. | LIT(*PEL(-0.5, -1.2, **RAB), *PEL(0, -1.1, one=True), *PEL(0.5, -1.2, **CRO)) | moi@0,-2.0 sad | full 1.0 | tick@twelve ; thud@Now
+I used to think I just ^lost them. Everybody does. | LIT() | moi sad shrug | up | tick ; heartbeat@lost
 The rabbit. The crocodile. And ^Mister Buttons. | LIT(*PEL(0, -1.2, 0.5, s=1.4, one=True)) | | at 0,1.05,-1.1 2.6 | tick ; tick@crocodile ; chime@Mister
 He's old. He's missing an eye. He's been mine since I was ^born. | LIT(*PEL(0, -1.2, 0.5, s=1.4, one=True)) | | at 0,1.3,-1.1 1.9 | tick ; hearts@born
 Last night, I only ^pretended to sleep. | LIT() | moi@0,-2.7 y.55 sleepy lie | bed | tick ; heartbeat@pretended
 At midnight, I heard little feet on the ^floor. | LIT() | moi@0,-2.7 y.55 scared lie | bed | bell@midnight ; tick ; tick@feet
+They climbed down off the bed, one by ^one. I didn't breathe. | LIT() | moi@0,-2.7 y.55 scared lie | bed | tick ; tick@bed ; tick@one ; heartbeat@breathe
 "All in favor?" said the ^rabbit. | LIT(*PEL(0, -1.2, 0.5, s=1.5, arm=True, **RAB))/NIGHT | | at 0,1.4,-1.1 2.9 | sting@rabbit
 The crocodile put his hand ^up. | LIT(*PEL(0, -1.2, 0.5, s=1.5, arm=True, **CRO))/NIGHT | | at 0,1.2,-1.1 2.3 | tick ; thud@up
 I thought it was Mister Buttons' ^turn. I was going to scream. | LIT() | moi@0,-2.7 y.55 scared lie | bed | heartbeat@turn ; sting@scream

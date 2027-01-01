@@ -9,12 +9,14 @@ go('''
 In this town, never count the ^stairs. | STAIR() | moi@0,-0.6 r180 worried walk | at 0,1.4,-1.2 4.6 | hook "DON'T COUNT" ; tick ; sting@stairs
 If you count them, there's always one ^more. | STAIR() | | at 0,0.9,-2 3.8 | thud ; thud@always ; sting@more
 Nobody counts. We hum. We sing. The mailman ^screams. | rue() | papi happy * dance | up | chime@sing ; boing@screams
+Our elevator's been broken since ^forever. Nobody wants to fix it. | STAIR() | moi@0,-0.6 worried shrug | up | thud@broken ; heartbeat@fix
 My building has four floors. Everybody ^knows that. | rue(P("house", 0, -3.2, w=4, d=2)) | moi@0,0 smile point_up | full | tick ; ding@knows
 
 But yesterday, I was tired. And I ^forgot to hum. | STAIR() | moi@0,-0.6 sleepy walk | up | tick ; heartbeat@forgot
 One. Two. Three. My feet were counting by ^themselves. | STAIR() | moi@0,-0.6 bored walk | full .95 | thud ; thud@Two ; thud@Three ; sting@themselves
 Floor one. Floor two. Floor ^three. | DOOR(3) | | at 0,1.5,-4 3.2 | ding ; ding@two ; ding@three
 Floor four. My floor. But the stairs kept ^going up. | STAIR() | moi@0,-0.6 confused | cl | ding@four ; heartbeat ; creak@going
+I should've ^stopped. I know. But my feet just went. | STAIR() | moi@0,-0.6 scared walk | full .95 | heartbeat@stopped ; thud@feet ; thud@went
 There was a floor ^five. | DOOR(5, c="#8a2a2a") | | at 0,1.6,-4 2.8 | thud@five ; sting ; shake@five
 One door. It was warm. And it smelled like my mom's ^pancakes. | DOOR(5, c="#8a2a2a") | moi@0,-2.4 amazed | cl | heartbeat@warm ; chime@pancakes
 "You're home early!" said a voice. It was ^Mom's voice. | DOOR(5, glow(0, -4.0, 1.3, 0.05, 0.05, 0.0, "#ffd080", 1.5), c="#8a2a2a") | moi@0,-2.4 smile | up | chime ; heartbeat@voice ; sting@Mom's

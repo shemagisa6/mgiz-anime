@@ -10,6 +10,8 @@ Little words. Funny words. ^Big words. | rue(*w("WATERMELON", 0, 0.7, 0, 3, 1.15
 And every night, you have to sweep them ^up. | LIT(*pile("NO", "YES", "WHY", "SO", "BED", "OK")) | maman@0,-1.9 bored sweep | full | tick ; pop@up
 
 My teacher talks so much, we need a ^shovel. | ECO(*sum([w(["MATH", "AND", "SO", "THEN", "ALSO", "PAGE 9"][i % 6], -0.8 + 0.4 * (i % 5), -1.7 + 0.12 * (i % 3), 0.27 * (i // 5), i) for i in range(20)], [])) | prof@0,-2.6 happy * | full 1.05 | thud@much ; boing@shovel
+My little sister just learned to talk. There's a ^NO on every step. | LIT(*w("NO", -0.5, -1.0, 0, 0), *w("NO", 0.1, -0.9, 0, 2), *w("NO", 0.5, -1.3, 0, 1)) | moi@0,-1.9 laugh | full | thud ; boing@NO
+And after a big fight, you can't even open the ^door. | LIT(*pile("NO", "YES", "WHY", "SO", "BED", "OK")) | papa@0,-1.9 worried | full | thud@fight ; creak@door
 Whispers are tiny. You find them in your ^socks. | LIT(*w("PSST", 0.1, -1.0, 0.0, 1, 0.7), *w("SHH", -0.4, -1.1, 0.0, 2, 0.6)) | moi@0,-1.7 surprised bow | full | tick@tiny ; boing@socks
 But be careful. If you throw a word in the trash, it's like you ^never said it. | rue(P("bucket", 0.55, 0.3)) | maire@0,0 smug sweep | full | thud@trash ; heartbeat@never
 

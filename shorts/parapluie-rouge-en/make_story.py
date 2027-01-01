@@ -11,12 +11,14 @@ Black ones are fine. Blue ones are ^fine. | RUE(*UMB(c="#3a6ad8")) | papi smile 
 But if it's raining, and somebody holds out a red one, you say, "No, thank you. I ^like the rain." | RUE() | maman worried * | cl | rain ; heartbeat@red ; tick@like
 And you ^walk. You don't run. It's rude to run. | RUE() | prof scared walk | up | rain ; heartbeat@walk ; tick@rude
 Half this town's got a ^cold. | RUE() | boulanger sad | cl | rain ; boing@cold
+My grandma's had the same cold since ^March. | KI() | mamie sad | up | tick ; boing@March
 
 I was waiting for the ^bus. It was pouring. | RUE() | moi sad | up | rain ; tick@bus ; thud@pouring
 I was so ^cold. I couldn't feel my fingers. | RUE() | moi sad shiver | up | rain ; heartbeat@cold
 And then I wasn't getting ^wet anymore. | RUE(*UMB(y=1.62)) | moi confused | up 1.2 | heartbeat ; sting@wet
 There was something red over my ^head. | RUE(*UMB(y=1.62)) | moi scared | cl 1.1 | heartbeat@red ; sting@head
 I looked ^down. I could see his shoes. | RUE() | omb@0 idle | at 0,0.3,0.1 2.4 | rain ; heartbeat@down ; sting@shoes
+They were ^dry. In all that rain. | RUE() | omb@0 idle | at 0,0.25,0.1 1.9 | rain ; sting@dry
 "No, thank you," I said. "I like the ^rain." | RUE(*UMB(y=1.62)) | moi scared * | cl | heartbeat@No ; heartbeat@rain
 He didn't ^move. | RUE(*UMB()) | omb idle | up 1.2 | rain ; heartbeat ; sting@move
 "I ^said," I said. "I like the rain." | RUE(*UMB(y=1.62)) | moi scared * | cl .9 | heartbeat@said

@@ -6,6 +6,7 @@ go('''
 In this town, the newspaper comes one day ^early. | NP("CAKE FALLS", "ON MAYOR") | | at 0,1.4,-1 5.2 | hook "TOMORROW'S NEWS" ; thud ; sting@early
 So on Monday, you read about ^Tuesday. | rue() | papa happy hold | up | tick@Monday ; ding@Tuesday
 It's really ^useful. My dad brings an umbrella before it rains. | rue() | papa proud | cl | chime@useful ; boing@umbrella
+My mom only reads the ^sales. | KI() | maman happy | up | ding@sales
 Yesterday it said: Cake Falls on ^Mayor. | NP("CAKE FALLS", "ON MAYOR") | | at 0,1.4,-1 5 | tick@Yesterday ; boing@Mayor
 So he stayed ^home. All day. In a helmet. | KI() | maire scared look_around | up | thud@home ; boing@helmet
 It was his ^birthday. We brought him a cake. | KI(*cake(0, -1.8, 0.95, 1.2, 6)) | maire shocked | at 0,1.5,-1.9 4 | ding@birthday ; thud@cake ; shake@cake
@@ -13,6 +14,7 @@ You can't ^change it. Nobody's ever changed it. | rue() | prof worried headshake
 
 I'm the one who delivers ^them. I get up at five. I never look. | rue()/MORNING | moi happy walk | full | bell@five ; tick@look
 Today, I ^looked. | rue()/MORNING | moi shocked hold | up | heartbeat ; sting@looked
+It was right there, on the ^front page. | rue()/MORNING | moi worried | cl | heartbeat@front
 Local boy, ^missing. | NP("LOCAL BOY", "MISSING") | | at 0,1.4,-1 5 | thud@Local ; sting@missing
 There was a ^picture. | NP("LOCAL BOY", "MISSING", pic=1) | | at 0,1.3,-1 4.6 | heartbeat@picture ; shake@picture
 It was ^me. | rue()/MORNING | moi shocked | cl | thud@me ; sting

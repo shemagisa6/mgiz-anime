@@ -17,9 +17,11 @@ The other one's always ^moving. | PK(a=-22) | | at 0.5,1.0,-1 5.4 | creak@other 
 There's no wind. There's nobody on ^it. It's been going since before my dad was born. | PK(a=18) | | at 1.0,0.9,-0.8 5 | heartbeat@wind ; creak@it ; sting@born
 You don't sit on it. You don't touch it. You just say, "^Hi, Violet." | champ() | mamie smile wave * | up | thud@sit ; thud@touch ; chime@Violet
 Everybody does. The mailman does. The dogs ^do. | champ() | papi happy wave | up | tick@mailman ; boing@dogs
+My dad says it without even looking ^up. | champ() | papa neutral wave | up | tick ; boing@up
 I asked my grandma who Violet ^was. She just changed the subject to soup. | KI() | mamie worried | cl | heartbeat@Violet ; boing@soup
 
 On Friday, there was a new kid. His name was ^Brad. | champ() | lucas smug cross_arms | up | bell@Friday ; boing@Brad
+He came from the ^city. They don't have a Violet there. | champ() | lucas smug look_around | up | tick@city ; heartbeat@Violet
 "That's stupid," said Brad. "It's a ^swing." | champ() | lucas smug * | cl | thud@swing
 "^Don't," I said. | champ() | moi scared * | cl | heartbeat ; sting@Don't
 And he grabbed ^it. | PK() | lucas@.75,-0.4 r160 smug reach | at 0.4,1.3,-0.8 4.6 | thud@grabbed ; shake@it

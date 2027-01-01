@@ -7,14 +7,17 @@ LOOKS = {"CP": "DAY_SUN", "NCP": "NIGHT"}
 go('''
 In this town, a giant claw comes down from the ^sky. | CP(2.4) | | at 0,2.3,-1.6 6.2 | hook "DON'T MOVE" ; creak ; sting@sky
 Once a month. Always on a ^Friday. It takes one person. | CP(2.1) | | at 0,2.1,-1.6 5.2 | bell@Friday ; thud@takes
+We close the shops. We hold on to ^trees. | place() | maire scared | up | click@shops ; creak@trees
 It hangs there. It ^wobbles. Everybody freezes. | place() | boulanger@-.5 scared ; prof@.5 scared | two | creak@wobbles ; heartbeat@freezes
 Then it drops, and it closes, and it ^misses. | CP(1.5, op=0) | | at 0,1.7,-1.6 4.8 | thud@drops ; click@closes ; boing@misses
 It nearly always misses. It's really ^bad at this. | rue() | papi laugh | up | boing@bad
 It got my uncle by the ^pants once. It dropped him. He lost the pants. | rue() | papa embarrassed | full | thud@dropped ; boing@pants
+He still wears two ^belts. And a rope. | rue() | papa embarrassed walk | up | tick@belts ; boing@rope
 
 Nobody knows who's ^playing. | nplace() | maire worried look_around | up | heartbeat ; sting@playing
 But my grandma says that when she was little, you could hear the ^coins. | KIN() | mamie sad * | up | ding ; ding@coins
 Today's Friday. It came down over the ^school. | CP(2.6) | | at 0,2.3,-1.6 5.6 | bell@Friday ; creak@school
+We were at recess. Nobody ^moved. The ball just rolled away. | champ() | lea@-.5 scared ; moi@.5 scared | two | heartbeat@moved ; tick@ball
 It didn't wobble. | CP(2.4) | | at 0,2.3,-1.6 4.6 | heartbeat ; sting
 It went straight for my best ^friend. | rue() | lea scared | cl | thud@straight ; heartbeat@friend
 And it didn't ^miss. | CP(1.9, op=0) | lea@0,-1.6 scared dangle y.5 | at 0,1.7,-1.6 4.8 | click ; thud@miss ; shake@miss
