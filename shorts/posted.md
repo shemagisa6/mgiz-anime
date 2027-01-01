@@ -127,6 +127,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-07 | 15:30 | FILM LONG : In this town, somebody always has to watch the man on the hill 👁️ | Full Story | YT post_e068e33d4ddee024 (envoi programmé le 01/01 à 09:55 UTC, puis public à l'heure) |
 | 2027-01-08 | 15:30 | FILM LONG : In this town, one game of hide and seek never ended 🌳 | Full Story | YT post_59962935bc5145ee (envoi programmé le 01/01 à 10:00 UTC, puis public à l'heure) |
 | 2027-01-16 | 12:15 | In this town, everyone has strings 🪢 (Part 1) | YT post_5e57fc804b639af4 (envoi programmé le 01/01 à 10:05 UTC, puis public à l'heure) |
+| 2027-01-16 | 17:15 | In this town, the scarecrow moves every night 🌽 (Part 1) | YT post_b876650d2da77c58 (envoi programmé le 02/01 à 10:10 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
