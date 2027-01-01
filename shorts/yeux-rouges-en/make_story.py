@@ -20,8 +20,10 @@ shot("She says the light", SAL(), "INDOOR_WARM", [A("maman_l", [0, -1.9], talk=T
 shot("I believed it for", SAL(), "INDOOR_WARM", [A("moi", [0, -1.8], do="nod", face="neutral")], up("moi"), [], [N("tick", "a year")])
 shot("Then one morning I", NOIR(door(0.3, open=0.3, glow="#ffd884")), "MORNING", [A("moi", [0, -2.7], yaw=180, do="tiptoe", face="worried")], X([1.0, 1.7, 0.6], [0.1, 1.2, -3.4], [0.8, 1.6, -0.1]), [], [N("creak", "got up early")])
 shot("And I heard her", KI(), "MORNING", [A("maman_l", [-0.6, -2.4], yaw=40, talk=True, do="talk", face="sad")], X([1.6, 1.8, 1.4], [-0.1, 1.4, -2.0], [1.2, 1.7, 0.9]), [], [N("heartbeat", "Alone")])
-CUPS = X([0.5, 1.75, 0.3], [0, 1.0, -1.5], [0.3, 1.6, -0.1])
-shot("There were two cups", KI(), "MORNING", [], CUPS, [], [N("ding", "Hers"), N("ding", "and Dad's")])
+CUPS = X([0.35, 1.75, 0.35], [0, 1.12, -1.5], [0.2, 1.62, -0.05])
+MG = lambda x, c, z=-1.5, s=1.0: [B(x, z, 0.34 * s, 0.38 * s, 0.32 * s, 0.96, c), B(x, z, 0.26 * s, 0.02, 0.24 * s, 0.96 + 0.375 * s, "#3a1e10"), B(x + 0.22 * s, z, 0.1 * s, 0.2 * s, 0.08 * s, 1.04, c)]
+KM = lambda *p: R("home", P("table", 0, -1.6, w=1.9, d=0.9), *p, bare=True, wall="#e8d0a0")
+shot("There were two cups", KM(*MG(-0.23, "#c85a5a", s=.66), *MG(0.17, "#4a8a5a", s=.66)), "MORNING", [], CUPS, [], [N("ding", "Hers"), N("ding", "and Dad's")])
 shot("Dad was sitting there", KI(P("chair", 0.6, -2.5)), "MORNING", [A("papa", [0.6, -2.4], do="sit", face="smile"), A("maman_l", [-0.6, -2.4], face="sad")], X([0, 1.7, 1.7], [0, 1.35, -2.2], [0, 1.6, 1.2]), [], [N("chime", "sitting there")])
 shot("He looked a little", KI(P("chair", 0, -2.5)), "MORNING", [A("papa", [0, -2.4], do="sit", face="sleepy")], X([0.1, 1.5, 0.3], [0, 1.3, -2.4], [0.05, 1.45, -0.2]), [], [N("tick", "little tired")])
 shot("He asked her Honey", KI(P("chair", 0, -2.5)), "MORNING", [A("papa", [0, -2.4], do="sit", talk=True, face="worried")], X([0.1, 1.5, 0.0], [0, 1.3, -2.4], [0.05, 1.45, -0.4]), [], [N("heartbeat", "Am I okay")])
@@ -29,7 +31,7 @@ shot("And Mom said Of", KI(), "MORNING", [A("maman_l", [0, -2.4], talk=True, fac
 shot("A tear came down", KI(), "INDOOR_COOL", [A("maman_l", [0, -2.4], face="cry")], X([0.1, 1.8, -0.3], [0, 1.7, -2.4], [0.05, 1.75, -0.8]), [], [N("ding", "A tear")])
 WD = [B(0, -3.0, 1.9, 1.7, 0.05, 0.9, "#1a2a3e"), *[B(sx * 0.98, -2.97, 0.1, 1.8, 0.1, 0.85, "#7a4a2a") for sx in (-1, 1)], B(0, -2.97, 2.05, 0.1, 0.1, 2.6, "#7a4a2a"), B(0, -2.97, 2.05, 0.1, 0.1, 0.85, "#7a4a2a")]
 shot("And in the window", NOIR(*WD), "DARK", [A("maman_r", [0, -2.75], face="sad", scale=0.9)], X([0.4, 1.7, -0.4], [0, 1.55, -2.9], [0.2, 1.65, -0.9]), [F("shake", "They were red", dur=0.3, amount=0.03)], [N("sting", "They were red")])
-shot("And I looked at", KI(), "INDOOR_COOL", [], X([0.75, 1.6, -0.3], [0.5, 1.02, -1.5], [0.62, 1.4, -0.8]), [], [N("heartbeat", "It was full"), N("sting", "always full")])
+shot("And I looked at", KM(*MG(0, "#4a8a5a", s=.85)), "INDOOR_COOL", [], X([0.25, 2.0, -0.2], [0, 1.18, -1.5], [0.15, 1.85, -0.6]), [], [N("heartbeat", "It was full"), N("sting", "always full")])
 shot("I thought about it", NOIR(), "INDOOR_COOL", [A("moi", [0, -1.8], do="think", face="worried")], cl("moi", 1.1), [], [N("tick", "about it")])
 shot("Dad never opens doors", NOIR(door(0.3)), "INDOOR_COOL", [A("papa", [0.3, -3.2], yaw=180)], X([1.1, 1.7, -0.2], [0.3, 1.4, -4.0], [0.9, 1.6, -0.7]), [], [N("thud", "opens doors")])
 shot("Nobody at school ever", R("school"), "INDOOR_COOL", [A("papa", [0, -2.0], do="wave", face="happy"), A("lea", [-0.9, -1.4], yaw=-40, face="bored"), A("prof", [1.0, -1.6], yaw=40, face="neutral")], two(-1.8, 1.7, 0.25), [], [N("tick", "says hi")])
