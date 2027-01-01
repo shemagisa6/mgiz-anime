@@ -149,3 +149,11 @@ short derniere-sortie-en 1
 short fevrier30-en 1
 short chien-minute-en 1
 short maison-respire-en 1
+short coeur-lampe-en 1
+short boule-neige-en 1
+short babyphone-en 1
+short chaussures-en 1
+short train-minuit-en 1
+short cent-ans-en 1
+short brocante-en 1
+short grille-en 1
