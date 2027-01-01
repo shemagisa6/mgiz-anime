@@ -8,7 +8,7 @@ shot(0, rue(), "OVERCAST", [A("moi", [0, 0.2], face="cry", do="sad")], X([0.2, 1
 shot("One tear one drop", rue(), "DAY_SUN", [A("lea", [0, 0], face="cry")], cl("lea", 1.1), [], [N("ding", "one drop")])
 shot("A bad grade a", R("school"), "OVERCAST", [A("lea", [0, -2.0], do="hold", holds="letter", face="sad")], up("lea", 0.15), RA, [N("tick", "little shower")])
 shot("A broken heart and", rue(*EAU(0.4), B(0, -0.5, 1.7, 0.5, 1.0, 0.3, "#9a6a3a"), B(0, -0.5, 1.5, 0.06, 0.8, 0.76, "#6b4226"), B(-0.6, -0.8, 0.08, 2.4, 0.08, 0.5, "#6b4226"), B(-0.25, -0.85, 0.65, 1.2, 0.04, 1.6, "#f4f0e6")), "OVERCAST", [A("papi", [0.3, -0.5], y=0.45, face="cry")], X([0.5, 1.7, 4.4], [0.05, 1.3, -0.5], [0.4, 1.6, 3.8]), RA, [N("boing", "a boat")])
-shot("So here being sad", place(P("sign", 0, -0.6, text="NO CRYING")), "DAY_SUN", [], X([0.3, 1.6, 3.2], [0, 1.85, -0.6], [0.1, 1.7, 2.4]), [], [N("thud", "the law")])
+shot("So here being sad", place(P("sign", 0, -0.6, text="NO CRYING")), "DAY_SUN", [], X([0.3, 1.6, 4.3], [0, 1.75, -0.6], [0.1, 1.65, 3.7]), [], [N("thud", "the law")])
 shot("When you start to", SAL(door(0.3, open=0.8)), "INDOOR_WARM", [A("homme", [-0.5, -2.8], face="neutral"), A("clown", [0.6, -2.7], do="dance", face="happy")], two(-2.7, 1.6, 0.3), [], [N("thud", "your house"), N("boing", "a clown")])
 shot("Nobody likes the clown", SAL(), "DARK", [A("clown", [0, -1.8], face="evil", do="wave")], cl("clown", 1.15), [], [N("sting", "the clown"), N("boing", "it works")])
 shot("For ten years we", dict(type="field", pieces=[]), "DAY_SUN", [A("lea", [-0.5, 0], do="dance", face="happy"), A("papi", [0.6, -0.2], do="dance", face="happy")], two(0, 1.6, 0.2), [F("sparkles")], [N("chime", "but sun")])
