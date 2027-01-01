@@ -13,3 +13,5 @@ Uplika garde un fichier 48 h : ne faire `media_presign` que moins de 48 h avant 
 | dernier-dort-en | oui | |
 | mots-tombent-en | oui | |
 | trouves-en | oui | |
+| zip-en | oui | 20 images noires voulues (on entre dans le noir) |
+| remontoir-en | oui | |
