@@ -142,6 +142,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-20 | 17:15 | In this town, gravity stops every day at three 🪐 (Part 1) | YT post_50360bd2d5abff7b (envoi programmé le 03/01 à 10:20 UTC, puis public à l'heure) |
 | 2027-01-20 | 19:15 | In this town, your monster comes with a contract 👹 (Part 1) | YT post_2176b31949e8eb2f (envoi programmé le 03/01 à 10:25 UTC, puis public à l'heure) |
 | 2027-01-21 | 12:15 | In this town, never say good night 🌙 (Part 1) | YT post_9a7d10377f8561b2 (envoi programmé le 03/01 à 10:30 UTC, puis public à l'heure) |
+| 2027-01-21 | 17:15 | In this town, the moon opens its eye once a year 🌕 (Part 1) | YT post_095b5d9c9820144e (envoi programmé le 03/01 à 10:35 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
@@ -153,3 +154,5 @@ Note 2026-12-24 : Miguel ne veut plus d'envoi sur TikTok. Cadeau P1 et Pluie P2 
 Note 2026-12-25 : Miguel veut de nouveau TikTok, toutes les vidéos. Suivi dans `shorts/tiktok.md`.
 
 Note 2026-12-30 : Miguel ne veut plus de TikTok, seulement YouTube, avec un film long (16:9) par jour à 15 h 30 Toronto à partir du 01/01.
+
+Note 2026-12-31 : Miguel arrête les films longs. Les 8 déjà faits sortent du 1er au 8 janvier, ensuite seulement des Shorts.
