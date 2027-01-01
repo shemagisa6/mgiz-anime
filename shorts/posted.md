@@ -135,6 +135,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-18 | 12:15 | In this town, every kid gets a babysitter at ten 🕯️ (Part 1) | YT post_7938512b51af8850 (envoi programmé le 02/01 à 10:35 UTC, puis public à l'heure) |
 | 2027-01-18 | 17:15 | In this town, never put your tooth under your pillow 🦷 (Part 1) | YT post_7acfd97da802ba30 (envoi programmé le 02/01 à 10:40 UTC, puis public à l'heure) |
 | 2027-01-18 | 19:15 | In this town, we never build snowmen ⛄ (Part 1) | YT post_f4ff4daf0253ba08 (envoi programmé le 02/01 à 10:45 UTC, puis public à l'heure) |
+| 2027-01-19 | 12:15 | In this town, you see your own missing poster first 📌 (Part 1) | YT post_abfdd778d3de6d59 (envoi programmé le 02/01 à 10:50 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
