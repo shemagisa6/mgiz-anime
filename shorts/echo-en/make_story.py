@@ -17,7 +17,7 @@ The baker heard himself scream ^"fire!" | HI(*say("FIRE!", c="#ff7a4a")) | boula
 So he slept with ^nine buckets of water. | NOIR(P("bed", 0, -2.9), *[P("bucket", -1.2 + 0.4 * (i % 7), -1.5 - 0.35 * (i // 5)) for i in range(9)]) | boulanger@0,-2.7 y.55 worried lie | bed 1.6 | boing@nine ; thud@water
 
 I'm Jay. I go every day after ^school. | rue() | moi@-1.2 >1.2,0 happy walk | up | tick
-Usually, I just hear myself yell at my ^sister. | HI(*say("GIVE IT BACK!", x=0.12, w=1.25)) | moi@-.2,0.1 laugh laugh | at 0,1.9,-0.5 4.6 | bell ; boing@sister
+Usually, I just hear myself yell at my ^sister. | HI(*say("GIVE IT BACK!", x=0.0, w=1.1)) | moi@-.2,0.1 laugh laugh | at 0,1.9,-0.5 4.6 | bell ; boing@sister
 But yesterday, I heard ^nothing. | HI()/OVERCAST | moi@-.35,-0.5 r20 confused bow | at 0,1.1,-1.0 3.6 | sting@nothing
 Not a word. Not a ^breath. | = | moi worried | cl | heartbeat@word ; heartbeat@breath
 "Maybe you'll have a sore throat," said ^Dad. | KI() | papa smile * ; moi@-.6,-2.7 worried | two | tick@throat
@@ -31,7 +31,7 @@ He locked the doors. He took my ^shoes. | NOIR(P("door", 0.5, -4.2, lock=True), 
 So at midnight, I climbed out my ^window. | nrue(P("house", -0.4, -4.2, w=4, d=2.6, night=True)) | moi@0.6,-0.8 determined tiptoe | up 1.15 | creak@climbed ; bell@midnight
 I ran to the hill. I put my ear on the ^well. | NHI() | moi@-.35,-0.5 r20 worried bow | at 0,1.2,-1.0 4.4 | thud@ran ; heartbeat@well
 And I heard my ^dad. | NHI(*say("JAY!", c="#ff6a6a")) | moi@-.2,0.1 shocked | at 0,1.9,-0.5 4.4 | bell ; sting
-He was calling my name. Over and ^over. | NHI(*say("JAY!", -0.3, 3.0, c="#ff6a6a", w=0.9), *say("JAY!", 0.3, 2.62, c="#ff8a8a", w=1.1), *say("JAY!", -0.05, 2.15, c="#ffaaaa", w=0.8)) | moi@-.2,0.1 scared | at 0,1.9,-0.5 4.6 | bell@name ; bell@Over ; bell@over
+He was calling my name. Over and ^over. | NHI(*say("JAY!", -0.2, 2.9, c="#ff6a6a", w=0.8), *say("JAY!", 0.3, 2.62, c="#ff8a8a", w=1.1), *say("JAY!", -0.05, 2.15, c="#ffaaaa", w=0.8)) | moi@-.2,0.1 scared | at 0,1.9,-0.5 4.6 | bell@name ; bell@Over ; bell@over
 And his voice was coming from ^this hill. | NHI() | moi@-.4,-0.2 scared look_around | up | heartbeat ; sting@hill
 Then the ^wood cracked under my hands. | = | moi@-.45,-0.6 r20 shocked reach | at 0,1.2,-1.0 4.0 | creak@wood ; thud@cracked ; shake@cracked
 Subscribe for ^part two! | NHI() | | at 0,0.9,-1.6 3.4 | "PART 2?" ; thud
