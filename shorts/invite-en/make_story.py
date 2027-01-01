@@ -11,7 +11,7 @@ He helps with the ^dishes. Parents love him. | KI() | inv smile | up | ding@dish
 And he always brings the biggest ^gift. | CL(*GI()) | | at 0,1.2,-1 3.8 | thud@biggest ; ding@gift
 You say thank ^you. You put it in the garage. You never, ever open it. | rue() | maman worried point_up * | up | tick@you ; click@garage ; sting@never
 Our street's got ^ninety of them. | CL(*GI(s=.62), B(-0.75, -1.6, 0.9, 0.8, 0.7, 0, "#4a8ae0"), B(0.8, -1.7, 0.9, 1.0, 0.7, 0, "#5ac07a"), B(0.0, -1.7, 0.8, 0.6, 0.7, 0, "#ffb02a"), B(-0.6, -1.9, 0.7, 0.7, 0.7, 0.8, "#c86ae0"), B(0.75, -1.9, 0.7, 0.6, 0.6, 1.0, "#ff7a5a")) | | at 0,1.1,-1.3 4.2 | boing@ninety
-Sometimes, at night, one of them ^moves. | CL(*GI()) | | at 0,1.1,-1 3.0 | heartbeat@night ; sting@moves
+Sometimes, at night, one of them ^moves. | CL(*GI()) | | at 0,1.2,-1 4.2 | heartbeat@night ; sting@moves
 
 Yesterday, I turned ^nine. We had six kids, a cake, and a balloon dog. | KI(*cake(0, -1.9, 0.94, 0.8, 9)) | moi happy cheer | up | confetti@nine ; ding@cake
 I counted the ^hats. One, two, three, four, five, six. | KI() | moi happy point | cl | tick@hats ; tick@three ; tick@six

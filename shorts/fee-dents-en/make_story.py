@@ -17,7 +17,7 @@ I had a ^dream about somebody chewing. | LIT()/NIGHT | moi@0,-2.7 y.55 worried l
 And in the morning, there wasn't a ^dollar. | LITD/INDOOR_WARM | moi confused | up | chime@morning ; boing@dollar
 There were two ^teeth. | VIDE(*TTH(0.6, 1.3)["pieces"], B(-1.0, -1.0, 0.01, 0.01, 0.01, 0, "#000000")) | | at 0,1.5,-1 4 | heartbeat@two ; sting@teeth
 One was mine. The other one was ^bigger. | TTH(1.2, 0.9) | | at 0,1.4,-1 4 | tick@mine ; sting@bigger
-And it was ^sharp. | TTH(1.2, 0.9) | | at 0,1.4,-1 2.8 | sting@sharp
+And it was ^sharp. | TTH(1.2, 0.9) | | at 0,1.4,-1 3.9 | sting@sharp
 There was a note, in really neat ^handwriting. | LITD/INDOOR_WARM | moi worried hold | up | tick@note ; heartbeat@handwriting
 "Dear Sam. Please ^stop. I can't take these." | paper(["DEAR SAM,", "PLEASE STOP.", "I CAN'T TAKE", "THESE."], size=0.32) | | at 0,1.5,-1 4.6 | heartbeat@Dear ; sting@stop
 "They're not ^yours." | paper(["THEY'RE", "NOT YOURS."], size=0.32) | | at 0,1.5,-1 3.8 | sting@yours
