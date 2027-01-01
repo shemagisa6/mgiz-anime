@@ -140,6 +140,7 @@ Note : la limite YouTube d'Uplika était épuisée le 17 ; à la demande de l'ut
 | 2027-01-19 | 19:15 | In this town, you shrink when somebody ignores you 🤏 (Part 1) | YT post_2552705c78d4a5a3 (envoi programmé le 03/01 à 10:10 UTC, puis public à l'heure) |
 | 2027-01-20 | 12:15 | In this town, it rains when somebody cries 🌧️ (Part 1) | YT post_bf876a6c6ce3cb6f (envoi programmé le 03/01 à 10:15 UTC, puis public à l'heure) |
 | 2027-01-20 | 17:15 | In this town, gravity stops every day at three 🪐 (Part 1) | YT post_50360bd2d5abff7b (envoi programmé le 03/01 à 10:20 UTC, puis public à l'heure) |
+| 2027-01-20 | 19:15 | In this town, your monster comes with a contract 👹 (Part 1) | YT post_2176b31949e8eb2f (envoi programmé le 03/01 à 10:25 UTC, puis public à l'heure) |
 
 
 Note 2026-12-22 : le TikTok de miroirs P1 (post_3ad083676c0e4dc9) est parti en BROUILLON dans la boîte de réception TikTok (limite TikTok/Uplika des créateurs sur 24 h) → Miguel doit l'ouvrir dans l'app TikTok pour le publier.
