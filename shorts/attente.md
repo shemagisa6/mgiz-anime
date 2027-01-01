@@ -11,3 +11,5 @@ Uplika garde un fichier 48 h : ne faire `media_presign` que moins de 48 h avant 
 | fissures-en | oui | |
 | marche-en | oui | |
 | dernier-dort-en | oui | |
+| mots-tombent-en | oui | |
+| trouves-en | oui | |
