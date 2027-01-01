@@ -1,0 +1,1676 @@
+{
+ "title": "Here, you get one undo for your whole life ↩️",
+ "fps": 30,
+ "end_hold": 1.6,
+ "actor_speed": true,
+ "captions": {
+  "style": "word",
+  "highlight": [
+   "undo",
+   "life",
+   "ice",
+   "haircut",
+   "it",
+   "zero",
+   "Grandpa",
+   "laughed",
+   "notebook",
+   "undo",
+   "hand",
+   "car",
+   "word",
+   "ouch",
+   "day",
+   "hand",
+   "soup",
+   "you",
+   "Subscribe"
+  ]
+ },
+ "music": {
+  "level": 0.3
+ },
+ "vignette": 0.3,
+ "cast": {
+  "boulanger": {
+   "skin": "#f4cda8",
+   "shirt": "#f4f0e6",
+   "shirt_detail": "apron",
+   "shirt2": "#ffffff",
+   "pants": "#6a3a2a",
+   "hair": {
+    "style": "short",
+    "color": "#2a1a10"
+   },
+   "hat": {
+    "type": "chef"
+   },
+   "mustache": true
+  },
+  "gp": {
+   "skin": "#c68a5a",
+   "shirt": "#6a8a5a",
+   "shirt_detail": "vest",
+   "shirt2": "#e8dcc0",
+   "pants": "#5a4a3a",
+   "hair": {
+    "style": "side",
+    "color": "#e8e8e8"
+   },
+   "beard": "#e8e8e8",
+   "glasses": true
+  },
+  "maire": {
+   "skin": "#c68a5a",
+   "shirt": "#2a2a3a",
+   "shirt_detail": "tie",
+   "shirt2": "#c8323a",
+   "pants": "#2a2a3a",
+   "hair": {
+    "style": "side",
+    "color": "#1a1a1a"
+   },
+   "hat": {
+    "type": "tophat",
+    "color": "#1a1a22"
+   },
+   "mustache": "#1a1a1a",
+   "scarf": "#c8a83a"
+  },
+  "maman": {
+   "skin": "#c68a5a",
+   "shirt": "#6ab04a",
+   "shirt_detail": "open",
+   "shirt2": "#f6ecd8",
+   "pants": "#3a3a5a",
+   "hair": {
+    "style": "ponytail",
+    "color": "#3a2010"
+   }
+  },
+  "moi": {
+   "skin": "#c68a5a",
+   "shirt": "#e8503a",
+   "shirt_detail": "star",
+   "shirt2": "#ffe060",
+   "pants": "#3a4a6a",
+   "shoes": "#f4f4f4",
+   "hair": {
+    "style": "messy",
+    "color": "#3a2010"
+   },
+   "kid": true
+  },
+  "prof": {
+   "skin": "#8a5634",
+   "shirt": "#2a9a8a",
+   "shirt_detail": "collar",
+   "shirt2": "#f4f4f4",
+   "pants": "#3a3a4a",
+   "hair": {
+    "style": "bun",
+    "color": "#1a1210"
+   },
+   "glasses": true
+  }
+ },
+ "shots": [
+  {
+   "w": 0,
+   "set": {
+    "type": "street",
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       0
+      ],
+      "w": 0.86,
+      "h": 0.34,
+      "d": 0.1,
+      "y": 2.15,
+      "color": "#1a1a2a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.03
+      ],
+      "w": 0.8,
+      "h": 0.28,
+      "d": 0.08,
+      "y": 2.1799999999999997,
+      "color": "#4ad87a"
+     },
+     {
+      "type": "text",
+      "text": "UNDO: 1",
+      "at": [
+       0,
+       0.09
+      ],
+      "y": 2.32,
+      "w": 0.7,
+      "h": 0.2,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "face": "smile",
+     "do": "point_up"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.688,
+     1.866,
+     4.3
+    ],
+    "to": [
+     0.0,
+     1.35,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.344,
+      1.651,
+      3.182
+     ],
+     "to": [
+      0.0,
+      1.35,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "ONLY ONE",
+     "y": 0.08,
+     "size": 150,
+     "t": 0,
+     "dur": 2.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "w": 7,
+   "set": {
+    "type": "square",
+    "pieces": [],
+    "hour": 3,
+    "minute": 0
+   },
+   "look": "DAY_SUN",
+   "actors": [],
+   "cam": {
+    "from": [
+     5.0,
+     6.2,
+     -5.4
+    ],
+    "to": [
+     9,
+     8.0,
+     -13
+    ],
+    "fov": 44,
+    "end": {
+     "from": [
+      5.8,
+      6.8,
+      -7.0
+     ],
+     "to": [
+      9,
+      8.0,
+      -13
+     ],
+     "fov": 44
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 7
+    },
+    {
+     "kind": "bell",
+     "w": 11
+    },
+    {
+     "kind": "tick",
+     "w": 20
+    },
+    {
+     "kind": "magic",
+     "w": 21
+    }
+   ]
+  },
+  {
+   "w": 23,
+   "set": {
+    "type": "street",
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       0
+      ],
+      "w": 0.86,
+      "h": 0.34,
+      "d": 0.1,
+      "y": 2.15,
+      "color": "#1a1a2a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.03
+      ],
+      "w": 0.8,
+      "h": 0.28,
+      "d": 0.08,
+      "y": 2.1799999999999997,
+      "color": "#7a7a88"
+     },
+     {
+      "type": "text",
+      "text": "UNDO: 0",
+      "at": [
+       0,
+       0.09
+      ],
+      "y": 2.32,
+      "w": 0.7,
+      "h": 0.2,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "face": "bored",
+     "do": "facepalm"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.688,
+     1.866,
+     4.3
+    ],
+    "to": [
+     0.0,
+     1.35,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.344,
+      1.651,
+      3.182
+     ],
+     "to": [
+      0.0,
+      1.35,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 23
+    },
+    {
+     "kind": "boing",
+     "w": 34
+    }
+   ]
+  },
+  {
+   "w": 36,
+   "set": {
+    "type": "square",
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       0
+      ],
+      "w": 0.86,
+      "h": 0.34,
+      "d": 0.1,
+      "y": 2.75,
+      "color": "#1a1a2a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.03
+      ],
+      "w": 0.8,
+      "h": 0.28,
+      "d": 0.08,
+      "y": 2.78,
+      "color": "#7a7a88"
+     },
+     {
+      "type": "text",
+      "text": "UNDO: 0",
+      "at": [
+       0,
+       0.09
+      ],
+      "y": 2.92,
+      "w": 0.7,
+      "h": 0.2,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "maire",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "face": "embarrassed"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.7040000000000001,
+     2.278,
+     4.4
+    ],
+    "to": [
+     0.0,
+     1.75,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.35200000000000004,
+      2.058,
+      3.2560000000000002
+     ],
+     "to": [
+      0.0,
+      1.75,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "boing",
+     "w": 42
+    }
+   ]
+  },
+  {
+   "w": 43,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": false,
+    "pieces": [
+     {
+      "type": "table",
+      "at": [
+       0,
+       -2.0
+      ],
+      "w": 2.0,
+      "d": 0.9
+     },
+     {
+      "type": "cupboard",
+      "at": [
+       3.4,
+       -4.0
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -2.8
+      ],
+      "w": 0.86,
+      "h": 0.34,
+      "d": 0.1,
+      "y": 2.35,
+      "color": "#1a1a2a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -2.77
+      ],
+      "w": 0.8,
+      "h": 0.28,
+      "d": 0.08,
+      "y": 2.38,
+      "color": "#4ad87a"
+     },
+     {
+      "type": "text",
+      "text": "UNDO: 1",
+      "at": [
+       0,
+       -2.71
+      ],
+      "y": 2.52,
+      "w": 0.7,
+      "h": 0.2,
+      "color": "#ffffff"
+     }
+    ],
+    "wall": "#f0d8a0",
+    "window_x": -3.0
+   },
+   "look": "INDOOR_WARM",
+   "actors": [
+    {
+     "who": "maman",
+     "at": [
+      0.0,
+      -2.8
+     ],
+     "face": "smile"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.608,
+     2.1559999999999997,
+     1.0
+    ],
+    "to": [
+     0.0,
+     1.7,
+     -2.8
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.304,
+      1.966,
+      0.01200000000000001
+     ],
+     "to": [
+      0.0,
+      1.7,
+      -2.8
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "ding",
+     "w": 46
+    },
+    {
+     "kind": "heartbeat",
+     "w": 54
+    }
+   ]
+  },
+  {
+   "w": 55,
+   "set": {
+    "type": "street",
+    "pieces": [
+     {
+      "type": "bench",
+      "at": [
+       0,
+       -1.4
+      ],
+      "rot": 180
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -0.6
+      ],
+      "w": 0.86,
+      "h": 0.34,
+      "d": 0.1,
+      "y": 2.35,
+      "color": "#1a1a2a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -0.57
+      ],
+      "w": 0.8,
+      "h": 0.28,
+      "d": 0.08,
+      "y": 2.38,
+      "color": "#7a7a88"
+     },
+     {
+      "type": "text",
+      "text": "UNDO: 0",
+      "at": [
+       0,
+       -0.51
+      ],
+      "y": 2.52,
+      "w": 0.7,
+      "h": 0.2,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "gp",
+     "at": [
+      0.0,
+      -0.6
+     ],
+     "face": "smile"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.7040000000000001,
+     2.028,
+     3.8000000000000003
+    ],
+    "to": [
+     0.0,
+     1.5,
+     -0.6
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.35200000000000004,
+      1.808,
+      2.656
+     ],
+     "to": [
+      0.0,
+      1.5,
+      -0.6
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 55
+    },
+    {
+     "kind": "thud",
+     "w": 59
+    }
+   ]
+  },
+  {
+   "w": 60,
+   "set": {
+    "type": "street",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      -0.45,
+      0.0
+     ],
+     "yaw": 15.0,
+     "face": "smile",
+     "talk": true
+    },
+    {
+     "who": "gp",
+     "at": [
+      0.45,
+      0.0
+     ],
+     "yaw": -15.0,
+     "face": "smile"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": [
+     0.0,
+     0.0
+    ],
+    "move": "push_in",
+    "yaw": 0,
+    "dist": 1.43,
+    "aim_y": 0.15
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 60
+    }
+   ]
+  },
+  {
+   "w": 67,
+   "set": {
+    "type": "street",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "gp",
+     "at": [
+      0,
+      0.0
+     ],
+     "face": "happy",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2552083333333333,
+     1.749375,
+     1.8229166666666665
+    ],
+    "to": [
+     0,
+     1.64,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.09114583333333333,
+      1.6946875,
+      1.5312499999999998
+     ],
+     "to": [
+      0,
+      1.64,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "boing",
+     "w": 67
+    },
+    {
+     "kind": "tick",
+     "w": 67
+    }
+   ]
+  },
+  {
+   "w": 75,
+   "set": {
+    "type": "street",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      -0.9,
+      0.1
+     ],
+     "yaw": 27,
+     "face": "laugh",
+     "do": "laugh"
+    },
+    {
+     "who": "boulanger",
+     "at": [
+      0.0,
+      -0.3
+     ],
+     "face": "laugh",
+     "do": "laugh"
+    },
+    {
+     "who": "prof",
+     "at": [
+      0.9,
+      0.0
+     ],
+     "yaw": -27,
+     "face": "laugh",
+     "do": "laugh"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": [
+     0.0,
+     -0.06666666666666667
+    ],
+    "move": "push_in",
+    "yaw": 0,
+    "dist": 1.5,
+    "aim_y": 0.15
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "boing",
+     "w": 75
+    },
+    {
+     "kind": "boing",
+     "w": 80
+    },
+    {
+     "kind": "heartbeat",
+     "w": 83
+    }
+   ]
+  },
+  {
+   "w": 84,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a86a8",
+    "window_x": -2.2
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -1.7
+     ],
+     "face": "surprised",
+     "holds": "book",
+     "do": "hold"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.41015625000000006,
+     1.44578125,
+     1.2296875
+    ],
+    "to": [
+     0.0,
+     1.27,
+     -1.7
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.146484375,
+      1.357890625,
+      0.7609375
+     ],
+     "to": [
+      0.0,
+      1.27,
+      -1.7
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "creak",
+     "w": 89
+    }
+   ]
+  },
+  {
+   "w": 90,
+   "set": {
+    "type": "room",
+    "style": "hall",
+    "furnish": false,
+    "night": true,
+    "wall": "#3a3a52",
+    "floor": "#3a3a44",
+    "window_x": 30,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -1.0
+      ],
+      "w": 1.5,
+      "h": 1.9,
+      "d": 0.04,
+      "y": 0.4,
+      "color": "#f8f0d8"
+     },
+     {
+      "type": "text",
+      "text": "MY UNDO",
+      "at": [
+       0,
+       -0.96
+      ],
+      "y": 1.95,
+      "w": 1.2,
+      "h": 0.26,
+      "color": "#c82a2a"
+     },
+     {
+      "type": "text",
+      "text": "June 4th, 8:15",
+      "at": [
+       0,
+       -0.96
+      ],
+      "y": 1.55,
+      "w": 1.2,
+      "h": 0.18,
+      "color": "#2a2a3a"
+     }
+    ]
+   },
+   "look": "INDOOR_COOL",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.48,
+     1.71,
+     2.0
+    ],
+    "to": [
+     0.0,
+     1.35,
+     -1.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.24,
+      1.56,
+      1.2199999999999998
+     ],
+     "to": [
+      0.0,
+      1.35,
+      -1.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 90
+    },
+    {
+     "kind": "sting",
+     "w": 100
+    }
+   ]
+  },
+  {
+   "w": 101,
+   "set": {
+    "type": "street",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.7,
+      0.2
+     ],
+     "yaw": -21,
+     "to": [
+      1.4,
+      -0.6
+     ],
+     "do": "run",
+     "speed": 1.6,
+     "face": "happy"
+    },
+    {
+     "who": "gp",
+     "at": [
+      -0.6,
+      0.0
+     ],
+     "yaw": 40.0,
+     "face": "shocked",
+     "do": "reach"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.7040000000000001,
+     1.928,
+     4.4
+    ],
+    "to": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.35200000000000004,
+      1.708,
+      3.2560000000000002
+     ],
+     "to": [
+      0.0,
+      1.4,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 101
+    },
+    {
+     "kind": "heartbeat",
+     "w": 106
+    },
+    {
+     "kind": "sting",
+     "w": 111
+    }
+   ]
+  },
+  {
+   "w": 112,
+   "set": {
+    "type": "street",
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       -0.2,
+       0.0
+      ],
+      "w": 1.9,
+      "h": 0.55,
+      "d": 1.0,
+      "y": 0.25,
+      "color": "#e8323c"
+     },
+     {
+      "type": "box",
+      "at": [
+       -0.30000000000000004,
+       0.0
+      ],
+      "w": 1.1,
+      "h": 0.45,
+      "d": 0.9,
+      "y": 0.8,
+      "color": "#c82a34"
+     },
+     {
+      "type": "box",
+      "at": [
+       -0.30000000000000004,
+       0.03
+      ],
+      "w": 0.95,
+      "h": 0.32,
+      "d": 0.9,
+      "y": 0.85,
+      "color": "#a8d8f0"
+     },
+     {
+      "type": "box",
+      "at": [
+       -0.8,
+       0.45
+      ],
+      "w": 0.36,
+      "h": 0.36,
+      "d": 0.16,
+      "y": 0,
+      "color": "#17171c"
+     },
+     {
+      "type": "box",
+      "at": [
+       0.39999999999999997,
+       0.45
+      ],
+      "w": 0.36,
+      "h": 0.36,
+      "d": 0.16,
+      "y": 0,
+      "color": "#17171c"
+     },
+     {
+      "type": "box",
+      "at": [
+       0.74,
+       0.25
+      ],
+      "w": 0.04,
+      "h": 0.14,
+      "d": 0.2,
+      "y": 0.5,
+      "color": "#fff0a0",
+      "glow": 1.2
+     }
+    ]
+   },
+   "look": "DAY_SUN",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.7959999999999999,
+     1.572,
+     5.6
+    ],
+    "to": [
+     -0.1,
+     0.9,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.348,
+      1.292,
+      4.144
+     ],
+     "to": [
+      -0.1,
+      0.9,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "shake",
+     "w": 116,
+     "dur": 0.45,
+     "amount": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "sting",
+     "w": 112
+    }
+   ]
+  },
+  {
+   "w": 117,
+   "set": {
+    "type": "street",
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       0
+      ],
+      "w": 0.86,
+      "h": 0.34,
+      "d": 0.1,
+      "y": 2.35,
+      "color": "#1a1a2a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.03
+      ],
+      "w": 0.8,
+      "h": 0.28,
+      "d": 0.08,
+      "y": 2.38,
+      "color": "#4ad87a"
+     },
+     {
+      "type": "text",
+      "text": "UNDO: 1",
+      "at": [
+       0,
+       0.09
+      ],
+      "y": 2.52,
+      "w": 0.7,
+      "h": 0.2,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "gp",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "face": "cry",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.512,
+     2.184,
+     3.2
+    ],
+    "to": [
+     0.0,
+     1.8,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.256,
+      2.024,
+      2.368
+     ],
+     "to": [
+      0.0,
+      1.8,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "w": 120,
+     "dur": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 117
+    },
+    {
+     "kind": "magic",
+     "w": 120
+    }
+   ]
+  },
+  {
+   "w": 121,
+   "set": {
+    "type": "street",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "gp",
+     "at": [
+      0.4,
+      0.0
+     ],
+     "yaw": -15.0,
+     "face": "smile"
+    },
+    {
+     "who": "moi",
+     "at": [
+      -0.4,
+      0.0
+     ],
+     "yaw": 15.0,
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": [
+     0.0,
+     0.0
+    ],
+    "move": "push_in",
+    "yaw": 0,
+    "dist": 1.39,
+    "aim_y": 0.15
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "chime",
+     "w": 121
+    },
+    {
+     "kind": "tick",
+     "w": 130
+    },
+    {
+     "kind": "boing",
+     "w": 133
+    }
+   ]
+  },
+  {
+   "w": 134,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a86a8",
+    "window_x": -2.2
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -1.7
+     ],
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2552083333333333,
+     1.649375,
+     0.12291666666666656
+    ],
+    "to": [
+     0.0,
+     1.54,
+     -1.7
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.09114583333333333,
+      1.5946875,
+      -0.16875000000000018
+     ],
+     "to": [
+      0.0,
+      1.54,
+      -1.7
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 134
+    },
+    {
+     "kind": "heartbeat",
+     "w": 141
+    }
+   ]
+  },
+  {
+   "w": 144,
+   "set": {
+    "type": "street",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "gp",
+     "at": [
+      0.32,
+      0.0
+     ],
+     "yaw": -20.0,
+     "face": "surprised"
+    },
+    {
+     "who": "moi",
+     "at": [
+      -0.32,
+      0.0
+     ],
+     "yaw": 25.0,
+     "face": "cry",
+     "do": "hug"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": [
+     0.0,
+     0.0
+    ],
+    "move": "push_in",
+    "yaw": 0,
+    "dist": 1.32,
+    "aim_y": 0.15
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "w": 153
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "thud",
+     "w": 145
+    },
+    {
+     "kind": "chime",
+     "w": 153
+    }
+   ]
+  },
+  {
+   "w": 154,
+   "set": {
+    "type": "street",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0,
+      0.0
+     ],
+     "face": "cry",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2552083333333333,
+     1.649375,
+     1.8229166666666665
+    ],
+    "to": [
+     0,
+     1.54,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.09114583333333333,
+      1.5946875,
+      1.5312499999999998
+     ],
+     "to": [
+      0,
+      1.54,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 157
+    }
+   ]
+  },
+  {
+   "w": 159,
+   "set": {
+    "type": "street",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "gp",
+     "at": [
+      0,
+      0.0
+     ],
+     "face": "love",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2552083333333333,
+     1.749375,
+     1.8229166666666665
+    ],
+    "to": [
+     0,
+     1.64,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.09114583333333333,
+      1.6946875,
+      1.5312499999999998
+     ],
+     "to": [
+      0,
+      1.64,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "w": 171
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 159
+    },
+    {
+     "kind": "chime",
+     "w": 167
+    }
+   ]
+  },
+  {
+   "w": 174,
+   "set": {
+    "type": "street",
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       0
+      ],
+      "w": 0.86,
+      "h": 0.34,
+      "d": 0.1,
+      "y": 2.15,
+      "color": "#1a1a2a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.03
+      ],
+      "w": 0.8,
+      "h": 0.28,
+      "d": 0.08,
+      "y": 2.1799999999999997,
+      "color": "#4ad87a"
+     },
+     {
+      "type": "text",
+      "text": "UNDO: 1",
+      "at": [
+       0,
+       0.09
+      ],
+      "y": 2.32,
+      "w": 0.7,
+      "h": 0.2,
+      "color": "#ffffff"
+     }
+    ]
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "face": "smile"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.688,
+     1.866,
+     4.3
+    ],
+    "to": [
+     0.0,
+     1.35,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.344,
+      1.651,
+      3.182
+     ],
+     "to": [
+      0.0,
+      1.35,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "YOUR UNDO?",
+     "y": 0.09,
+     "size": 150,
+     "w": 178
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "w": 174
+    }
+   ]
+  }
+ ],
+ "style": "plastic"
+}
