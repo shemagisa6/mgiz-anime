@@ -157,3 +157,11 @@ short train-minuit-en 1
 short cent-ans-en 1
 short brocante-en 1
 short grille-en 1
+short prix-en 1
+short etiquette-en 1
+short compte-ami-en 1
+short meteo-en 1
+short maison-miroir-en 1
+short oeuf-en 1
+short passage-en 1
+short coiffeur-en 1
