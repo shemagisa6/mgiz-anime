@@ -1,0 +1,2171 @@
+{
+ "title": "Here, the last person to fall asleep disappears 😴 (Part 1)",
+ "fps": 30,
+ "end_hold": 1.6,
+ "actor_speed": true,
+ "captions": {
+  "style": "word",
+  "highlight": [
+   "disappears",
+   "awake",
+   "runs",
+   "scary",
+   "eight",
+   "nap",
+   "two",
+   "thirty",
+   "sheep",
+   "four",
+   "awake",
+   "snoring",
+   "Three",
+   "snoring",
+   "Two",
+   "else",
+   "one",
+   "DON'T",
+   "nodded",
+   "alone",
+   "hours",
+   "blinked",
+   "off",
+   "one",
+   "part",
+   "Subscribe"
+  ]
+ },
+ "music": {
+  "level": 0.3
+ },
+ "vignette": 0.3,
+ "cast": {
+  "autre": {
+   "skin": "#d8d0d8",
+   "shirt": "#d8d8e4",
+   "shirt_detail": "stripes",
+   "shirt2": "#9a9aac",
+   "pants": "#d8d8e4",
+   "shoes": "#d8d0d8",
+   "hair": {
+    "style": "long",
+    "color": "#2a2a34"
+   },
+   "kid": true
+  },
+  "boulanger": {
+   "skin": "#f4cda8",
+   "shirt": "#f4f0e6",
+   "shirt_detail": "apron",
+   "shirt2": "#ffffff",
+   "pants": "#6a3a2a",
+   "hair": {
+    "style": "short",
+    "color": "#2a1a10"
+   },
+   "hat": {
+    "type": "chef"
+   },
+   "mustache": true
+  },
+  "lea": {
+   "skin": "#f7d8b8",
+   "shirt": "#e8508a",
+   "shirt_detail": "collar",
+   "pants": "#2b2b3b",
+   "hair": {
+    "style": "pigtails",
+    "color": "#c8602a"
+   },
+   "kid": true,
+   "freckles": true,
+   "hat": {
+    "type": "bow",
+    "color": "#ffd84a"
+   }
+  },
+  "maman": {
+   "skin": "#c08a5c",
+   "shirt": "#c84a8a",
+   "shirt_detail": "open",
+   "shirt2": "#f6ecd8",
+   "pants": "#3a3a5a",
+   "hair": {
+    "style": "bun",
+    "color": "#1c1410"
+   }
+  },
+  "moi": {
+   "skin": "#c08a5c",
+   "shirt": "#4a8ae0",
+   "shirt_detail": "stripes",
+   "shirt2": "#ffffff",
+   "pants": "#4a8ae0",
+   "shoes": "#c08a5c",
+   "hair": {
+    "style": "messy",
+    "color": "#1c1410",
+    "color2": "#38281c"
+   },
+   "kid": true
+  },
+  "papa": {
+   "skin": "#c08a5c",
+   "shirt": "#4a7a5a",
+   "shirt_detail": "buttons",
+   "shirt2": "#f4ecd8",
+   "pants": "#4a3a2a",
+   "hair": {
+    "style": "short",
+    "color": "#1c1410"
+   },
+   "beard": "#1c1410",
+   "scale": 1.05
+  },
+  "papi": {
+   "skin": "#e0a878",
+   "shirt": "#4a7a3a",
+   "shirt_detail": "vest",
+   "shirt2": "#5a3a22",
+   "pants": "#4a4a4a",
+   "hair": {
+    "style": "bald"
+   },
+   "beard": "#e8e4d8",
+   "glasses": true
+  },
+  "prof": {
+   "skin": "#8a5634",
+   "shirt": "#2a9a8a",
+   "shirt_detail": "collar",
+   "shirt2": "#f4f4f4",
+   "pants": "#3a3a4a",
+   "hair": {
+    "style": "bun",
+    "color": "#1a1210"
+   },
+   "glasses": true
+  }
+ },
+ "shots": [
+  {
+   "w": 0,
+   "set": {
+    "type": "square",
+    "night": true,
+    "clocktower": false,
+    "fountain": false,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -5.4
+      ],
+      "w": 2.6,
+      "h": 6.4,
+      "d": 2.0,
+      "y": 0,
+      "color": "#5a5a6a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -4.36
+      ],
+      "w": 2.2,
+      "h": 1.75,
+      "d": 0.1,
+      "y": 3.45,
+      "color": "#14141c"
+     },
+     {
+      "type": "text",
+      "text": "AWAKE",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.92,
+      "w": 1.2,
+      "h": 0.3,
+      "color": "#8ab0d0"
+     },
+     {
+      "type": "text",
+      "text": "1",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.12,
+      "w": 2.1,
+      "h": 1.1,
+      "color": "#ff4a4a"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     2.2,
+     1.6
+    ],
+    "to": [
+     0,
+     4.2,
+     -4.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      2.6,
+      0.4
+     ],
+     "to": [
+      0,
+      4.2,
+      -4.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "LAST ONE AWAKE",
+     "y": 0.08,
+     "size": 117,
+     "t": 0,
+     "dur": 2.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "sting",
+     "w": 9
+    },
+    {
+     "kind": "bell",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "w": 10,
+   "set": {
+    "type": "square",
+    "night": true,
+    "clocktower": false,
+    "fountain": false,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -5.4
+      ],
+      "w": 2.6,
+      "h": 6.4,
+      "d": 2.0,
+      "y": 0,
+      "color": "#5a5a6a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -4.36
+      ],
+      "w": 2.2,
+      "h": 1.75,
+      "d": 0.1,
+      "y": 3.45,
+      "color": "#14141c"
+     },
+     {
+      "type": "text",
+      "text": "AWAKE",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.92,
+      "w": 1.2,
+      "h": 0.3,
+      "color": "#8ab0d0"
+     },
+     {
+      "type": "text",
+      "text": "412",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.12,
+      "w": 2.1,
+      "h": 1.1,
+      "color": "#ffd84a"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     2.2,
+     1.6
+    ],
+    "to": [
+     0,
+     4.2,
+     -4.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      2.6,
+      0.4
+     ],
+     "to": [
+      0,
+      4.2,
+      -4.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 15
+    },
+    {
+     "kind": "ding",
+     "w": 24
+    }
+   ]
+  },
+  {
+   "w": 25,
+   "set": {
+    "type": "street",
+    "night": true,
+    "pieces": []
+   },
+   "look": "SUNSET",
+   "actors": [
+    {
+     "who": "lea",
+     "at": [
+      -1.4,
+      0.3
+     ],
+     "yaw": 30,
+     "to": [
+      1.0,
+      0.3
+     ],
+     "do": "run",
+     "speed": 1.6,
+     "face": "scared"
+    },
+    {
+     "who": "boulanger",
+     "at": [
+      -2.2,
+      -0.5
+     ],
+     "yaw": 30,
+     "to": [
+      0.6,
+      -0.5
+     ],
+     "do": "run",
+     "speed": 1.6,
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.736,
+     1.8519999999999999,
+     4.6
+    ],
+    "to": [
+     0.0,
+     1.3,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.368,
+      1.622,
+      3.404
+     ],
+     "to": [
+      0.0,
+      1.3,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "bell",
+     "w": 26
+    },
+    {
+     "kind": "thud",
+     "w": 29
+    }
+   ]
+  },
+  {
+   "w": 31,
+   "set": {
+    "type": "square",
+    "pieces": []
+   },
+   "look": "DAY_SUN",
+   "actors": [
+    {
+     "who": "papi",
+     "at": [
+      0.5,
+      0.0
+     ],
+     "yaw": -15,
+     "face": "worried",
+     "do": "headshake"
+    },
+    {
+     "who": "prof",
+     "at": [
+      -0.5,
+      0.0
+     ],
+     "yaw": 15,
+     "face": "worried",
+     "do": "headshake"
+    }
+   ],
+   "cam": {
+    "size": "medium",
+    "on": [
+     0.0,
+     0.0
+    ],
+    "move": "push_in",
+    "yaw": 0,
+    "dist": 1.47,
+    "aim_y": 0.15
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 33
+    },
+    {
+     "kind": "boing",
+     "w": 36
+    }
+   ]
+  },
+  {
+   "w": 38,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a86a8",
+    "window_x": -2.2
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -2.7
+     ],
+     "y": 0.55,
+     "face": "sleepy",
+     "do": "lie"
+    }
+   ],
+   "cam": {
+    "from": [
+     1.1700000000000002,
+     2.76,
+     -1.53
+    ],
+    "to": [
+     0.0,
+     0.7000000000000001,
+     -3.1500000000000004
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.78,
+      2.305,
+      -1.985
+     ],
+     "to": [
+      0.0,
+      0.7000000000000001,
+      -3.1500000000000004
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 38
+    },
+    {
+     "kind": "chime",
+     "w": 44
+    }
+   ]
+  },
+  {
+   "w": 45,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": false,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#a8c0d8",
+    "window_x": -2.2
+   },
+   "look": "MORNING",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "y": 0.42,
+     "face": "embarrassed",
+     "do": "sit"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.41015625000000006,
+     1.5657812500000001,
+     0.5296875000000001
+    ],
+    "to": [
+     0.0,
+     1.3900000000000001,
+     -2.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.146484375,
+      1.4778906250000001,
+      0.06093750000000009
+     ],
+     "to": [
+      0.0,
+      1.3900000000000001,
+      -2.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "boing",
+     "w": 50
+    }
+   ]
+  },
+  {
+   "w": 51,
+   "set": {
+    "type": "square",
+    "night": true,
+    "clocktower": false,
+    "fountain": false,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -5.4
+      ],
+      "w": 2.6,
+      "h": 6.4,
+      "d": 2.0,
+      "y": 0,
+      "color": "#5a5a6a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -4.36
+      ],
+      "w": 2.2,
+      "h": 1.75,
+      "d": 0.1,
+      "y": 3.45,
+      "color": "#14141c"
+     },
+     {
+      "type": "text",
+      "text": "AWAKE",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.92,
+      "w": 1.2,
+      "h": 0.3,
+      "color": "#8ab0d0"
+     },
+     {
+      "type": "text",
+      "text": "200",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.12,
+      "w": 2.1,
+      "h": 1.1,
+      "color": "#ffd84a"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     2.2,
+     1.6
+    ],
+    "to": [
+     0,
+     4.2,
+     -4.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      2.6,
+      0.4
+     ],
+     "to": [
+      0,
+      4.2,
+      -4.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "bell",
+     "w": 52
+    },
+    {
+     "kind": "tick",
+     "w": 56
+    }
+   ]
+  },
+  {
+   "w": 58,
+   "set": {
+    "type": "square",
+    "night": true,
+    "clocktower": false,
+    "fountain": false,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -5.4
+      ],
+      "w": 2.6,
+      "h": 6.4,
+      "d": 2.0,
+      "y": 0,
+      "color": "#5a5a6a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -4.36
+      ],
+      "w": 2.2,
+      "h": 1.75,
+      "d": 0.1,
+      "y": 3.45,
+      "color": "#14141c"
+     },
+     {
+      "type": "text",
+      "text": "AWAKE",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.92,
+      "w": 1.2,
+      "h": 0.3,
+      "color": "#8ab0d0"
+     },
+     {
+      "type": "text",
+      "text": "30",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.12,
+      "w": 2.1,
+      "h": 1.1,
+      "color": "#ffd84a"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     2.2,
+     1.6
+    ],
+    "to": [
+     0,
+     4.2,
+     -4.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      2.6,
+      0.4
+     ],
+     "to": [
+      0,
+      4.2,
+      -4.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "bell",
+     "w": 59
+    },
+    {
+     "kind": "tick",
+     "w": 62
+    }
+   ]
+  },
+  {
+   "w": 63,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a86a8",
+    "window_x": -2.2
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -2.7
+     ],
+     "y": 0.55,
+     "face": "worried",
+     "do": "lie"
+    }
+   ],
+   "cam": {
+    "from": [
+     1.08,
+     2.59,
+     -1.62
+    ],
+    "to": [
+     0.0,
+     0.7000000000000001,
+     -3.1500000000000004
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.72,
+      2.17,
+      -2.04
+     ],
+     "to": [
+      0.0,
+      0.7000000000000001,
+      -3.1500000000000004
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "boing",
+     "w": 69
+    },
+    {
+     "kind": "tick",
+     "w": 74
+    }
+   ]
+  },
+  {
+   "w": 75,
+   "set": {
+    "type": "square",
+    "night": true,
+    "clocktower": false,
+    "fountain": false,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -5.4
+      ],
+      "w": 2.6,
+      "h": 6.4,
+      "d": 2.0,
+      "y": 0,
+      "color": "#5a5a6a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -4.36
+      ],
+      "w": 2.2,
+      "h": 1.75,
+      "d": 0.1,
+      "y": 3.45,
+      "color": "#14141c"
+     },
+     {
+      "type": "text",
+      "text": "AWAKE",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.92,
+      "w": 1.2,
+      "h": 0.3,
+      "color": "#8ab0d0"
+     },
+     {
+      "type": "text",
+      "text": "4",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.12,
+      "w": 2.1,
+      "h": 1.1,
+      "color": "#ff9a3a"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     2.2,
+     1.6
+    ],
+    "to": [
+     0,
+     4.2,
+     -4.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      2.6,
+      0.4
+     ],
+     "to": [
+      0,
+      4.2,
+      -4.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "bell",
+     "w": 76
+    },
+    {
+     "kind": "heartbeat",
+     "w": 79
+    }
+   ]
+  },
+  {
+   "w": 80,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a6a90",
+    "window_x": 30
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.6,
+      -1.6
+     ],
+     "yaw": -20.0,
+     "face": "scared",
+     "talk": true
+    }
+   ],
+   "cam": {
+    "from": [
+     1.01015625,
+     1.44578125,
+     1.3296875
+    ],
+    "to": [
+     0.6,
+     1.27,
+     -1.6
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.746484375,
+      1.357890625,
+      0.8609374999999999
+     ],
+     "to": [
+      0.6,
+      1.27,
+      -1.6
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 80
+    }
+   ]
+  },
+  {
+   "w": 84,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a6a90",
+    "window_x": 30
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "maman",
+     "at": [
+      0.0,
+      -2.7
+     ],
+     "y": 0.55,
+     "face": "sleepy",
+     "do": "lie"
+    }
+   ],
+   "cam": {
+    "from": [
+     1.1700000000000002,
+     2.76,
+     -1.53
+    ],
+    "to": [
+     0.0,
+     0.7000000000000001,
+     -3.1500000000000004
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.78,
+      2.305,
+      -1.985
+     ],
+     "to": [
+      0.0,
+      0.7000000000000001,
+      -3.1500000000000004
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "boing",
+     "w": 84
+    }
+   ]
+  },
+  {
+   "w": 87,
+   "set": {
+    "type": "square",
+    "night": true,
+    "clocktower": false,
+    "fountain": false,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -5.4
+      ],
+      "w": 2.6,
+      "h": 6.4,
+      "d": 2.0,
+      "y": 0,
+      "color": "#5a5a6a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -4.36
+      ],
+      "w": 2.2,
+      "h": 1.75,
+      "d": 0.1,
+      "y": 3.45,
+      "color": "#14141c"
+     },
+     {
+      "type": "text",
+      "text": "AWAKE",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.92,
+      "w": 1.2,
+      "h": 0.3,
+      "color": "#8ab0d0"
+     },
+     {
+      "type": "text",
+      "text": "3",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.12,
+      "w": 2.1,
+      "h": 1.1,
+      "color": "#ff7a3a"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     2.2,
+     1.6
+    ],
+    "to": [
+     0,
+     4.2,
+     -4.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      2.6,
+      0.4
+     ],
+     "to": [
+      0,
+      4.2,
+      -4.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "thud",
+     "w": 87
+    }
+   ]
+  },
+  {
+   "w": 88,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a6a90",
+    "window_x": 30
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "papa",
+     "at": [
+      0.0,
+      -2.7
+     ],
+     "y": 0.55,
+     "face": "sleepy",
+     "do": "lie"
+    }
+   ],
+   "cam": {
+    "from": [
+     1.1700000000000002,
+     2.76,
+     -1.53
+    ],
+    "to": [
+     0.0,
+     0.7000000000000001,
+     -3.1500000000000004
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.78,
+      2.305,
+      -1.985
+     ],
+     "to": [
+      0.0,
+      0.7000000000000001,
+      -3.1500000000000004
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "boing",
+     "w": 88
+    }
+   ]
+  },
+  {
+   "w": 92,
+   "set": {
+    "type": "square",
+    "night": true,
+    "clocktower": false,
+    "fountain": false,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -5.4
+      ],
+      "w": 2.6,
+      "h": 6.4,
+      "d": 2.0,
+      "y": 0,
+      "color": "#5a5a6a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -4.36
+      ],
+      "w": 2.2,
+      "h": 1.75,
+      "d": 0.1,
+      "y": 3.45,
+      "color": "#14141c"
+     },
+     {
+      "type": "text",
+      "text": "AWAKE",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.92,
+      "w": 1.2,
+      "h": 0.3,
+      "color": "#8ab0d0"
+     },
+     {
+      "type": "text",
+      "text": "2",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.12,
+      "w": 2.1,
+      "h": 1.1,
+      "color": "#ff5a3a"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     2.2,
+     1.6
+    ],
+    "to": [
+     0,
+     4.2,
+     -4.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      2.6,
+      0.4
+     ],
+     "to": [
+      0,
+      4.2,
+      -4.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "thud",
+     "w": 92
+    },
+    {
+     "kind": "sting",
+     "w": 92
+    }
+   ]
+  },
+  {
+   "w": 93,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a86a8",
+    "window_x": -2.2
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "y": 0.42,
+     "face": "shocked",
+     "do": "sit"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.41015625000000006,
+     1.5657812500000001,
+     0.5296875000000001
+    ],
+    "to": [
+     0.0,
+     1.3900000000000001,
+     -2.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.146484375,
+      1.4778906250000001,
+      0.06093750000000009
+     ],
+     "to": [
+      0.0,
+      1.3900000000000001,
+      -2.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 94
+    },
+    {
+     "kind": "sting",
+     "w": 97
+    }
+   ]
+  },
+  {
+   "w": 98,
+   "set": {
+    "type": "street",
+    "night": true,
+    "pieces": [
+     {
+      "type": "house",
+      "at": [
+       0.2,
+       -4.0
+      ],
+      "w": 3.2,
+      "d": 2.6,
+      "color": "#5a4a6a",
+      "night": true
+     },
+     {
+      "type": "lamp",
+      "at": [
+       1.6,
+       -2.4
+      ],
+      "night": true
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     1.4,
+     2.9,
+     4.3
+    ],
+    "to": [
+     0.2,
+     2.0,
+     -3.2
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.8,
+      2.525,
+      2.3499999999999996
+     ],
+     "to": [
+      0.2,
+      2.0,
+      -3.2
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 102
+    },
+    {
+     "kind": "ding",
+     "w": 109
+    }
+   ]
+  },
+  {
+   "w": 110,
+   "set": {
+    "type": "street",
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.42
+      ],
+      "w": 1.0,
+      "h": 0.62,
+      "d": 0.04,
+      "y": 0.72,
+      "color": "#f4ecd8"
+     },
+     {
+      "type": "text",
+      "text": "DON'T",
+      "at": [
+       0,
+       0.46
+      ],
+      "y": 1.14,
+      "w": 0.8,
+      "h": 0.22,
+      "color": "#c8202c"
+     },
+     {
+      "type": "text",
+      "text": "SLEEP",
+      "at": [
+       0,
+       0.46
+      ],
+      "y": 0.86,
+      "w": 0.8,
+      "h": 0.22,
+      "color": "#c8202c"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "autre",
+     "at": [
+      0,
+      0.0
+     ],
+     "face": "worried",
+     "do": "hold"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5760000000000001,
+     1.432,
+     4.0
+    ],
+    "to": [
+     0.0,
+     1.0,
+     0.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.28800000000000003,
+      1.252,
+      3.064
+     ],
+     "to": [
+      0.0,
+      1.0,
+      0.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "w": 111
+    },
+    {
+     "kind": "sting",
+     "w": 123
+    }
+   ]
+  },
+  {
+   "w": 124,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a86a8",
+    "window_x": -2.2
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "y": 0.42,
+     "face": "scared",
+     "do": "sit"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2552083333333333,
+     1.769375,
+     -0.5770833333333334
+    ],
+    "to": [
+     0.0,
+     1.66,
+     -2.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.09114583333333333,
+      1.7146875,
+      -0.8687500000000001
+     ],
+     "to": [
+      0.0,
+      1.66,
+      -2.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 125
+    },
+    {
+     "kind": "boing",
+     "w": 127
+    }
+   ]
+  },
+  {
+   "w": 130,
+   "set": {
+    "type": "street",
+    "night": true,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       0.42
+      ],
+      "w": 1.1,
+      "h": 0.8,
+      "d": 0.04,
+      "y": 0.66,
+      "color": "#f4ecd8"
+     },
+     {
+      "type": "text",
+      "text": "IT TAKES YOU",
+      "at": [
+       0,
+       0.46
+      ],
+      "y": 1.24,
+      "w": 0.96,
+      "h": 0.15,
+      "color": "#2a2a3a"
+     },
+     {
+      "type": "text",
+      "text": "ONLY IF YOU'RE",
+      "at": [
+       0,
+       0.46
+      ],
+      "y": 1.02,
+      "w": 0.96,
+      "h": 0.15,
+      "color": "#2a2a3a"
+     },
+     {
+      "type": "text",
+      "text": "ALONE",
+      "at": [
+       0,
+       0.46
+      ],
+      "y": 0.76,
+      "w": 0.8,
+      "h": 0.22,
+      "color": "#c8202c"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "autre",
+     "at": [
+      0,
+      0.0
+     ],
+     "face": "sad",
+     "do": "hold"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5760000000000001,
+     1.432,
+     4.0
+    ],
+    "to": [
+     0.0,
+     1.0,
+     0.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.28800000000000003,
+      1.252,
+      3.064
+     ],
+     "to": [
+      0.0,
+      1.0,
+      0.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "w": 131
+    },
+    {
+     "kind": "heartbeat",
+     "w": 141
+    }
+   ]
+  },
+  {
+   "w": 142,
+   "set": {
+    "type": "street",
+    "night": true,
+    "pieces": []
+   },
+   "look": "NIGHT",
+   "actors": [
+    {
+     "who": "autre",
+     "at": [
+      0,
+      0.0
+     ],
+     "face": "smile",
+     "do": "wave"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.41015625000000006,
+     1.44578125,
+     2.9296875
+    ],
+    "to": [
+     0,
+     1.27,
+     0.0
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.146484375,
+      1.357890625,
+      2.4609375
+     ],
+     "to": [
+      0,
+      1.27,
+      0.0
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "chime",
+     "w": 142
+    },
+    {
+     "kind": "heartbeat",
+     "w": 149
+    }
+   ]
+  },
+  {
+   "w": 150,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     }
+    ],
+    "wall": "#6a86a8",
+    "window_x": -2.2
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "y": 0.42,
+     "face": "sleepy",
+     "do": "sit"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.2552083333333333,
+     1.769375,
+     -0.5770833333333334
+    ],
+    "to": [
+     0.0,
+     1.66,
+     -2.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.09114583333333333,
+      1.7146875,
+      -0.8687500000000001
+     ],
+     "to": [
+      0.0,
+      1.66,
+      -2.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "bell",
+     "w": 151
+    },
+    {
+     "kind": "tick",
+     "w": 156
+    }
+   ]
+  },
+  {
+   "w": 159,
+   "set": {
+    "type": "street",
+    "night": true,
+    "pieces": [
+     {
+      "type": "house",
+      "at": [
+       0.2,
+       -4.0
+      ],
+      "w": 3.2,
+      "d": 2.6,
+      "color": "#5a4a6a"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     1.4,
+     2.9,
+     4.3
+    ],
+    "to": [
+     0.2,
+     2.0,
+     -3.2
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.8,
+      2.525,
+      2.3499999999999996
+     ],
+     "to": [
+      0.2,
+      2.0,
+      -3.2
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "click",
+     "w": 159
+    },
+    {
+     "kind": "sting",
+     "w": 159
+    }
+   ]
+  },
+  {
+   "w": 163,
+   "set": {
+    "type": "square",
+    "night": true,
+    "clocktower": false,
+    "fountain": false,
+    "pieces": [
+     {
+      "type": "box",
+      "at": [
+       0,
+       -5.4
+      ],
+      "w": 2.6,
+      "h": 6.4,
+      "d": 2.0,
+      "y": 0,
+      "color": "#5a5a6a"
+     },
+     {
+      "type": "box",
+      "at": [
+       0,
+       -4.36
+      ],
+      "w": 2.2,
+      "h": 1.75,
+      "d": 0.1,
+      "y": 3.45,
+      "color": "#14141c"
+     },
+     {
+      "type": "text",
+      "text": "AWAKE",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.92,
+      "w": 1.2,
+      "h": 0.3,
+      "color": "#8ab0d0"
+     },
+     {
+      "type": "text",
+      "text": "1",
+      "at": [
+       0,
+       -4.27
+      ],
+      "y": 4.12,
+      "w": 2.1,
+      "h": 1.1,
+      "color": "#ff3030"
+     }
+    ]
+   },
+   "look": "NIGHT",
+   "actors": [],
+   "cam": {
+    "from": [
+     0.6,
+     2.2,
+     1.6
+    ],
+    "to": [
+     0,
+     4.2,
+     -4.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.4,
+      2.6,
+      0.4
+     ],
+     "to": [
+      0,
+      4.2,
+      -4.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [],
+   "sfx": [
+    {
+     "kind": "bell",
+     "w": 163
+    },
+    {
+     "kind": "heartbeat",
+     "w": 163
+    },
+    {
+     "kind": "sting",
+     "w": 170
+    }
+   ]
+  },
+  {
+   "w": 171,
+   "set": {
+    "type": "room",
+    "style": "home",
+    "furnish": false,
+    "night": true,
+    "pieces": [
+     {
+      "type": "bed",
+      "at": [
+       0,
+       -2.9
+      ]
+     },
+     {
+      "type": "box",
+      "at": [
+       0.44999999999999996,
+       -4.0
+      ],
+      "w": 0.13,
+      "h": 0.09,
+      "d": 0.04,
+      "y": 1.9,
+      "color": "#ffffff",
+      "glow": 1.4
+     },
+     {
+      "type": "box",
+      "at": [
+       0.79,
+       -4.0
+      ],
+      "w": 0.13,
+      "h": 0.09,
+      "d": 0.04,
+      "y": 1.9,
+      "color": "#ffffff",
+      "glow": 1.4
+     }
+    ],
+    "wall": "#6a86a8",
+    "window_x": -2.2
+   },
+   "look": "DARK",
+   "actors": [
+    {
+     "who": "moi",
+     "at": [
+      0.0,
+      -2.4
+     ],
+     "y": 0.42,
+     "face": "scared",
+     "do": "sit"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.41015625000000006,
+     1.5657812500000001,
+     0.5296875000000001
+    ],
+    "to": [
+     0.0,
+     1.3900000000000001,
+     -2.4
+    ],
+    "fov": 42,
+    "end": {
+     "from": [
+      0.146484375,
+      1.4778906250000001,
+      0.06093750000000009
+     ],
+     "to": [
+      0.0,
+      1.3900000000000001,
+      -2.4
+     ],
+     "fov": 42
+    }
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "PART 2?",
+     "y": 0.09,
+     "size": 150,
+     "w": 171
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "thud",
+     "w": 171
+    }
+   ]
+  }
+ ],
+ "style": "plastic"
+}
