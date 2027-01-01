@@ -139,3 +139,13 @@ short voeux-en 1
 short chat-perche-en 1
 short cris-bocal-en 1
 short fee-dents-en 1
+short niveau-en 1
+short batterie-en 1
+short marmotte-en 1
+short cupidon-en 1
+short casier14-en 1
+short imaginaire-en 1
+short derniere-sortie-en 1
+short fevrier30-en 1
+short chien-minute-en 1
+short maison-respire-en 1
