@@ -165,3 +165,9 @@ short maison-miroir-en 1
 short oeuf-en 1
 short passage-en 1
 short coiffeur-en 1
+short pansement-en 1
+short derniers-mots-en 1
+short autre-porte-en 1
+short patinoire-en 1
+short arcade-en 1
+short biscuit-en 1
