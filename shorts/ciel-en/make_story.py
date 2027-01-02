@@ -2,7 +2,7 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from lib_go import *
 star({"skin": "#e8c0a0", "shirt": "#7ac84a", "shirt_detail": "star", "shirt2": "#ffffff", "pants": "#4a4a8a", "shoes": "#c84a3a", "hair": {"style": "messy", "color": "#6a3a1a"}}, ("#6a3a1a", "ponytail", "#c85a9a"),
      tall={"skin": "#a06a44", "shirt": "#e8a03a", "shirt_detail": "plain", "shirt2": "#ffffff", "pants": "#3a4a5a", "hair": {"style": "short", "color": "#1a100a"}, "beard": True, "scale": 1.25, "fscale": 1.25})
-SKY = lambda y=3.0, *p: champ(glow(0, -1.0, 14, 0.4, 6, y, "#8ac8f0", 0.5), *[glow(x, -0.6 + 0.3 * (i % 2), 1.1, 0.28, 0.8, y - 0.16, "#ffffff", 0.4) for i, x in enumerate((-2.2, -0.9, 0.9, 2.2))], *p)
+SKY = lambda y=3.0, *p: champ(dict(glow(0, -1.0, 14, 0.4, 6, y, "#8ac8f0", 0.5), cast=False), *[dict(glow(x, -0.6 + 0.3 * (i % 2), 1.1, 0.28, 0.8, y - 0.16, "#ffffff", 0.4), cast=False) for i, x in enumerate((-2.2, -0.9, 0.9, 2.2))], *p)
 go('''
 In this town, somebody has to hold up the ^sky. | SKY(2.85) | tall@0,-1.0 worried  dangle | full 1.0 | hook "DON'T LET GO" ; thud ; sting@sky
 It's always the ^tallest person. That's the rule. | SKY(2.85) | tall@0,-1.0 worried  dangle | up | ding@tallest ; tick@rule
