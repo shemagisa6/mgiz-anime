@@ -22,6 +22,9 @@ Uplika garde un fichier 48 h : ne faire `media_presign` que moins de 48 h avant 
 | peluches-en | oui | |
 | retour-en | oui | |
 | hoquet-en | oui | |
+| etage-en | oui | |
+| dessins-en | oui | |
+| placard-en | oui | |
 
 ## Dates à respecter
 - marmotte-en : N=52 (public le 2 février, 12:15). cupidon-en : N=88, casier14-en : N=90 (14 février, 12:15 et 19:15). fevrier30-en : N=132 (28 février, 19:15).
